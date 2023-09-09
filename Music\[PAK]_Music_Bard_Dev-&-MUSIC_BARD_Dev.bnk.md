@@ -1,0 +1,32 @@
+| Index | Name |  WEM ID |
+| :---: | --- | --- |
+| 1 | Bard_Perform_MainTheme_Start_4 |  |
+| 2 | Bard_Perform_ThePower_MagicDrum_Start |  |
+| 3 | Bard_Perform_QueensHighSeas_Stop_3 |  |
+| 4 | Bard_Perform_SingForMe_Stop_3 |  |
+| 5 | Bard_Perform_ThePower_MagicViolin_Start |  |
+| 6 | Bard_Perform_MainTheme_Stop_3 |  |
+| 7 | Bard_Perform_ThePower_MagicFlute_Start |  |
+| 8 | Bard_Perform_QueensHighSeas_Stop_1 |  |
+| 9 | Bard_Perform_SingForMe_Start_2 |  |
+| 10 | Bard_Perform_QueensHighSeas_Start_2 |  |
+| 11 | Bard_Perform_MainTheme_Stop_4 |  |
+| 12 | Bard_Perform_SingForMe_Start_3 |  |
+| 13 | Bard_Perform_MainTheme_Stop_1 |  |
+| 14 | Bard_Perform_ThePower_MagicLute_Start |  |
+| 15 | Bard_Perform_QueensHighSeas_Start_1 |  |
+| 16 | Bard_Perform_QueensHighSeas_Stop_2 |  |
+| 17 | Bard_Perform_MainTheme_Stop_2 |  |
+| 18 | Bard_Perform_QueensHighSeas_Start_3 |  |
+| 19 | Bard_Perform_MainTheme_Start_1 |  |
+| 20 | Bard_Perform_QueensHighSeas_Stop_4 |  |
+| 21 | Bard_Perform_SingForMe_Start_1 |  |
+| 22 | Bard_Perform_SingForMe_Stop_1 |  |
+| 23 | Bard_Perform_SingForMe_Stop_4 |  |
+| 24 | Bard_Perform_MainTheme_Start_2 |  |
+| 25 | Bard_Perform_SingForMe_Stop_2 |  |
+| 26 | Bard_Perform_ThePower_MagicLyre_Start |  |
+| 27 | Bard_Perform_SingForMe_Start_4 |  |
+| 28 | Bard_Perform_MainTheme_Start_3 |  |
+| 29 | Bard_Perform_QueensHighSeas_Start_4 |  |
+| 30 | Bard_Perform_ThePower_MagicVoice_Start |  |
