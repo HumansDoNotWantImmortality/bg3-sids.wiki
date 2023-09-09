@@ -2,3 +2,5 @@
 
 # Bg3 WEM files index arrangements
 Shared\Public\Shared\Content\Assets\Sounds\
+
+# Notice
