@@ -1,0 +1,31 @@
+| Index | Name                                                        | WEM ID |
+|-------|-------------------------------------------------------------|--------|
+| 1     | RTPC_Music_Big                                              |        |
+| 2     | RTPC_Music_Reset                                            |        |
+| 3     | RTPC_Music_Normal                                           |        |
+| 4     | Music_HAG_Hagspawn_StartScene_CUES2_Part_01                 |        |
+| 5     | DEN_RaidingParty_PleaAtTheGate_Music_Enter                  |        |
+| 6     | RTPC_Music_Ambience_Duck_Normal                             |        |
+| 7     | RTPC_Music_Ambience_Reset                                   |        |
+| 8     | CAMP_Astarion_HungerDreamSceneMusic                         |        |
+| 9     | Astarion_Recruitment_Endark                                 |        |
+| 10    | UND_MyconidSovereign_Music_Exit                             |        |
+| 11    | TUT_UpperDeck_DragonFall_Leave                              |        |
+| 12    | DEN_ShadowDruid_Denouncing_Exit                             |        |
+| 13    | CAMP_AstarionAvatarHunger_Dream                             |        |
+| 14    | UND_MyconidSovereign_Music_Start                            |        |
+| 15    | UND_ArcaneTower_CINE_PowerCutscene_Exit                     |        |
+| 16    | UND_MyconidSovereign_Music_Enter                            |        |
+| 17    | RTPC_Music_Ambience_Duck_Big                                |        |
+| 18    | DEN_RaidingParty_PleaAtTheGates                             |        |
+| 19    | TUT_UpperDeck_DragonFall_Enter                              |        |
+| 20    | DEN_ShadowDruid_Denouncing_Enter                            |        |
+| 21    | Music_HAG_Hagspawn_StartScene_CUES1_Part_03                 |        |
+| 22    | Music_HAG_Hagspawn_StartScene_Leave                         |        |
+| 23    | Music_HAG_Hagspawn_StartScene_CUES1_Part_01                 |        |
+| 24    | Music_HAG_Hagspawn_StartScene_Enter                         |        |
+| 25    | DEN_RaidingParty_PleaAtTheGate_Music_Exit                   |        |
+| 26    | GLO_Cinematics_Mix_Intro_UND_ArcaneTower_CINE_PowerCutscene |        |
+| 27    | Music_HAG_Hagspawn_StartScene_CUES1_Part_02                 |        |
+| 28    | UND_ArcaneTower_CINE_PowerCutscene_Enter                    |        |
+| 29    | Astarion_Recruitment_ReturnToPeace                          |        |
