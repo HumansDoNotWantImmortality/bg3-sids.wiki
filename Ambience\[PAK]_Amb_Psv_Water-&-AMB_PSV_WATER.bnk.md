@@ -1,6 +1,6 @@
 
 | Index | Name                                                | WEM ID    |
-|-------|-----------------------------------------------------|-----------|
+|:-------:|-----------------------------------------------------|-----------|
 | 1     | Amb_PSV_Water_River_Distant_ST                      |           |
 | 2     | Amb_PSV_Water_Waterfall_Underdark_Bot_C             |           |
 | 3     | Amb_PSV_Waterfall_Medium_B_Top_Loop_ST_100m_100m    |           |
