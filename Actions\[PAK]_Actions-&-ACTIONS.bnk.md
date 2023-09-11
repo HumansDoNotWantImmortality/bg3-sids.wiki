@@ -1,224 +1,224 @@
 # 1218/1218 indexed
-| Index |                                   Name | WEM ID                                                                                           |
-|:------:|---------------------------------------|--------------------------------------------------------------------------------------------------|
-|     1 |         Action_Prepare_SecondWind_Loop | 124279894                                                                                        |
-|     2 |        Action_Impact_RadianceOfTheDawn | 324074755, 919081005, 182895504, 573403440                                                       |
-|     3 |        Action_Cast_Hordebreaker_Ranged | 317692598                                                                                        |
-|     4 |                       Action_Cast_Trip | 522403089                                                                                        |
-|     5 |            Action_Prepare_HordeBreaker | 369603069, 90736983                                                                              |
-|     6 |                    Action_Impact_Slash | 339949208, 393517238, 521063082, 345655845                                                       |
-|     7 |              Action_Cast_LightningAura | 673761459                                                                                        |
-|     8 |               Action_Prepare_Dash_Loop | 6805619                                                                                          |
-|     9 |          Action_Impact_HinderingStrike | 821501172, 299779395, 458488247, 336630644                                                       |
-|    10 |                    Action_Impact_Smash | 41067366, 618592277, 998984379, 949376461                                                        |
-|    11 |                Action_Impact_Rage_Wolf | 85300069, 298544356                                                                              |
-|    12 |                       Action_Cast_Dash | 1038471933                                                                                       |
-|    13 |                      Action_Cast_Smash | 536741511                                                                                        |
-|    14 |          Action_Cast_RadianceOfTheDawn | 895248962                                                                                        |
-|    15 |             Action_Prepare_Dipped_Fire | 808647440, 488802723, 724678341, 680243938, 818729063                                            |
-|    16 |             Action_Cast_PiercingThrust | 32170442                                                                                         |
-|    17 |           Action_Impact_KnockOutPerson | 1069327457, 888951173, 436900044, 79025657                                                       |
-|    18 |             Action_Impact_HeartStopper | 548579233, 402805404, 28854930, 36420646                                                         |
-|    19 |                 Action_Impact_Rage_Elk | 85300069, 1008442060                                                                             |
-|    20 |        Action_Projectile_HamstringShot | 522384341, 813981294, 863348292, 352064159                                                       |
-|    21 |            Action_Cast_HinderingStrike | 396784973                                                                                        |
-|    22 |               Action_Cast_HeartStopper | 1020157858                                                                                       |
-|    23 |  Action_Impact_Gen_BanishingSmiteMelee | 1068784661, 702721833, 791606306, 146581758                                                      |
-|    24 |                   Action_Prepare_Rally | 397349072, 124279894                                                                             |
-|    25 |           Action_Impact_MobileShooting | 947727721, 171588194, 282954409, 385708651                                                       |
-|    26 |                   Action_Cast_LongJump | 297609145                                                                                        |
-|    27 |                      Action_Cast_Shove | 288823222                                                                                        |
-|    28 |      Action_Prepare_Dipped_Poison_Loop | 708284523                                                                                        |
-|    29 |               Action_Impact_Rage_Tiger | 85300069, 750426964                                                                              |
-|    30 |           Action_Prepare_RegainHP_Loop | 124279894                                                                                        |
-|    31 |    Action_Prepare_RangerCompanion_Loop | 388992279, 111692125                                                                             |
-|    32 |         Action_Prepare_NaturalRecovery | 800036820                                                                                        |
-|    33 |                    Action_Prepare_Dash | 291378243, 6805619                                                                               |
-|    34 |          Action_Impact_ConcussiveSmash | 478736068, 778298506, 159831733, 4326979                                                         |
-|    35 |                    Action_Cast_PinDown | 125639289                                                                                        |
-|    36 |               Action_Cast_SpringAttack | 842510552                                                                                        |
-|    37 |            Action_Prepare_PinDown_Loop | 880877370                                                                                        |
-|    38 |    Action_Impact_SneakAttackProjectile | 434329962, 1054714911, 1049917837                                                                |
-|    39 |          Action_Impact_DisarmingAttack | 84237479, 564729577, 534704479, 429624557                                                        |
-|    40 |                   Action_Impact_Reduce | 26783959, 597945125, 438914880, 1064206694                                                       |
-|    41 |     Action_Prepare_ArcaneRecovery_Loop | 537719214                                                                                        |
-|    42 |         Action_Projectile_Hordebreaker | 377805641, 540273056, 657776199, 286677610                                                       |
-|    43 |           Action_Impact_PrimalStampede | 1021106988, 503112383, 1007467655, 728164640                                                     |
-|    44 |                   Action_Prepare_Surge | 885914176, 728711416                                                                             |
-|    45 |                     Action_Prepare_Fly | 161489675, 9996346                                                                               |
-|    46 |                Action_Projectile_Throw | 853293334                                                                                        |
-|    47 |              Action_Cast_Dipped_Poison | 150847727                                                                                        |
-|    48 |            Action_Cast_TigersBloodlust | 30896402                                                                                         |
-|    49 |   Action_Cast_Gen_DismissSummonUtility | 754939619, 415427458, 1010951086, 1038655561                                                     |
-|    50 |      Action_Cast_Gen_DismissSummonFire | 949811696, 1034460429, 881042432, 336829622                                                      |
-|    51 |          Action_Impact_NaturalRecovery | 923424423, 193392454, 118532222, 61475538                                                        |
-|    52 |          Action_Cast_TripAttack_Ranged | 667775095                                                                                        |
-|    53 |               Action_Cast_PiercingShot | 123301264                                                                                        |
-|    54 |                      Action_Impact_Dip |                                                                                                  |
-|    55 |              Action_Cast_HamstringShot | 104865136                                                                                        |
-|    56 |                   Action_Cast_Rage_End | 368411953                                                                                        |
-|    57 |             Action_Loop_PiercingThrust | 731360012                                                                                        |
-|    58 |             Action_Impact_PreserveLife | 251619423, 284595736, 826895578, 581441520                                                       |
-|    59 |                     Action_Cast_Steady | 397178298                                                                                        |
-|    60 |                     Action_Cast_Reduce |                                                                                                  |
-|    61 |                      Action_Cast_Surge | 905350128                                                                                        |
-|    62 |            Action_Impact_Dipped_Poison | 678224570, 1053241359, 378779841, 74333678                                                       |
-|    63 |                Action_Impact_Rage_Bear | 85300069, 803564616                                                                              |
-|    64 |                Action_Impact_FullSwing | 53225299, 920812831, 1055729972, 310705419                                                       |
-|    65 |           Action_Cast_RangersCompanion | 934989456                                                                                        |
-|    66 |      Action_Prepare_Item_SummonHusband | 454217873, 535069117                                                                             |
-|    67 |                     Action_Impact_Bash | 77483361, 515471117, 466632158, 1041927519                                                       |
-|    68 |                  Action_Impact_Riposte | 883902748, 239671334, 1058068318, 350121136                                                      |
-|    69 |       Action_Impact_Paladin_HolyRebuke | 834738402, 724694404, 51619203, 704016992                                                        |
-|    70 |          Action_Cast_SprintForMomentum | 362472097                                                                                        |
-|    71 |               Action_Cast_DivingStrike | 607779241                                                                                        |
-|    72 |  Action_Impact_PushingAttackProjectile | 717774108                                                                                        |
-|    73 |            Action_Cast_CripplingStrike | 472605948                                                                                        |
-|    74 |                 Action_Cast_SecondWind | 309798398                                                                                        |
-|    75 |         Action_Projectile_PiercingShot | 782341576, 744607227, 519797768, 924072999                                                       |
-|    76 |                       Action_Cast_Rage | 105811126, 198817647, 795107202, 48161898, 138023472, 816351243, 964693958, 573540181, 568079262 |
-|    77 |             Action_Impact_PommelStrike | 428807491, 529135528, 155868446, 57526993                                                        |
-|    78 |                Action_Loop_SneakAttack | 1047903137                                                                                       |
-|    79 |             Action_Cast_OneWithShadows | 230291791, 806411004, 696604044, 854957545                                                       |
-|    80 |    Action_Projectile_TripAttack_Ranged | 326444927, 721591780, 376071140, 931680098                                                       |
-|    81 |             Action_Projectile_LongJump | 535879012                                                                                        |
-|    82 | Action_Prepare_Dipped_Poison_Loop_Stop |                                                                                                  |
-|    83 |                      Action_Cast_Throw | 64043126                                                                                         |
-|    84 |                       Action_Cast_Jump |                                                                                                  |
-|    85 | Action_Cast_FrenziedThrow_TargetEffect | 906143175                                                                                        |
-|    86 |                  Action_Cast_HideLeave | 982451183                                                                                        |
-|    87 |               Action_Prepare_Jump_Loop | 988855108                                                                                        |
-|    88 |                  Action_Cast_FullSwing | 1060354063                                                                                       |
-|    89 |           Action_Impact_RecklessAttack | 117619290, 1020546345, 536171775, 769015447                                                      |
-|    90 |            Action_Impact_FrenziedThrow | 422444461, 1003410828, 289080318, 841890702                                                      |
-|    91 |                        Action_Loop_Fly | 9996346                                                                                          |
-|    92 |           Action_Cast_TripAttack_Melee | 327346611                                                                                        |
-|    93 |   Action_Prepare_Dipped_Fire_Loop_Stop |                                                                                                  |
-|    94 |             Action_Cast_KnockOutPerson | 865977318                                                                                        |
-|    95 |        Action_Projectile_FrenziedThrow | 376793089, 384530858, 434534746, 776891456                                                       |
-|    96 |               Action_Impact_TurnUndead | 28979530, 384551604, 302113179, 935325521                                                        |
-|    97 |        Action_Cast_UnrelentingFerocity | 422328132                                                                                        |
-|    98 |           Action_Impact_PactoftheChain | 445554004, 181573860, 446452609, 425997075                                                       |
-|    99 |      Action_Cast_SneakAttackProjectile | 655559387                                                                                        |
-|   100 |                 Action_Projectile_Jump | 617207211                                                                                        |
-|   101 |    Action_Cast_Gen_DismissSummonWizard | 145760746, 897516617, 914277833, 882631511                                                       |
-|   102 |                       Action_Cast_Bash | 493148285                                                                                        |
-|   103 |    Action_Cast_Fighter_PrecisionStrike | 1067766420                                                                                       |
-|   104 |                   Action_Impact_Steady | 884537456, 207071496, 896458674, 324693073                                                       |
-|   105 |         Action_Loop_Item_SummonHusband | 535069117                                                                                        |
-|   106 |               Action_Cast_HordeBreaker | 307952994                                                                                        |
-|   107 |                 Action_Prepare_PinDown | 879746832, 880877370                                                                             |
-|   108 |                        Action_Cast_Fly | 680301927                                                                                        |
-|   109 |                       Action_Cast_Rush | 239119351                                                                                        |
-|   110 |            Action_Loop_TigersBloodlust | 1008851903                                                                                       |
-|   111 |             Action_Cast_PostureBreaker | 169376152                                                                                        |
-|   112 |          Action_Prepare_OneWithShadows | 150457447, 867431299                                                                             |
-|   113 |                    Action_Impact_Surge | 1064536921, 182333551, 75520921, 874998753                                                       |
-|   114 |        Action_Prepare_Dipped_Fire_Loop | 691198457                                                                                        |
-|   115 |             Action_Cast_PactOfTheChain | 102479344                                                                                        |
-|   116 |                     Action_Impact_Help | 207563311, 804463771, 733000241, 874197751                                                       |
-|   117 |  Action_Impact_Fighter_PrecisionStrike | 751408522, 32208142, 996824071, 197234945                                                        |
-|   118 |               Action_Cast_PreserveLife | 98495720                                                                                         |
-|   119 |          Action_Prepare_PiercingThrust | 207993706, 731360012                                                                             |
-|   120 |          Action_Impact_TigersBloodlust | 260986029, 600130358, 1037837912, 595176864                                                      |
-|   121 |                   Action_Cast_PackHowl | 890025586, 49880722, 388874983, 99383970                                                         |
-|   122 |      Action_Projectile_DisarmingAttack | 730274669                                                                                        |
-|   123 |                Action_Impact_Disengage | 368946819, 358967942, 720099111, 1032669359                                                      |
-|   124 |                       Action_Cast_Help |                                                                                                  |
-|   125 |                   Action_Prepare_Throw | 114473758, 988855108                                                                             |
-|   126 |              Action_Prepare_SecondWind | 124279894                                                                                        |
-|   127 |                   Action_Impact_Topple | 857931664, 318959307, 95628202, 903559681                                                        |
-|   128 |    Action_Cast_Gen_DismissSummonRanger | 397192592, 229822000, 1004794055, 1044017136                                                     |
-|   129 |            Action_Impact_HamstringShot | 888987977, 918241328, 304968960, 200507321                                                       |
-|   130 |                        Action_Cast_Dip | 748219988                                                                                        |
-|   131 |                    Action_Impact_Rally | 67728942, 168716794, 93808982, 190261168                                                         |
-|   132 |                 Action_Impact_RegainHP | 492219806, 264805533, 387468892                                                                  |
-|   133 |     Action_Cast_HordeBreakerProjectile | 821814481                                                                                        |
-|   134 |               Action_Loop_HordeBreaker | 90736983                                                                                         |
-|   135 |             Action_Cast_MobileShooting | 516526458                                                                                        |
-|   136 |            Action_Impact_PushingAttack | 717774108                                                                                        |
-|   137 |                 Action_Impact_LongJump | 567496084, 1031897972, 1036354577, 368553519                                                     |
-|   138 |       Action_Projectile_MobileShooting | 700678437, 1023840558, 326922247, 601664806                                                      |
-|   139 |                Action_Cast_Dipped_Fire | 655597276                                                                                        |
-|   140 |                    Action_Impact_Throw | 632318263, 936566823, 354723664, 92302395                                                        |
-|   141 |             Action_Prepare_SneakAttack | 465123774, 1047903137                                                                            |
-|   142 |                Action_Cast_SneakAttack | 729587000                                                                                        |
-|   143 |         Action_Cast_Weapon_ShieldShove |                                                                                                  |
-|   144 |    Action_Cast_Gen_DismissSummonSummon | 981215571, 326699622, 663263729, 459424834                                                       |
-|   145 |         Action_Impact_RangersCompanion | 102086078, 352853205, 416551404, 391788211                                                       |
-|   146 |            Action_Impact_LightningAura | 960352732, 699977287, 1014757791, 382509489                                                      |
-|   147 |             Action_Cast_MenacingAttack | 1012870387                                                                                       |
-|   148 |              Action_Cast_FrenziedThrow | 146005591                                                                                        |
-|   149 |           Action_Impact_PiercingThrust | 82234846, 215475774, 817289687, 504923873                                                        |
-|   150 |               Action_Impact_SecondWind | 62355441                                                                                         |
-|   151 |               Action_Cast_PommelStrike | 658180122                                                                                        |
-|   152 |         Action_Cast_Paladin_HolyRebuke | 376996159                                                                                        |
-|   153 |                  Action_Cast_HideEnter | 986998968                                                                                        |
-|   154 |             Action_Cast_LightningBlast | 252492640                                                                                        |
-|   155 |           Action_Prepare_Dipped_Poison | 604225030, 678224570, 1053241359, 378779841, 74333678                                            |
-|   156 |                    Action_Cast_Riposte | 771451629                                                                                        |
-|   157 |          Action_Impact_CripplingStrike | 266344767, 477272086, 520635366, 750872921                                                       |
-|   158 |   Action_Cast_Gen_BanishingSmiteRanged | 997007354                                                                                        |
-|   159 |          Action_Projectile_SneakAttack | 423659265                                                                                        |
-|   160 |               Action_Prepare_Disengage | 6805619                                                                                          |
-|   161 | Action_Impact_Gen_BanishingSmiteRanged | 367809147, 491817290, 1031613111, 948635996                                                      |
-|   162 |                     Action_Impact_Jump |                                                                                                  |
-|   163 |                 Action_Cast_TurnUndead | 837205956                                                                                        |
-|   164 |    Action_Cast_Gen_BanishingSmiteMelee | 1009181551                                                                                       |
-|   165 |                     Action_Cast_Topple | 432602417                                                                                        |
-|   166 |                   Action_Cast_RegainHP | 1017845462                                                                                       |
-|   167 |              Action_Impact_Dipped_Fire | 488802723, 724678341, 680243938, 818729063                                                       |
-|   168 |             Action_Impact_DivingStrike | 328655568, 186186045, 486737670, 978990427                                                       |
-|   169 |         Action_Cast_Item_SummonHusband | 219990147                                                                                        |
-|   170 |      Action_Cast_DisarmingAttack_Melee | 441722248                                                                                        |
-|   171 |                      Action_Cast_Sweep | 538011693                                                                                        |
-|   172 |             Action_Impact_HordeBreaker | 684784993, 635240578, 721245458, 182796211                                                       |
-|   173 |              Action_Impact_VampireBite | 692555063, 210125180, 709885110, 553944137                                                       |
-|   174 |         Action_Prepare_RangerCompanion | 641623281, 388992279, 111692125                                                                  |
-|   175 |    Action_Cast_PushingAttackProjectile | 1001260391                                                                                       |
-|   176 |           Action_Impact_MenacingAttack | 174062545, 238906253, 1001050012, 575610983                                                      |
-|   177 |                  Action_Projectile_Fly | 373608147                                                                                        |
-|   178 |    Action_Cast_Gen_DismissSummonCleric | 226660010, 379039797, 13443328, 995200631                                                        |
-|   179 |                     Action_Impact_Rage | 85300069, 130179034                                                                              |
-|   180 |       Action_Impact_Item_SummonHusband | 608841692, 807070956, 934099528, 275936738                                                       |
-|   181 |              Action_Prepare_Shove_Loop | 6805619                                                                                          |
-|   182 |            Action_Cast_NaturalRecovery | 722983982                                                                                        |
-|   183 |             Action_Cast_RecklessAttack | 348635260                                                                                        |
-|   184 |                      Action_Cast_Rally | 505331831                                                                                        |
-|   185 |           Action_Impact_PostureBreaker | 114929198, 663742279, 338660296, 144389594                                                       |
-|   186 |                  Action_Impact_PinDown | 742949430, 427990111, 130878255, 732704387                                                       |
-|   187 |             Action_Impact_SpringAttack | 369963001, 887983461, 1004721234, 884751640                                                      |
-|   188 |     Action_Cast_DisarmingAttack_Ranged | 877881430                                                                                        |
-|   189 |                      Action_Impact_Fly | 110042791                                                                                        |
-|   190 |                      Action_Cast_Slash | 369318361                                                                                        |
-|   191 |         Action_Projectile_DivingStrike | 553242142                                                                                        |
-|   192 |                Action_Prepare_RegainHP | 124279894                                                                                        |
-|   193 |                   Action_Impact_Flurry | 122006878, 299435575, 493163877, 647387944                                                       |
-|   194 | Action_Impact_MenacingAttackProjectile | 749192550, 898944957, 636286967, 833024476                                                       |
-|   195 |   Action_Cast_MenacingAttackProjectile | 661945811, 675381878, 1044551078, 178225242, 638405737                                           |
-|   196 |          Action_Impact_ExplosionOnJump | 592344754, 983741174, 532056276, 754397906                                                       |
-|   197 |               Action_Impact_Rage_Eagle | 85300069, 823649079                                                                              |
-|   198 |                   Action_Prepare_Shove | 6805619                                                                                          |
-|   199 |                     Action_Impact_Trip | 331521391, 172828856, 1007294746, 74641681                                                       |
-|   200 |              Action_Cast_OpeningAttack | 679842260                                                                                        |
-|   201 |              Action_Prepare_Surge_Loop | 728711416                                                                                        |
-|   202 |                     Action_Cast_Flurry | 299417959, 573656403, 890014490, 868774869                                                       |
-|   203 |                Action_Cast_VampireBite | 1028394139                                                                                       |
-|   204 |              Action_Prepare_Rally_Loop | 124279894                                                                                        |
-|   205 |              Action_Cast_PushingAttack | 201595142                                                                                        |
-|   206 |                    Action_Prepare_Jump | 890144292, 988855108                                                                             |
-|   207 |           Action_Impact_ArcaneRecovery | 289520349, 131825161, 299259954, 908242905                                                       |
-|   208 |              Action_Prepare_Throw_Loop | 114473758, 988855108                                                                             |
-|   209 |             Action_Impact_PiercingShot | 793410989, 1060724535, 329191734, 661135960                                                      |
-|   210 |          Action_Prepare_ArcaneRecovery | 1042883289, 537719214                                                                            |
-|   211 |              Action_Projectile_PinDown | 736503029, 790390848, 337130341, 664701460                                                       |
-|   212 |   Action_Impact_HordeBreakerProjectile | 152514735, 580060894, 588894001, 202229125                                                       |
-|   213 |            Action_Impact_OpeningAttack | 489595963, 819108900, 712764376, 582391979                                                       |
-|   214 |              Action_Impact_SneakAttack | 402014489, 745488358, 202120282, 1060083352                                                      |
-|   215 |             Action_Cast_ArcaneRecovery | 279142356                                                                                        |
-|   216 |           Action_Impact_LightningBlast | 368266503, 111955295, 252306111, 304936799                                                       |
-|   217 |                  Action_Cast_Disengage | 836992254                                                                                        |
-|   218 |         Action_Prepare_TigersBloodlust | 895931335, 1008851903                                                                            |
-|   219 |             Action_Cast_PrimalStampede | 103871296                                                                                        |
-|   220 |            Action_Cast_ConcussiveSmash | 292709010                                                                                        |
-|   221 |                     Action_Impact_Dash | 21775513                                                                                         |
+| Index | Name |  WEM ID |
+| :---: | --- | --- |
+| 1 | Action_Prepare_SecondWind_Loop | 124279894 |
+| 2 | Action_Impact_RadianceOfTheDawn | 573403440, 324074755, 182895504, 919081005 |
+| 3 | Action_Cast_Hordebreaker_Ranged | 317692598 |
+| 4 | Action_Cast_Trip | 522403089 |
+| 5 | Action_Prepare_HordeBreaker | 90736983, 369603069 |
+| 6 | Action_Impact_Slash | 345655845, 393517238, 339949208, 521063082 |
+| 7 | Action_Cast_LightningAura | 673761459 |
+| 8 | Action_Prepare_Dash_Loop | 6805619 |
+| 9 | Action_Impact_HinderingStrike | 821501172, 299779395, 458488247, 336630644 |
+| 10 | Action_Impact_Smash | 41067366, 998984379, 949376461, 618592277 |
+| 11 | Action_Impact_Rage_Wolf | 85300069, 298544356 |
+| 12 | Action_Cast_Dash | 1038471933 |
+| 13 | Action_Cast_Smash | 536741511 |
+| 14 | Action_Cast_RadianceOfTheDawn | 895248962 |
+| 15 | Action_Prepare_Dipped_Fire | 680243938, 818729063, 488802723, 808647440, 724678341 |
+| 16 | Action_Cast_PiercingThrust | 32170442 |
+| 17 | Action_Impact_KnockOutPerson | 888951173, 1069327457, 79025657, 436900044 |
+| 18 | Action_Impact_HeartStopper | 28854930, 548579233, 36420646, 402805404 |
+| 19 | Action_Impact_Rage_Elk | 1008442060, 85300069 |
+| 20 | Action_Projectile_HamstringShot | 352064159, 863348292, 813981294, 522384341 |
+| 21 | Action_Cast_HinderingStrike | 396784973 |
+| 22 | Action_Cast_HeartStopper | 1020157858 |
+| 23 | Action_Impact_Gen_BanishingSmiteMelee | 146581758, 791606306, 1068784661, 702721833 |
+| 24 | Action_Prepare_Rally | 124279894, 397349072 |
+| 25 | Action_Impact_MobileShooting | 171588194, 385708651, 947727721, 282954409 |
+| 26 | Action_Cast_LongJump | 297609145 |
+| 27 | Action_Cast_Shove | 288823222 |
+| 28 | Action_Prepare_Dipped_Poison_Loop | 708284523 |
+| 29 | Action_Impact_Rage_Tiger | 750426964, 85300069 |
+| 30 | Action_Prepare_RegainHP_Loop | 124279894 |
+| 31 | Action_Prepare_RangerCompanion_Loop | 388992279, 111692125 |
+| 32 | Action_Prepare_NaturalRecovery | 986797574, 800036820 |
+| 33 | Action_Prepare_Dash | 6805619, 291378243 |
+| 34 | Action_Impact_ConcussiveSmash | 478736068, 778298506, 159831733, 4326979 |
+| 35 | Action_Cast_PinDown | 125639289 |
+| 36 | Action_Cast_SpringAttack | 842510552 |
+| 37 | Action_Prepare_PinDown_Loop | 880877370 |
+| 38 | Action_Impact_SneakAttackProjectile | 434329962, 1049917837, 1054714911 |
+| 39 | Action_Impact_DisarmingAttack | 534704479, 564729577, 429624557, 84237479 |
+| 40 | Action_Impact_Reduce | 597945125, 26783959, 1064206694, 438914880 |
+| 41 | Action_Prepare_ArcaneRecovery_Loop | 537719214 |
+| 42 | Action_Projectile_Hordebreaker | 540273056, 377805641, 657776199, 286677610 |
+| 43 | Action_Impact_PrimalStampede | 503112383, 1021106988, 728164640, 1007467655 |
+| 44 | Action_Prepare_Surge | 885914176, 728711416 |
+| 45 | Action_Prepare_Fly | 161489675, 9996346 |
+| 46 | Action_Projectile_Throw | 853293334 |
+| 47 | Action_Cast_Dipped_Poison | 150847727 |
+| 48 | Action_Cast_TigersBloodlust | 30896402 |
+| 49 | Action_Cast_Gen_DismissSummonUtility | 415427458, 1010951086, 1038655561, 754939619 |
+| 50 | Action_Cast_Gen_DismissSummonFire | 949811696, 336829622, 1034460429, 881042432 |
+| 51 | Action_Impact_NaturalRecovery | 61475538, 923424423, 118532222, 193392454 |
+| 52 | Action_Cast_TripAttack_Ranged | 667775095 |
+| 53 | Action_Cast_PiercingShot | 123301264 |
+| 54 | Action_Impact_Dip | 954748716 |
+| 55 | Action_Cast_HamstringShot | 104865136 |
+| 56 | Action_Cast_Rage_End | 368411953 |
+| 57 | Action_Loop_PiercingThrust | 731360012 |
+| 58 | Action_Impact_PreserveLife | 251619423, 826895578, 581441520, 284595736 |
+| 59 | Action_Cast_Steady | 397178298 |
+| 60 | Action_Cast_Reduce | 922982812 |
+| 61 | Action_Cast_Surge | 905350128 |
+| 62 | Action_Impact_Dipped_Poison | 1053241359, 678224570, 378779841, 74333678 |
+| 63 | Action_Impact_Rage_Bear | 803564616, 85300069 |
+| 64 | Action_Impact_FullSwing | 1055729972, 310705419, 920812831, 53225299 |
+| 65 | Action_Cast_RangersCompanion | 934989456 |
+| 66 | Action_Prepare_Item_SummonHusband | 454217873, 535069117 |
+| 67 | Action_Impact_Bash | 1041927519, 466632158, 515471117, 77483361 |
+| 68 | Action_Impact_Riposte | 350121136, 1058068318, 239671334, 771451629, 883902748 |
+| 69 | Action_Impact_Paladin_HolyRebuke | 51619203, 834738402, 724694404, 704016992 |
+| 70 | Action_Cast_SprintForMomentum | 362472097 |
+| 71 | Action_Cast_DivingStrike | 607779241 |
+| 72 | Action_Impact_PushingAttackProjectile | 717774108 |
+| 73 | Action_Cast_CripplingStrike | 472605948 |
+| 74 | Action_Cast_SecondWind | 309798398 |
+| 75 | Action_Projectile_PiercingShot | 924072999, 519797768, 744607227, 782341576 |
+| 76 | Action_Cast_Rage | 964693958, 568079262, 816351243, 138023472, 795107202, 48161898, 573540181, 198817647, 105811126 |
+| 77 | Action_Impact_PommelStrike | 529135528, 57526993, 428807491, 155868446 |
+| 78 | Action_Loop_SneakAttack | 1047903137 |
+| 79 | Action_Cast_OneWithShadows | 696604044, 230291791, 806411004, 854957545 |
+| 80 | Action_Projectile_TripAttack_Ranged | 931680098, 721591780, 376071140, 326444927 |
+| 81 | Action_Projectile_LongJump | 535879012 |
+| 82 | Action_Prepare_Dipped_Poison_Loop_Stop | 708284523 |
+| 83 | Action_Cast_Throw | 64043126 |
+| 84 | Action_Cast_Jump | 53625036, 450498774, 815775999, 557522195, 197806069, 743411542, 139673382, 551981141, 279505762, 257338914, 982438903, 910256143, 127745825, 80218964, 4729700, 1044327284, 46615417, 804956025, 907292466, 10125486, 970026022, 943084595, 425329940, 826906947, 732426022, 393254867, 1037439840, 740820216, 20507273, 19848263, 416613836, 270335636, 91742010, 111697803, 332029242, 1035850603, 672997779, 1062624284, 261737703, 1048696700, 991957384, 36436601, 230194712, 92235949, 90969192, 811305334, 1002006077, 74976659, 485913274, 746999628, 81474771, 304082177, 1052251246, 105462463, 154375955, 307829241, 37112827, 797936193, 48212475, 150390593, 747029716, 399326331, 39163700, 604396480, 173183100, 4772599, 846629218, 305340675, 933980098, 149855937, 605668440, 815032721, 343597101, 721150734, 389805768, 326998356, 39305202, 402769764, 962290651, 97695776, 883710062, 843494408, 261362321, 584003948, 248613154, 471991786, 48362192, 598551359, 186016080, 36457904, 725057133, 369234505, 168961209, 893251567, 974838912, 428791544, 81751051, 788420996, 20871461, 828707734, 951506948, 1015234080, 323449708, 27860199, 450679972, 11255106, 317717899, 53025059, 1052842133, 958737713, 87572768, 432589184, 463868815, 17066141, 53411345, 1010134564, 191837824, 534689269, 524743633, 356924924, 85177287, 72102561, 21669923, 442439553, 601163171, 155624416, 163425997, 209675107, 797187867, 120740585, 83562804, 163922132, 287205555, 451576961, 243360919, 487604324, 842836762, 212257495, 303174273, 182286075, 384871839, 942462709, 237342042, 82823357, 279949308, 258442097, 622302881, 514828615, 325402509, 263679896, 1032969966, 1035563669, 664578773, 648158488, 895652004, 44230653, 629851945, 832954552, 159358692, 302847484, 111310241, 45144420, 87802711, 940891698, 275510597, 505682395, 505896538, 152968240, 290353562, 657921322, 766074413, 445313091, 419687520, 607675769, 908214904, 155273980, 125937266, 495567851, 136783936, 935910487, 72321838, 21386094, 87000788, 1052090475, 220123895, 4982259, 594151365, 86630844, 989882144, 28625892, 441119738, 321514186, 707315303, 593734832, 171785098, 994862825, 620066542, 91124822, 926921513, 836264168, 21947856, 554643106, 539491297, 115085278, 19647640, 133927051, 523950313, 779855135, 828743808, 851105019, 191764677, 754387384, 1029121117, 300361475, 17052409, 199578246, 52073466, 1062911021, 999731427, 115693485, 485224191, 268036328, 456442401, 875632892, 136012039, 739728184, 67550948, 311663144, 28547962, 739227164, 327840659, 401578064, 124052288, 241835201, 76129117, 521159098, 784438936, 1063424547, 59214119, 1023123277, 595202568, 108507360, 50161517, 709334159, 932137554, 746622812, 429104781, 104600944, 57547506, 914204630, 166828587, 367043479, 194311093, 906750127, 891674439, 21187563, 795706556, 15869978, 16715412, 956405194, 448669177, 485606118, 1027232691, 465112861, 599340733, 30559948, 202403393, 988084870, 201846128, 961371312, 61475387, 68141083, 1056817917, 815946292, 49939121, 254086474, 61100294, 133599369, 994303766, 697603427, 837487794, 52967041, 37625416, 968278949, 315172884, 105006853, 179341706, 873129683, 110373180, 944118305, 5749552, 322926438, 314897844, 99367906, 685771442, 42012359, 564830350, 49383899, 772847039, 13917868, 1057687921, 116630009, 141812323, 29464418, 71260287, 469420311, 345846440, 616263293, 84129915, 456176397, 93078229, 2884178, 752527598, 52383442, 230597460, 45323051, 107477540, 238006398, 284220284, 182664586, 350132720, 911519842, 126083062, 146998138, 260255316, 410913707, 444822316, 778379045, 3169032, 848638024, 26067379, 198516023, 1071380292, 117003695, 1056871229, 721165510, 613626090, 416423508, 481071530, 1049730820, 998948431, 14387662, 1036020802, 303498838, 594967553, 610937319, 14931879, 793803729, 579179851, 135342980, 942941384, 859482104, 550857349, 162835677, 74733782, 734264660, 812193808, 930841110, 5606600, 269429745, 74437187, 479249693, 883555672, 108212770, 939208650, 994918331, 140737962, 590736864, 24430135, 635620803, 1014896468, 91808558, 731672425, 975350010, 991626454, 805876204, 236542469, 352940836, 66709244, 606008490, 946899521, 1021839193, 61576835, 135178901, 137288575, 606776272, 510264711, 401342861, 138310514, 30586945, 122289188, 34681272, 913454127, 144172765, 451639628, 953032367, 1067603740, 71345780, 164134315, 54325557, 36480246, 993057045, 51393474, 377241370, 373068567, 50436980, 807210620, 195096996, 730386609, 674562183, 956321891, 743490165, 168725549, 99788576, 752864870, 432098501, 684059637, 746578646, 677095253, 249191587, 44054699, 957662397, 813173345, 622799359, 133045245, 391518845, 1072935258, 32582821, 921538801, 705617727, 318434167, 770519296, 481397438, 631692386, 74334472, 24981280, 231311836, 366820311, 784258301, 1028552126, 100778928, 966103626, 973580802, 248427512, 863025306, 7508120, 554570548, 1049987627, 5342176, 14069807, 26013201, 76010723, 871191996, 40677995, 313957131, 822926854, 369833824, 827654046, 1213793, 338661845, 733341045, 605969802, 51892179, 118752590, 341265701, 283207100, 807673309, 8160289, 336284266, 137284049, 1051882531, 964611057, 2486085, 1027105353, 1070726136, 63478194, 12584554, 461239727, 860197226, 144404471, 45753460, 167189129, 606170374, 282597526, 95221201, 204656538, 65202540, 39908026, 191744941, 669121564, 940881269, 204800346, 144274931, 561759409, 433416465, 352261367, 745078292, 85489280, 258102399, 475079511, 773358730, 862520681, 718802263, 45168061, 80293380, 130108480, 900031209, 49481450, 15911721, 886930464, 947435709, 433463482, 571319550, 862148074, 74245333, 494809673, 606354919, 24740738, 1052402802, 200350255, 213061161, 1062366494, 640929887, 933644677, 530445621, 559030683, 349554577, 403973658, 129095894, 121196892, 27436745, 703836400, 9089640, 123204054, 625986716, 116815332, 96545309, 358909578, 22625485, 50732990, 549439756, 873917332, 28398646, 317784008, 920359702, 110653256, 980823366, 1071796828, 288723474, 207096935, 987569422, 143545144, 1438694, 67116082, 869689188, 772858278, 595327746, 853791624, 135673064, 854084375, 119256564, 119466333, 870293781, 708387634, 702649337, 112763419, 444163529, 761562958, 131420807, 916763082, 327203902, 343730974, 205336862, 246271258, 101126371, 626532222, 64814499, 329348229, 175948376, 42012433, 921428655, 373669492, 324585500 |
+| 85 | Action_Cast_FrenziedThrow_TargetEffect | 906143175 |
+| 86 | Action_Cast_HideLeave | 982451183 |
+| 87 | Action_Prepare_Jump_Loop | 988855108 |
+| 88 | Action_Cast_FullSwing | 1060354063 |
+| 89 | Action_Impact_RecklessAttack | 536171775, 1020546345, 117619290, 769015447 |
+| 90 | Action_Impact_FrenziedThrow | 841890702, 1003410828, 289080318, 422444461 |
+| 91 | Action_Loop_Fly | 9996346 |
+| 92 | Action_Cast_TripAttack_Melee | 327346611 |
+| 93 | Action_Prepare_Dipped_Fire_Loop_Stop | 691198457 |
+| 94 | Action_Cast_KnockOutPerson | 865977318 |
+| 95 | Action_Projectile_FrenziedThrow | 376793089, 776891456, 434534746, 384530858 |
+| 96 | Action_Impact_TurnUndead | 28979530, 302113179, 935325521, 384551604 |
+| 97 | Action_Cast_UnrelentingFerocity | 422328132 |
+| 98 | Action_Impact_PactoftheChain | 181573860, 446452609, 425997075, 445554004 |
+| 99 | Action_Cast_SneakAttackProjectile | 655559387 |
+| 100 | Action_Projectile_Jump | 617207211 |
+| 101 | Action_Cast_Gen_DismissSummonWizard | 914277833, 897516617, 882631511, 145760746 |
+| 102 | Action_Cast_Bash | 493148285 |
+| 103 | Action_Cast_Fighter_PrecisionStrike | 1067766420 |
+| 104 | Action_Impact_Steady | 884537456, 207071496, 896458674, 324693073 |
+| 105 | Action_Loop_Item_SummonHusband | 535069117 |
+| 106 | Action_Cast_HordeBreaker | 307952994 |
+| 107 | Action_Prepare_PinDown | 880877370, 879746832 |
+| 108 | Action_Cast_Fly | 680301927 |
+| 109 | Action_Cast_Rush | 239119351 |
+| 110 | Action_Loop_TigersBloodlust | 1008851903 |
+| 111 | Action_Cast_PostureBreaker | 169376152 |
+| 112 | Action_Prepare_OneWithShadows | 150457447, 867431299 |
+| 113 | Action_Impact_Surge | 75520921, 874998753, 182333551, 1064536921 |
+| 114 | Action_Prepare_Dipped_Fire_Loop | 691198457 |
+| 115 | Action_Cast_PactOfTheChain | 102479344 |
+| 116 | Action_Impact_Help | 874197751, 804463771, 207563311, 733000241 |
+| 117 | Action_Impact_Fighter_PrecisionStrike | 197234945, 32208142, 751408522, 996824071 |
+| 118 | Action_Cast_PreserveLife | 98495720 |
+| 119 | Action_Prepare_PiercingThrust | 731360012, 207993706 |
+| 120 | Action_Impact_TigersBloodlust | 260986029, 595176864, 600130358, 1037837912 |
+| 121 | Action_Cast_PackHowl | 99383970, 388874983, 890025586, 49880722 |
+| 122 | Action_Projectile_DisarmingAttack | 730274669 |
+| 123 | Action_Impact_Disengage | 720099111, 358967942, 1032669359, 368946819 |
+| 124 | Action_Cast_Help | 981737693 |
+| 125 | Action_Prepare_Throw | 114473758, 988855108 |
+| 126 | Action_Prepare_SecondWind | 158154910, 124279894 |
+| 127 | Action_Impact_Topple | 95628202, 903559681, 857931664, 318959307 |
+| 128 | Action_Cast_Gen_DismissSummonRanger | 1004794055, 1044017136, 229822000, 397192592 |
+| 129 | Action_Impact_HamstringShot | 888987977, 200507321, 918241328, 304968960 |
+| 130 | Action_Cast_Dip | 748219988 |
+| 131 | Action_Impact_Rally | 93808982, 168716794, 190261168, 67728942 |
+| 132 | Action_Impact_RegainHP | 264805533, 387468892, 492219806 |
+| 133 | Action_Cast_HordeBreakerProjectile | 821814481 |
+| 134 | Action_Loop_HordeBreaker | 90736983 |
+| 135 | Action_Cast_MobileShooting | 516526458 |
+| 136 | Action_Impact_PushingAttack | 717774108 |
+| 137 | Action_Impact_LongJump | 1031897972, 567496084, 1036354577, 368553519 |
+| 138 | Action_Projectile_MobileShooting | 601664806, 1023840558, 700678437, 326922247 |
+| 139 | Action_Cast_Dipped_Fire | 655597276 |
+| 140 | Action_Impact_Throw | 632318263, 936566823, 354723664, 92302395 |
+| 141 | Action_Prepare_SneakAttack | 465123774, 1047903137 |
+| 142 | Action_Cast_SneakAttack | 729587000 |
+| 143 | Action_Cast_Weapon_ShieldShove | 1026473342, 728947784, 480188361, 180667090, 276903253, 803792659, 287727026, 344729740, 657107686 |
+| 144 | Action_Cast_Gen_DismissSummonSummon | 326699622, 459424834, 663263729, 981215571 |
+| 145 | Action_Impact_RangersCompanion | 352853205, 102086078, 416551404, 391788211 |
+| 146 | Action_Impact_LightningAura | 1014757791, 960352732, 699977287, 382509489 |
+| 147 | Action_Cast_MenacingAttack | 1012870387 |
+| 148 | Action_Cast_FrenziedThrow | 146005591 |
+| 149 | Action_Impact_PiercingThrust | 215475774, 82234846, 504923873, 817289687 |
+| 150 | Action_Impact_SecondWind | 62355441 |
+| 151 | Action_Cast_PommelStrike | 658180122 |
+| 152 | Action_Cast_Paladin_HolyRebuke | 376996159 |
+| 153 | Action_Cast_HideEnter | 986998968 |
+| 154 | Action_Cast_LightningBlast | 252492640 |
+| 155 | Action_Prepare_Dipped_Poison | 604225030, 678224570, 74333678, 378779841, 1053241359 |
+| 156 | Action_Cast_Riposte | 771451629 |
+| 157 | Action_Impact_CripplingStrike | 477272086, 750872921, 520635366, 266344767 |
+| 158 | Action_Cast_Gen_BanishingSmiteRanged | 997007354 |
+| 159 | Action_Projectile_SneakAttack | 423659265 |
+| 160 | Action_Prepare_Disengage | 2940013, 6805619 |
+| 161 | Action_Impact_Gen_BanishingSmiteRanged | 1031613111, 491817290, 367809147, 948635996 |
+| 162 | Action_Impact_Jump | 940977546, 206734048, 105633694, 478594766, 695138207, 679672559, 970718855, 725133220, 64459662, 432436150, 944911172, 129756754, 543221795, 992750973, 396895182, 376977060, 780100796, 862285523, 166025692, 183712709, 217223719, 800362323, 774051125, 305260819, 1036518050, 904019259, 509133721, 555116443, 48726372, 747646332, 567844753, 228414803, 378286950, 196147250, 137181565, 786972183, 154732533, 554064332, 956317066, 64646092, 332024370, 296108547, 911056094, 264948769, 18913749, 242656138, 133097505, 495651338, 261936431, 981631009, 1040379499, 667547472, 10305941, 656944884, 529440246, 350461889, 66994748, 473003431, 151702700, 755984131, 908930917, 77643191, 300238851, 60498855, 968538375, 275239545, 481545598, 908838408, 154151971, 936023390, 90868476, 714166930, 702521700, 602205885, 437200358, 519058360, 247266778, 182644053, 675498075, 219151126, 228250267, 315988259, 221443320, 852956334, 393529434, 643484713, 411132679, 1032940126, 893998143, 232349494, 539786941, 604817369, 978596025, 141974801, 548650638, 749488825, 448359038, 612759740, 715931319, 717270141, 353256103, 554716305, 561660564, 471950851, 333161099, 712378547, 633410370, 14913925, 955468093, 363328396, 298495181, 683134179, 267593545, 259893215, 173739447, 517809884, 531593769, 476604341, 660199013, 604016043, 571164666, 877046625, 124525345, 1037899945, 904125615, 190153091, 496383156, 889894326, 776524123, 319299703, 99706792, 881777663, 659456033, 254845008, 813462849, 171203279, 55219400, 678131745, 481779311, 160275365, 823220058, 52989787, 1010505496, 265157746, 421354827, 179166166, 376514146, 541944865, 994737014, 328121015, 612171396, 912923848, 1058236132, 712284572, 16314061, 681756396, 321898948, 355337013, 869231116, 760870226, 1050283280, 302214785, 840613731, 710043279, 43958118, 512991219, 80726159, 372363768, 509430346, 513971534, 918783652, 333995584 |
+| 163 | Action_Cast_TurnUndead | 837205956 |
+| 164 | Action_Cast_Gen_BanishingSmiteMelee | 1009181551 |
+| 165 | Action_Cast_Topple | 432602417 |
+| 166 | Action_Cast_RegainHP | 1017845462 |
+| 167 | Action_Impact_Dipped_Fire | 818729063, 680243938, 488802723, 724678341 |
+| 168 | Action_Impact_DivingStrike | 328655568, 978990427, 186186045, 486737670 |
+| 169 | Action_Cast_Item_SummonHusband | 219990147 |
+| 170 | Action_Cast_DisarmingAttack_Melee | 441722248 |
+| 171 | Action_Cast_Sweep | 538011693 |
+| 172 | Action_Impact_HordeBreaker | 635240578, 182796211, 721245458, 684784993 |
+| 173 | Action_Impact_VampireBite | 709885110, 210125180, 553944137, 692555063 |
+| 174 | Action_Prepare_RangerCompanion | 111692125, 388992279, 641623281 |
+| 175 | Action_Cast_PushingAttackProjectile | 1001260391 |
+| 176 | Action_Impact_MenacingAttack | 238906253, 1001050012, 575610983, 174062545 |
+| 177 | Action_Projectile_Fly | 373608147 |
+| 178 | Action_Cast_Gen_DismissSummonCleric | 13443328, 995200631, 226660010, 379039797 |
+| 179 | Action_Impact_Rage | 130179034, 85300069 |
+| 180 | Action_Impact_Item_SummonHusband | 807070956, 608841692, 275936738, 934099528 |
+| 181 | Action_Prepare_Shove_Loop | 6805619 |
+| 182 | Action_Cast_NaturalRecovery | 722983982 |
+| 183 | Action_Cast_RecklessAttack | 348635260 |
+| 184 | Action_Cast_Rally | 505331831 |
+| 185 | Action_Impact_PostureBreaker | 114929198, 663742279, 338660296, 144389594 |
+| 186 | Action_Impact_PinDown | 742949430, 130878255, 427990111, 732704387 |
+| 187 | Action_Impact_SpringAttack | 887983461, 884751640, 1004721234, 369963001 |
+| 188 | Action_Cast_DisarmingAttack_Ranged | 877881430 |
+| 189 | Action_Impact_Fly | 110042791 |
+| 190 | Action_Cast_Slash | 369318361 |
+| 191 | Action_Projectile_DivingStrike | 553242142 |
+| 192 | Action_Prepare_RegainHP | 158154910, 124279894 |
+| 193 | Action_Impact_Flurry | 493163877, 299435575, 122006878, 647387944 |
+| 194 | Action_Impact_MenacingAttackProjectile | 749192550, 833024476, 636286967, 898944957 |
+| 195 | Action_Cast_MenacingAttackProjectile | 675381878, 638405737, 1044551078, 178225242, 661945811 |
+| 196 | Action_Impact_ExplosionOnJump | 754397906, 532056276, 592344754, 983741174 |
+| 197 | Action_Impact_Rage_Eagle | 85300069, 823649079 |
+| 198 | Action_Prepare_Shove | 2940013, 6805619 |
+| 199 | Action_Impact_Trip | 1007294746, 74641681, 172828856, 331521391 |
+| 200 | Action_Cast_OpeningAttack | 679842260 |
+| 201 | Action_Prepare_Surge_Loop | 728711416 |
+| 202 | Action_Cast_Flurry | 299417959, 573656403, 890014490, 868774869 |
+| 203 | Action_Cast_VampireBite | 1028394139 |
+| 204 | Action_Prepare_Rally_Loop | 124279894 |
+| 205 | Action_Cast_PushingAttack | 201595142 |
+| 206 | Action_Prepare_Jump | 890144292, 988855108 |
+| 207 | Action_Impact_ArcaneRecovery | 908242905, 131825161, 289520349, 299259954 |
+| 208 | Action_Prepare_Throw_Loop | 114473758, 988855108 |
+| 209 | Action_Impact_PiercingShot | 329191734, 1060724535, 661135960, 793410989 |
+| 210 | Action_Prepare_ArcaneRecovery | 1042883289, 537719214 |
+| 211 | Action_Projectile_PinDown | 664701460, 736503029, 790390848, 337130341 |
+| 212 | Action_Impact_HordeBreakerProjectile | 152514735, 202229125, 588894001, 580060894 |
+| 213 | Action_Impact_OpeningAttack | 819108900, 489595963, 712764376, 582391979 |
+| 214 | Action_Impact_SneakAttack | 402014489, 1060083352, 202120282, 745488358 |
+| 215 | Action_Cast_ArcaneRecovery | 279142356 |
+| 216 | Action_Impact_LightningBlast | 252306111, 111955295, 368266503, 304936799 |
+| 217 | Action_Cast_Disengage | 836992254 |
+| 218 | Action_Prepare_TigersBloodlust | 1008851903, 895931335 |
+| 219 | Action_Cast_PrimalStampede | 1007467655, 728164640, 503112383, 103871296, 1021106988 |
+| 220 | Action_Cast_ConcussiveSmash | 292709010 |
+| 221 | Action_Impact_Dash | 21775513 |
