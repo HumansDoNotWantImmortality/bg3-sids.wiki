@@ -1,4 +1,4 @@
-# 15/15 indexed
+# 75/75 indexed
 | Index | Name |  WEM ID |
 | :---: | --- | --- |
 | 1 | VFX_Environment_Leaves_Sussur_Large_Stop | 583073472 |
