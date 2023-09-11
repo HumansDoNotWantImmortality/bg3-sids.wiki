@@ -17,6 +17,7 @@
   * [Ambience\\\[PAK\]_Amb_Ps_Wood & AMB_PS_WOOD.bnk](https://github.com/HumansDoNotWantImmortality/bg3-sids/wiki/Ambience%5C%5BPAK%5D_Amb_Ps_Wood-&-AMB_PS_WOOD.bnk)
   * [Ambience\\\[PAK\]_Amb_Ps_Wreckage & AMB_PS_WRECKAGE.bnk](https://github.com/HumansDoNotWantImmortality/bg3-sids/wiki/Ambience%5C%5BPAK%5D_Amb_Ps_Wreckage-&-AMB_PS_WRECKAGE.bnk)
   * [Ambience\\\[PAK\]_Amb_Psc & AMB_PSC.bnk](https://github.com/HumansDoNotWantImmortality/bg3-sids/wiki/Ambience%5C%5BPAK%5D_Amb_Psc-&-AMB_PSC.bnk)
+  * [Ambience\\\[PAK\]_Amb_Psv_Specific & AMB_PSV_SPECIFIC.bnk](https://github.com/HumansDoNotWantImmortality/bg3-sids/wiki/Ambience%5C%5BPAK%5D_Amb_Psv_Specific-&-AMB_PSV_SPECIFIC.bnk)
   * [Ambience\\\[PAK\]_Amb_Psv_Water & AMB_PSV_WATER.bnk](https://github.com/HumansDoNotWantImmortality/bg3-sids/wiki/Ambience%5C%5BPAK%5D_Amb_Psv_Water-&-AMB_PSV_WATER.bnk)
   * [Ambience\\\[PAK\]_Amb_Sv_Act1_A_Cambion & AMB_SV_ACT1_A_Cambion.bnk](https://github.com/HumansDoNotWantImmortality/bg3-sids/wiki/Ambience%5C%5BPAK%5D_Amb_Sv_Act1_A_Cambion-&-AMB_SV_ACT1_A_Cambion.bnk)
   * [Ambience\\\[PAK\]_Amb_Sv_Act1_A_Chapel & AMB_SV_ACT1_A_Chapel.bnk](https://github.com/HumansDoNotWantImmortality/bg3-sids/wiki/Ambience%5C%5BPAK%5D_Amb_Sv_Act1_A_Chapel-&-AMB_SV_ACT1_A_Chapel.bnk)
