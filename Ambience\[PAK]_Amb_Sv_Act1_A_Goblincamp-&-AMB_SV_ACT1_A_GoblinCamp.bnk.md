@@ -1,4 +1,5 @@
-| Index | Name                         | WEM ID |
-|:-------:|------------------------------|--------|
-| 1     | Amb_SV_GoblinCamp_QD         |        |
-| 2     | Amb_SV_GoblinCamp_QD_nowalla |        |
+# 12/12 indexed
+| Index | Name |  WEM ID |
+| :---: | --- | --- |
+| 1 | Amb_SV_GoblinCamp_QD | 391693689, 765663232, 604832826, 507092722, 442877017, 573088467, 625666100, 752673051, 656650150, 613609426, 387475803, 211648185 |
+| 2 | Amb_SV_GoblinCamp_QD_nowalla | 211648185 |
