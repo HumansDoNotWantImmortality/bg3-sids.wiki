@@ -1,61 +1,62 @@
-| Index | Name                                       | WEM ID                                       |
-|:-------:|--------------------------------------------|----------------------------------------------|
-| 1     | Proj_Arr_Projectile_Arrow_Ice              | 124015549, 961893369, 423965505, 384115766   |
-| 2     | Proj_Arr_Cast_Arrow_Piercing               | 85938562                                     |
-| 3     | Proj_Arr_Prepare_ArrowOfWrathsEmbrace_Loop | 523912816                                    |
-| 4     | Proj_Arr_Projectile_Arrow_Piercing         | 366733097, 463845900, 1025166592, 445901777  |
-| 5     | Projectiles_Grn_Prepare_Flask_Generic      |                                              |
-| 6     | Proj_Arr_Prepare_Arrow_Of_Fire_Loop        | 742520155                                    |
-| 7     | Proj_Arr_Cast_Arrow_Ricochet               | 616111368                                    |
-| 8     | Proj_Arr_Cast_Arrow_Ice                    | 598700101                                    |
-| 9     | Proj_Arr_Prepare_ArrowOfAcid_Loop          | 930228472                                    |
-| 10    | Proj_Arr_Prepare_ArrowOfWrathsEmbrace      | 332678296, 523912816                         |
-| 11    | Projectiles_Grn_Impact_Bulb_Spiked         | 578643287, 585897130, 220121872, 185585420   |
-| 12    | Proj_Arr_Prepare_Arrow_Of_Fire             | 563934585, 742520155                         |
-| 13    | Projectiles_Grn_Impact_Bulb_Void           | 301215501, 451703086, 716799425, 244230561   |
-| 14    | Proj_Arr_Prepare_Arrow_Of_Lightning        | 597641357, 679604163                         |
-| 15    | Proj_Arr_Cast_Arrow_Darkness               | 519568783, 415257713, 952356523, 975267955   |
-| 16    | Proj_Arr_Prepare_Arrow_Ice_Loop            | 21762927                                     |
-| 17    | Proj_Arr_Cast_ArrowOfDetonation            | 1018227585                                   |
-| 18    | Projectiles_Grn_Impact_Bomb                |                                              |
-| 19    | Proj_Arr_Projectile_Arrow_Of_Fire          | 56247676, 489598622, 849897292, 752500760    |
-| 20    | Projectile_Master_Stop                     |                                              |
-| 21    | Proj_Arr_Impact_Arrow_Piercing             | 509670362, 919770084, 788313724, 60836436    |
-| 22    | Proj_Arr_Projectile_ArrowOfAcid            | 139296628, 280013586, 702698930, 1072941102  |
-| 23    | Proj_Arr_Projectile_Arrow_Ricochet         | 50351603, 999100635, 1059962335, 64478593    |
-| 24    | Projectiles_Grn_Impact_FireFlask           |                                              |
-| 25    | Proj_Arr_Projectile_ArrowOfDetonation      | 477778711, 345284346, 913649314, 236913083   |
-| 26    | Proj_Arr_Cast_ArrowOfAcid                  | 308325742                                    |
-| 27    | Projectiles_Grn_Prepare_Bomb_Generic       |                                              |
-| 28    | Proj_Arr_Cast_ArrowOfWrathsEmbrace         | 812555470                                    |
-| 29    | Proj_Arrow_Generic_Projectile              | 161902822, 1008742427, 982633474, 298319254  |
-| 30    | Proj_Arr_Impact_Arrow_Of_Fire              | 30442115, 247784652, 52114130, 342045825     |
-| 31    | Proj_Arr_Prepare_ArrowOfDetonation         | 197480905, 897248840                         |
-| 32    | Proj_Arr_Impact_Arrow_Ricochet             |                                              |
-| 33    | Proj_Arrow_Generic_Prepare_Stop            |                                              |
-| 34    | Projectile_Loop_Stop                       |                                              |
-| 35    | Proj_Arr_Cast_Arrow_Of_Lightning           | 504811960                                    |
-| 36    | Projectiles_Grn_Cast_Bomb_Generic          |                                              |
-| 37    | Projectiles_Grn_Impact_Bulb_Caustic        | 446333061, 493839126, 912912304, 1041004303  |
-| 38    | Proj_Arr_Prepare_Arrow_Ice                 | 274604376, 21762927                          |
-| 39    | Proj_Arr_Impact_Arrow_Of_Lightning         | 371830184, 819381196, 398353640, 21185808    |
-| 40    | Proj_Arrow_Generic_Fly_Loop                | 349618015                                    |
-| 41    | Proj_Arr_Cast_Arrow_Of_Fire                | 928282949                                    |
-| 42    | Proj_Arr_Projectile_Arrow_Of_Lightning     | 328388201, 266045877, 9901287, 560669725     |
-| 43    | Projectiles_Grn_Impact_Flask_HolyWater     |                                              |
-| 44    | Proj_Arr_Projectile_Arrow_Of_Darkness      | 927629950, 246294609, 328570689, 371517151   |
-| 45    | Proj_Arr_Arrow_Of_Darkness_Loop            | 1048229916                                   |
-| 46    | Proj_Arr_Impact_ArrowOfDetonation          | 113760695, 710769612, 30135383, 517520657    |
-| 47    | Projectiles_Grn_Impact_AcidBottle          | 462536438, 467957974, 1047080746, 1021765786 |
-| 48    | Proj_Arr_Prepare_Arrow_Of_Darkness         | 839324918, 1048229916                        |
-| 49    | Projectiles_Grn_Impact_GooBall_Fire        | 98037020, 64276692, 787996646, 668840418     |
-| 50    | Projectiles_Grn_Impact_GooBall_Poison      | 678487061, 975666933, 289759139, 171754105   |
-| 51    | Proj_Arr_Impact_ArrowOfAcid                | 702841569, 473245812, 38208798, 29509289     |
-| 52    | Proj_Arr_Projectile_ArrowOfWrathsEmbrace   | 1034617122, 13886755, 813184509, 804698604   |
-| 53    | Proj_Arr_Impact_Arrow_Of_Darkness          | 395702413, 387245192, 157892855, 927606127   |
-| 54    | Proj_Arr_Impact_Arrow_Ice                  | 20549027, 48346416, 419440104, 788312700     |
-| 55    | Proj_Arr_Impact_ArrowOfWrathsEmbrace       | 497323644, 244072596, 917512675, 878231519   |
-| 56    | Projectiles_Grn_Impact_GreaseBottle        |                                              |
-| 57    | Proj_Arr_Prepare_Arrow_Of_Lightning_Loop   | 679604163                                    |
-| 58    | Proj_Arr_Prepare_ArrowOfAcid               | 895460812, 930228472                         |
-| 59    | Proj_Arr_Prepare_ArrowOfDetonation_Loop    | 897248840                                    |
+# 134/134 indexed
+| Index | Name |  WEM ID |
+| :---: | --- | --- |
+| 1 | Proj_Arr_Projectile_Arrow_Ice | 124015549, 384115766, 423965505, 961893369 |
+| 2 | Proj_Arr_Cast_Arrow_Piercing | 85938562 |
+| 3 | Proj_Arr_Prepare_ArrowOfWrathsEmbrace_Loop | 523912816 |
+| 4 | Proj_Arr_Projectile_Arrow_Piercing | 1025166592, 366733097, 463845900, 445901777 |
+| 5 | Projectiles_Grn_Prepare_Flask_Generic | 340046039 |
+| 6 | Proj_Arr_Prepare_Arrow_Of_Fire_Loop | 679604163, 742520155 |
+| 7 | Proj_Arr_Cast_Arrow_Ricochet | 375425064, 199843610, 1065890343, 616111368, 324693386 |
+| 8 | Proj_Arr_Cast_Arrow_Ice | 598700101 |
+| 9 | Proj_Arr_Prepare_ArrowOfAcid_Loop | 930228472 |
+| 10 | Proj_Arr_Prepare_ArrowOfWrathsEmbrace | 523912816, 332678296 |
+| 11 | Projectiles_Grn_Impact_Bulb_Spiked | 585897130, 185585420, 578643287, 220121872 |
+| 12 | Proj_Arr_Prepare_Arrow_Of_Fire | 679604163, 742520155, 563934585 |
+| 13 | Projectiles_Grn_Impact_Bulb_Void | 244230561, 716799425, 301215501, 451703086 |
+| 14 | Proj_Arr_Prepare_Arrow_Of_Lightning | 679604163, 597641357 |
+| 15 | Proj_Arr_Cast_Arrow_Darkness | 519568783, 952356523, 415257713, 975267955 |
+| 16 | Proj_Arr_Prepare_Arrow_Ice_Loop | 21762927 |
+| 17 | Proj_Arr_Cast_ArrowOfDetonation | 1018227585 |
+| 18 | Projectiles_Grn_Impact_Bomb | 794150588 |
+| 19 | Proj_Arr_Projectile_Arrow_Of_Fire | 56247676, 489598622, 752500760, 849897292 |
+| 20 | Projectile_Master_Stop | 60836436, 704011755, 463845900, 375425064, 13886755, 85938562, 467957974, 247784652, 395702413, 21185808, 301215501, 489598622, 30442115, 274604376, 324693386, 423965505, 328570689, 930228472, 371517151, 504811960, 999100635, 342045825, 493839126, 788313724, 598700101, 332678296, 597641357, 585897130, 340046039, 716799425, 679604163, 1034617122, 497323644, 473245812, 742520155, 345284346, 118607254, 927606127, 246294609, 975666933, 171754105, 366733097, 52114130, 20549027, 328388201, 280013586, 1072941102, 56247676, 1021765786, 912912304, 787996646, 917512675, 161902822, 236913083, 185585420, 794150588, 420866403, 819381196, 519568783, 1025166592, 477778711, 64276692, 349618015, 199843610, 98037020, 1065890343, 509670362, 849897292, 839324918, 448738508, 113760695, 952356523, 157892855, 702698930, 812555470, 30135383, 804698604, 445901777, 266045877, 1047080746, 371830184, 928282949, 710769612, 419440104, 982633474, 289759139, 50357344, 38208798, 560669725, 387245192, 1059962335, 878231519, 1048229916, 788312700, 517520657, 124015549, 9901287, 1008742427, 446333061, 752500760, 678487061, 220121872, 21762927, 139296628, 244230561, 298319254, 462536438, 384115766, 244072596, 897248840, 64478593, 927629950, 702841569, 50351603, 451703086, 48346416, 895460812, 563934585, 197480905, 523912816, 913649314, 29509289, 1018227585, 919770084, 308325742, 813184509, 398353640, 961893369, 975267955, 1041004303, 415257713, 668840418, 578643287, 616111368 |
+| 21 | Proj_Arr_Impact_Arrow_Piercing | 919770084, 788313724, 509670362, 60836436 |
+| 22 | Proj_Arr_Projectile_ArrowOfAcid | 1072941102, 280013586, 702698930, 139296628 |
+| 23 | Proj_Arr_Projectile_Arrow_Ricochet | 64478593, 50351603, 999100635, 1059962335 |
+| 24 | Projectiles_Grn_Impact_FireFlask | 704011755 |
+| 25 | Proj_Arr_Projectile_ArrowOfDetonation | 236913083, 913649314, 477778711, 345284346 |
+| 26 | Proj_Arr_Cast_ArrowOfAcid | 308325742 |
+| 27 | Projectiles_Grn_Prepare_Bomb_Generic | 118607254 |
+| 28 | Proj_Arr_Cast_ArrowOfWrathsEmbrace | 812555470 |
+| 29 | Proj_Arrow_Generic_Projectile | 298319254, 1008742427, 982633474, 161902822 |
+| 30 | Proj_Arr_Impact_Arrow_Of_Fire | 247784652, 52114130, 342045825, 30442115 |
+| 31 | Proj_Arr_Prepare_ArrowOfDetonation | 197480905, 897248840 |
+| 32 | Proj_Arr_Impact_Arrow_Ricochet | 1065890343, 375425064, 324693386, 199843610 |
+| 33 | Proj_Arrow_Generic_Prepare_Stop | 60836436, 463845900, 375425064, 13886755, 85938562, 247784652, 395702413, 21185808, 489598622, 30442115, 274604376, 324693386, 423965505, 328570689, 930228472, 371517151, 504811960, 999100635, 342045825, 788313724, 598700101, 332678296, 597641357, 679604163, 1034617122, 497323644, 473245812, 742520155, 345284346, 927606127, 246294609, 366733097, 52114130, 20549027, 328388201, 280013586, 1072941102, 56247676, 917512675, 236913083, 819381196, 519568783, 1025166592, 477778711, 199843610, 1065890343, 509670362, 849897292, 839324918, 113760695, 952356523, 157892855, 702698930, 812555470, 30135383, 804698604, 445901777, 266045877, 928282949, 371830184, 710769612, 419440104, 38208798, 560669725, 387245192, 878231519, 1059962335, 1048229916, 788312700, 517520657, 124015549, 9901287, 752500760, 21762927, 139296628, 384115766, 244072596, 897248840, 64478593, 927629950, 702841569, 50351603, 48346416, 895460812, 563934585, 197480905, 523912816, 913649314, 29509289, 1018227585, 919770084, 308325742, 813184509, 398353640, 961893369, 975267955, 415257713, 616111368 |
+| 34 | Projectile_Loop_Stop | 349618015 |
+| 35 | Proj_Arr_Cast_Arrow_Of_Lightning | 504811960 |
+| 36 | Projectiles_Grn_Cast_Bomb_Generic | 420866403 |
+| 37 | Projectiles_Grn_Impact_Bulb_Caustic | 446333061, 1041004303, 493839126, 912912304 |
+| 38 | Proj_Arr_Prepare_Arrow_Ice | 21762927, 274604376 |
+| 39 | Proj_Arr_Impact_Arrow_Of_Lightning | 21185808, 398353640, 371830184, 819381196 |
+| 40 | Proj_Arrow_Generic_Fly_Loop | 349618015 |
+| 41 | Proj_Arr_Cast_Arrow_Of_Fire | 928282949 |
+| 42 | Proj_Arr_Projectile_Arrow_Of_Lightning | 328388201, 560669725, 9901287, 266045877 |
+| 43 | Projectiles_Grn_Impact_Flask_HolyWater | 448738508 |
+| 44 | Proj_Arr_Projectile_Arrow_Of_Darkness | 927629950, 371517151, 246294609, 328570689 |
+| 45 | Proj_Arr_Arrow_Of_Darkness_Loop | 1048229916 |
+| 46 | Proj_Arr_Impact_ArrowOfDetonation | 30135383, 710769612, 517520657, 113760695 |
+| 47 | Projectiles_Grn_Impact_AcidBottle | 1047080746, 462536438, 1021765786, 467957974 |
+| 48 | Proj_Arr_Prepare_Arrow_Of_Darkness | 839324918, 1048229916 |
+| 49 | Projectiles_Grn_Impact_GooBall_Fire | 64276692, 668840418, 98037020, 787996646 |
+| 50 | Projectiles_Grn_Impact_GooBall_Poison | 171754105, 289759139, 678487061, 975666933 |
+| 51 | Proj_Arr_Impact_ArrowOfAcid | 38208798, 702841569, 29509289, 473245812 |
+| 52 | Proj_Arr_Projectile_ArrowOfWrathsEmbrace | 13886755, 1034617122, 804698604, 813184509 |
+| 53 | Proj_Arr_Impact_Arrow_Of_Darkness | 387245192, 157892855, 395702413, 927606127 |
+| 54 | Proj_Arr_Impact_Arrow_Ice | 20549027, 788312700, 48346416, 419440104 |
+| 55 | Proj_Arr_Impact_ArrowOfWrathsEmbrace | 917512675, 497323644, 244072596, 878231519 |
+| 56 | Projectiles_Grn_Impact_GreaseBottle | 50357344 |
+| 57 | Proj_Arr_Prepare_Arrow_Of_Lightning_Loop | 679604163 |
+| 58 | Proj_Arr_Prepare_ArrowOfAcid | 930228472, 895460812 |
+| 59 | Proj_Arr_Prepare_ArrowOfDetonation_Loop | 897248840 |
