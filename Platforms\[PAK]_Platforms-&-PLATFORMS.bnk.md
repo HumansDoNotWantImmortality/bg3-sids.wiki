@@ -1,15 +1,16 @@
-| Index | Name                            | WEM ID               |
-|:-------:|---------------------------------|----------------------|
-| 1     | TUT_Elevator_002_MoveStart_Down | 619049622, 39345585  |
-| 2     | PLT_Platform_Goblin_07_Explode  | 484895749            |
-| 3     | PLT_Platform_Goblin_02_Explode  | 422389107            |
-| 4     | PLT_Platform_Goblin_06_Explode  | 30051376             |
-| 5     | TUT_Elevator_002_MoveStart_Up   | 619049622, 39345585  |
-| 6     | SE_PLT_HAG_CageBottom_Stop      | 49430730             |
-| 7     | PLT_Platform_Goblin_05_Explode  | 127027236            |
-| 8     | PLT_Platform_Goblin_Explode     |                      |
-| 9     | SE_DEN_ElevatorPLT_Stop_01      |                      |
-| 10    | SE_PLT_HAG_CageBottom_Start     | 272669772, 617075568 |
-| 11    | SE_DEN_ElevatorPLT_Start_01     |                      |
-| 12    | TUT_Elevator_002_MoveStop       | 68258004             |
-| 13    | PLT_Platform_Goblin_Impact      |                      |
+# 35/35 indexed
+| Index | Name |  WEM ID |
+| :---: | --- | --- |
+| 1 | TUT_Elevator_002_MoveStart_Down | 39345585, 619049622 |
+| 2 | PLT_Platform_Goblin_07_Explode | 484895749 |
+| 3 | PLT_Platform_Goblin_02_Explode | 422389107 |
+| 4 | PLT_Platform_Goblin_06_Explode | 30051376 |
+| 5 | TUT_Elevator_002_MoveStart_Up | 39345585, 619049622 |
+| 6 | SE_PLT_HAG_CageBottom_Stop | 617075568, 49430730 |
+| 7 | PLT_Platform_Goblin_05_Explode | 127027236 |
+| 8 | PLT_Platform_Goblin_Explode | 660866774, 30051376, 468923030, 342332682, 666605971, 422389107 |
+| 9 | SE_DEN_ElevatorPLT_Stop_01 | 814685032, 161720463 |
+| 10 | SE_PLT_HAG_CageBottom_Start | 617075568, 272669772 |
+| 11 | SE_DEN_ElevatorPLT_Start_01 | 161720463, 449501906 |
+| 12 | TUT_Elevator_002_MoveStop | 68258004, 39345585 |
+| 13 | PLT_Platform_Goblin_Impact | 863926262, 829813601, 92377396, 140242910, 480472802, 544273934, 218976472, 1516678, 442842709, 414937236, 308662531, 171616865, 57109161, 37429402, 606033645, 716370760, 997393746, 932022929 |
