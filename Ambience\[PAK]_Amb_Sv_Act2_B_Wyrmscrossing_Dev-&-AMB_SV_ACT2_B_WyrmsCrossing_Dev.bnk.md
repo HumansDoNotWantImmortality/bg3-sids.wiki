@@ -1,8 +1,9 @@
+# 32/32 indexed
 | Index | Name |  WEM ID |
 | :---: | --- | --- |
-| 1 | Amb_SV_BGO_WyrmsCrossing_Circus |  |
-| 2 | Amb_SV_WyrmsCrossing_Global_QD |  |
-| 3 | Amb_SV_BGO_WyrmsCrossing_Temple |  |
-| 4 | Amb_SV_BGO_WyrmsRockDungeon |  |
-| 5 | Amb_SV_WyrmsCrossing_Shore_QD |  |
-| 6 | Amb_SV_WyrmsCrossing_Bridge |  |
+| 1 | Amb_SV_BGO_WyrmsCrossing_Circus | 503662363, 778699000, 901156926 |
+| 2 | Amb_SV_WyrmsCrossing_Global_QD | 986528857, 549819867, 574100961, 666647791, 162433358, 745475889, 670928535, 901156926, 871922513, 503662363, 958936750, 569901545, 1040582104, 658198754, 975305705, 172280747, 990859568, 267630484, 989212345, 40904000, 264454578, 1027818000 |
+| 3 | Amb_SV_BGO_WyrmsCrossing_Temple | 780490000 |
+| 4 | Amb_SV_BGO_WyrmsRockDungeon | 529270411 |
+| 5 | Amb_SV_WyrmsCrossing_Shore_QD | 666234224, 1065428566, 1023089174, 890644998, 570224639 |
+| 6 | Amb_SV_WyrmsCrossing_Bridge | 893598014, 986528857, 267630484, 871922513, 40904000, 918060605 |
