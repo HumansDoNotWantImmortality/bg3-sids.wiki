@@ -1,1256 +1,1257 @@
+# 1254/1254 indexed
 | Index | Name |  WEM ID |
 | :---: | --- | --- |
-| 1 | PLA_WyllConfrontation_OM_Wyll_AOM_OOM_Flashback_A |  |
-| 2 | CAMP_DaisyStelmane_AvD_InfernalCHainsLeft_LoopStop |  |
-| 3 | FOR_PriestOfTheConqueringGod_Cultists_GrassMove12 |  |
-| 4 | CAMP_OrinAbduction_CFM_Halsin_BearFoley_B |  |
-| 5 | TUT_Lab_TrappedDevourer_ManStruggle_D |  |
+| 1 | PLA_WyllConfrontation_OM_Wyll_AOM_OOM_Flashback_A | 270782555 |
+| 2 | CAMP_DaisyStelmane_AvD_InfernalCHainsLeft_LoopStop | 146185117 |
+| 3 | FOR_PriestOfTheConqueringGod_Cultists_GrassMove12 | 622363192 |
+| 4 | CAMP_OrinAbduction_CFM_Halsin_BearFoley_B | 404684585 |
+| 5 | TUT_Lab_TrappedDevourer_ManStruggle_D | 1004670488 |
 | 6 | Items_Objects_Destroy_Necklace_Unmute |  |
-| 7 | UND_MonkAmulet_EquipAmulet_Laughter_E |  |
-| 8 | CAMP_DarkUrge_ButlerIntro_SD_ItemSummon |  |
-| 9 | CAMP_GoblinHuntTieflingCelebration_CRD_Astarion_DRINKQUICK |  |
-| 10 | UND_SwordInStone_BloodDrip |  |
-| 11 | GOB_Checkpoint_Worg_002_Footstep_C |  |
-| 12 | CAMP_VampireAmbush_SCO_Avatar_SneakBranchBreak |  |
-| 13 | DEN_DruidAttack_LINE_DruidToCombat_TieflingFoleyStrikeB |  |
-| 14 | DEN_AttackOnDen_MindMeldAfterCombat_ArmourFoley_B |  |
-| 15 | UND_PetrifiedDrow_Wizard_PocketOut |  |
-| 16 | CAMP_DarkUrge_SkippedTempleFinale_SD_TurningFoley_A |  |
+| 7 | UND_MonkAmulet_EquipAmulet_Laughter_E | 37044648 |
+| 8 | CAMP_DarkUrge_ButlerIntro_SD_ItemSummon | 117530382 |
+| 9 | CAMP_GoblinHuntTieflingCelebration_CRD_Astarion_DRINKQUICK | 102447954 |
+| 10 | UND_SwordInStone_BloodDrip | 365629827 |
+| 11 | GOB_Checkpoint_Worg_002_Footstep_C | 607852545 |
+| 12 | CAMP_VampireAmbush_SCO_Avatar_SneakBranchBreak | 93273595 |
+| 13 | DEN_DruidAttack_LINE_DruidToCombat_TieflingFoleyStrikeB | 461035897 |
+| 14 | DEN_AttackOnDen_MindMeldAfterCombat_ArmourFoley_B | 70492593 |
+| 15 | UND_PetrifiedDrow_Wizard_PocketOut | 264532056 |
+| 16 | CAMP_DarkUrge_SkippedTempleFinale_SD_TurningFoley_A | 867611835 |
 | 17 | CAMP_DaisyCourseCorrection_AvD_UnMuteGameObject |  |
-| 18 | PLA_GithChokepoint_ConfrontationLaezel_DragonGrowl_C |  |
-| 19 | Camp_Mizora_SD_ROM_SFX_PlayerLustStinger |  |
-| 20 | CAMP_Wyll_CRD_Act3Romance_ROM_AcornGrab |  |
-| 21 | CAMP_GoblinHuntCelebration_SD_ROM_NightWithDrow_MinGrabA |  |
-| 22 | CAMP_Laezel_ROM_Romance3_MorningIVB_Pat |  |
-| 23 | CAMP_Astarion_SD_ROM_BlackMassAftermath_Astarion_Bloodsuck_Rough_Medium |  |
-| 24 | CAMP_DarkUrge_KilledIsobel_SD_ButlerCast |  |
-| 25 | GOB_DrunkGoblin_FistFight_FaceBrush01 |  |
-| 26 | FOR_PriestOfTheConqueringGod_Cultists_Move09 |  |
-| 27 | CAMP_NightsongShadowheartVisit_CFM_StaffConjure |  |
-| 28 | CAMP_DarkUrge_IsobelKillOrder_SD_SceleritasNightmare2 |  |
-| 29 | CAMP_Karlach_SD_ROM_ForgingOfTheHeart_KissD |  |
-| 30 | DEN_TrainingKids_OM_Wyll_AOM_Child2FootstepsA |  |
-| 31 | CAMP_WyllConfrontation_NotRecruited_CFM_StopRecallBattle_C |  |
-| 32 | CAMP_GoblinHuntCelebration_SC_NightWithLaezel_WindowOpen |  |
-| 33 | CAMP_OrinAbduction_CFM_Halsin_HalsinFoleyA |  |
-| 34 | CAMP_DarkUrge_Bloodwedding_SD_CityLoop_Stop |  |
-| 35 | TUT_Lab_TrappedDevourer_BrainLoop |  |
-| 36 | FOR_PriestOfTheConqueringGod_Cultists_GrassMove05 |  |
-| 37 | DEN_DruidAttack_LINE_DruidToCombat_DruidDaggerSliceA |  |
-| 38 | PLA_WyllConfrontaton_OM_Wyll_COM_KarlachFlashBack_Stinger |  |
-| 39 | CAMP_Gale_Tressym_CRD_LastNightAlive_FollowedMystra_Land_A |  |
+| 18 | PLA_GithChokepoint_ConfrontationLaezel_DragonGrowl_C | 985180925 |
+| 19 | Camp_Mizora_SD_ROM_SFX_PlayerLustStinger | 704778262 |
+| 20 | CAMP_Wyll_CRD_Act3Romance_ROM_AcornGrab | 781914525 |
+| 21 | CAMP_GoblinHuntCelebration_SD_ROM_NightWithDrow_MinGrabA | 438229953 |
+| 22 | CAMP_Laezel_ROM_Romance3_MorningIVB_Pat | 1010076683 |
+| 23 | CAMP_Astarion_SD_ROM_BlackMassAftermath_Astarion_Bloodsuck_Rough_Medium | 195439728 |
+| 24 | CAMP_DarkUrge_KilledIsobel_SD_ButlerCast | 199139745 |
+| 25 | GOB_DrunkGoblin_FistFight_FaceBrush01 | 356598855 |
+| 26 | FOR_PriestOfTheConqueringGod_Cultists_Move09 | 773517258 |
+| 27 | CAMP_NightsongShadowheartVisit_CFM_StaffConjure | 573960556 |
+| 28 | CAMP_DarkUrge_IsobelKillOrder_SD_SceleritasNightmare2 | 12579515 |
+| 29 | CAMP_Karlach_SD_ROM_ForgingOfTheHeart_KissD | 71320859 |
+| 30 | DEN_TrainingKids_OM_Wyll_AOM_Child2FootstepsA | 961236219 |
+| 31 | CAMP_WyllConfrontation_NotRecruited_CFM_StopRecallBattle_C | 405399366 |
+| 32 | CAMP_GoblinHuntCelebration_SC_NightWithLaezel_WindowOpen | 505432795 |
+| 33 | CAMP_OrinAbduction_CFM_Halsin_HalsinFoleyA | 858666208 |
+| 34 | CAMP_DarkUrge_Bloodwedding_SD_CityLoop_Stop | 937613690 |
+| 35 | TUT_Lab_TrappedDevourer_BrainLoop | 787875455 |
+| 36 | FOR_PriestOfTheConqueringGod_Cultists_GrassMove05 | 957607745 |
+| 37 | DEN_DruidAttack_LINE_DruidToCombat_DruidDaggerSliceA | 1050879452 |
+| 38 | PLA_WyllConfrontaton_OM_Wyll_COM_KarlachFlashBack_Stinger | 349890522 |
+| 39 | CAMP_Gale_Tressym_CRD_LastNightAlive_FollowedMystra_Land_A | 1069696422 |
 | 40 | GOB_GoblinHeretic_UnMute_Sword_SFX |  |
-| 41 | GOB_ChickenChase_Owlbear_LeaveWhoosh |  |
-| 42 | Items_Objects_Drop_Necklace_Play | 253383198, 119470794, 440683942, 894530801 |
-| 43 | CAMP_Shadowheart_IVB_CFM_LaezelFight_Bodyfall_Body |  |
-| 44 | CAMP_AstarionHunger_IVB_SCO_Avatar_Choice_HandDropL |  |
-| 45 | CAMP_Laezel_VossCampConfrontation_SCO_LaezelAvatar_PocketMove_B |  |
-| 46 | CAMP_DarkUrge_KilledIsobel_SD_SlayerScream |  |
-| 47 | CAMP_GoblinHuntCelebration_SD_ROM_NightWithDrow_SkinSitWide |  |
-| 48 | CAMP_MizorasJudgement_CFM_PortalStart |  |
-| 49 | CAMP_Shadowheart_DreamReflection_SD_A |  |
-| 50 | DEN_Apprentice_WoundedBird_Death |  |
-| 51 | DEN_AttackOnDen_RaidersArriveBeforeFight_m_GateClose |  |
-| 52 | PLA_ZhentDungeon_Dog_02_Panting_D |  |
-| 53 | Camp_Mizora_SD_ROM_MizoraFlameLoop_Stop |  |
-| 54 | CAMP_Wyll_CRD_Act3Romance_ROM_ImpactMovement_B |  |
-| 55 | FOR_OwlBear__HeavyPaws_02 |  |
-| 56 | UND_DuergarRebelMason_01_HandoverA |  |
-| 57 | FOR_SchoolOgres_AfterSummon_ShakesArm_B |  |
-| 58 | CAMP_GoblinHuntCelebration_SD_ROM_NightWithShadowheart_SHSwirlIdle_B |  |
-| 59 | TUT_Start_OM_Shadowheart_AOM_ArmourFoley2 |  |
-| 60 | DEN_DruidPet_002_Wolf_Voice_Sniff |  |
-| 61 | CAMP_GoblinHuntCelebration_ParentsAndDruidLeader_KaghaStabbed_A |  |
-| 62 | CAMP_GoblinHuntCelebration_SD_ROM_NightWithAstarion_PutDown |  |
-| 63 | CAMP_SleepCutscene_Foley_A |  |
-| 64 | CAMP_Shadowheart_IVB_CFM_LaezelFight_Rock_Hit |  |
-| 65 | FOR_PriestOfTheConqueringGod_Cultists_Move13 |  |
-| 66 | FOR_OwlBear_Flies |  |
-| 67 | DEN_DruidLair_FrescoVictory_WaterDrip_E |  |
-| 68 | GOB_DrunkGoblin_FistFight_StandUp |  |
-| 69 | UND_FearfulRothe_Rothe_002_Grunt_01 | 662355664, 444931670, 5085150, 856033393 |
-| 70 | FOR_PriestOfTheConqueringGod_Cultists_Move01 |  |
-| 71 | Camp_Mizora_SD_ROM_MizoraPortalLoop_Stop |  |
-| 72 | DEN_DruidLair_FrescoVictory_WaterDrip_D |  |
-| 73 | CAMP_Wyll_CRD_Act3Romance_ROM_DanceAlone_Foley_C |  |
-| 74 | DEN_General_Rat_Hiss01 |  |
-| 75 | DEN_AttackOnDen_RaidersArriveBeforeFight_GobVox_G |  |
-| 76 | Camp_Mizora_SD_ROM_SFX_MizoraSpaceDroneLoop_Stop |  |
-| 77 | DEN_DruidLair_FrescoVictory_WaterDrip_A |  |
-| 78 | CAMP_OrinAbduction_CFM_Laezel_StashKnife |  |
-| 79 | CAMP_DaisyCourseCorrection_AvD_ButtMove_B |  |
-| 80 | CAMP_Shadowheart_CRD_WildMagic_EmotionalDamage |  |
-| 81 | DEN_DruidLair_FrescoVictory_WaterDrip_H |  |
-| 82 | CAMP_Shadowheart_IVB_CFM_LaezelFight_Tadpole_Voice_Death |  |
-| 83 | CAMP_DarkUrge_KilledIsobel_SD_SlayerTail_A |  |
-| 84 | DEN_ShadowDruid_SnakesCourt_Footsteps_Girl_Run | 354868194, 496524294, 220546626, 108797030, 380205420, 552136989, 261928393, 840340240 |
-| 85 | UND_MonkAmulet_EquipAmulet_Laughter_H |  |
-| 86 | CAMP_Wyll_CRD_Act3Romance_ROM_Kiss_C |  |
-| 87 | UND_SussurTree_IVB_Aura_Sorcerer_Fading |  |
+| 41 | GOB_ChickenChase_Owlbear_LeaveWhoosh | 88922259 |
+| 42 | Items_Objects_Drop_Necklace_Play | 1063346935, 400020755, 253383198, 65276068, 209526901, 285486171, 962899201, 733755808, 628328551, 951176466, 507802499, 437451800, 697563799, 894530801, 1000902446, 558675651, 696249713, 789701366, 440683942, 496671074, 1046686989, 966774230, 928949027, 78153452, 299186200, 268927806, 587822350, 624698596, 528562479, 537945078, 678202715, 299505540, 158257685, 436048422, 398545776, 365732503, 774475649, 773964828, 92737277, 600670861, 909724640, 415249322, 525527483, 126725376, 728709568, 492078374, 944599081, 66056203, 183549903, 202269872, 24562201, 119470794, 179953430, 1031061616, 544287106, 719378571, 486371891, 61280573, 1004546127, 144476778, 366139759, 945953323, 941619279, 1050383769, 451224866, 541931440, 76241604, 1021427189, 376040733, 251751606, 119484493, 998956064, 573839661, 445138485, 1044130727, 158331337, 819666290, 664201264, 160377092, 205920560, 1063051792, 834353074, 373496801, 949970354, 285070843, 122647583, 657498358, 361706608, 317532309 |
+| 43 | CAMP_Shadowheart_IVB_CFM_LaezelFight_Bodyfall_Body | 893650692 |
+| 44 | CAMP_AstarionHunger_IVB_SCO_Avatar_Choice_HandDropL | 439249474 |
+| 45 | CAMP_Laezel_VossCampConfrontation_SCO_LaezelAvatar_PocketMove_B | 764243030 |
+| 46 | CAMP_DarkUrge_KilledIsobel_SD_SlayerScream | 472712262 |
+| 47 | CAMP_GoblinHuntCelebration_SD_ROM_NightWithDrow_SkinSitWide | 365562509 |
+| 48 | CAMP_MizorasJudgement_CFM_PortalStart | 596071846, 413256535 |
+| 49 | CAMP_Shadowheart_DreamReflection_SD_A | 72570506 |
+| 50 | DEN_Apprentice_WoundedBird_Death | 503801822 |
+| 51 | DEN_AttackOnDen_RaidersArriveBeforeFight_m_GateClose | 11557965 |
+| 52 | PLA_ZhentDungeon_Dog_02_Panting_D | 90228631 |
+| 53 | Camp_Mizora_SD_ROM_MizoraFlameLoop_Stop | 1062497712 |
+| 54 | CAMP_Wyll_CRD_Act3Romance_ROM_ImpactMovement_B | 608884865 |
+| 55 | FOR_OwlBear__HeavyPaws_02 | 889958952 |
+| 56 | UND_DuergarRebelMason_01_HandoverA | 1049545644 |
+| 57 | FOR_SchoolOgres_AfterSummon_ShakesArm_B | 587189592 |
+| 58 | CAMP_GoblinHuntCelebration_SD_ROM_NightWithShadowheart_SHSwirlIdle_B | 80825493 |
+| 59 | TUT_Start_OM_Shadowheart_AOM_ArmourFoley2 | 305856095 |
+| 60 | DEN_DruidPet_002_Wolf_Voice_Sniff | 358722104 |
+| 61 | CAMP_GoblinHuntCelebration_ParentsAndDruidLeader_KaghaStabbed_A | 907973450 |
+| 62 | CAMP_GoblinHuntCelebration_SD_ROM_NightWithAstarion_PutDown | 93684651 |
+| 63 | CAMP_SleepCutscene_Foley_A | 763466300 |
+| 64 | CAMP_Shadowheart_IVB_CFM_LaezelFight_Rock_Hit | 336033546 |
+| 65 | FOR_PriestOfTheConqueringGod_Cultists_Move13 | 93074872 |
+| 66 | FOR_OwlBear_Flies | 370186330 |
+| 67 | DEN_DruidLair_FrescoVictory_WaterDrip_E | 61498799 |
+| 68 | GOB_DrunkGoblin_FistFight_StandUp | 1030609257 |
+| 69 | UND_FearfulRothe_Rothe_002_Grunt_01 | 5085150, 444931670, 662355664, 856033393 |
+| 70 | FOR_PriestOfTheConqueringGod_Cultists_Move01 | 50294217 |
+| 71 | Camp_Mizora_SD_ROM_MizoraPortalLoop_Stop | 1050504371 |
+| 72 | DEN_DruidLair_FrescoVictory_WaterDrip_D | 388477181 |
+| 73 | CAMP_Wyll_CRD_Act3Romance_ROM_DanceAlone_Foley_C | 226332297 |
+| 74 | DEN_General_Rat_Hiss01 | 117725110 |
+| 75 | DEN_AttackOnDen_RaidersArriveBeforeFight_GobVox_G | 733991766 |
+| 76 | Camp_Mizora_SD_ROM_SFX_MizoraSpaceDroneLoop_Stop | 638535040 |
+| 77 | DEN_DruidLair_FrescoVictory_WaterDrip_A | 459308737 |
+| 78 | CAMP_OrinAbduction_CFM_Laezel_StashKnife | 949675830 |
+| 79 | CAMP_DaisyCourseCorrection_AvD_ButtMove_B | 749453989 |
+| 80 | CAMP_Shadowheart_CRD_WildMagic_EmotionalDamage | 88813620 |
+| 81 | DEN_DruidLair_FrescoVictory_WaterDrip_H | 902211712 |
+| 82 | CAMP_Shadowheart_IVB_CFM_LaezelFight_Tadpole_Voice_Death | 923891886 |
+| 83 | CAMP_DarkUrge_KilledIsobel_SD_SlayerTail_A | 543807484 |
+| 84 | DEN_ShadowDruid_SnakesCourt_Footsteps_Girl_Run | 220546626, 552136989, 840340240, 108797030, 354868194, 261928393, 380205420, 496524294 |
+| 85 | UND_MonkAmulet_EquipAmulet_Laughter_H | 288834965 |
+| 86 | CAMP_Wyll_CRD_Act3Romance_ROM_Kiss_C | 791412061 |
+| 87 | UND_SussurTree_IVB_Aura_Sorcerer_Fading | 959504325 |
 | 88 | CAMP_DaisyStelmane_AvD_InfernalCHainsRight_LoopStart | 34487248 |
-| 89 | UND_MonkAmulet_EquipAmulet_Glow_D |  |
-| 90 | FOR_SchoolOgres_AfterSummon_ShakesArm_A |  |
-| 91 | CAMP_Laezel_VlaakithVisit_CFM_LaezelCom_HologramFlicker_B |  |
-| 92 | CAMP_GoblinHuntTieflingCelebration_CRD_Astarion_LONGDRINK |  |
-| 93 | CAMP_Shadowheart_DreamReflection_SD_D |  |
+| 89 | UND_MonkAmulet_EquipAmulet_Glow_D | 239615020 |
+| 90 | FOR_SchoolOgres_AfterSummon_ShakesArm_A | 643715592 |
+| 91 | CAMP_Laezel_VlaakithVisit_CFM_LaezelCom_HologramFlicker_B | 804690323 |
+| 92 | CAMP_GoblinHuntTieflingCelebration_CRD_Astarion_LONGDRINK | 618425602 |
+| 93 | CAMP_Shadowheart_DreamReflection_SD_D | 901792154 |
 | 94 | PLA_ZhentDungeon_Zhent02_Trap_Torch_Level_Raise_Inactive |  |
-| 95 | FOR_OwlBear__HeavyPaws_06 |  |
-| 96 | CAMP_WyllConfrontation_NotRecruited_CFM_WyllApproach |  |
-| 97 | DEN_AttackOnDen_MindMeldAfterCombat_WoodGate_Close |  |
-| 98 | DEN_General_Rat_ExcitedSqueak |  |
-| 99 | CAMP_DarkUrge_MurderOfAlfira_SD_BloodOnHands_Shock |  |
-| 100 | DEN_DruidPet_002_Wolf_Voice_Growl_A |  |
-| 101 | TUT_LowerDeck_AfterImpFight_Land |  |
-| 102 | DEN_DruidLair_FrescoFoundingGrove_WaterDrip_F |  |
-| 103 | PLA_ZhentDungeon_Zhent02_Stage1_Lever_B |  |
-| 104 | Gale_InParty2_Spell_Orb_Open |  |
-| 105 | UND_PetrifiedDrow_CINE_SpectatorReveal_SpawnTentacles |  |
-| 106 | UND_DuergarCamp_Checkpoint_BoatPylonRightBy |  |
-| 107 | PLA_WyllConfrontation_OM_Wyll_COM_KarlachFire_Controlled |  |
-| 108 | CAMP_GoblinHuntCelebration_SC_NightWithLaezel_Lick |  |
-| 109 | CAMP_GoblinHuntCelebration_SD_ROM_NightWithDrow_MoveOver |  |
-| 110 | CAMP_DarkUrge_Bloodwedding_SD_OrinDrop |  |
-| 111 | FOR_SchoolOgres_AfterSummon_PullsArmAway_A |  |
-| 112 | TUT_Lab_TrappedDevourer_BrainLand |  |
-| 113 | CAMP_DarkUrge_Bloodwedding_SD_TransformationOnly |  |
-| 114 | CAMP_Astarion_CRD_ScarReading_DrawingSymbols_C |  |
-| 115 | DEN_AttackOnDen_RaidersArriveBeforeFight_GobVox_C |  |
-| 116 | DEN_DruidLair_FrescoWorking_WaterDrip_A |  |
-| 117 | CAMP_Karlach_ROM_CoolingDownForYou_Kiss |  |
-| 118 | Camp_Mizora_SD_ROM_SpaceWarp |  |
-| 119 | CAMP_Wyll_MizoraFirstContact_SD_KarlachAxeSwing |  |
-| 120 | CAMP_OrinAbduction_CFM_Laezel_BodyfallA |  |
-| 121 | DEN_AttackOnDen_RaidersArriveBeforeFight_s_TreesBreeze_Stop |  |
-| 122 | DEN_AttackOnDen_RaidersArriveBeforeFight_s_Horn |  |
-| 123 | DEN_DruidLair_FrescoFoundingGrove_WaterDrip_A |  |
-| 124 | CAMP_OrinAbduction_CFM_Halsin_KnifeSwing |  |
-| 125 | DEN_AttackOnDen_MindMeldAfterCombat_GoblinArmour |  |
-| 126 | PLA_GithChokepoint_ConfrontationLaezel_DragonGrowl_D |  |
-| 127 | CAMP_DangerousBook_IVB_CFM_Astarion_OpenBook_LoopStop |  |
-| 128 | CAMP_WyllConfrontation_NotRecruited_CFM_WyllApproach_B |  |
-| 129 | FOR_OwlBear_LastCub_Foley_Touch2 |  |
-| 130 | CAMP_DarkUrge_ButlerIntro_SD_Appear |  |
-| 131 | UND_DuergarCamp_Rothe_01_Chew05 |  |
-| 132 | CAMP_GoblinHuntCelebration_SD_ROM_NightWithAstarion_MediumKiss |  |
-| 133 | FOR_OwlBear__HeavyPaws_05 |  |
-| 134 | TUT_LowerDeck_AfterImpFight_SwordSwing |  |
-| 135 | CAMP_Shadowheart_IVB_CFM_LaezelFight_Rock_Pickup_Aggressive |  |
-| 136 | CAMP_BurningUpForYou_CFM_ROM_Breathing |  |
+| 95 | FOR_OwlBear__HeavyPaws_06 | 441954205 |
+| 96 | CAMP_WyllConfrontation_NotRecruited_CFM_WyllApproach | 455678261 |
+| 97 | DEN_AttackOnDen_MindMeldAfterCombat_WoodGate_Close | 312402185 |
+| 98 | DEN_General_Rat_ExcitedSqueak | 913582012 |
+| 99 | CAMP_DarkUrge_MurderOfAlfira_SD_BloodOnHands_Shock | 538897683 |
+| 100 | DEN_DruidPet_002_Wolf_Voice_Growl_A | 240893103 |
+| 101 | TUT_LowerDeck_AfterImpFight_Land | 92465702 |
+| 102 | DEN_DruidLair_FrescoFoundingGrove_WaterDrip_F | 971707127 |
+| 103 | PLA_ZhentDungeon_Zhent02_Stage1_Lever_B | 57656933 |
+| 104 | Gale_InParty2_Spell_Orb_Open | 199896657 |
+| 105 | UND_PetrifiedDrow_CINE_SpectatorReveal_SpawnTentacles | 801719681 |
+| 106 | UND_DuergarCamp_Checkpoint_BoatPylonRightBy | 863724529 |
+| 107 | PLA_WyllConfrontation_OM_Wyll_COM_KarlachFire_Controlled | 994391610 |
+| 108 | CAMP_GoblinHuntCelebration_SC_NightWithLaezel_Lick | 385312008 |
+| 109 | CAMP_GoblinHuntCelebration_SD_ROM_NightWithDrow_MoveOver | 160295801 |
+| 110 | CAMP_DarkUrge_Bloodwedding_SD_OrinDrop | 849873295 |
+| 111 | FOR_SchoolOgres_AfterSummon_PullsArmAway_A | 381989537 |
+| 112 | TUT_Lab_TrappedDevourer_BrainLand | 584885040 |
+| 113 | CAMP_DarkUrge_Bloodwedding_SD_TransformationOnly | 102089684 |
+| 114 | CAMP_Astarion_CRD_ScarReading_DrawingSymbols_C | 726389580 |
+| 115 | DEN_AttackOnDen_RaidersArriveBeforeFight_GobVox_C | 630412339 |
+| 116 | DEN_DruidLair_FrescoWorking_WaterDrip_A | 429300090 |
+| 117 | CAMP_Karlach_ROM_CoolingDownForYou_Kiss | 681602262 |
+| 118 | Camp_Mizora_SD_ROM_SpaceWarp | 615798916 |
+| 119 | CAMP_Wyll_MizoraFirstContact_SD_KarlachAxeSwing | 363479156 |
+| 120 | CAMP_OrinAbduction_CFM_Laezel_BodyfallA | 969870923 |
+| 121 | DEN_AttackOnDen_RaidersArriveBeforeFight_s_TreesBreeze_Stop | 562376236 |
+| 122 | DEN_AttackOnDen_RaidersArriveBeforeFight_s_Horn | 378212332 |
+| 123 | DEN_DruidLair_FrescoFoundingGrove_WaterDrip_A | 1040366218 |
+| 124 | CAMP_OrinAbduction_CFM_Halsin_KnifeSwing | 978046409 |
+| 125 | DEN_AttackOnDen_MindMeldAfterCombat_GoblinArmour | 921320781 |
+| 126 | PLA_GithChokepoint_ConfrontationLaezel_DragonGrowl_D | 1041717583 |
+| 127 | CAMP_DangerousBook_IVB_CFM_Astarion_OpenBook_LoopStop | 598213202 |
+| 128 | CAMP_WyllConfrontation_NotRecruited_CFM_WyllApproach_B | 560332648 |
+| 129 | FOR_OwlBear_LastCub_Foley_Touch2 | 903895836 |
+| 130 | CAMP_DarkUrge_ButlerIntro_SD_Appear | 301243138 |
+| 131 | UND_DuergarCamp_Rothe_01_Chew05 | 13294095 |
+| 132 | CAMP_GoblinHuntCelebration_SD_ROM_NightWithAstarion_MediumKiss | 719799760 |
+| 133 | FOR_OwlBear__HeavyPaws_05 | 66524112 |
+| 134 | TUT_LowerDeck_AfterImpFight_SwordSwing | 1021292337 |
+| 135 | CAMP_Shadowheart_IVB_CFM_LaezelFight_Rock_Pickup_Aggressive | 585819919 |
+| 136 | CAMP_BurningUpForYou_CFM_ROM_Breathing | 1060044240 |
 | 137 | PLA_ZhentDungeon_Zhent02_Trap_Torch_Level_Raise_Active |  |
-| 138 | DEN_DruidAttack_LINE_DruidToCombat_TieflingDaggerClatter |  |
-| 139 | UND_DuergarCamp_Checkpoint_Dagger_Foley_B |  |
-| 140 | CAMP_GoblinHuntCelebration_SD_ROM_NightWithDrow_HandBack |  |
-| 141 | CAMP_OrinAbduction_CFM_Laezel_DrawKnife |  |
-| 142 | DEN_AttackOnDen_ZenBear_Feet | 558055711, 248826219, 884487504, 530801399, 571042811, 165954948, 1055086589, 277826774 |
-| 143 | UND_DuergarRebelMason_01_Statues |  |
-| 144 | FOR_OwlBear__Standup_Screech |  |
-| 145 | PLA_ZhentDungeon_Zhent02_Stage1_Lever_A |  |
-| 146 | FOR_OwlBear_LastCub_Foley_Touch1 |  |
-| 147 | CAMP_Gale_CRD_SpellTeaching2_PlayerClap_A |  |
-| 148 | FOR_PriestOfTheConqueringGod_Cultists_Move06 |  |
-| 149 | CAMP_OrinAbduction_CFM_Laezel_ChildScreamA |  |
-| 150 | TUT_DarkUrge_Start_Steam |  |
-| 151 | Camp_Mizora_SD_ROM_MizoraFlameStartA |  |
-| 152 | FOR_OwlBear__HeavyPaws_7_01 |  |
-| 153 | FOR_OwlBear__HeavyPaws_6_01 |  |
-| 154 | UND_UnfortunateGnome_AxeRock04 |  |
-| 155 | CAMP_OrinAbduction_CFM_Yenna_SaltShake |  |
-| 156 | DEN_AttackOnDen_RaidersArriveBeforeFight_m_SpiderSteps |  |
-| 157 | CAMP_Wyll_CRD_Act3Romance_ROM_Kiss_A |  |
-| 158 | Camp_Mizora_SD_ROM_RomanceRejectedGustAfterSpaceWarp |  |
-| 159 | DEN_DruidLair_FrescoVictory_WaterDrip_G |  |
+| 138 | DEN_DruidAttack_LINE_DruidToCombat_TieflingDaggerClatter | 941760495 |
+| 139 | UND_DuergarCamp_Checkpoint_Dagger_Foley_B | 68173829 |
+| 140 | CAMP_GoblinHuntCelebration_SD_ROM_NightWithDrow_HandBack | 688910559 |
+| 141 | CAMP_OrinAbduction_CFM_Laezel_DrawKnife | 408108993 |
+| 142 | DEN_AttackOnDen_ZenBear_Feet | 1055086589, 277826774, 571042811, 248826219, 165954948, 530801399, 558055711, 884487504 |
+| 143 | UND_DuergarRebelMason_01_Statues | 598584335 |
+| 144 | FOR_OwlBear__Standup_Screech | 578708425 |
+| 145 | PLA_ZhentDungeon_Zhent02_Stage1_Lever_A | 450563416 |
+| 146 | FOR_OwlBear_LastCub_Foley_Touch1 | 606129462 |
+| 147 | CAMP_Gale_CRD_SpellTeaching2_PlayerClap_A | 672702117 |
+| 148 | FOR_PriestOfTheConqueringGod_Cultists_Move06 | 414360356 |
+| 149 | CAMP_OrinAbduction_CFM_Laezel_ChildScreamA | 81482984 |
+| 150 | TUT_DarkUrge_Start_Steam | 746915164 |
+| 151 | Camp_Mizora_SD_ROM_MizoraFlameStartA | 986044112 |
+| 152 | FOR_OwlBear__HeavyPaws_7_01 | 718041160 |
+| 153 | FOR_OwlBear__HeavyPaws_6_01 | 441954205 |
+| 154 | UND_UnfortunateGnome_AxeRock04 | 805550718 |
+| 155 | CAMP_OrinAbduction_CFM_Yenna_SaltShake | 829026149 |
+| 156 | DEN_AttackOnDen_RaidersArriveBeforeFight_m_SpiderSteps | 827917224 |
+| 157 | CAMP_Wyll_CRD_Act3Romance_ROM_Kiss_A | 594428890 |
+| 158 | Camp_Mizora_SD_ROM_RomanceRejectedGustAfterSpaceWarp | 861950291 |
+| 159 | DEN_DruidLair_FrescoVictory_WaterDrip_G | 111318874 |
 | 160 | UND_FearfulRothe_Rothe_002_Roar | 100199840 |
-| 161 | DEN_AttackOnDen_RaidersArriveBeforeFight_SpiderCharge_C |  |
-| 162 | CAMP_GaleTressymJoin_SD_L |  |
-| 163 | Wyll_Recruitment_PostEA_WyllStep_H |  |
-| 164 | CAMP_Astarion_SD_ROM_BlackMassAftermath_Astarion_Kiss_Medium |  |
-| 165 | FOR_OwlBear__Aggression_B |  |
-| 166 | DEN_General_Rat_Hiss02 |  |
-| 167 | Camp_Mizora_SD_ROM_BeforeRomanceMizoraFOLA |  |
-| 168 | CAMP_GoblinHuntCelebration_SD_ROM_NightWithDrow_HandDownB |  |
-| 169 | GOB_GoblinPriest_Branding_Tool |  |
-| 170 | PLA_WyllConfrontation_OM_Wyll_COM_KarlachFlashBack_Draw |  |
-| 171 | FOR_Village_OM_ShadowHeart_COM_PostEA_Shadowheart_BookDrop |  |
-| 172 | DEN_AttackOnDen_MindMeldAfterCombat_ArmourFoley_A |  |
-| 173 | CAMP_GoblinHuntCelebration_SD_ROM_NightWithShadowheart_SHToastRaise_Short |  |
-| 174 | FOR_OwlBear_Aggression_A |  |
-| 175 | UND_ClericPetGrave_ShovelDig_B |  |
-| 176 | Wyll_Recruitment_PostEA_WyllStep_G |  |
-| 177 | TUT_Start_OM_Shadowheart_AOM_ArmourFoley5 |  |
-| 178 | GOB_DrunkGoblin_FistFight_EndMoves |  |
+| 161 | DEN_AttackOnDen_RaidersArriveBeforeFight_SpiderCharge_C | 53332668 |
+| 162 | CAMP_GaleTressymJoin_SD_L | 239281582 |
+| 163 | Wyll_Recruitment_PostEA_WyllStep_H | 871618070 |
+| 164 | CAMP_Astarion_SD_ROM_BlackMassAftermath_Astarion_Kiss_Medium | 620309015 |
+| 165 | FOR_OwlBear__Aggression_B | 923562276 |
+| 166 | DEN_General_Rat_Hiss02 | 1052730902 |
+| 167 | Camp_Mizora_SD_ROM_BeforeRomanceMizoraFOLA | 127679893 |
+| 168 | CAMP_GoblinHuntCelebration_SD_ROM_NightWithDrow_HandDownB | 522295851 |
+| 169 | GOB_GoblinPriest_Branding_Tool | 921071121 |
+| 170 | PLA_WyllConfrontation_OM_Wyll_COM_KarlachFlashBack_Draw | 725571950 |
+| 171 | FOR_Village_OM_ShadowHeart_COM_PostEA_Shadowheart_BookDrop | 17094526 |
+| 172 | DEN_AttackOnDen_MindMeldAfterCombat_ArmourFoley_A | 827517433 |
+| 173 | CAMP_GoblinHuntCelebration_SD_ROM_NightWithShadowheart_SHToastRaise_Short | 473704864 |
+| 174 | FOR_OwlBear_Aggression_A | 823889883 |
+| 175 | UND_ClericPetGrave_ShovelDig_B | 917639658 |
+| 176 | Wyll_Recruitment_PostEA_WyllStep_G | 271822865 |
+| 177 | TUT_Start_OM_Shadowheart_AOM_ArmourFoley5 | 172901529 |
+| 178 | GOB_DrunkGoblin_FistFight_EndMoves | 126670471 |
 | 179 | CAMP_GoblinHuntCelebration_SD_ROM_NightWithAstarion_CricketMute |  |
-| 180 | DEN_AttackOnDen_RaidersArriveBeforeFight_m_SpiderVoice |  |
-| 181 | CAMP_DarkUrge_Bloodwedding_SD_PlayerFall |  |
-| 182 | GOB_ChickenChase_Owlbear_VocalScreech_A |  |
-| 183 | DEN_AttackOnDen_RaidersArriveBeforeFight_s_TreesBreeze |  |
-| 184 | CAMP_Shadowheart_DreamReflection_SD_F |  |
-| 185 | DEN_AttackOnDen_RaidersArriveBeforeFight_GobVox_F |  |
-| 186 | Camp_Mizora_SD_ROM_SFX_RejectedRomanceSpaceWarp |  |
+| 180 | DEN_AttackOnDen_RaidersArriveBeforeFight_m_SpiderVoice | 751327229 |
+| 181 | CAMP_DarkUrge_Bloodwedding_SD_PlayerFall | 606682914 |
+| 182 | GOB_ChickenChase_Owlbear_VocalScreech_A | 475191142 |
+| 183 | DEN_AttackOnDen_RaidersArriveBeforeFight_s_TreesBreeze | 562376236 |
+| 184 | CAMP_Shadowheart_DreamReflection_SD_F | 100073190 |
+| 185 | DEN_AttackOnDen_RaidersArriveBeforeFight_GobVox_F | 553101436 |
+| 186 | Camp_Mizora_SD_ROM_SFX_RejectedRomanceSpaceWarp | 1049909517 |
 | 187 | UND_MyconidCircle_CheckpointGuard_003_VFX_LoopRND | 400661086 |
-| 188 | GOB_GoblinHeretic_WoodCreak_LoopRND_Stop |  |
-| 189 | DEN_Apprentice_Bird_FlyAway_B |  |
-| 190 | CAMP_OrinAbduction_CFM_Gale_BodyGore |  |
-| 191 | CAMP_AstarionHunger_IVB_SCO_Avatar_Choice_HandDropR |  |
-| 192 | CAMP_DarkUrge_KilledIsobel_SD_SpellMovingSmoke |  |
-| 193 | DEN_AttackOnDen_RaidersArriveBeforeFight_m_LoRumble_GoblinRush_B |  |
-| 194 | CAMP_Wyll_CRD_Act3Romance_ROM_Footsteps_B | 448816577, 123154461, 568352175, 205477354, 103471102, 223370059, 1054318862, 29582206, 651230866, 623499974 |
-| 195 | Camp_Mizora_SD_ROM_SFX_PlayerPicksCania |  |
-| 196 | UND_DuergarCamp_RotheDiscussion_Grunt01 |  |
-| 197 | CAMP_OrinAbduction_CFM_Gale_GaleScream |  |
-| 198 | FOR_OwlBear_Rumble_Waterfall |  |
-| 199 | CAMP_Laezel_VlaakithVisit_CFM_LaezelAvatar_Hologram_Fadeout_A |  |
-| 200 | Gale_InParty2_AbsorbSweetener |  |
-| 201 | DEN_AttackOnDen_RaidersArriveBeforeFight_GoblinFoley_Left |  |
-| 202 | CAMP_Gale_Tressym_Purr |  |
-| 203 | CAMP_DarkUrge_CFM_BloodweddingFollowup_PlayerGetsUpFOL |  |
-| 204 | UND_DuergarRebelMason_01_Crystals |  |
-| 205 | TUT_Lab_TrappedDevourer_ManStruggle_A |  |
-| 206 | CAMP_OrinAbduction_CFM_Halsin_Transformation |  |
-| 207 | CAMP_DarkUrge_KilledIsobel_SD_TransformationRiser |  |
-| 208 | GOB_WolfPens_AfterRelease_Bear_Grunt |  |
-| 209 | UND_MyconidCircle_SocietyOfBrilliance_MindFlayer_TriesToFindRing_A |  |
-| 210 | PLA_Refugee_001_PostEA_SwordUnsheath |  |
-| 211 | CAMP_DaisyStelmane_AvD_InfernalCHainsRight_LoopStop |  |
-| 212 | Camp_Mizora_SD_ROM_PlayerFlameLoop |  |
-| 213 | GOB_InnerCheckpoint_3way_UpsetAndCapturedGoblins_FoleyUp |  |
-| 214 | GOB_ChickenChase_Owlbear_SmallGrowl |  |
-| 215 | CAMP_OrinAbduction_CFM_Laezel_LickKnife |  |
-| 216 | CAMP_BurningUpForYou_CFM_ROM_KarlachPush |  |
-| 217 | CAMP_SchoolOgres_CFM_DebtCollection_A |  |
-| 218 | GOB_TempleAccess_CINE_ClimbUp_SceneUp |  |
-| 219 | DEN_DruidAttack_LINE_DruidToCombat_TieflingTripleStrikeFoley |  |
-| 220 | DEN_ForgingOfTheHeart_OM_Karlach_AOM_OOM_COM_Pain_A |  |
-| 221 | CAMP_OwlbearCub_CRD_1_Distraction |  |
-| 222 | CAMP_DarkUrge_KilledIsobel_SD_TransformationRevert |  |
-| 223 | FOR_OwlBear__HeavyPaws_04 |  |
-| 224 | TUT_LowerDeck_AfterImpFight_ImpEatingA |  |
-| 225 | CAMP_Wyll_CRD_Act3Romance_ROM_Acorn_Luck_A |  |
-| 226 | CAMP_Astarion_SD_ROM_BlackMassAftermath_Astarion_Dagger_Out |  |
-| 227 | Camp_Mizora_SD_ROM_BeforeRomancePlayerFlameStartB |  |
-| 228 | CAMP_DarkUrge_MurderOfAlfira_SD_BloodOnHands_Dying_B |  |
-| 229 | CAMP_Laezel_ROM_Romance3_MorningIVB_HoldHand |  |
-| 230 | CAMP_DarkUrge_KilledIsobel_SD_ButlerHit_A |  |
-| 231 | CRA_AvatarWakesUp_Brushing_Foley_B |  |
-| 232 | Camp_Mizora_SD_ROM_SFX_MizoraSpaceDroneLoop |  |
-| 233 | CAMP_GoblinHuntCelebration_SD_ROM_NightWithShadowheart_SHLowersCup |  |
-| 234 | CAMP_GoblinHuntCelebration_SD_ROM_NightWithDrow_MinPlaceHand_B |  |
+| 188 | GOB_GoblinHeretic_WoodCreak_LoopRND_Stop | 405429963, 193711973, 73803981, 435160116, 41982129, 1048233421, 331060941, 527520715, 554617583 |
+| 189 | DEN_Apprentice_Bird_FlyAway_B | 842211673 |
+| 190 | CAMP_OrinAbduction_CFM_Gale_BodyGore | 734414164 |
+| 191 | CAMP_AstarionHunger_IVB_SCO_Avatar_Choice_HandDropR | 8376981 |
+| 192 | CAMP_DarkUrge_KilledIsobel_SD_SpellMovingSmoke | 100521270 |
+| 193 | DEN_AttackOnDen_RaidersArriveBeforeFight_m_LoRumble_GoblinRush_B | 913793757 |
+| 194 | CAMP_Wyll_CRD_Act3Romance_ROM_Footsteps_B | 103471102, 29582206, 623499974, 568352175, 223370059, 651230866, 123154461, 205477354, 448816577, 1054318862 |
+| 195 | Camp_Mizora_SD_ROM_SFX_PlayerPicksCania | 619877954 |
+| 196 | UND_DuergarCamp_RotheDiscussion_Grunt01 | 539326491 |
+| 197 | CAMP_OrinAbduction_CFM_Gale_GaleScream | 275426132 |
+| 198 | FOR_OwlBear_Rumble_Waterfall | 364473795 |
+| 199 | CAMP_Laezel_VlaakithVisit_CFM_LaezelAvatar_Hologram_Fadeout_A | 346654305 |
+| 200 | Gale_InParty2_AbsorbSweetener | 250819171 |
+| 201 | DEN_AttackOnDen_RaidersArriveBeforeFight_GoblinFoley_Left | 1061122935 |
+| 202 | CAMP_Gale_Tressym_Purr | 428390581 |
+| 203 | CAMP_DarkUrge_CFM_BloodweddingFollowup_PlayerGetsUpFOL | 247920690 |
+| 204 | UND_DuergarRebelMason_01_Crystals | 129367191 |
+| 205 | TUT_Lab_TrappedDevourer_ManStruggle_A | 957081097 |
+| 206 | CAMP_OrinAbduction_CFM_Halsin_Transformation | 1045104204 |
+| 207 | CAMP_DarkUrge_KilledIsobel_SD_TransformationRiser | 430215396 |
+| 208 | GOB_WolfPens_AfterRelease_Bear_Grunt | 650663985 |
+| 209 | UND_MyconidCircle_SocietyOfBrilliance_MindFlayer_TriesToFindRing_A | 185498076 |
+| 210 | PLA_Refugee_001_PostEA_SwordUnsheath | 723206579 |
+| 211 | CAMP_DaisyStelmane_AvD_InfernalCHainsRight_LoopStop | 34487248 |
+| 212 | Camp_Mizora_SD_ROM_PlayerFlameLoop | 83251604 |
+| 213 | GOB_InnerCheckpoint_3way_UpsetAndCapturedGoblins_FoleyUp | 849079818 |
+| 214 | GOB_ChickenChase_Owlbear_SmallGrowl | 18625300 |
+| 215 | CAMP_OrinAbduction_CFM_Laezel_LickKnife | 916273812 |
+| 216 | CAMP_BurningUpForYou_CFM_ROM_KarlachPush | 437364086 |
+| 217 | CAMP_SchoolOgres_CFM_DebtCollection_A | 228427299 |
+| 218 | GOB_TempleAccess_CINE_ClimbUp_SceneUp | 99390747 |
+| 219 | DEN_DruidAttack_LINE_DruidToCombat_TieflingTripleStrikeFoley | 843831524 |
+| 220 | DEN_ForgingOfTheHeart_OM_Karlach_AOM_OOM_COM_Pain_A | 333507184 |
+| 221 | CAMP_OwlbearCub_CRD_1_Distraction | 542623026 |
+| 222 | CAMP_DarkUrge_KilledIsobel_SD_TransformationRevert | 393160005 |
+| 223 | FOR_OwlBear__HeavyPaws_04 | 569842131 |
+| 224 | TUT_LowerDeck_AfterImpFight_ImpEatingA | 733686952 |
+| 225 | CAMP_Wyll_CRD_Act3Romance_ROM_Acorn_Luck_A | 709213664 |
+| 226 | CAMP_Astarion_SD_ROM_BlackMassAftermath_Astarion_Dagger_Out | 592913327 |
+| 227 | Camp_Mizora_SD_ROM_BeforeRomancePlayerFlameStartB | 944118261 |
+| 228 | CAMP_DarkUrge_MurderOfAlfira_SD_BloodOnHands_Dying_B | 652993300 |
+| 229 | CAMP_Laezel_ROM_Romance3_MorningIVB_HoldHand | 232234836 |
+| 230 | CAMP_DarkUrge_KilledIsobel_SD_ButlerHit_A | 836605440 |
+| 231 | CRA_AvatarWakesUp_Brushing_Foley_B | 963487607 |
+| 232 | Camp_Mizora_SD_ROM_SFX_MizoraSpaceDroneLoop | 638535040 |
+| 233 | CAMP_GoblinHuntCelebration_SD_ROM_NightWithShadowheart_SHLowersCup | 248984141 |
+| 234 | CAMP_GoblinHuntCelebration_SD_ROM_NightWithDrow_MinPlaceHand_B | 178482060 |
 | 235 | CAMP_DarkUrge_IsobelKillOrder_SD_SceleritasNightmare | 890598040 |
-| 236 | PLA_WyllConfrontation_OM_Wyll_COM_KarlachFire |  |
-| 237 | CAMP_GoblinHuntCelebration_SC_NightWithLaezel_StandUp |  |
-| 238 | GOB_SeluneTemple_OM_ShadowHeart_AOM_OOM_SpineShiver |  |
-| 239 | DEN_AttackOnDen_RaidersArriveBeforeFight_GobVox_B |  |
-| 240 | FOR_OwlBear_LastCub_Foley_Touch3 |  |
-| 241 | CRA_AvatarWakesUp_Brushing_Foley_C |  |
-| 242 | CAMP_Laezel_VlaakithVisit_CFM_LaezelAvatar_F |  |
-| 243 | CAMP_GaleTressymJoin_SD_D |  |
-| 244 | CAMP_GoblinHuntCelebration_SD_ROM_NightWithDrow_KissB |  |
-| 245 | CAMP_GoblinHuntCelebration_SD_ROM_NightWithDrow_SkinRubB |  |
-| 246 | PLA_WyllConfrontation_OM_Wyll_AOM_OOM_WyllWeaponDraw |  |
-| 247 | CAMP_AstarionHunger_IVB_SCO_Avatar_Choice_PushOffHands |  |
-| 248 | CAMP_GoblinHuntCelebration_Goblin001_C |  |
-| 249 | GOB_Festivities_Goblin004_DrinkSlosh_E |  |
-| 250 | CAMP_Astarion_SD_ROM_BlackMassAftermath_Astarion_Bloodsuck_Gentle_Short |  |
-| 251 | CAMP_OrinAbduction_CFM_Halsin_PlayerFoley_B |  |
-| 252 | GOB_BattleStations_WarDrum_DrumBeat_B |  |
-| 253 | DEN_Apprentice_WoundedBird_Gore |  |
-| 254 | CAMP_Laezel_VossCampConfrontation_SCO_LaezelCom_PocketMove_A |  |
-| 255 | GOB_BattleStations_WarDrum_GoblinCries_B |  |
-| 256 | DEN_DruidLair_FrescoWorking_WaterDrip_C |  |
-| 257 | UND_MonkAmulet_EquipAmulet_Foley_Fall_B |  |
-| 258 | CAMP_Gale_CRD_SpellTeaching2_GaleTeaching_A |  |
-| 259 | CAMP_Laezel_VossCampConfrontation_SCO_LaezelAvatar_HandleFoley |  |
-| 260 | DEN_DruidAttack_LINE_DruidToCombat_TieflingStaffImpactB |  |
-| 261 | CAMP_GoblinHuntCelebration_SD_ROM_NightWithDrow_BodyMoveDown |  |
-| 262 | DEN_General_Rat_PainedSqueak |  |
-| 263 | CAMP_Astarion_SD_ROM_BlackMassAftermath_Astarion_Bloodsuck_Gentle_Bite |  |
-| 264 | TUT_Start_OM_Shadowheart_AOM_BoxLift |  |
-| 265 | PLA_WyllConfrontation_OM_Wyll_COM_KarlachFlashBack_WarAmbient_B |  |
-| 266 | CAMP_BurningUpForYou_CFM_ROM_Aproach |  |
-| 267 | CRA_AvatarWakesUp_Brushing_Foley_A |  |
-| 268 | DEN_ForgingOfTheHeart_OM_Karlach_AOM_OOM_COM_Karlach_Heart_A |  |
-| 269 | CAMP_GoblinHuntCelebration_ParentsAndDruidLeader_SFX_KaghaPoisoned |  |
-| 270 | DEN_DruidAttack_LINE_DruidToCombat_DruidTripleStrikeFoley |  |
-| 271 | CAMP_Laezel_VlaakithVisit_CFM_LaezelAvatar_C |  |
-| 272 | DEN_General_Rat_Gluttony |  |
-| 273 | DEN_HarpyMeal_CharmedVictim_WaterWade |  |
-| 274 | CAMP_Karlach_SD_ROM_ForgingOfTheHeart_FoleyA |  |
-| 275 | CAMP_Karlach_SD_ROM_ForgingOfTheHeart_SkinE |  |
-| 276 | CAMP_Shadowheart_IVB_CFM_LaezelFight_Bodyfall_Knees |  |
-| 277 | UND_MonkAmulet_EquipAmulet_Glow_B |  |
-| 278 | CAMP_DarkUrge_KilledIsobel_SD_ButlerImpaled_A |  |
-| 279 | UND_DuergarCamp_Checkpoint_BoatPylonLeftA |  |
-| 280 | DEN_DruidLair_FrescoWorking_WaterDrip_D |  |
-| 281 | CAMP_NightsongShadowheartVisit_CFM_EnchantStaff_Medium |  |
-| 282 | UND_UnfortunateGnome_AxeRock05 |  |
-| 283 | CAMP_AstarionHunger_IVB_SCO_Avatar_Choice_LeanOver |  |
-| 284 | Wyll_Recruitment_PostEA_KidStepD |  |
-| 285 | CAMP_MizorasJudgement_CFM_MizoraRise |  |
-| 286 | DEN_DruidAttack_LINE_DruidToCombat_DruidTripleStrikeImpactD |  |
-| 287 | DEN_AttackOnDen_RaidersArriveBeforeFight_SpiderCharge_B |  |
+| 236 | PLA_WyllConfrontation_OM_Wyll_COM_KarlachFire | 676228727 |
+| 237 | CAMP_GoblinHuntCelebration_SC_NightWithLaezel_StandUp | 929326308 |
+| 238 | GOB_SeluneTemple_OM_ShadowHeart_AOM_OOM_SpineShiver | 706095790 |
+| 239 | DEN_AttackOnDen_RaidersArriveBeforeFight_GobVox_B | 825281229 |
+| 240 | FOR_OwlBear_LastCub_Foley_Touch3 | 13274493 |
+| 241 | CRA_AvatarWakesUp_Brushing_Foley_C | 346589552 |
+| 242 | CAMP_Laezel_VlaakithVisit_CFM_LaezelAvatar_F | 90983525 |
+| 243 | CAMP_GaleTressymJoin_SD_D | 763253225 |
+| 244 | CAMP_GoblinHuntCelebration_SD_ROM_NightWithDrow_KissB | 54454656 |
+| 245 | CAMP_GoblinHuntCelebration_SD_ROM_NightWithDrow_SkinRubB | 1044886583 |
+| 246 | PLA_WyllConfrontation_OM_Wyll_AOM_OOM_WyllWeaponDraw | 694630232 |
+| 247 | CAMP_AstarionHunger_IVB_SCO_Avatar_Choice_PushOffHands | 708714716 |
+| 248 | CAMP_GoblinHuntCelebration_Goblin001_C | 631255426 |
+| 249 | GOB_Festivities_Goblin004_DrinkSlosh_E | 1035649760 |
+| 250 | CAMP_Astarion_SD_ROM_BlackMassAftermath_Astarion_Bloodsuck_Gentle_Short | 512896013 |
+| 251 | CAMP_OrinAbduction_CFM_Halsin_PlayerFoley_B | 534028999 |
+| 252 | GOB_BattleStations_WarDrum_DrumBeat_B | 519517975 |
+| 253 | DEN_Apprentice_WoundedBird_Gore | 877955318 |
+| 254 | CAMP_Laezel_VossCampConfrontation_SCO_LaezelCom_PocketMove_A | 334472641 |
+| 255 | GOB_BattleStations_WarDrum_GoblinCries_B | 635416303 |
+| 256 | DEN_DruidLair_FrescoWorking_WaterDrip_C | 41390754 |
+| 257 | UND_MonkAmulet_EquipAmulet_Foley_Fall_B | 380599841 |
+| 258 | CAMP_Gale_CRD_SpellTeaching2_GaleTeaching_A | 954434267 |
+| 259 | CAMP_Laezel_VossCampConfrontation_SCO_LaezelAvatar_HandleFoley | 149638619 |
+| 260 | DEN_DruidAttack_LINE_DruidToCombat_TieflingStaffImpactB | 921531094 |
+| 261 | CAMP_GoblinHuntCelebration_SD_ROM_NightWithDrow_BodyMoveDown | 99188440 |
+| 262 | DEN_General_Rat_PainedSqueak | 600538558 |
+| 263 | CAMP_Astarion_SD_ROM_BlackMassAftermath_Astarion_Bloodsuck_Gentle_Bite | 452258047 |
+| 264 | TUT_Start_OM_Shadowheart_AOM_BoxLift | 713369092 |
+| 265 | PLA_WyllConfrontation_OM_Wyll_COM_KarlachFlashBack_WarAmbient_B | 523136143, 121033786 |
+| 266 | CAMP_BurningUpForYou_CFM_ROM_Aproach | 963887986 |
+| 267 | CRA_AvatarWakesUp_Brushing_Foley_A | 943389427 |
+| 268 | DEN_ForgingOfTheHeart_OM_Karlach_AOM_OOM_COM_Karlach_Heart_A | 131620251 |
+| 269 | CAMP_GoblinHuntCelebration_ParentsAndDruidLeader_SFX_KaghaPoisoned | 2023714 |
+| 270 | DEN_DruidAttack_LINE_DruidToCombat_DruidTripleStrikeFoley | 976833236 |
+| 271 | CAMP_Laezel_VlaakithVisit_CFM_LaezelAvatar_C | 972176109 |
+| 272 | DEN_General_Rat_Gluttony | 88733653 |
+| 273 | DEN_HarpyMeal_CharmedVictim_WaterWade | 187102809 |
+| 274 | CAMP_Karlach_SD_ROM_ForgingOfTheHeart_FoleyA | 96285720 |
+| 275 | CAMP_Karlach_SD_ROM_ForgingOfTheHeart_SkinE | 620087914 |
+| 276 | CAMP_Shadowheart_IVB_CFM_LaezelFight_Bodyfall_Knees | 658722210 |
+| 277 | UND_MonkAmulet_EquipAmulet_Glow_B | 660276804 |
+| 278 | CAMP_DarkUrge_KilledIsobel_SD_ButlerImpaled_A | 124031679 |
+| 279 | UND_DuergarCamp_Checkpoint_BoatPylonLeftA | 585071490 |
+| 280 | DEN_DruidLair_FrescoWorking_WaterDrip_D | 84915228 |
+| 281 | CAMP_NightsongShadowheartVisit_CFM_EnchantStaff_Medium | 50636838 |
+| 282 | UND_UnfortunateGnome_AxeRock05 | 136362707 |
+| 283 | CAMP_AstarionHunger_IVB_SCO_Avatar_Choice_LeanOver | 415901881 |
+| 284 | Wyll_Recruitment_PostEA_KidStepD | 551102577 |
+| 285 | CAMP_MizorasJudgement_CFM_MizoraRise | 606836128 |
+| 286 | DEN_DruidAttack_LINE_DruidToCombat_DruidTripleStrikeImpactD | 59239308 |
+| 287 | DEN_AttackOnDen_RaidersArriveBeforeFight_SpiderCharge_B | 974844984 |
 | 288 | GOB_GoblinHeretic_Mute_Sword_SFX |  |
-| 289 | CAMP_OwlbearCub_CRD_1_Swipe |  |
-| 290 | CAMP_Shadowheart_DreamReflection_SD_G |  |
-| 291 | CAMP_GaleTressymJoin_SD_G |  |
-| 292 | FOR_OwlBear__HeavyPaws_09 |  |
-| 293 | CAMP_GoblinHuntCelebration_CRD_Karlach_Fire_Heartbeat_LoopStart |  |
+| 289 | CAMP_OwlbearCub_CRD_1_Swipe | 78635235 |
+| 290 | CAMP_Shadowheart_DreamReflection_SD_G | 11273725 |
+| 291 | CAMP_GaleTressymJoin_SD_G | 401003981 |
+| 292 | FOR_OwlBear__HeavyPaws_09 | 318807530 |
+| 293 | CAMP_GoblinHuntCelebration_CRD_Karlach_Fire_Heartbeat_LoopStart | 903146310 |
 | 294 | CAMP_DaisyCourseCorrection_AvD_UnMuteGlobally |  |
-| 295 | Camp_Mizora_SD_ROM_RomanceRejectedMizoraFeet |  |
-| 296 | CAMP_Karlach_SD_ROM_ForgingOfTheHeart_MovementC |  |
-| 297 | CAMP_WyllConfrontation_NotRecruited_CFM_StopRecallBattle_A |  |
-| 298 | CAMP_Wyll_MizoraFirstContact_SD_MemoryEnter |  |
-| 299 | CAMP_Wyll_CRD_Act3Romance_ROM_PulledDown_A |  |
-| 300 | CAMP_Shadowheart_IVB_CFM_LaezelFight_Laezel_Bodyroll |  |
-| 301 | UND_MyconidCircle_CheckpointGuard_003_VFXEnd |  |
-| 302 | CAMP_AstarionHunger_IVB_SCO_Avatar_Choice_Approach |  |
-| 303 | CAMP_Gale_CRD_SpellTeaching2_WeaveFail_B |  |
-| 304 | Wyll_Recruitment_PostEA_WyllStand |  |
+| 295 | Camp_Mizora_SD_ROM_RomanceRejectedMizoraFeet | 865397062 |
+| 296 | CAMP_Karlach_SD_ROM_ForgingOfTheHeart_MovementC | 676327343 |
+| 297 | CAMP_WyllConfrontation_NotRecruited_CFM_StopRecallBattle_A | 42711083 |
+| 298 | CAMP_Wyll_MizoraFirstContact_SD_MemoryEnter | 933730653 |
+| 299 | CAMP_Wyll_CRD_Act3Romance_ROM_PulledDown_A | 1071958108 |
+| 300 | CAMP_Shadowheart_IVB_CFM_LaezelFight_Laezel_Bodyroll | 955222507 |
+| 301 | UND_MyconidCircle_CheckpointGuard_003_VFXEnd | 304158365 |
+| 302 | CAMP_AstarionHunger_IVB_SCO_Avatar_Choice_Approach | 783409473 |
+| 303 | CAMP_Gale_CRD_SpellTeaching2_WeaveFail_B | 397582659 |
+| 304 | Wyll_Recruitment_PostEA_WyllStand | 159537837 |
 | 305 | UND_DuergarCamp_Checkpoint_TorchLoopRND | 355073329 |
-| 306 | UND_MyconidCircle_SocietyOfBrilliance_MindFlayer_DrinksPotion_A |  |
-| 307 | CAMP_DarkUrge_ButlerIntro_SD_DarkUrgeStop |  |
-| 308 | Wyll_Recruitment_PostEA_KidStepA |  |
-| 309 | CAMP_GoblinHuntCelebration_SD_ROM_NightWithDrow_TriggerSfx |  |
-| 310 | CAMP_Shadowheart_DreamReflection_SD_E |  |
-| 311 | DEN_AttackOnDen_DruidOpposed_Retrieved |  |
-| 312 | CAMP_Laezel_VlaakithVisit_CFM_LaezelAvatar_Hologram_Loop_D |  |
-| 313 | CAMP_Laezel_VlaakithVisit_CFM_LaezelAvatar_Hologram_Loop_A |  |
-| 314 | FOR_OwlBear_LastCub_SniffA |  |
-| 315 | CAMP_Laezel_VlaakithVisit_CFM_LaezelAvatar_Stop_Hologram_Loop_B |  |
-| 316 | Camp_Mizora_SD_ROM_BeforeRomancePlayerHandFlame |  |
-| 317 | DEN_DevilishOx_MeetAtDruidsGrove_Moo_A |  |
-| 318 | Camp_Mizora_SD_ROM_MizoraPortalOpen |  |
-| 319 | UND_DuergarCamp_RotheDiscussion_RotheVoice02 |  |
-| 320 | DEN_TrainingKids_OM_Wyll_AOM_Child3FoleyB |  |
-| 321 | FOR_PriestOfTheConqueringGod_Cultists_GrassMove06 |  |
-| 322 | CAMP_OrinAbduction_CFM_Yenna_TakeFood |  |
+| 306 | UND_MyconidCircle_SocietyOfBrilliance_MindFlayer_DrinksPotion_A | 55744698 |
+| 307 | CAMP_DarkUrge_ButlerIntro_SD_DarkUrgeStop | 813776680 |
+| 308 | Wyll_Recruitment_PostEA_KidStepA | 45025073 |
+| 309 | CAMP_GoblinHuntCelebration_SD_ROM_NightWithDrow_TriggerSfx | 52300734 |
+| 310 | CAMP_Shadowheart_DreamReflection_SD_E | 719989471 |
+| 311 | DEN_AttackOnDen_DruidOpposed_Retrieved | 848297976 |
+| 312 | CAMP_Laezel_VlaakithVisit_CFM_LaezelAvatar_Hologram_Loop_D | 9410250 |
+| 313 | CAMP_Laezel_VlaakithVisit_CFM_LaezelAvatar_Hologram_Loop_A | 34115490 |
+| 314 | FOR_OwlBear_LastCub_SniffA | 155919905 |
+| 315 | CAMP_Laezel_VlaakithVisit_CFM_LaezelAvatar_Stop_Hologram_Loop_B | 839129688 |
+| 316 | Camp_Mizora_SD_ROM_BeforeRomancePlayerHandFlame | 984705379 |
+| 317 | DEN_DevilishOx_MeetAtDruidsGrove_Moo_A | 1047405830 |
+| 318 | Camp_Mizora_SD_ROM_MizoraPortalOpen | 10045523 |
+| 319 | UND_DuergarCamp_RotheDiscussion_RotheVoice02 | 195969716 |
+| 320 | DEN_TrainingKids_OM_Wyll_AOM_Child3FoleyB | 209015324 |
+| 321 | FOR_PriestOfTheConqueringGod_Cultists_GrassMove06 | 1008669463 |
+| 322 | CAMP_OrinAbduction_CFM_Yenna_TakeFood | 612302900 |
 | 323 | PLA_ZhentDungeon_Dog_02_DogPanting_01 | 270135570, 585732352 |
-| 324 | Camp_Mizora_SD_ROM_PlayerFlameLoop_Stop |  |
-| 325 | FOR_PriestOfTheConqueringGod_Cultists_Move12 |  |
-| 326 | FOR_OwlBear_Standup_B_001 |  |
-| 327 | Camp_Mizora_SD_ROM_SFX_PlayerPicksNessus |  |
-| 328 | UND_DuergarCamp_Checkpoint_BoatTravelB |  |
-| 329 | CAMP_OrinAbduction_CFM_Halsin_HandGrab |  |
-| 330 | DEN_General_Rat_EekEek |  |
-| 331 | UND_DarkLake_DuergarBoatAtCamp_BoatMoves_Stop |  |
-| 332 | CAMP_DarkUrge_Bloodwedding_SD_SpellCircle |  |
-| 333 | PLA_WyllConfrontation_OM_Wyll_COM_KarlachFire_SFX |  |
-| 334 | CAMP_SchoolOgres_CFM_DebtCollection_C |  |
-| 335 | CAMP_MizoraMorningAfter_CFM_ROM_Mizora_Leaves_A |  |
-| 336 | DEN_TrainingKids_OM_Wyll_AOM_Child1VoiceB |  |
-| 337 | PLA_Refugee_001_PostEA_SwordGrab |  |
-| 338 | CAMP_BurningUpForYou_CFM_ROM_KarlachWhisper |  |
-| 339 | DEN_DruidAttack_LINE_DruidToCombat_TieflingFlourishFoley |  |
-| 340 | GOB_DrunkGoblin_FistFight_BodyFall02 |  |
-| 341 | DEN_AttackOnDen_RaidersArriveBeforeFight_m_Archer_BreathOut |  |
-| 342 | CAMP_OrinAbduction_CFM_Halsin_BearVocal_F |  |
-| 343 | DEN_AttackOnDen_RaidersArriveBeforeFight_m_LoRumble_GoblinRush_C |  |
-| 344 | CAMP_GoblinHuntCelebration_ParentsAndDruidLeader_SFX_KomiraStabRiser_Short |  |
-| 345 | CAMP_OrinAbduction_CFM_Halsin_HalsinStandUpA |  |
-| 346 | CAMP_AstarionHunger_IVB_SCO_Avatar_Choice_LieDown |  |
-| 347 | CAMP_Wyll_MizoraFirstContact_SD_MizoraDisappear |  |
-| 348 | DEN_DevilishOx_MeetAtDruidsGrove_Snuff_A |  |
-| 349 | FOR_PriestOfTheConqueringGod_Cultists_Move08 |  |
-| 350 | Camp_Mizora_SD_ROM_RomanceRejectedPlayerFeet |  |
-| 351 | CAMP_Gale_CRD_SpellTeaching2_WeaveFail_A |  |
-| 352 | FOR_OwlBear__HeavyPaws_07 |  |
-| 353 | ORI_Karlach_AvatarOverdrive_Snip_B_Fire |  |
-| 354 | CAMP_OrinAbduction_CFM_Laezel_ChildRunAway |  |
-| 355 | CAMP_Astarion_SD_ROM_BlackMassAftermath_Astarion_Dagger_Carve_Small | 637780702, 953106484 |
-| 356 | ORI_Karlach_AvatarOverdrive_StandupRumble |  |
-| 357 | CAMP_Astarion_CRD_ScarReading_DrawingSymbols_B |  |
-| 358 | DEN_DruidLair_FrescoAlliance_WaterDrip_A |  |
-| 359 | DEN_DruidAttack_LINE_DruidToCombat_TieflingDaggerWhooshB |  |
-| 360 | CAMP_Gale_Tressym_CRD_LastNightAlive_FollowedMystra_LetterAway_A |  |
-| 361 | PLA_ZhentDungeon_Dog_03_DogBark_01 | 269714450, 1061504375 |
+| 324 | Camp_Mizora_SD_ROM_PlayerFlameLoop_Stop | 83251604 |
+| 325 | FOR_PriestOfTheConqueringGod_Cultists_Move12 | 418893935 |
+| 326 | FOR_OwlBear_Standup_B_001 | 750697538 |
+| 327 | Camp_Mizora_SD_ROM_SFX_PlayerPicksNessus | 214690137 |
+| 328 | UND_DuergarCamp_Checkpoint_BoatTravelB | 102113324 |
+| 329 | CAMP_OrinAbduction_CFM_Halsin_HandGrab | 790634565 |
+| 330 | DEN_General_Rat_EekEek | 839460995 |
+| 331 | UND_DarkLake_DuergarBoatAtCamp_BoatMoves_Stop | 281965486 |
+| 332 | CAMP_DarkUrge_Bloodwedding_SD_SpellCircle | 623197011 |
+| 333 | PLA_WyllConfrontation_OM_Wyll_COM_KarlachFire_SFX | 65858928 |
+| 334 | CAMP_SchoolOgres_CFM_DebtCollection_C | 561337071 |
+| 335 | CAMP_MizoraMorningAfter_CFM_ROM_Mizora_Leaves_A | 467821685 |
+| 336 | DEN_TrainingKids_OM_Wyll_AOM_Child1VoiceB | 260717449 |
+| 337 | PLA_Refugee_001_PostEA_SwordGrab | 702315383 |
+| 338 | CAMP_BurningUpForYou_CFM_ROM_KarlachWhisper | 876193041 |
+| 339 | DEN_DruidAttack_LINE_DruidToCombat_TieflingFlourishFoley | 865352683 |
+| 340 | GOB_DrunkGoblin_FistFight_BodyFall02 | 951538297 |
+| 341 | DEN_AttackOnDen_RaidersArriveBeforeFight_m_Archer_BreathOut | 383902758 |
+| 342 | CAMP_OrinAbduction_CFM_Halsin_BearVocal_F | 11813926 |
+| 343 | DEN_AttackOnDen_RaidersArriveBeforeFight_m_LoRumble_GoblinRush_C | 825897188 |
+| 344 | CAMP_GoblinHuntCelebration_ParentsAndDruidLeader_SFX_KomiraStabRiser_Short | 344487259 |
+| 345 | CAMP_OrinAbduction_CFM_Halsin_HalsinStandUpA | 577697345 |
+| 346 | CAMP_AstarionHunger_IVB_SCO_Avatar_Choice_LieDown | 117382798 |
+| 347 | CAMP_Wyll_MizoraFirstContact_SD_MizoraDisappear | 222317822 |
+| 348 | DEN_DevilishOx_MeetAtDruidsGrove_Snuff_A | 879626370 |
+| 349 | FOR_PriestOfTheConqueringGod_Cultists_Move08 | 574022989 |
+| 350 | Camp_Mizora_SD_ROM_RomanceRejectedPlayerFeet | 181057009 |
+| 351 | CAMP_Gale_CRD_SpellTeaching2_WeaveFail_A | 154806160 |
+| 352 | FOR_OwlBear__HeavyPaws_07 | 718041160 |
+| 353 | ORI_Karlach_AvatarOverdrive_Snip_B_Fire | 744099711 |
+| 354 | CAMP_OrinAbduction_CFM_Laezel_ChildRunAway | 560720307 |
+| 355 | CAMP_Astarion_SD_ROM_BlackMassAftermath_Astarion_Dagger_Carve_Small | 953106484, 637780702 |
+| 356 | ORI_Karlach_AvatarOverdrive_StandupRumble | 21961245 |
+| 357 | CAMP_Astarion_CRD_ScarReading_DrawingSymbols_B | 421423360 |
+| 358 | DEN_DruidLair_FrescoAlliance_WaterDrip_A | 597950337 |
+| 359 | DEN_DruidAttack_LINE_DruidToCombat_TieflingDaggerWhooshB | 977416068 |
+| 360 | CAMP_Gale_Tressym_CRD_LastNightAlive_FollowedMystra_LetterAway_A | 860668720 |
+| 361 | PLA_ZhentDungeon_Dog_03_DogBark_01 | 1061504375, 269714450 |
 | 362 | HAG_Hagspawn_Husband_Feet_D1 |  |
-| 363 | CAMP_DarkUrge_KilledIsobel_SD_ButlerHit_B |  |
-| 364 | CAMP_DaisyMissionStatement_AvD_MuteAmb_Active |  |
-| 365 | DEN_AttackOnDen_RaidersArriveBeforeFight_s_CineImpact_A |  |
-| 366 | CAMP_OrinAbduction_CFM_Laezel_SlitThroat |  |
-| 367 | PLA_TavernInvestigation_DesireDoor_LockRattle02 |  |
-| 368 | DEN_AttackOnDen_RaidersArriveBeforeFight_GoblinFoley_Right |  |
-| 369 | FOR_PriestOfTheConqueringGod_Cultists_Move02 |  |
-| 370 | Camp_Mizora_SD_ROM_SFX_PlayerPicksPhlegetos |  |
+| 363 | CAMP_DarkUrge_KilledIsobel_SD_ButlerHit_B | 58851799 |
+| 364 | CAMP_DaisyMissionStatement_AvD_MuteAmb_Active | 281776979, 83449842, 339436236 |
+| 365 | DEN_AttackOnDen_RaidersArriveBeforeFight_s_CineImpact_A | 869837937 |
+| 366 | CAMP_OrinAbduction_CFM_Laezel_SlitThroat | 552242053 |
+| 367 | PLA_TavernInvestigation_DesireDoor_LockRattle02 | 708732309 |
+| 368 | DEN_AttackOnDen_RaidersArriveBeforeFight_GoblinFoley_Right | 4409418 |
+| 369 | FOR_PriestOfTheConqueringGod_Cultists_Move02 | 226841613 |
+| 370 | Camp_Mizora_SD_ROM_SFX_PlayerPicksPhlegetos | 586323294 |
 | 371 | PLA_WyllConfrontation_OM_Wyll_COM_KarlachFire_Loop | 526438167 |
-| 372 | CAMP_Shadowheart_DreamReflection_SD_J |  |
-| 373 | CAMP_OrinAbduction_CFM_Yenna_FoodHitGround |  |
-| 374 | CAMP_DaisyMissionStatement_AvD_DistantCombat |  |
-| 375 | UND_MonkAmulet_EquipAmulet_Laughter_G |  |
-| 376 | PLA_Refugee_001_PostEA_SkullDrop |  |
-| 377 | GOB_ChickenChase_Owlbear_FootStomp |  |
-| 378 | CAMP_GoblinHuntCelebration_SD_ROM_NightWithDrow_GrabKiss |  |
-| 379 | PLA_WyllConfrontation_OM_Wyll_AOM_OOM_KarlachWeaponDraw |  |
-| 380 | DEN_AttackOnDen_MindMeldAfterCombat_WoodGate_Loop | 796385554, 599817000, 409630690, 896405618, 38165063, 343222550, 1011279863, 413739115 |
-| 381 | CAMP_NightsongShadowheartVisit_CFM_EnchantStaff_Close |  |
-| 382 | PLA_Refugee_001_PostEA_SwordHandle02 |  |
-| 383 | CAMP_ArabellaPowers_ThreeWay_ArabellaJergal_AngerRelieve |  |
-| 384 | CAMP_GaleTressymJoin_SD_E_Catsteps_B |  |
-| 385 | UND_MonkAmulet_EquipAmulet_Glow_E |  |
-| 386 | GOB_DrunkGoblin_FistFight_Kiss02 |  |
-| 387 | CAMP_DangerousBook_IVB_CFM_Astarion_OpenBook_LoopStart |  |
-| 388 | GOB_DrunkGoblin_FistFight_ArmBrush01 |  |
-| 389 | ORI_Karlach_AvatarOverdrive_Overdrive_Loop |  |
-| 390 | GOB_WolfPens_AfterRelease_Bear_Step_C |  |
-| 391 | FOR_OwlBear_Tread_Short_B |  |
-| 392 | UND_DuergarCamp_Checkpoint_SFX_Comp_Land_3D |  |
-| 393 | FOR_PriestOfTheConqueringGod_Cultists_GrassMove07 |  |
-| 394 | CAMP_Wyll_CRD_Act3Romance_ROM_DanceAlone_Foley_D |  |
-| 395 | CAMP_OrinAbduction_CFM_Halsin_HalsinFoleyB |  |
-| 396 | GOB_BattleStations_WarDrum_GoblinCries_A |  |
-| 397 | ORI_Karlach_AvatarOverdrive_Snip_B |  |
-| 398 | DEN_DruidPet_002_Wolf_Voice_Whine |  |
-| 399 | UND_DuergarCamp_Checkpoint_SFX_3D |  |
-| 400 | Camp_Mizora_SD_ROM_MizoraCastB |  |
-| 401 | UND_DuergarCamp_RotheDiscussion_RotheVoice07 |  |
-| 402 | CAMP_DarkUrge_Bloodwedding_SD_SkullActivate |  |
-| 403 | CAMP_Laezel_VlaakithVisit_CFM_LaezelAvatar_D |  |
-| 404 | DEN_DruidAttack_LINE_DruidToCombat_DruidFoleyStrikeA |  |
-| 405 | FOR_OwlBear_Cub_A |  |
-| 406 | CAMP_Wyll_CRD_Act3Romance_ROM_ImpactMovement_C |  |
-| 407 | FOR_OwlBear__HeavyPaws_08 |  |
-| 408 | CAMP_Karlach_SD_ROM_ForgingOfTheHeart_SkinC |  |
-| 409 | CAMP_Shadowheart_CRD_WildMagic_IncurableWound |  |
-| 410 | TUT_DarkUrge_Start_SteamClose |  |
-| 411 | HAG_Hagspawn_Husband_Body_C |  |
-| 412 | UND_SussurTree_IVB_Aura_Sorcerer_SnuffedOut |  |
-| 413 | CAMP_DaisyStelmane_AvD_BenchSit |  |
-| 414 | CAMP_GaleTressymJoin_SD_E_Catsteps_A |  |
-| 415 | GOB_ChickenChase_Owlbear_BeakClick_A |  |
-| 416 | CAMP_Astarion_SD_ROM_BlackMassAftermath_Player_Kick |  |
-| 417 | GOB_WolfPens_AfterRelease_Bear_Step_B |  |
-| 418 | CAMP_DarkUrge_Bloodwedding_SD_OrinStinger |  |
-| 419 | FOR_Village_OM_ShadowHeart_COM_PostEA_Shadowheart_Pain3 |  |
-| 420 | CAMP_AstarionHunger_IVB_SCO_Avatar_Choice_Bite |  |
-| 421 | GOB_TempleAccess_CINE_ClimbUp_FeetPats |  |
-| 422 | FOR_OwlBear_LastCub_Foley |  |
-| 423 | FOR_OwlBear__Aggression_A |  |
-| 424 | CAMP_DarkUrge_ButlerIntro_SD_PlayerGrab |  |
-| 425 | CAMP_DarkUrge_Bloodwedding_SD_Pinned |  |
-| 426 | DEN_AttackOnDen_RaidersArriveBeforeFight_GroupMarch |  |
-| 427 | DEN_DruidLair_FrescoFoundingGrove_WaterDrip_B |  |
-| 428 | CAMP_GoblinHuntCelebration_SD_ROM_NightWithShadowheart_SHOfferCup |  |
-| 429 | CAMP_DaisyCourseCorrection_AvD_Stand |  |
-| 430 | GOB_Festivities_Goblin004_DrinkSlosh_B |  |
-| 431 | CAMP_GoblinHuntCelebration_UnfortunateGnome_GunPowderIgnite |  |
-| 432 | CAMP_OrinAbduction_CFM_Halsin_KnifeStab |  |
-| 433 | UND_ClericPetGrave_ShovelDig_A |  |
-| 434 | CAMP_GoblinHuntCelebration_SD_ROM_NightWithDrow_HandChest |  |
-| 435 | PLA_WyllConfrontation_OM_Wyll_COM_KarlachFlashBack_WarAmbient_A |  |
-| 436 | FOR_SchoolOgres_AfterSummon_PulledForwards_A |  |
-| 437 | CAMP_DarkUrge_MurderOfAlfira_SD_BloodOnHands_BodyDragDead |  |
-| 438 | CAMP_Laezel_VossCampConfrontation_SCO_LaezelAvatar_PocketMove_A |  |
+| 372 | CAMP_Shadowheart_DreamReflection_SD_J | 617904807 |
+| 373 | CAMP_OrinAbduction_CFM_Yenna_FoodHitGround | 548961097 |
+| 374 | CAMP_DaisyMissionStatement_AvD_DistantCombat | 215183706 |
+| 375 | UND_MonkAmulet_EquipAmulet_Laughter_G | 775270345 |
+| 376 | PLA_Refugee_001_PostEA_SkullDrop | 452819337 |
+| 377 | GOB_ChickenChase_Owlbear_FootStomp | 694105118 |
+| 378 | CAMP_GoblinHuntCelebration_SD_ROM_NightWithDrow_GrabKiss | 56362118 |
+| 379 | PLA_WyllConfrontation_OM_Wyll_AOM_OOM_KarlachWeaponDraw | 285807711 |
+| 380 | DEN_AttackOnDen_MindMeldAfterCombat_WoodGate_Loop | 413739115, 896405618, 343222550, 1011279863, 38165063, 796385554, 599817000, 409630690 |
+| 381 | CAMP_NightsongShadowheartVisit_CFM_EnchantStaff_Close | 948907258 |
+| 382 | PLA_Refugee_001_PostEA_SwordHandle02 | 559883449 |
+| 383 | CAMP_ArabellaPowers_ThreeWay_ArabellaJergal_AngerRelieve | 826043929 |
+| 384 | CAMP_GaleTressymJoin_SD_E_Catsteps_B | 246506123 |
+| 385 | UND_MonkAmulet_EquipAmulet_Glow_E | 952960664 |
+| 386 | GOB_DrunkGoblin_FistFight_Kiss02 | 598530006 |
+| 387 | CAMP_DangerousBook_IVB_CFM_Astarion_OpenBook_LoopStart | 598213202 |
+| 388 | GOB_DrunkGoblin_FistFight_ArmBrush01 | 977087370 |
+| 389 | ORI_Karlach_AvatarOverdrive_Overdrive_Loop | 697388524 |
+| 390 | GOB_WolfPens_AfterRelease_Bear_Step_C | 950045004 |
+| 391 | FOR_OwlBear_Tread_Short_B | 839015952 |
+| 392 | UND_DuergarCamp_Checkpoint_SFX_Comp_Land_3D | 449172846 |
+| 393 | FOR_PriestOfTheConqueringGod_Cultists_GrassMove07 | 948535968 |
+| 394 | CAMP_Wyll_CRD_Act3Romance_ROM_DanceAlone_Foley_D | 474576398 |
+| 395 | CAMP_OrinAbduction_CFM_Halsin_HalsinFoleyB | 9879524 |
+| 396 | GOB_BattleStations_WarDrum_GoblinCries_A | 486908793 |
+| 397 | ORI_Karlach_AvatarOverdrive_Snip_B | 387407412 |
+| 398 | DEN_DruidPet_002_Wolf_Voice_Whine | 822015810 |
+| 399 | UND_DuergarCamp_Checkpoint_SFX_3D | 154422931 |
+| 400 | Camp_Mizora_SD_ROM_MizoraCastB | 28428939 |
+| 401 | UND_DuergarCamp_RotheDiscussion_RotheVoice07 | 555993751 |
+| 402 | CAMP_DarkUrge_Bloodwedding_SD_SkullActivate | 486939150 |
+| 403 | CAMP_Laezel_VlaakithVisit_CFM_LaezelAvatar_D | 1069483319 |
+| 404 | DEN_DruidAttack_LINE_DruidToCombat_DruidFoleyStrikeA | 572256119 |
+| 405 | FOR_OwlBear_Cub_A | 693199196 |
+| 406 | CAMP_Wyll_CRD_Act3Romance_ROM_ImpactMovement_C | 878138084 |
+| 407 | FOR_OwlBear__HeavyPaws_08 | 692861056 |
+| 408 | CAMP_Karlach_SD_ROM_ForgingOfTheHeart_SkinC | 460234832 |
+| 409 | CAMP_Shadowheart_CRD_WildMagic_IncurableWound | 797276447 |
+| 410 | TUT_DarkUrge_Start_SteamClose | 772829053 |
+| 411 | HAG_Hagspawn_Husband_Body_C | 670346956 |
+| 412 | UND_SussurTree_IVB_Aura_Sorcerer_SnuffedOut | 381888752 |
+| 413 | CAMP_DaisyStelmane_AvD_BenchSit | 53595374 |
+| 414 | CAMP_GaleTressymJoin_SD_E_Catsteps_A | 189800173 |
+| 415 | GOB_ChickenChase_Owlbear_BeakClick_A | 1028803266 |
+| 416 | CAMP_Astarion_SD_ROM_BlackMassAftermath_Player_Kick | 631235403 |
+| 417 | GOB_WolfPens_AfterRelease_Bear_Step_B | 88340424 |
+| 418 | CAMP_DarkUrge_Bloodwedding_SD_OrinStinger | 473842068 |
+| 419 | FOR_Village_OM_ShadowHeart_COM_PostEA_Shadowheart_Pain3 | 296383875 |
+| 420 | CAMP_AstarionHunger_IVB_SCO_Avatar_Choice_Bite | 978089376, 938509944 |
+| 421 | GOB_TempleAccess_CINE_ClimbUp_FeetPats | 982941241 |
+| 422 | FOR_OwlBear_LastCub_Foley | 79323047 |
+| 423 | FOR_OwlBear__Aggression_A | 366155646 |
+| 424 | CAMP_DarkUrge_ButlerIntro_SD_PlayerGrab | 209512570 |
+| 425 | CAMP_DarkUrge_Bloodwedding_SD_Pinned | 594480328 |
+| 426 | DEN_AttackOnDen_RaidersArriveBeforeFight_GroupMarch | 91832553 |
+| 427 | DEN_DruidLair_FrescoFoundingGrove_WaterDrip_B | 640804217 |
+| 428 | CAMP_GoblinHuntCelebration_SD_ROM_NightWithShadowheart_SHOfferCup | 791037752 |
+| 429 | CAMP_DaisyCourseCorrection_AvD_Stand | 674573860 |
+| 430 | GOB_Festivities_Goblin004_DrinkSlosh_B | 782810233 |
+| 431 | CAMP_GoblinHuntCelebration_UnfortunateGnome_GunPowderIgnite | 568957926 |
+| 432 | CAMP_OrinAbduction_CFM_Halsin_KnifeStab | 206192659 |
+| 433 | UND_ClericPetGrave_ShovelDig_A | 360972276 |
+| 434 | CAMP_GoblinHuntCelebration_SD_ROM_NightWithDrow_HandChest | 565366527 |
+| 435 | PLA_WyllConfrontation_OM_Wyll_COM_KarlachFlashBack_WarAmbient_A | 120684913, 563452513 |
+| 436 | FOR_SchoolOgres_AfterSummon_PulledForwards_A | 819877967 |
+| 437 | CAMP_DarkUrge_MurderOfAlfira_SD_BloodOnHands_BodyDragDead | 377231923 |
+| 438 | CAMP_Laezel_VossCampConfrontation_SCO_LaezelAvatar_PocketMove_A | 334472641 |
 | 439 | PLA_ZhentDungeon_Dog_02_DogPanting | 270135570, 585732352 |
-| 440 | CAMP_Shadowheart_IVB_CFM_LaezelFight_Knife_Standing_Stab_In |  |
-| 441 | ORI_Karlach_AvatarOverdrive_Overdrive_Exit |  |
-| 442 | CAMP_Laezel_VlaakithVisit_CFM_LaezelAvatar_K |  |
-| 443 | GOB_DrunkGoblin_FistFight_BodyFall |  |
-| 444 | Items_Objects_Drop_Necklace_Mute |  |
-| 445 | DEN_AttackOnDen_RaidersArriveBeforeFight_s_CineImpact_E |  |
-| 446 | CAMP_Astarion_SD_ROM_BlackMassAftermath_Astarion_Dagger_Whoosh |  |
-| 447 | TUT_Lab_TrappedDevourer_ManStruggle_B |  |
-| 448 | FOR_PriestOfTheConqueringGod_Cultists_GrassMove10 |  |
-| 449 | CAMP_OrinAbduction_CFM_Halsin_HalsinBodyFall |  |
-| 450 | CAMP_OrinAbduction_CFM_Gale_GaleGrunt |  |
-| 451 | GOB_RaiderChieftain_ScryingEye_Movement_C |  |
-| 452 | CAMP_DarkUrge_IsobelKillOrder_SD_IsobelSummon |  |
-| 453 | CAMP_OrinAbduction_CFM_Halsin_BearVocal_C |  |
-| 454 | PLA_WyllConfrontation_OM_Wyll_COM_KarlachFlashBack_FightAmbient_B |  |
-| 455 | DEN_General_Rat_FollowSqueak |  |
-| 456 | CAMP_OrinAbduction_CFM_Halsin_BearVocal_E |  |
-| 457 | CAMP_GoblinHuntCelebration_SC_NightWithLaezel_GoDown |  |
-| 458 | CAMP_DarkUrge_IsobelKillOrder_SD_SceleritasNightmare_Intro |  |
-| 459 | CAMP_Karlach_SD_ROM_ForgingOfTheHeart_SkinTouchB |  |
-| 460 | DEN_AttackOnDen_DruidOpposed_BeThieved |  |
-| 461 | DEN_TrainingKids_OM_Wyll_AOM_Child3FootstepsA |  |
-| 462 | ORI_Karlach_AvatarOverdrive_Overdrive_Charge |  |
-| 463 | UND_DarkLake_DuergarBoatAtCamp_BoatIdleLoop_Stop |  |
-| 464 | CAMP_GoblinHuntCelebration_SD_ROM_NightWithAstarion_LongKiss_B |  |
-| 465 | DEN_DruidAttack_LINE_DruidToCombat_DruidApproachFoley |  |
-| 466 | FOR_Village_OM_ShadowHeart_COM_PostEA_Shadowheart_IncurableWound |  |
-| 467 | CAMP_GoblinHuntCelebration_SD_ROM_NightWithDrow_MinHandOnLeg |  |
-| 468 | CAMP_GoblinHuntCelebration_SD_ROM_NightWithDrow_SkinKissWide |  |
-| 469 | DEN_DruidLair_FrescoFoundingGrove_WaterDrip_C |  |
-| 470 | DEN_Apprentice_Bird_FlyAway_A |  |
-| 471 | FOR_OwlBear__Standup_A |  |
-| 472 | UND_DarkJusticiarCorpse_Looted_Solo_Stand |  |
-| 473 | UND_MyconidCircle_SocietyOfBrilliance_MindFlayer_TurnsAway_A |  |
-| 474 | DEN_ForgingOfTheHeart_OM_Karlach_AOM_OOM_COM_Singeing_A |  |
-| 475 | CAMP_OrinAbduction_CFM_Halsin_BearVocal_A |  |
-| 476 | TUT_Lab_TrappedDevourer_ManStruggle_C |  |
-| 477 | CAMP_GoblinHuntCelebration_SD_ROM_NightWithDrow_HandDown |  |
+| 440 | CAMP_Shadowheart_IVB_CFM_LaezelFight_Knife_Standing_Stab_In | 188720670 |
+| 441 | ORI_Karlach_AvatarOverdrive_Overdrive_Exit | 957164406 |
+| 442 | CAMP_Laezel_VlaakithVisit_CFM_LaezelAvatar_K | 19111078 |
+| 443 | GOB_DrunkGoblin_FistFight_BodyFall | 875906062 |
+| 444 | Items_Objects_Drop_Necklace_Mute | 1063346935, 400020755, 253383198, 65276068, 209526901, 285486171, 962899201, 733755808, 628328551, 951176466, 507802499, 437451800, 697563799, 894530801, 1000902446, 558675651, 696249713, 789701366, 440683942, 496671074, 1046686989, 966774230, 928949027, 78153452, 299186200, 268927806, 587822350, 624698596, 528562479, 537945078, 678202715, 299505540, 158257685, 436048422, 398545776, 365732503, 774475649, 773964828, 92737277, 600670861, 909724640, 415249322, 525527483, 126725376, 728709568, 492078374, 944599081, 66056203, 183549903, 202269872, 24562201, 119470794, 179953430, 1031061616, 544287106, 719378571, 486371891, 61280573, 1004546127, 144476778, 366139759, 945953323, 941619279, 1050383769, 451224866, 541931440, 76241604, 1021427189, 376040733, 251751606, 119484493, 998956064, 573839661, 445138485, 1044130727, 158331337, 819666290, 664201264, 160377092, 205920560, 1063051792, 834353074, 373496801, 949970354, 285070843, 122647583, 657498358, 361706608, 317532309 |
+| 445 | DEN_AttackOnDen_RaidersArriveBeforeFight_s_CineImpact_E | 5545712 |
+| 446 | CAMP_Astarion_SD_ROM_BlackMassAftermath_Astarion_Dagger_Whoosh | 808122719 |
+| 447 | TUT_Lab_TrappedDevourer_ManStruggle_B | 673034075 |
+| 448 | FOR_PriestOfTheConqueringGod_Cultists_GrassMove10 | 146479802 |
+| 449 | CAMP_OrinAbduction_CFM_Halsin_HalsinBodyFall | 756197780 |
+| 450 | CAMP_OrinAbduction_CFM_Gale_GaleGrunt | 556836214 |
+| 451 | GOB_RaiderChieftain_ScryingEye_Movement_C | 980257358 |
+| 452 | CAMP_DarkUrge_IsobelKillOrder_SD_IsobelSummon | 587556589 |
+| 453 | CAMP_OrinAbduction_CFM_Halsin_BearVocal_C | 390338798 |
+| 454 | PLA_WyllConfrontation_OM_Wyll_COM_KarlachFlashBack_FightAmbient_B | 47756880 |
+| 455 | DEN_General_Rat_FollowSqueak | 432005242 |
+| 456 | CAMP_OrinAbduction_CFM_Halsin_BearVocal_E | 628296834 |
+| 457 | CAMP_GoblinHuntCelebration_SC_NightWithLaezel_GoDown | 679707922 |
+| 458 | CAMP_DarkUrge_IsobelKillOrder_SD_SceleritasNightmare_Intro | 821721796 |
+| 459 | CAMP_Karlach_SD_ROM_ForgingOfTheHeart_SkinTouchB | 21849789 |
+| 460 | DEN_AttackOnDen_DruidOpposed_BeThieved | 700330587 |
+| 461 | DEN_TrainingKids_OM_Wyll_AOM_Child3FootstepsA | 571505417 |
+| 462 | ORI_Karlach_AvatarOverdrive_Overdrive_Charge | 448980249 |
+| 463 | UND_DarkLake_DuergarBoatAtCamp_BoatIdleLoop_Stop | 764694796 |
+| 464 | CAMP_GoblinHuntCelebration_SD_ROM_NightWithAstarion_LongKiss_B | 482605679 |
+| 465 | DEN_DruidAttack_LINE_DruidToCombat_DruidApproachFoley | 801600467 |
+| 466 | FOR_Village_OM_ShadowHeart_COM_PostEA_Shadowheart_IncurableWound | 910790175 |
+| 467 | CAMP_GoblinHuntCelebration_SD_ROM_NightWithDrow_MinHandOnLeg | 1021893692 |
+| 468 | CAMP_GoblinHuntCelebration_SD_ROM_NightWithDrow_SkinKissWide | 209264952 |
+| 469 | DEN_DruidLair_FrescoFoundingGrove_WaterDrip_C | 4409686 |
+| 470 | DEN_Apprentice_Bird_FlyAway_A | 518869160 |
+| 471 | FOR_OwlBear__Standup_A | 507031195 |
+| 472 | UND_DarkJusticiarCorpse_Looted_Solo_Stand | 253109911 |
+| 473 | UND_MyconidCircle_SocietyOfBrilliance_MindFlayer_TurnsAway_A | 741613518 |
+| 474 | DEN_ForgingOfTheHeart_OM_Karlach_AOM_OOM_COM_Singeing_A | 887645686 |
+| 475 | CAMP_OrinAbduction_CFM_Halsin_BearVocal_A | 496000217 |
+| 476 | TUT_Lab_TrappedDevourer_ManStruggle_C | 200115658 |
+| 477 | CAMP_GoblinHuntCelebration_SD_ROM_NightWithDrow_HandDown | 378343420 |
 | 478 | CAMP_Laezel_VlaakithVisit_CFM_LaezelCom_Hologram_Loop | 176770646 |
-| 479 | GOB_BattleStations_WarDrum_GoblinCries_C |  |
-| 480 | DEN_Apprentice_Bird_Hover_A |  |
-| 481 | CAMP_Gale_CRD_SpellTeaching2_PlayerClap_B |  |
-| 482 | DEN_DruidAttack_LINE_DruidToCombat_TieflingFoleyStaggered |  |
+| 479 | GOB_BattleStations_WarDrum_GoblinCries_C | 396182948 |
+| 480 | DEN_Apprentice_Bird_Hover_A | 4732703 |
+| 481 | CAMP_Gale_CRD_SpellTeaching2_PlayerClap_B | 288737565 |
+| 482 | DEN_DruidAttack_LINE_DruidToCombat_TieflingFoleyStaggered | 710074751 |
 | 483 | HAG_Hagspawn_Husband_Feet_C |  |
-| 484 | DEN_DruidLair_FrescoWorking_WaterDrip_B |  |
-| 485 | GOB_GoblinHeretic_WoodCreak_LoopRND | 73803981, 331060941, 527520715, 435160116, 193711973, 41982129, 1048233421, 554617583, 405429963 |
-| 486 | CAMP_Gale_CRD_SpellTeaching2_WeaveLoopRND | 568385025, 90145599 |
-| 487 | CAMP_Shadowheart_IVB_CFM_LaezelFight_Knife_Ground_Stab_In_02 |  |
-| 488 | Items_Objects_Drop_Necklace_UnMute |  |
-| 489 | UND_MyconidCircle_SocietyOfBrilliance_MindFlayer_PassesRing_A |  |
-| 490 | DEN_General_Mule2_B |  |
-| 491 | HAG_Hag_Lair_HagMovement_B |  |
-| 492 | UND_DuergarCamp_Checkpoint_SFX_Comp_Jump_3D |  |
-| 493 | TUT_Start_OriginIntroduction_Laezel_WakeUp |  |
-| 494 | CAMP_GaleTressymJoin_SD_N |  |
-| 495 | CAMP_Shadowheart_IVB_CFM_LaezelFight_Stomp_Ground_Kill_Tadpole |  |
-| 496 | DEN_DruidPet_002_Player_Sit |  |
-| 497 | CAMP_OrinAbduction_CFM_Halsin_BearFoley_A |  |
-| 498 | DEN_ShadowDruid_SnakesCourt_KhagaHeadFoley_first |  |
-| 499 | DEN_AttackOnDen_RaidersArriveBeforeFight_SpiderCharge_Roar |  |
-| 500 | DEN_DruidPet_002_Wolf_Voice_Breathe |  |
-| 501 | CAMP_Laezel_VossCampConfrontation_SCO_LaezelCom_SwordDraw |  |
-| 502 | DEN_AttackOnDen_RaidersArriveBeforeFight_m_Archer_BreathIn |  |
-| 503 | UND_DuergarCamp_Checkpoint_Dagger_Pocket |  |
-| 504 | DEN_DruidAttack_LINE_DruidToCombat_DruidStaffTwirls |  |
-| 505 | ORI_Karlach_AvatarOverdrive_Overdrive_Start |  |
-| 506 | CAMP_DarkUrge_Bloodwedding_SD_SlayerScream |  |
-| 507 | UND_ElevatorGuards_CupSlosh |  |
-| 508 | TUT_LowerDeck_AfterImpFight_ImpCryB |  |
-| 509 | DEN_AttackOnDen_RaidersArriveBeforeFight_s_CineImpact_D |  |
-| 510 | FOR_SchoolOgres_AfterSummon_LicksArm_A |  |
-| 511 | CAMP_DarkUrge_KilledIsobel_SD_PlayerReactionStinger |  |
-| 512 | Camp_Mizora_SD_ROM_SFX_PlayerPicksMinauro |  |
-| 513 | UND_PetrifiedDrow_Wizard_ClothWipe |  |
-| 514 | UND_DuergarCamp_Checkpoint_SFX_Comp_2D |  |
-| 515 | ORI_Karlach_AvatarOverdrive_Overdrive_Guitar |  |
-| 516 | FOR_OwlBear_Rumble_D |  |
-| 517 | CAMP_Karlach_SD_ROM_ForgingOfTheHeart_SkinB |  |
-| 518 | GOB_ShadowHeart_Recruitment_Gob_AmrourFoley |  |
-| 519 | TUT_LowerDeck_AfterImpFight_Dragon |  |
-| 520 | UND_PetrifiedDrow_Wizard_HairScratch |  |
-| 521 | CAMP_Shadowheart_DreamReflection_SD_K |  |
-| 522 | CAMP_GoblinHuntCelebration_SD_ROM_NightWithShadowheart_SHToastRaise |  |
-| 523 | CAMP_GoblinHuntCelebration_SD_ROM_NightWithDrow_MinFelacio |  |
-| 524 | CAMP_GoblinHuntCelebration_SD_ROM_NightWithShadowheart_SHPourWine |  |
-| 525 | CAMP_DarkUrge_SkippedTempleFinale_SD_GettingUpFoley_A |  |
-| 526 | CAMP_Wyll_CRD_Act3Romance_ROM_DanceAlone_Foley_B |  |
-| 527 | CAMP_Astarion_SD_ROM_BlackMassAftermath_Astarion_Bloodsuck_Gentle_Long |  |
-| 528 | UND_DuergarCamp_Rothe_01_Chew06 |  |
-| 529 | CAMP_Laezel_VlaakithVisit_CFM_LaezelAvatar_Hologram_Flicker | 455799483, 8615437, 1025346576, 951647974 |
-| 530 | DEN_AttackOnDen_RaidersArriveBeforeFight_OgreVox |  |
-| 531 | PLA_TavernInvestigation_DesireDoor_DoorBang01 |  |
-| 532 | CAMP_Astarion_RaphaelsRevelation_CFM_Raphael_Dissapearing_A |  |
-| 533 | DEN_DruidAttack_LINE_DruidToCombat_TieflingFoleyStrikeC |  |
-| 534 | Wyll_Recruitment_PostEA_SwordB |  |
-| 535 | CAMP_Shadowheart_IVB_CFM_LaezelFight_Tadpole_Voice_State_Start |  |
-| 536 | GOB_DrunkGoblin_FistFight_HandDown01 |  |
-| 537 | CAMP_Gale_Tressym_CRD_LastNightAlive_FollowedMystra_TakeLetterOut_A |  |
+| 484 | DEN_DruidLair_FrescoWorking_WaterDrip_B | 984988497 |
+| 485 | GOB_GoblinHeretic_WoodCreak_LoopRND | 405429963, 193711973, 73803981, 435160116, 41982129, 1048233421, 331060941, 527520715, 554617583 |
+| 486 | CAMP_Gale_CRD_SpellTeaching2_WeaveLoopRND | 90145599, 568385025 |
+| 487 | CAMP_Shadowheart_IVB_CFM_LaezelFight_Knife_Ground_Stab_In_02 | 963718908 |
+| 488 | Items_Objects_Drop_Necklace_UnMute | 1063346935, 400020755, 253383198, 65276068, 209526901, 285486171, 962899201, 733755808, 628328551, 951176466, 507802499, 437451800, 697563799, 894530801, 1000902446, 558675651, 696249713, 789701366, 440683942, 496671074, 1046686989, 966774230, 928949027, 78153452, 299186200, 268927806, 587822350, 624698596, 528562479, 537945078, 678202715, 299505540, 158257685, 436048422, 398545776, 365732503, 774475649, 773964828, 92737277, 600670861, 909724640, 415249322, 525527483, 126725376, 728709568, 492078374, 944599081, 66056203, 183549903, 202269872, 24562201, 179953430, 119470794, 1031061616, 544287106, 719378571, 486371891, 61280573, 1004546127, 144476778, 366139759, 945953323, 941619279, 1050383769, 451224866, 541931440, 76241604, 1021427189, 376040733, 251751606, 119484493, 998956064, 573839661, 445138485, 1044130727, 158331337, 819666290, 664201264, 160377092, 205920560, 1063051792, 834353074, 373496801, 949970354, 285070843, 122647583, 657498358, 361706608, 317532309 |
+| 489 | UND_MyconidCircle_SocietyOfBrilliance_MindFlayer_PassesRing_A | 723291017 |
+| 490 | DEN_General_Mule2_B | 366312468 |
+| 491 | HAG_Hag_Lair_HagMovement_B | 830450544 |
+| 492 | UND_DuergarCamp_Checkpoint_SFX_Comp_Jump_3D | 844991792 |
+| 493 | TUT_Start_OriginIntroduction_Laezel_WakeUp | 1007431170 |
+| 494 | CAMP_GaleTressymJoin_SD_N | 1063166531 |
+| 495 | CAMP_Shadowheart_IVB_CFM_LaezelFight_Stomp_Ground_Kill_Tadpole | 438075199 |
+| 496 | DEN_DruidPet_002_Player_Sit | 794349676 |
+| 497 | CAMP_OrinAbduction_CFM_Halsin_BearFoley_A | 353004241 |
+| 498 | DEN_ShadowDruid_SnakesCourt_KhagaHeadFoley_first | 283445899 |
+| 499 | DEN_AttackOnDen_RaidersArriveBeforeFight_SpiderCharge_Roar | 401618794 |
+| 500 | DEN_DruidPet_002_Wolf_Voice_Breathe | 774203957 |
+| 501 | CAMP_Laezel_VossCampConfrontation_SCO_LaezelCom_SwordDraw | 411731904 |
+| 502 | DEN_AttackOnDen_RaidersArriveBeforeFight_m_Archer_BreathIn | 89091830 |
+| 503 | UND_DuergarCamp_Checkpoint_Dagger_Pocket | 792025650 |
+| 504 | DEN_DruidAttack_LINE_DruidToCombat_DruidStaffTwirls | 505471757 |
+| 505 | ORI_Karlach_AvatarOverdrive_Overdrive_Start | 531738930 |
+| 506 | CAMP_DarkUrge_Bloodwedding_SD_SlayerScream | 696540793 |
+| 507 | UND_ElevatorGuards_CupSlosh | 880895912 |
+| 508 | TUT_LowerDeck_AfterImpFight_ImpCryB | 751514336 |
+| 509 | DEN_AttackOnDen_RaidersArriveBeforeFight_s_CineImpact_D | 1015951658 |
+| 510 | FOR_SchoolOgres_AfterSummon_LicksArm_A | 370206485 |
+| 511 | CAMP_DarkUrge_KilledIsobel_SD_PlayerReactionStinger | 539996998 |
+| 512 | Camp_Mizora_SD_ROM_SFX_PlayerPicksMinauro | 820698817 |
+| 513 | UND_PetrifiedDrow_Wizard_ClothWipe | 585696152 |
+| 514 | UND_DuergarCamp_Checkpoint_SFX_Comp_2D | 181833776 |
+| 515 | ORI_Karlach_AvatarOverdrive_Overdrive_Guitar | 812236623 |
+| 516 | FOR_OwlBear_Rumble_D | 526000002 |
+| 517 | CAMP_Karlach_SD_ROM_ForgingOfTheHeart_SkinB | 385617359 |
+| 518 | GOB_ShadowHeart_Recruitment_Gob_AmrourFoley | 547533918 |
+| 519 | TUT_LowerDeck_AfterImpFight_Dragon | 906679858 |
+| 520 | UND_PetrifiedDrow_Wizard_HairScratch | 269833230 |
+| 521 | CAMP_Shadowheart_DreamReflection_SD_K | 223141383 |
+| 522 | CAMP_GoblinHuntCelebration_SD_ROM_NightWithShadowheart_SHToastRaise | 906280137 |
+| 523 | CAMP_GoblinHuntCelebration_SD_ROM_NightWithDrow_MinFelacio | 615648622 |
+| 524 | CAMP_GoblinHuntCelebration_SD_ROM_NightWithShadowheart_SHPourWine | 1023466607 |
+| 525 | CAMP_DarkUrge_SkippedTempleFinale_SD_GettingUpFoley_A | 1057395005 |
+| 526 | CAMP_Wyll_CRD_Act3Romance_ROM_DanceAlone_Foley_B | 20990378 |
+| 527 | CAMP_Astarion_SD_ROM_BlackMassAftermath_Astarion_Bloodsuck_Gentle_Long | 474779322 |
+| 528 | UND_DuergarCamp_Rothe_01_Chew06 | 613276765 |
+| 529 | CAMP_Laezel_VlaakithVisit_CFM_LaezelAvatar_Hologram_Flicker | 1025346576, 951647974, 8615437, 455799483 |
+| 530 | DEN_AttackOnDen_RaidersArriveBeforeFight_OgreVox | 295046172 |
+| 531 | PLA_TavernInvestigation_DesireDoor_DoorBang01 | 285188580 |
+| 532 | CAMP_Astarion_RaphaelsRevelation_CFM_Raphael_Dissapearing_A | 161311539 |
+| 533 | DEN_DruidAttack_LINE_DruidToCombat_TieflingFoleyStrikeC | 138356332 |
+| 534 | Wyll_Recruitment_PostEA_SwordB | 965814960 |
+| 535 | CAMP_Shadowheart_IVB_CFM_LaezelFight_Tadpole_Voice_State_Start | 146452585 |
+| 536 | GOB_DrunkGoblin_FistFight_HandDown01 | 598518985 |
+| 537 | CAMP_Gale_Tressym_CRD_LastNightAlive_FollowedMystra_TakeLetterOut_A | 880391971 |
 | 538 | UND_FearfulRothe_Rothe_001_Roar_Cine | 100199840 |
-| 539 | Camp_Mizora_SD_ROM_MizoraEmergesWingFlap |  |
-| 540 | DEN_GuardedEntrance_Guard2_LeatherMove |  |
-| 541 | GOB_ChickenChase_Owlbear_VocalCoo_B |  |
-| 542 | CAMP_Wyll_CRD_Act3Romance_ROM_Footsteps_A | 551860686, 575127341, 68996750, 878741743, 433874791, 80180346, 681099000, 262720738, 411972587, 1004314148 |
-| 543 | CRA_AvatarWakesUp_Foley_Movements_B |  |
-| 544 | GOB_Festivities_Goblin004_DrinkSlosh_D |  |
-| 545 | DEN_General_Rat_AngryChitter |  |
-| 546 | CAMP_VampireAmbush_SCO_Avatar_AureliaStepB |  |
-| 547 | CAMP_GoblinHuntCelebration_SD_ROM_NightWithShadowheart_WaterfallSweetener_B |  |
-| 548 | CAMP_GoblinHuntCelebration_SD_ROM_NightWithShadowheart_PlayerBottomsUp |  |
-| 549 | DEN_General_TieflingGuard5_Scream_A |  |
-| 550 | TUT_Start_OM_Shadowheart_AOM_ArmourFoley4 |  |
-| 551 | FOR_OwlBear_Cub_B |  |
-| 552 | FOR_OwlBear_Tread_Short_A |  |
-| 553 | CAMP_GoblinHuntCelebration_SD_ROM_NightWithDrow_MinPlaceHand_A |  |
-| 554 | FOR_PriestOfTheConqueringGod_Cultists_GrassMove15 |  |
-| 555 | DEN_DruidPet_002_Wolf_Voice_Growl_D |  |
-| 556 | TUT_Start_OM_Shadowheart_AOM_HandRub |  |
-| 557 | UND_FearfulRothe_Rothe_001_Grunt_Cine | 662355664, 444931670, 856033393, 5085150 |
-| 558 | CAMP_GoblinHuntCelebration_SD_ROM_NightWithDrow_SkinSit |  |
-| 559 | UND_MonkAmulet_EquipAmulet_Laughter_B |  |
-| 560 | CAMP_DarkUrge_Bloodwedding_SD_TransformationRiser |  |
-| 561 | CAMP_GoblinHuntCelebration_SD_ROM_NightWithShadowheart_WaterfallSweetener_C |  |
-| 562 | UND_DarkJusticiarCorpse_Looted_Solo_Kneel |  |
-| 563 | Wyll_Recruitment_PostEA_KidStepB |  |
-| 564 | DEN_DruidAttack_ElevatorBear_Foot_A |  |
-| 565 | CAMP_Karlach_SD_ROM_ForgingOfTheHeart_SkinTouchC |  |
-| 566 | DEN_AttackOnDen_RaidersArriveBeforeFight_BugBearVox |  |
-| 567 | CAMP_DaisyMissionStatement_AvD_MuteAmb_Inactive |  |
-| 568 | CAMP_SchoolOgres_CFM_DebtCollection_D |  |
-| 569 | PLA_TavernInvestigation_DesireDoor_DoorBang03 |  |
-| 570 | DEN_TrainingKids_OM_Wyll_AOM_Child1FootstepsA |  |
-| 571 | DEN_DruidLair_FrescoAlliance_WaterDrip_E |  |
-| 572 | Camp_Mizora_SD_ROM_RomanceRejectedUnfloat |  |
-| 573 | UND_DuergarCamp_Rothe_02_Eating |  |
-| 574 | CAMP_ELFSONG_SleepCutscene_Foley_A |  |
-| 575 | CAMP_DarkUrge_SkippedTempleFinale_SD_Riser |  |
-| 576 | Camp_Mizora_SD_ROM_PlayerClothBurnt |  |
-| 577 | FOR_OwlBear_Standup_A |  |
-| 578 | CAMP_DarkUrge_MurderOfAlfira_SD_BloodOnHands_BodyDragAstarion |  |
-| 579 | Wyll_Recruitment_PostEA_WyllStep_C |  |
-| 580 | DEN_TrainingKids_OM_Wyll_AOM_Child3FootstepsB |  |
+| 539 | Camp_Mizora_SD_ROM_MizoraEmergesWingFlap | 317961904 |
+| 540 | DEN_GuardedEntrance_Guard2_LeatherMove | 613901193 |
+| 541 | GOB_ChickenChase_Owlbear_VocalCoo_B | 200865092 |
+| 542 | CAMP_Wyll_CRD_Act3Romance_ROM_Footsteps_A | 681099000, 551860686, 262720738, 575127341, 433874791, 1004314148, 878741743, 80180346, 68996750, 411972587 |
+| 543 | CRA_AvatarWakesUp_Foley_Movements_B | 75647993 |
+| 544 | GOB_Festivities_Goblin004_DrinkSlosh_D | 334661667 |
+| 545 | DEN_General_Rat_AngryChitter | 409576641 |
+| 546 | CAMP_VampireAmbush_SCO_Avatar_AureliaStepB | 6229515 |
+| 547 | CAMP_GoblinHuntCelebration_SD_ROM_NightWithShadowheart_WaterfallSweetener_B | 248456449 |
+| 548 | CAMP_GoblinHuntCelebration_SD_ROM_NightWithShadowheart_PlayerBottomsUp | 18353881 |
+| 549 | DEN_General_TieflingGuard5_Scream_A | 427821912 |
+| 550 | TUT_Start_OM_Shadowheart_AOM_ArmourFoley4 | 175226367 |
+| 551 | FOR_OwlBear_Cub_B | 919248169 |
+| 552 | FOR_OwlBear_Tread_Short_A | 708898431 |
+| 553 | CAMP_GoblinHuntCelebration_SD_ROM_NightWithDrow_MinPlaceHand_A | 395999423 |
+| 554 | FOR_PriestOfTheConqueringGod_Cultists_GrassMove15 | 799046589 |
+| 555 | DEN_DruidPet_002_Wolf_Voice_Growl_D | 598996167 |
+| 556 | TUT_Start_OM_Shadowheart_AOM_HandRub | 228124639 |
+| 557 | UND_FearfulRothe_Rothe_001_Grunt_Cine | 856033393, 5085150, 444931670, 662355664 |
+| 558 | CAMP_GoblinHuntCelebration_SD_ROM_NightWithDrow_SkinSit | 723840569 |
+| 559 | UND_MonkAmulet_EquipAmulet_Laughter_B | 598980002 |
+| 560 | CAMP_DarkUrge_Bloodwedding_SD_TransformationRiser | 98677065 |
+| 561 | CAMP_GoblinHuntCelebration_SD_ROM_NightWithShadowheart_WaterfallSweetener_C | 628519372 |
+| 562 | UND_DarkJusticiarCorpse_Looted_Solo_Kneel | 804116398 |
+| 563 | Wyll_Recruitment_PostEA_KidStepB | 914177765 |
+| 564 | DEN_DruidAttack_ElevatorBear_Foot_A | 183998484 |
+| 565 | CAMP_Karlach_SD_ROM_ForgingOfTheHeart_SkinTouchC | 309728549 |
+| 566 | DEN_AttackOnDen_RaidersArriveBeforeFight_BugBearVox | 7346918 |
+| 567 | CAMP_DaisyMissionStatement_AvD_MuteAmb_Inactive | 281776979, 83449842, 339436236 |
+| 568 | CAMP_SchoolOgres_CFM_DebtCollection_D | 317032157 |
+| 569 | PLA_TavernInvestigation_DesireDoor_DoorBang03 | 619050022 |
+| 570 | DEN_TrainingKids_OM_Wyll_AOM_Child1FootstepsA | 401029648 |
+| 571 | DEN_DruidLair_FrescoAlliance_WaterDrip_E | 719327409 |
+| 572 | Camp_Mizora_SD_ROM_RomanceRejectedUnfloat | 771412605 |
+| 573 | UND_DuergarCamp_Rothe_02_Eating | 856439013 |
+| 574 | CAMP_ELFSONG_SleepCutscene_Foley_A | 482685755 |
+| 575 | CAMP_DarkUrge_SkippedTempleFinale_SD_Riser | 283220680 |
+| 576 | Camp_Mizora_SD_ROM_PlayerClothBurnt | 612792755 |
+| 577 | FOR_OwlBear_Standup_A | 708201048 |
+| 578 | CAMP_DarkUrge_MurderOfAlfira_SD_BloodOnHands_BodyDragAstarion | 683334716 |
+| 579 | Wyll_Recruitment_PostEA_WyllStep_C | 428427729 |
+| 580 | DEN_TrainingKids_OM_Wyll_AOM_Child3FootstepsB | 847071294 |
 | 581 | DEN_AttackOnDen_MindMeldAfterCombat_MM_MixIntro |  |
 | 582 | UND_DuergarCamp_Checkpoint_GateOpen_LoopShort | 832237926 |
-| 583 | UND_MonkAmulet_EquipAmulet_PoofIn |  |
-| 584 | CAMP_Wyll_MizoraFirstContact_SD_MemoryAvernus |  |
-| 585 | CAMP_DarkUrge_Bloodwedding_SD_SkullLoop_Stop |  |
-| 586 | CAMP_DarkUrge_Bloodwedding_SD_PinnedPlayer |  |
-| 587 | CAMP_OrinAbduction_CFM_Yenna_Bite |  |
-| 588 | CAMP_DarkUrge_ButlerIntro_SD_DarkUrgeStart |  |
+| 583 | UND_MonkAmulet_EquipAmulet_PoofIn | 134159077 |
+| 584 | CAMP_Wyll_MizoraFirstContact_SD_MemoryAvernus | 277019530 |
+| 585 | CAMP_DarkUrge_Bloodwedding_SD_SkullLoop_Stop | 1016167405 |
+| 586 | CAMP_DarkUrge_Bloodwedding_SD_PinnedPlayer | 114169439 |
+| 587 | CAMP_OrinAbduction_CFM_Yenna_Bite | 183531130 |
+| 588 | CAMP_DarkUrge_ButlerIntro_SD_DarkUrgeStart | 885741594 |
 | 589 | UND_DuergarCamp_Checkpoint_CaveRiver | 735116013 |
 | 590 | HAG_Hagspawn_Husband_Feet_A |  |
-| 591 | CAMP_Karlach_SD_ROM_ForgingOfTheHeart_SkinD |  |
-| 592 | CAMP_DarkUrge_KilledIsobel_SD_SpellExplosion |  |
-| 593 | CAMP_Gale_CRD_SpellTeaching2_GaleTeaching_B |  |
-| 594 | PLA_GithChokepoint_ConfrontationLaezel_DragonGrowl_A |  |
-| 595 | GOB_ChickenChase_Owlbear_BeakClick_B |  |
-| 596 | GOB_ChickenChase_Owlbear_VocalIdle_D |  |
-| 597 | CAMP_OrinAbduction_CFM_Gale_VisualTransform |  |
-| 598 | FOR_OwlBear_LastCub_SniffB |  |
-| 599 | CAMP_DarkUrge_MurderOfAlfira_SD_BloodOnHands_Handwash_B |  |
-| 600 | CAMP_GoblinHuntCelebration_SD_ROM_NightWithDrow_HandBackC |  |
-| 601 | CAMP_Laezel_ROM_Romance3_MorningIVB_LaezelStandUp |  |
-| 602 | HAG_Hag_Lair_HagMovement_A |  |
-| 603 | CAMP_GaleTressymJoin_SD_F |  |
-| 604 | CAMP_Karlach_SD_ROM_ForgingOfTheHeart_KissF |  |
-| 605 | CAMP_DarkUrge_CFM_BloodweddingFollowup_JaheiraUnquipWeapon | 791187192, 959633951 |
-| 606 | DEN_TrainingKids_OM_Wyll_AOM_Child2VoiceB |  |
-| 607 | CAMP_OrinAbduction_CFM_Halsin_HalsinStandUpB |  |
-| 608 | CAMP_GoblinHuntCelebration_SD_ROM_NightWithDrow_SnapBodyfall |  |
-| 609 | GOB_ChickenChase_Owlbear_VocalCoo_C |  |
+| 591 | CAMP_Karlach_SD_ROM_ForgingOfTheHeart_SkinD | 425931120 |
+| 592 | CAMP_DarkUrge_KilledIsobel_SD_SpellExplosion | 64191609 |
+| 593 | CAMP_Gale_CRD_SpellTeaching2_GaleTeaching_B | 1020192489 |
+| 594 | PLA_GithChokepoint_ConfrontationLaezel_DragonGrowl_A | 170156792 |
+| 595 | GOB_ChickenChase_Owlbear_BeakClick_B | 663866167 |
+| 596 | GOB_ChickenChase_Owlbear_VocalIdle_D | 709938809 |
+| 597 | CAMP_OrinAbduction_CFM_Gale_VisualTransform | 620164953 |
+| 598 | FOR_OwlBear_LastCub_SniffB | 293148815 |
+| 599 | CAMP_DarkUrge_MurderOfAlfira_SD_BloodOnHands_Handwash_B | 730486205 |
+| 600 | CAMP_GoblinHuntCelebration_SD_ROM_NightWithDrow_HandBackC | 419661282 |
+| 601 | CAMP_Laezel_ROM_Romance3_MorningIVB_LaezelStandUp | 341775513 |
+| 602 | HAG_Hag_Lair_HagMovement_A | 662591149 |
+| 603 | CAMP_GaleTressymJoin_SD_F | 418135032 |
+| 604 | CAMP_Karlach_SD_ROM_ForgingOfTheHeart_KissF | 236959943 |
+| 605 | CAMP_DarkUrge_CFM_BloodweddingFollowup_JaheiraUnquipWeapon | 959633951, 791187192 |
+| 606 | DEN_TrainingKids_OM_Wyll_AOM_Child2VoiceB | 568673190 |
+| 607 | CAMP_OrinAbduction_CFM_Halsin_HalsinStandUpB | 739349689 |
+| 608 | CAMP_GoblinHuntCelebration_SD_ROM_NightWithDrow_SnapBodyfall | 989120711 |
+| 609 | GOB_ChickenChase_Owlbear_VocalCoo_C | 763296868 |
 | 610 | CAMP_DaisyCourseCorrection_AvD_MuteGameObject |  |
-| 611 | DEN_DruidLair_FrescoWorking_Battle |  |
-| 612 | Camp_Mizora_SD_ROM_BeforeRomancePlayerFlameStartA |  |
-| 613 | PLA_WyllConfrontation_OM_Wyll_COM_KarlachFlashBack_RunB |  |
-| 614 | PLA_WyllConfrontation_OM_Wyll_AOM_OOM_Flashback_B |  |
-| 615 | CAMP_AstarionHunger_IVB_SCO_Avatar_Choice_JumpUp |  |
-| 616 | UND_DarkLake_DuergarBoatAtCamp_BoatMoves |  |
-| 617 | FOR_OwlBear_Rumble_A |  |
-| 618 | CRA_AvatarWakesUp_Foley_Movements_A |  |
-| 619 | UND_UnfortunateGnome_AxeRock06 |  |
-| 620 | CAMP_SchoolOgres_CFM_DebtCollection_B |  |
-| 621 | FOR_OwlBear_Paws_A1 |  |
-| 622 | FOR_OwlBear_LastCub_FoleyScratch |  |
-| 623 | CAMP_DarkUrge_MurderOfAlfira_SD_BloodOnHands_Dripping |  |
-| 624 | Camp_Mizora_SD_ROM_SFX_PlayerPicksMalbolge |  |
-| 625 | GOB_GoblinPriest_Branding_PlayerKneel |  |
-| 626 | CAMP_Laezel_VlaakithVisit_CFM_LaezelAvatar_B |  |
-| 627 | DEN_DruidAttack_LINE_DruidToCombat_TieflingStaffWhooshA |  |
-| 628 | CAMP_MizorasJudgement_CFM_WyllCurse |  |
-| 629 | CAMP_GoblinHuntCelebration_SD_ROM_NightWithDrow_MinGrind |  |
-| 630 | UND_DuergarCamp_Rothe_02_Snore |  |
-| 631 | CAMP_Karlach_SD_ROM_ForgingOfTheHeart_MovementB |  |
-| 632 | GOB_GoblinPriest_Branding_Sizzle |  |
-| 633 | GOB_ChickenChase_Owlbear_VocalConsider |  |
-| 634 | CAMP_GoblinHuntCelebration_Goblin001_D |  |
-| 635 | UND_DuergarCamp_RotheDiscussion_Grunt03 |  |
-| 636 | GOB_ChickenChase_Owlbear_VocalScreech_D |  |
-| 637 | CAMP_WyllConfrontation_NotRecruited_CFM_StopRecallBattle_D |  |
-| 638 | Camp_Mizora_SD_ROM_BeforeRomanceMizoraFOLB |  |
-| 639 | DEN_DruidPet_002_Wolf_Voice_Happy |  |
-| 640 | CAMP_GoblinHuntCelebration_SC_NightWithLaezel_SitUp |  |
-| 641 | CAMP_AstarionHunger_IVB_SCO_Avatar_Choice_LeanBack |  |
-| 642 | DEN_DruidLair_FrescoAlliance_WaterDrip_D |  |
-| 643 | FOR_PriestOfTheConqueringGod_Cultists_Move04 |  |
-| 644 | DEN_DruidLair_FrescoAlliance_WaterDrip_F |  |
-| 645 | DEN_General_Mule2_A |  |
-| 646 | GOB_Festivities_Goblin004_DrinkSlosh_F |  |
-| 647 | TUT_LowerDeck_AfterImpFight_DrawSword |  |
-| 648 | CAMP_AstarionHunger_IVB_SCO_Avatar_Choice_BloodSuckLoop |  |
-| 649 | CAMP_GoblinHuntCelebration_SD_ROM_NightWithDrow_SkinRub |  |
-| 650 | CAMP_GoblinHuntCelebration_SD_ROM_NightWithDrow_PlayHandhairMove |  |
-| 651 | FOR_PriestOfTheConqueringGod_Cultists_GrassMoveMain |  |
-| 652 | DEN_General_Mule2_D |  |
-| 653 | DEN_ShadowDruid_SnakesCourt_Bodyfall_Generic_Heavy | 731503557, 438936995, 1057478150, 181917312 |
-| 654 | UND_MonkAmulet_EquipAmulet_Laughter_C |  |
-| 655 | CAMP_GoblinHuntCelebration_SC_NightWithLaezel_KissNeckB |  |
-| 656 | PLA_TavernInvestigation_DesireDoor_LockRattle01 |  |
-| 657 | DEN_General_Rat_DistrustHiss |  |
-| 658 | CAMP_Karlach_SD_ROM_ForgingOfTheHeart_Moan1 |  |
-| 659 | CAMP_MizorasJudgement_CFM_WyllNewPower |  |
-| 660 | UND_PetrifiedDrow_CINE_SpectatorReveal_SpawnBody |  |
-| 661 | CAMP_Astarion_SD_ROM_BlackMassAftermath_Astarion_Clean_Grave_A |  |
-| 662 | CAMP_Laezel_VossCampConfrontation_SCO_LaezelAvatar_BladeFoley |  |
-| 663 | Camp_Mizora_SD_ROM_RomanceRejecctedPortalClose |  |
-| 664 | HAG_Hagspawn_HusbandResurrected_A |  |
-| 665 | DEN_DruidAttack_LINE_DruidToCombat_DruidFoleyBlock |  |
-| 666 | CAMP_WyllConfrontation_NotRecruited_CFM_RecallBattle_D |  |
-| 667 | CAMP_Karlach_SD_ROM_ForgingOfTheHeart_SkinTouchA |  |
-| 668 | CAMP_OrinAbduction_CFM_Laezel_BloodDrippingStart |  |
-| 669 | DEN_DruidAttack_LINE_DruidToCombat_DruidCombatStance |  |
-| 670 | UND_MyconidCircle_SocietyOfBrilliance_MindFlayer_PreparesPotion_A |  |
-| 671 | CAMP_Shadowheart_IVB_CFM_LaezelFight_Tadpole_Voice_Locomotion_Walk | 538559127, 18745446, 657313561 |
-| 672 | TUT_Misc_PodMindflayer_WeakCry |  |
-| 673 | FOR_PriestOfTheConqueringGod_Cultists_GrassMove01 |  |
-| 674 | CAMP_FallAsleepCutscene_Foley_B |  |
-| 675 | CAMP_MizorasJudgement_CFM_NeckRelease |  |
-| 676 | GOB_DrunkGoblin_FistFight_HandDown02 |  |
-| 677 | DEN_TrainingKids_OM_Wyll_AOM_Child1VoiceA |  |
-| 678 | GOB_BattleStations_WarDrum_DrumBeat_A |  |
-| 679 | CAMP_DarkUrge_KilledIsobel_SD_SlayerTransformed |  |
-| 680 | CAMP_GoblinHuntCelebration_UnfortunateGnome_GunPowderPour |  |
-| 681 | UND_MonkAmulet_EquipAmulet_Foley_Drop |  |
-| 682 | CAMP_Gale_Tressym_CRD_LastNightAlive_FollowedMystra_Licking_A |  |
-| 683 | CAMP_MizorasJudgement_CFM_PortalEnd |  |
-| 684 | DEN_AttackOnDen_RaidersArriveBeforeFight_SpiderCharge_A |  |
-| 685 | TUT_Lab_TrappedDevourer_BrainPain |  |
-| 686 | DEN_TrainingKids_OM_Wyll_AOM_Child1FoleyA |  |
-| 687 | DEN_General_Rat_EnthusChitter |  |
-| 688 | UND_MyconidCircle_CheckpointGuard_003_VFX_LoopRND_Stop |  |
-| 689 | GOB_ChickenChase_Owlbear_VocalIdle_B |  |
-| 690 | Camp_Mizora_SD_ROM_MizoraFlameLoop |  |
-| 691 | GOB_BattleStations_WarDrum_DrumBeat_C |  |
-| 692 | CAMP_OrinAbduction_CFM_Halsin_PlayerFoley_C |  |
-| 693 | UND_DuergarCamp_RotheDiscussion_RotheVoice08 |  |
-| 694 | UND_MonkAmulet_EquipAmulet_Laughter_F |  |
-| 695 | CAMP_DarkUrge_KilledIsobel_SD_SlayerClawSpeak |  |
-| 696 | PLA_WyllConfrontation_OM_Wyll_COM_KarlachFlashBack_FightAmbient_A |  |
-| 697 | CAMP_Wyll_CRD_Act3Romance_ROM_Dance_Foley_A |  |
-| 698 | CAMP_GoblinHuntTieflingCelebration_CRD_ROM_Wyll_PostEA_A |  |
-| 699 | CAMP_DarkUrge_MurderOfAlfira_SD_BloodOnHands_Flashback |  |
+| 611 | DEN_DruidLair_FrescoWorking_Battle | 693233156 |
+| 612 | Camp_Mizora_SD_ROM_BeforeRomancePlayerFlameStartA | 997546412 |
+| 613 | PLA_WyllConfrontation_OM_Wyll_COM_KarlachFlashBack_RunB | 468893480 |
+| 614 | PLA_WyllConfrontation_OM_Wyll_AOM_OOM_Flashback_B | 1073160485 |
+| 615 | CAMP_AstarionHunger_IVB_SCO_Avatar_Choice_JumpUp | 37373859 |
+| 616 | UND_DarkLake_DuergarBoatAtCamp_BoatMoves | 281965486 |
+| 617 | FOR_OwlBear_Rumble_A | 1048465970 |
+| 618 | CRA_AvatarWakesUp_Foley_Movements_A | 433534136 |
+| 619 | UND_UnfortunateGnome_AxeRock06 | 724112523 |
+| 620 | CAMP_SchoolOgres_CFM_DebtCollection_B | 155077888 |
+| 621 | FOR_OwlBear_Paws_A1 | 920891447 |
+| 622 | FOR_OwlBear_LastCub_FoleyScratch | 185120242 |
+| 623 | CAMP_DarkUrge_MurderOfAlfira_SD_BloodOnHands_Dripping | 805300897 |
+| 624 | Camp_Mizora_SD_ROM_SFX_PlayerPicksMalbolge | 62117288 |
+| 625 | GOB_GoblinPriest_Branding_PlayerKneel | 676500917 |
+| 626 | CAMP_Laezel_VlaakithVisit_CFM_LaezelAvatar_B | 101920859 |
+| 627 | DEN_DruidAttack_LINE_DruidToCombat_TieflingStaffWhooshA | 118685136 |
+| 628 | CAMP_MizorasJudgement_CFM_WyllCurse | 231259646 |
+| 629 | CAMP_GoblinHuntCelebration_SD_ROM_NightWithDrow_MinGrind | 1020171685 |
+| 630 | UND_DuergarCamp_Rothe_02_Snore | 14830831 |
+| 631 | CAMP_Karlach_SD_ROM_ForgingOfTheHeart_MovementB | 602991462 |
+| 632 | GOB_GoblinPriest_Branding_Sizzle | 1030333497, 920997447 |
+| 633 | GOB_ChickenChase_Owlbear_VocalConsider | 311643453 |
+| 634 | CAMP_GoblinHuntCelebration_Goblin001_D | 832350943 |
+| 635 | UND_DuergarCamp_RotheDiscussion_Grunt03 | 406590358 |
+| 636 | GOB_ChickenChase_Owlbear_VocalScreech_D | 998421547 |
+| 637 | CAMP_WyllConfrontation_NotRecruited_CFM_StopRecallBattle_D | 20096275 |
+| 638 | Camp_Mizora_SD_ROM_BeforeRomanceMizoraFOLB | 696720427 |
+| 639 | DEN_DruidPet_002_Wolf_Voice_Happy | 209571641 |
+| 640 | CAMP_GoblinHuntCelebration_SC_NightWithLaezel_SitUp | 488958731 |
+| 641 | CAMP_AstarionHunger_IVB_SCO_Avatar_Choice_LeanBack | 543036285 |
+| 642 | DEN_DruidLair_FrescoAlliance_WaterDrip_D | 872396916 |
+| 643 | FOR_PriestOfTheConqueringGod_Cultists_Move04 | 492641973 |
+| 644 | DEN_DruidLair_FrescoAlliance_WaterDrip_F | 367849600 |
+| 645 | DEN_General_Mule2_A | 568622350 |
+| 646 | GOB_Festivities_Goblin004_DrinkSlosh_F | 364461940 |
+| 647 | TUT_LowerDeck_AfterImpFight_DrawSword | 775227710 |
+| 648 | CAMP_AstarionHunger_IVB_SCO_Avatar_Choice_BloodSuckLoop | 978089376 |
+| 649 | CAMP_GoblinHuntCelebration_SD_ROM_NightWithDrow_SkinRub | 845611490 |
+| 650 | CAMP_GoblinHuntCelebration_SD_ROM_NightWithDrow_PlayHandhairMove | 32801500 |
+| 651 | FOR_PriestOfTheConqueringGod_Cultists_GrassMoveMain | 434985110 |
+| 652 | DEN_General_Mule2_D | 1068399811 |
+| 653 | DEN_ShadowDruid_SnakesCourt_Bodyfall_Generic_Heavy | 181917312, 438936995, 731503557, 1057478150 |
+| 654 | UND_MonkAmulet_EquipAmulet_Laughter_C | 413896276 |
+| 655 | CAMP_GoblinHuntCelebration_SC_NightWithLaezel_KissNeckB | 887134712 |
+| 656 | PLA_TavernInvestigation_DesireDoor_LockRattle01 | 375320245 |
+| 657 | DEN_General_Rat_DistrustHiss | 284033267 |
+| 658 | CAMP_Karlach_SD_ROM_ForgingOfTheHeart_Moan1 | 151097070 |
+| 659 | CAMP_MizorasJudgement_CFM_WyllNewPower | 678590608 |
+| 660 | UND_PetrifiedDrow_CINE_SpectatorReveal_SpawnBody | 827116035 |
+| 661 | CAMP_Astarion_SD_ROM_BlackMassAftermath_Astarion_Clean_Grave_A | 341595160 |
+| 662 | CAMP_Laezel_VossCampConfrontation_SCO_LaezelAvatar_BladeFoley | 864245665 |
+| 663 | Camp_Mizora_SD_ROM_RomanceRejecctedPortalClose | 517769732 |
+| 664 | HAG_Hagspawn_HusbandResurrected_A | 1005416622 |
+| 665 | DEN_DruidAttack_LINE_DruidToCombat_DruidFoleyBlock | 930501284 |
+| 666 | CAMP_WyllConfrontation_NotRecruited_CFM_RecallBattle_D | 20096275 |
+| 667 | CAMP_Karlach_SD_ROM_ForgingOfTheHeart_SkinTouchA | 917434625 |
+| 668 | CAMP_OrinAbduction_CFM_Laezel_BloodDrippingStart | 616750944 |
+| 669 | DEN_DruidAttack_LINE_DruidToCombat_DruidCombatStance | 88679903 |
+| 670 | UND_MyconidCircle_SocietyOfBrilliance_MindFlayer_PreparesPotion_A | 403797728 |
+| 671 | CAMP_Shadowheart_IVB_CFM_LaezelFight_Tadpole_Voice_Locomotion_Walk | 657313561, 18745446, 538559127 |
+| 672 | TUT_Misc_PodMindflayer_WeakCry | 120716965 |
+| 673 | FOR_PriestOfTheConqueringGod_Cultists_GrassMove01 | 668236959 |
+| 674 | CAMP_FallAsleepCutscene_Foley_B | 544161248 |
+| 675 | CAMP_MizorasJudgement_CFM_NeckRelease | 444114709 |
+| 676 | GOB_DrunkGoblin_FistFight_HandDown02 | 1011235703 |
+| 677 | DEN_TrainingKids_OM_Wyll_AOM_Child1VoiceA | 1047023658 |
+| 678 | GOB_BattleStations_WarDrum_DrumBeat_A | 574834938 |
+| 679 | CAMP_DarkUrge_KilledIsobel_SD_SlayerTransformed | 696567799 |
+| 680 | CAMP_GoblinHuntCelebration_UnfortunateGnome_GunPowderPour | 1043656092 |
+| 681 | UND_MonkAmulet_EquipAmulet_Foley_Drop | 995308985 |
+| 682 | CAMP_Gale_Tressym_CRD_LastNightAlive_FollowedMystra_Licking_A | 568090163 |
+| 683 | CAMP_MizorasJudgement_CFM_PortalEnd | 962457907, 596071846 |
+| 684 | DEN_AttackOnDen_RaidersArriveBeforeFight_SpiderCharge_A | 522285751 |
+| 685 | TUT_Lab_TrappedDevourer_BrainPain | 71504724 |
+| 686 | DEN_TrainingKids_OM_Wyll_AOM_Child1FoleyA | 633219560 |
+| 687 | DEN_General_Rat_EnthusChitter | 930043801 |
+| 688 | UND_MyconidCircle_CheckpointGuard_003_VFX_LoopRND_Stop | 400661086 |
+| 689 | GOB_ChickenChase_Owlbear_VocalIdle_B | 613258675 |
+| 690 | Camp_Mizora_SD_ROM_MizoraFlameLoop | 1062497712 |
+| 691 | GOB_BattleStations_WarDrum_DrumBeat_C | 94267221 |
+| 692 | CAMP_OrinAbduction_CFM_Halsin_PlayerFoley_C | 796728887 |
+| 693 | UND_DuergarCamp_RotheDiscussion_RotheVoice08 | 511197435 |
+| 694 | UND_MonkAmulet_EquipAmulet_Laughter_F | 615934471 |
+| 695 | CAMP_DarkUrge_KilledIsobel_SD_SlayerClawSpeak | 332111040 |
+| 696 | PLA_WyllConfrontation_OM_Wyll_COM_KarlachFlashBack_FightAmbient_A | 523988236, 1021483564 |
+| 697 | CAMP_Wyll_CRD_Act3Romance_ROM_Dance_Foley_A | 54634085 |
+| 698 | CAMP_GoblinHuntTieflingCelebration_CRD_ROM_Wyll_PostEA_A | 296156078 |
+| 699 | CAMP_DarkUrge_MurderOfAlfira_SD_BloodOnHands_Flashback | 398405140 |
 | 700 | Wyll_Recruitment_PostEA_UnMuteSword_Glo |  |
-| 701 | UND_DuergarCamp_Checkpoint_SFX_2D |  |
-| 702 | FOR_PriestOfTheConqueringGod_Cultists_GrassMove14 |  |
-| 703 | PLA_ZhentShipment_Agent_001_TiedUp_RopeCut |  |
-| 704 | CAMP_GoblinHuntCelebration_SC_NightWithLaezel_RollOver |  |
-| 705 | TUT_DarkUrge_Start_Headache |  |
-| 706 | CAMP_DarkUrge_Bloodwedding_SD_PlayerGasp |  |
-| 707 | UND_UnfortunateGnome_AxeRock03 |  |
-| 708 | UND_DuergarCamp_RotheDiscussion_RotheVoice09 |  |
-| 709 | CAMP_Laezel_VossCampConfrontation_SCO_LaezelCom_PocketMove_B |  |
-| 710 | FOR_OwlBear_LastCub_Dog_PetFoley |  |
-| 711 | UND_DuergarRebelMason_01_WallSmash |  |
-| 712 | FOR_OwlBear__Growl_A |  |
-| 713 | CAMP_OrinAbduction_CFM_Halsin_PlayerFoley_A |  |
-| 714 | GOB_WolfPens_AfterRelease_Bear_Step_D |  |
-| 715 | CAMP_Laezel_VlaakithVisit_CFM_LaezelCom_HologramAppearRiser |  |
-| 716 | CAMP_NightsongShadowheartVisit_CFM_ShadowheartStaffReceive |  |
-| 717 | FOR_PriestOfTheConqueringGod_Cultists_GrassMove13 |  |
-| 718 | DEN_General_Rat_ApprecSqueak |  |
-| 719 | CAMP_SchoolOgres_CFM_DebtCollection_F |  |
-| 720 | UND_FearfulRothe_Rothe_001_Bellow_Cine | 9787739, 37298422, 1029816007 |
-| 721 | CAMP_Shadowheart_IVB_CFM_LaezelFight_InfernalBox_PickUp |  |
-| 722 | CAMP_GoblinHuntCelebration_SD_ROM_NightWithAstarion_DropDown |  |
-| 723 | DEN_AttackOnDen_MindMeldAfterCombat_GoblinDirt |  |
-| 724 | CAMP_Karlach_SD_ROM_ForgingOfTheHeart_Moan2 |  |
-| 725 | FOR_Village_OM_ShadowHeart_COM_PostEA_Shadowheart_Pain2 |  |
-| 726 | UND_DuergarCamp_Checkpoint_Dagger_Foley_A |  |
-| 727 | CAMP_VampireAmbush_SCO_Avatar_AureliaStepA |  |
-| 728 | GOB_RaiderChieftain_ScryingEye_Movement_A |  |
-| 729 | CAMP_Gale_CRD_SpellTeaching2_GaleGreeting |  |
-| 730 | UND_DuergarCamp_Checkpoint_Dagger_Pull |  |
-| 731 | CAMP_Laezel_VlaakithVisit_CFM_LaezelCom_HologramAppearImpact |  |
-| 732 | Camp_Mizora_SD_ROM_RomanceMizoraWingFlap |  |
-| 733 | ORI_Karlach_AvatarOverdrive_Overdrive_ControlRumble |  |
-| 734 | CRA_LaezelWakingUp_DroneEnd |  |
-| 735 | UND_MyconidCircle_CheckpointGuard_003_VFXStart |  |
-| 736 | FOR_OwlBear_Screech_A |  |
-| 737 | CAMP_Laezel_VlaakithVisit_CFM_LaezelAvatar_I |  |
-| 738 | CAMP_DarkUrge_ButlerIntro_SD_DarkUrge_LoopRND_Stop |  |
-| 739 | UND_DuergarCamp_RotheDiscussion_Grunt05 |  |
-| 740 | Gale_InParty2_Spell_Orb_Close |  |
-| 741 | CAMP_DarkUrge_KilledIsobel_SD_ButlerResurrection |  |
-| 742 | UND_ClericPetGrave_WindHowl |  |
-| 743 | TUT_LowerDeck_AfterImpFight_ImpCryA |  |
-| 744 | DEN_DruidLair_FrescoAlliance_WaterDrip_B |  |
-| 745 | CAMP_OrinAbduction_CFM_Laezel_BodyfallB |  |
-| 746 | DEN_Apprentice_WoundedBird_HeartbeatIntro |  |
+| 701 | UND_DuergarCamp_Checkpoint_SFX_2D | 13992094 |
+| 702 | FOR_PriestOfTheConqueringGod_Cultists_GrassMove14 | 418182262 |
+| 703 | PLA_ZhentShipment_Agent_001_TiedUp_RopeCut | 132844953 |
+| 704 | CAMP_GoblinHuntCelebration_SC_NightWithLaezel_RollOver | 1026744808 |
+| 705 | TUT_DarkUrge_Start_Headache | 223938890 |
+| 706 | CAMP_DarkUrge_Bloodwedding_SD_PlayerGasp | 416205156 |
+| 707 | UND_UnfortunateGnome_AxeRock03 | 324081222 |
+| 708 | UND_DuergarCamp_RotheDiscussion_RotheVoice09 | 1530583 |
+| 709 | CAMP_Laezel_VossCampConfrontation_SCO_LaezelCom_PocketMove_B | 764243030 |
+| 710 | FOR_OwlBear_LastCub_Dog_PetFoley | 606129462 |
+| 711 | UND_DuergarRebelMason_01_WallSmash | 1033209660 |
+| 712 | FOR_OwlBear__Growl_A | 688270211 |
+| 713 | CAMP_OrinAbduction_CFM_Halsin_PlayerFoley_A | 102005027 |
+| 714 | GOB_WolfPens_AfterRelease_Bear_Step_D | 191954934 |
+| 715 | CAMP_Laezel_VlaakithVisit_CFM_LaezelCom_HologramAppearRiser | 199872180 |
+| 716 | CAMP_NightsongShadowheartVisit_CFM_ShadowheartStaffReceive | 900914522 |
+| 717 | FOR_PriestOfTheConqueringGod_Cultists_GrassMove13 | 1008506334 |
+| 718 | DEN_General_Rat_ApprecSqueak | 145186925 |
+| 719 | CAMP_SchoolOgres_CFM_DebtCollection_F | 949164195 |
+| 720 | UND_FearfulRothe_Rothe_001_Bellow_Cine | 37298422, 9787739, 1029816007 |
+| 721 | CAMP_Shadowheart_IVB_CFM_LaezelFight_InfernalBox_PickUp | 916175267 |
+| 722 | CAMP_GoblinHuntCelebration_SD_ROM_NightWithAstarion_DropDown | 958550684 |
+| 723 | DEN_AttackOnDen_MindMeldAfterCombat_GoblinDirt | 67313592 |
+| 724 | CAMP_Karlach_SD_ROM_ForgingOfTheHeart_Moan2 | 126765633 |
+| 725 | FOR_Village_OM_ShadowHeart_COM_PostEA_Shadowheart_Pain2 | 190760416 |
+| 726 | UND_DuergarCamp_Checkpoint_Dagger_Foley_A | 138667136 |
+| 727 | CAMP_VampireAmbush_SCO_Avatar_AureliaStepA | 290948785 |
+| 728 | GOB_RaiderChieftain_ScryingEye_Movement_A | 777750817 |
+| 729 | CAMP_Gale_CRD_SpellTeaching2_GaleGreeting | 628653000 |
+| 730 | UND_DuergarCamp_Checkpoint_Dagger_Pull | 540134153 |
+| 731 | CAMP_Laezel_VlaakithVisit_CFM_LaezelCom_HologramAppearImpact | 854481164 |
+| 732 | Camp_Mizora_SD_ROM_RomanceMizoraWingFlap | 390956419 |
+| 733 | ORI_Karlach_AvatarOverdrive_Overdrive_ControlRumble | 567884381 |
+| 734 | CRA_LaezelWakingUp_DroneEnd | 596248890 |
+| 735 | UND_MyconidCircle_CheckpointGuard_003_VFXStart | 842503446 |
+| 736 | FOR_OwlBear_Screech_A | 810166104 |
+| 737 | CAMP_Laezel_VlaakithVisit_CFM_LaezelAvatar_I | 617283450 |
+| 738 | CAMP_DarkUrge_ButlerIntro_SD_DarkUrge_LoopRND_Stop | 808237303 |
+| 739 | UND_DuergarCamp_RotheDiscussion_Grunt05 | 696031890 |
+| 740 | Gale_InParty2_Spell_Orb_Close | 337747260 |
+| 741 | CAMP_DarkUrge_KilledIsobel_SD_ButlerResurrection | 298123491 |
+| 742 | UND_ClericPetGrave_WindHowl | 787968547 |
+| 743 | TUT_LowerDeck_AfterImpFight_ImpCryA | 60672164 |
+| 744 | DEN_DruidLair_FrescoAlliance_WaterDrip_B | 581553794 |
+| 745 | CAMP_OrinAbduction_CFM_Laezel_BodyfallB | 560995430 |
+| 746 | DEN_Apprentice_WoundedBird_HeartbeatIntro | 794485617 |
 | 747 | CAMP_GoblinHuntCelebration_SD_ROM_NightWithShadowheart_WaterfallLoop | 945262659 |
-| 748 | CAMP_Karlach_SD_ROM_ForgingOfTheHeart_KissC |  |
-| 749 | GOB_InnerCheckpoint_3way_UpsetAndCapturedGoblins_FoleyDown |  |
-| 750 | GOB_ChickenChase_Owlbear_VocalScreech_E |  |
-| 751 | DEN_AttackOnDen_RaidersArriveBeforeFight_s_CineImpact_C |  |
-| 752 | DEN_DruidAttack_LINE_DruidToCombat_TieflingStaffImpactA |  |
-| 753 | CAMP_OrinAbduction_CFM_Halsin_KnifeImpact |  |
-| 754 | CAMP_GoblinHuntCelebration_SD_ROM_NightWithDrow_NeckSnap |  |
-| 755 | CAMP_Gale_Tressym_CRD_LastNightAlive_FollowedMystra_Licking_B |  |
-| 756 | CAMP_GoblinHuntCelebration_SD_ROM_NightWithShadowheart_SHSwirlIdle_F |  |
-| 757 | CAMP_DarkUrge_Bloodwedding_SD_OrinWeapon |  |
-| 758 | CAMP_DarkUrge_MurderOfAlfira_SD_BloodOnHands_Dying_A |  |
-| 759 | CAMP_GoblinHuntCelebration_SD_ROM_NightWithShadowheart_SHLiftWineBottle |  |
-| 760 | CAMP_Wyll_CRD_Act3Romance_ROM_Foley_Stand_A |  |
-| 761 | CAMP_Laezel_VlaakithVisit_CFM_LaezelAvatar_Stop_Hologram_Loop_D |  |
-| 762 | DEN_AttackOnDen_RaidersArriveBeforeFight_m_LoRumble_GoblinRush_D |  |
-| 763 | FOR_PriestOfTheConqueringGod_Cultists_Move03 |  |
-| 764 | FOR_PriestOfTheConqueringGod_Cultists_Move07 |  |
-| 765 | CAMP_DarkUrge_MurderOfAlfira_SD_BloodOnHands_SleepingBag_B |  |
-| 766 | CAMP_OrinAbduction_CFM_Gale_NoVisualTransform |  |
-| 767 | FOR_PriestOfTheConqueringGod_Cultists_Move05 |  |
-| 768 | Wyll_Recruitment_PostEA_SwordC |  |
+| 748 | CAMP_Karlach_SD_ROM_ForgingOfTheHeart_KissC | 175526524 |
+| 749 | GOB_InnerCheckpoint_3way_UpsetAndCapturedGoblins_FoleyDown | 817015185 |
+| 750 | GOB_ChickenChase_Owlbear_VocalScreech_E | 490351929 |
+| 751 | DEN_AttackOnDen_RaidersArriveBeforeFight_s_CineImpact_C | 542743202 |
+| 752 | DEN_DruidAttack_LINE_DruidToCombat_TieflingStaffImpactA | 601466704 |
+| 753 | CAMP_OrinAbduction_CFM_Halsin_KnifeImpact | 659847724 |
+| 754 | CAMP_GoblinHuntCelebration_SD_ROM_NightWithDrow_NeckSnap | 734930922 |
+| 755 | CAMP_Gale_Tressym_CRD_LastNightAlive_FollowedMystra_Licking_B | 504096367 |
+| 756 | CAMP_GoblinHuntCelebration_SD_ROM_NightWithShadowheart_SHSwirlIdle_F | 972466068 |
+| 757 | CAMP_DarkUrge_Bloodwedding_SD_OrinWeapon | 177472065 |
+| 758 | CAMP_DarkUrge_MurderOfAlfira_SD_BloodOnHands_Dying_A | 942484817 |
+| 759 | CAMP_GoblinHuntCelebration_SD_ROM_NightWithShadowheart_SHLiftWineBottle | 932037272 |
+| 760 | CAMP_Wyll_CRD_Act3Romance_ROM_Foley_Stand_A | 378276343 |
+| 761 | CAMP_Laezel_VlaakithVisit_CFM_LaezelAvatar_Stop_Hologram_Loop_D | 9410250 |
+| 762 | DEN_AttackOnDen_RaidersArriveBeforeFight_m_LoRumble_GoblinRush_D | 598778662 |
+| 763 | FOR_PriestOfTheConqueringGod_Cultists_Move03 | 704858245 |
+| 764 | FOR_PriestOfTheConqueringGod_Cultists_Move07 | 442820898 |
+| 765 | CAMP_DarkUrge_MurderOfAlfira_SD_BloodOnHands_SleepingBag_B | 508330759 |
+| 766 | CAMP_OrinAbduction_CFM_Gale_NoVisualTransform | 435358317 |
+| 767 | FOR_PriestOfTheConqueringGod_Cultists_Move05 | 788077095 |
+| 768 | Wyll_Recruitment_PostEA_SwordC | 641348413 |
 | 769 | CAMP_DarkUrge_ButlerIntro_SD_DarkUrge_LoopRND | 808237303 |
-| 770 | Wyll_Recruitment_PostEA_WyllStep_D |  |
-| 771 | PLA_GithChokepoint_ConfrontationLaezel_DragonGrowl_E |  |
-| 772 | CAMP_DaisyStelmane_AvD_OrbLoopStop |  |
+| 770 | Wyll_Recruitment_PostEA_WyllStep_D | 260733786 |
+| 771 | PLA_GithChokepoint_ConfrontationLaezel_DragonGrowl_E | 480360381 |
+| 772 | CAMP_DaisyStelmane_AvD_OrbLoopStop | 1071527090 |
 | 773 | UND_DuergarCamp_Checkpoint_LavaSplats | 541108685 |
-| 774 | CAMP_Wyll_MizoraFirstContact_SD_MemoryExit |  |
-| 775 | CAMP_Laezel_VlaakithVisit_CFM_LaezelAvatar_H |  |
-| 776 | CAMP_Shadowheart_DreamReflection_SD_C |  |
-| 777 | CAMP_GoblinHuntCelebration_Goblin001_E |  |
-| 778 | FOR_PriestOfTheConqueringGod_Cultists_GrassMove03 |  |
-| 779 | CAMP_Karlach_SD_ROM_ForgingOfTheHeart_KissE |  |
-| 780 | FOR_Village_OM_ShadowHeart_COM_PostEA_Shadowheart_Pain1 |  |
-| 781 | CAMP_Karlach_SD_ROM_ForgingOfTheHeart_MovementA |  |
-| 782 | FOR_OwlBear_Tread_B |  |
-| 783 | CAMP_GoblinHuntCelebration_SD_ROM_NightWithDrow_HandDownMove |  |
+| 774 | CAMP_Wyll_MizoraFirstContact_SD_MemoryExit | 665270404 |
+| 775 | CAMP_Laezel_VlaakithVisit_CFM_LaezelAvatar_H | 428420651 |
+| 776 | CAMP_Shadowheart_DreamReflection_SD_C | 632781662 |
+| 777 | CAMP_GoblinHuntCelebration_Goblin001_E | 106387850 |
+| 778 | FOR_PriestOfTheConqueringGod_Cultists_GrassMove03 | 472180740 |
+| 779 | CAMP_Karlach_SD_ROM_ForgingOfTheHeart_KissE | 32682166 |
+| 780 | FOR_Village_OM_ShadowHeart_COM_PostEA_Shadowheart_Pain1 | 315090306 |
+| 781 | CAMP_Karlach_SD_ROM_ForgingOfTheHeart_MovementA | 261419567 |
+| 782 | FOR_OwlBear_Tread_B | 202751994 |
+| 783 | CAMP_GoblinHuntCelebration_SD_ROM_NightWithDrow_HandDownMove | 891156181 |
 | 784 | CAMP_GoblinHuntCelebration_SD_ROM_NightWithAstarion_CricketUnMute |  |
-| 785 | DEN_TrainingKids_OM_Wyll_AOM_Child2VoiceA |  |
-| 786 | CAMP_BurningUpForYou_CFM_ROM_KissingBurn |  |
-| 787 | CAMP_GaleTressymJoin_SD_I |  |
-| 788 | CAMP_MizorasJudgement_CFM_Leash |  |
-| 789 | CAMP_GoblinHuntCelebration_Goblin001_B |  |
-| 790 | CAMP_Karlach_CRD_PaladinsOfTyrAndEngine_ChestTap |  |
-| 791 | CAMP_DarkUrge_KilledIsobel_SD_SlayerKilling |  |
+| 785 | DEN_TrainingKids_OM_Wyll_AOM_Child2VoiceA | 157166249 |
+| 786 | CAMP_BurningUpForYou_CFM_ROM_KissingBurn | 428467036 |
+| 787 | CAMP_GaleTressymJoin_SD_I | 693435985 |
+| 788 | CAMP_MizorasJudgement_CFM_Leash | 642144282 |
+| 789 | CAMP_GoblinHuntCelebration_Goblin001_B | 902972542 |
+| 790 | CAMP_Karlach_CRD_PaladinsOfTyrAndEngine_ChestTap | 703252554 |
+| 791 | CAMP_DarkUrge_KilledIsobel_SD_SlayerKilling | 299414896 |
 | 792 | CAMP_DaisyStelmane_AvD_OrbLoopStart | 1071527090 |
-| 793 | CAMP_DarkUrge_IsobelKillOrder_SD_SceleritasNightmare1 |  |
-| 794 | GOB_Checkpoint_Worg_002_Footstep_B |  |
-| 795 | CAMP_Shadowheart_IVB_CFM_LaezelFight_Knife_Ground_Stab_Out_01 |  |
+| 793 | CAMP_DarkUrge_IsobelKillOrder_SD_SceleritasNightmare1 | 535988909 |
+| 794 | GOB_Checkpoint_Worg_002_Footstep_B | 902156803 |
+| 795 | CAMP_Shadowheart_IVB_CFM_LaezelFight_Knife_Ground_Stab_Out_01 | 783725034 |
 | 796 | CAMP_Astarion_SD_ROM_BlackMassAftermath_Astarion_Knee | 992453991, 177965647 |
-| 797 | UND_MyconidCircle_injuredGnome_SporeServant_LoopStart |  |
-| 798 | CRA_LaezelWakingUp_StandingUp |  |
-| 799 | GOB_BattleStations_WarDrum_DrumBeat_D |  |
-| 800 | CAMP_GoblinHuntCelebration_UnfortunateGnome_Toss |  |
-| 801 | UND_DuergarCamp_Checkpoint_BoatPylonLeftB |  |
-| 802 | CAMP_Wyll_CRD_Act3Romance_ROM_Kiss_D |  |
-| 803 | UND_DuergarCamp_Rothe_01_Chew03 |  |
-| 804 | DEN_DevilishOx_MeetAtDruidsGrove_Hnr_A |  |
-| 805 | GOB_WolfPens_HalsinsBear_AfterCombat_HalsinHandDiscover |  |
-| 806 | CAMP_GaleTressymJoin_SD_B |  |
-| 807 | UND_DuergarCamp_Checkpoint_BoatTravelA |  |
-| 808 | HAG_Hagspawn_Husband_Body_D |  |
-| 809 | TUT_LowerDeck_AfterImpFight_StowSword |  |
-| 810 | CAMP_Karlach_SD_ROM_ForgingOfTheHeart_FoleyC |  |
-| 811 | UND_MonkAmulet_EquipAmulet_Foley_Fall_A |  |
-| 812 | Wyll_Recruitment_PostEA_WyllCrouchDown |  |
-| 813 | CAMP_Gale_CRD_SpellTeaching2_WeaveChannelled |  |
-| 814 | CAMP_Shadowheart_IVB_CFM_LaezelFight_Shadowheart_Bodyroll |  |
-| 815 | GOB_BattleStations_WarDrum_GoblinCries_D |  |
-| 816 | GOB_ChickenChase_Owlbear_VocalLeave |  |
-| 817 | CAMP_GoblinHuntCelebration_SD_ROM_NightWithShadowheart_WaterfallSweetener_A |  |
+| 797 | UND_MyconidCircle_injuredGnome_SporeServant_LoopStart | 103924798 |
+| 798 | CRA_LaezelWakingUp_StandingUp | 13337609 |
+| 799 | GOB_BattleStations_WarDrum_DrumBeat_D | 698514638 |
+| 800 | CAMP_GoblinHuntCelebration_UnfortunateGnome_Toss | 460985880 |
+| 801 | UND_DuergarCamp_Checkpoint_BoatPylonLeftB | 141776155 |
+| 802 | CAMP_Wyll_CRD_Act3Romance_ROM_Kiss_D | 493656180 |
+| 803 | UND_DuergarCamp_Rothe_01_Chew03 | 462684015 |
+| 804 | DEN_DevilishOx_MeetAtDruidsGrove_Hnr_A | 848655344 |
+| 805 | GOB_WolfPens_HalsinsBear_AfterCombat_HalsinHandDiscover | 181056553 |
+| 806 | CAMP_GaleTressymJoin_SD_B | 1061456879 |
+| 807 | UND_DuergarCamp_Checkpoint_BoatTravelA | 503177118 |
+| 808 | HAG_Hagspawn_Husband_Body_D | 106409145 |
+| 809 | TUT_LowerDeck_AfterImpFight_StowSword | 1056597274 |
+| 810 | CAMP_Karlach_SD_ROM_ForgingOfTheHeart_FoleyC | 512375091 |
+| 811 | UND_MonkAmulet_EquipAmulet_Foley_Fall_A | 609053592 |
+| 812 | Wyll_Recruitment_PostEA_WyllCrouchDown | 330783088 |
+| 813 | CAMP_Gale_CRD_SpellTeaching2_WeaveChannelled | 501846841 |
+| 814 | CAMP_Shadowheart_IVB_CFM_LaezelFight_Shadowheart_Bodyroll | 877875375 |
+| 815 | GOB_BattleStations_WarDrum_GoblinCries_D | 116223186 |
+| 816 | GOB_ChickenChase_Owlbear_VocalLeave | 325633464 |
+| 817 | CAMP_GoblinHuntCelebration_SD_ROM_NightWithShadowheart_WaterfallSweetener_A | 207254498 |
 | 818 | GOB_GoblinPriest_Branding_AmbUnMute |  |
-| 819 | GOB_RaiderChieftain_ScryingEye_Movement_B |  |
-| 820 | UND_DuergarCamp_RotheDiscussion_RotheVoice01 |  |
-| 821 | Camp_Mizora_SD_ROM_MizoraFlameStartB |  |
-| 822 | PLA_ZhentDungeon_Zhent02_Stage1_LeverBackground |  |
-| 823 | UND_PetrifiedDrow_Wizard_DustFalls |  |
-| 824 | CAMP_Wyll_CRD_Act3Romance_ROM_DanceAlone_Foley_A |  |
-| 825 | Camp_Mizora_SD_ROM_MizoraPortalLoop |  |
-| 826 | Camp_Mizora_SD_ROM_SFX_PlayerLust |  |
-| 827 | CAMP_GaleTressymJoin_SD_H |  |
-| 828 | CAMP_Laezel_ROM_Romance3_MorningIVB_HandGrab |  |
-| 829 | GOB_GoblinPriest_Branding_Darkness |  |
-| 830 | DEN_DruidLair_FrescoFoundingGrove_WaterDrip_D |  |
-| 831 | DEN_Apprentice_WoundedBird_WeakBreathing_lp |  |
-| 832 | DEN_Apprentice_WoundedBird_WeakBreathing_end_lp |  |
-| 833 | PLA_GithChokepoint_ConfrontationLaezel_DragonGrowl_B |  |
-| 834 | PLA_TavernInvestigation_DesireDoor_DoorBang02 |  |
-| 835 | DEN_AttackOnDen_RaidersArriveBeforeFight_m_GoblinScream |  |
-| 836 | CAMP_DarkUrge_MurderOfAlfira_SD_BloodOnHands_Handwash_A |  |
-| 837 | CAMP_Gale_CRD_SpellTeaching2_GaleIncantation |  |
-| 838 | DEN_AttackOnDen_RaidersArriveBeforeFight_m_GateOpen |  |
-| 839 | FOR_OwlBear_Screech_B |  |
-| 840 | CAMP_Gale_Tressym_CRD_LastNightAlive_FollowedMystra_OpenLetter_A |  |
-| 841 | CAMP_Wyll_CRD_Act3Romance_ROM_Kiss_B |  |
-| 842 | CRA_LaezelWakingUp_Throbbing |  |
-| 843 | DEN_DruidLair_FrescoVictory_WaterDrip_C |  |
-| 844 | CAMP_OrinAbduction_CFM_Laezel_BloodDrippingStop |  |
-| 845 | UND_DuergarCamp_RotheDiscussion_RotheVoice04 |  |
-| 846 | CAMP_SchoolOgres_CFM_DebtCollection_E |  |
-| 847 | Camp_Mizora_SD_ROM_RomanceMizoraFireOrgasm |  |
-| 848 | DEN_DruidAttack_ElevatorBear_Foot_C |  |
-| 849 | TUT_Lab_TrappedDevourer_ManStruggle_F |  |
+| 819 | GOB_RaiderChieftain_ScryingEye_Movement_B | 350124473 |
+| 820 | UND_DuergarCamp_RotheDiscussion_RotheVoice01 | 954411363 |
+| 821 | Camp_Mizora_SD_ROM_MizoraFlameStartB | 525072734 |
+| 822 | PLA_ZhentDungeon_Zhent02_Stage1_LeverBackground | 856882208 |
+| 823 | UND_PetrifiedDrow_Wizard_DustFalls | 596554705 |
+| 824 | CAMP_Wyll_CRD_Act3Romance_ROM_DanceAlone_Foley_A | 88969988 |
+| 825 | Camp_Mizora_SD_ROM_MizoraPortalLoop | 1050504371 |
+| 826 | Camp_Mizora_SD_ROM_SFX_PlayerLust | 739096761 |
+| 827 | CAMP_GaleTressymJoin_SD_H | 480627338 |
+| 828 | CAMP_Laezel_ROM_Romance3_MorningIVB_HandGrab | 96634935 |
+| 829 | GOB_GoblinPriest_Branding_Darkness | 701271956 |
+| 830 | DEN_DruidLair_FrescoFoundingGrove_WaterDrip_D | 770058867 |
+| 831 | DEN_Apprentice_WoundedBird_WeakBreathing_lp | 306330373 |
+| 832 | DEN_Apprentice_WoundedBird_WeakBreathing_end_lp | 306330373 |
+| 833 | PLA_GithChokepoint_ConfrontationLaezel_DragonGrowl_B | 938038983 |
+| 834 | PLA_TavernInvestigation_DesireDoor_DoorBang02 | 273773560 |
+| 835 | DEN_AttackOnDen_RaidersArriveBeforeFight_m_GoblinScream | 729874561 |
+| 836 | CAMP_DarkUrge_MurderOfAlfira_SD_BloodOnHands_Handwash_A | 846948524 |
+| 837 | CAMP_Gale_CRD_SpellTeaching2_GaleIncantation | 935985187 |
+| 838 | DEN_AttackOnDen_RaidersArriveBeforeFight_m_GateOpen | 941328198 |
+| 839 | FOR_OwlBear_Screech_B | 587842060 |
+| 840 | CAMP_Gale_Tressym_CRD_LastNightAlive_FollowedMystra_OpenLetter_A | 288614148 |
+| 841 | CAMP_Wyll_CRD_Act3Romance_ROM_Kiss_B | 75905874 |
+| 842 | CRA_LaezelWakingUp_Throbbing | 172397167 |
+| 843 | DEN_DruidLair_FrescoVictory_WaterDrip_C | 15819208 |
+| 844 | CAMP_OrinAbduction_CFM_Laezel_BloodDrippingStop | 616750944 |
+| 845 | UND_DuergarCamp_RotheDiscussion_RotheVoice04 | 16192358 |
+| 846 | CAMP_SchoolOgres_CFM_DebtCollection_E | 1005669438 |
+| 847 | Camp_Mizora_SD_ROM_RomanceMizoraFireOrgasm | 528339211 |
+| 848 | DEN_DruidAttack_ElevatorBear_Foot_C | 65115214 |
+| 849 | TUT_Lab_TrappedDevourer_ManStruggle_F | 135139619 |
 | 850 | Wyll_Recruitment_PostEA_MuteSword |  |
-| 851 | DEN_DruidAttack_LINE_DruidToCombat_DruidStaffWhooshA |  |
-| 852 | Camp_Mizora_SD_ROM_SFX_PlayerPicksStygia |  |
-| 853 | CAMP_BurningUpForYou_CFM_ROM_GetUp |  |
-| 854 | Camp_Mizora_SD_ROM_BeforeRomanceMizoraFOLC |  |
-| 855 | UND_UnfortunateGnome_AxeRock02 |  |
-| 856 | CAMP_Gale_Tressym_CRD_LastNightAlive_FollowedMystra_WingMovement_A |  |
-| 857 | CAMP_GoblinHuntCelebration_SD_ROM_NightWithShadowheart_PlayerLowersCup |  |
-| 858 | DEN_ShadowDruid_SnakesCourt_KhagaHeadFoley_second |  |
-| 859 | UND_PetrifiedDrow_Wizard_PocketSearch |  |
-| 860 | DEN_TrainingKids_OM_Wyll_AOM_Child3VoiceB |  |
-| 861 | DEN_AttackOnDen_MindMeldAfterCombat_WoodGate_LoopStop |  |
-| 862 | DEN_AttackOnDen_RaidersArriveBeforeFight_GobVox_E |  |
-| 863 | UND_MonkAmulet_EquipAmulet_Foley_PutAway |  |
-| 864 | CRA_LaezelWakingUp_Tadpole |  |
-| 865 | CAMP_Karlach_SD_ROM_ForgingOfTheHeart_KissA |  |
-| 866 | CAMP_DaisyCourseCorrection_AvD_Sit |  |
-| 867 | CAMP_GoblinHuntCelebration_ParentsAndDruidLeader_KomiraKnifePullOut |  |
-| 868 | FOR_PriestOfTheConqueringGod_Cultists_Move_Dirt01 |  |
-| 869 | CAMP_DaisyMissionStatement_AvD_DreamEnter |  |
-| 870 | CAMP_AstarionHunger_IVB_SCO_Avatar_Choice_Spit |  |
-| 871 | CAMP_BurningUpForYou_CFM_ROM_Whisper |  |
-| 872 | CAMP_MizorasJudgement_CFM_LeashWyll |  |
-| 873 | CAMP_OrinAbduction_CFM_Laezel_LowerKnife |  |
-| 874 | GOB_TempleAccess_CINE_ClimbUp_AddLadder |  |
-| 875 | CAMP_Wyll_MizoraFirstContact_SD_MizoraAppear |  |
-| 876 | DEN_DruidAttack_LINE_DruidToCombat_TieflingFoleyStrikeA |  |
-| 877 | CAMP_Laezel_VlaakithVisit_CFM_LaezelAvatar_Stop_Hologram_Loop_A |  |
-| 878 | DEN_GuardedEntrance_Guard2_BearRoar |  |
+| 851 | DEN_DruidAttack_LINE_DruidToCombat_DruidStaffWhooshA | 522858477 |
+| 852 | Camp_Mizora_SD_ROM_SFX_PlayerPicksStygia | 734848381 |
+| 853 | CAMP_BurningUpForYou_CFM_ROM_GetUp | 762256283 |
+| 854 | Camp_Mizora_SD_ROM_BeforeRomanceMizoraFOLC | 196413023 |
+| 855 | UND_UnfortunateGnome_AxeRock02 | 583027877 |
+| 856 | CAMP_Gale_Tressym_CRD_LastNightAlive_FollowedMystra_WingMovement_A | 333435887 |
+| 857 | CAMP_GoblinHuntCelebration_SD_ROM_NightWithShadowheart_PlayerLowersCup | 25612533 |
+| 858 | DEN_ShadowDruid_SnakesCourt_KhagaHeadFoley_second | 386833609 |
+| 859 | UND_PetrifiedDrow_Wizard_PocketSearch | 656450254 |
+| 860 | DEN_TrainingKids_OM_Wyll_AOM_Child3VoiceB | 820055196 |
+| 861 | DEN_AttackOnDen_MindMeldAfterCombat_WoodGate_LoopStop | 413739115, 896405618, 343222550, 1011279863, 38165063, 796385554, 599817000, 409630690 |
+| 862 | DEN_AttackOnDen_RaidersArriveBeforeFight_GobVox_E | 40075949 |
+| 863 | UND_MonkAmulet_EquipAmulet_Foley_PutAway | 235904764 |
+| 864 | CRA_LaezelWakingUp_Tadpole | 619757014 |
+| 865 | CAMP_Karlach_SD_ROM_ForgingOfTheHeart_KissA | 643633860 |
+| 866 | CAMP_DaisyCourseCorrection_AvD_Sit | 185799861 |
+| 867 | CAMP_GoblinHuntCelebration_ParentsAndDruidLeader_KomiraKnifePullOut | 404019464 |
+| 868 | FOR_PriestOfTheConqueringGod_Cultists_Move_Dirt01 | 6732758 |
+| 869 | CAMP_DaisyMissionStatement_AvD_DreamEnter | 104304663 |
+| 870 | CAMP_AstarionHunger_IVB_SCO_Avatar_Choice_Spit | 569882336 |
+| 871 | CAMP_BurningUpForYou_CFM_ROM_Whisper | 311457207 |
+| 872 | CAMP_MizorasJudgement_CFM_LeashWyll | 1002967166 |
+| 873 | CAMP_OrinAbduction_CFM_Laezel_LowerKnife | 918846145 |
+| 874 | GOB_TempleAccess_CINE_ClimbUp_AddLadder | 322463769 |
+| 875 | CAMP_Wyll_MizoraFirstContact_SD_MizoraAppear | 1039852476 |
+| 876 | DEN_DruidAttack_LINE_DruidToCombat_TieflingFoleyStrikeA | 570933870 |
+| 877 | CAMP_Laezel_VlaakithVisit_CFM_LaezelAvatar_Stop_Hologram_Loop_A | 34115490 |
+| 878 | DEN_GuardedEntrance_Guard2_BearRoar | 692131748 |
 | 879 | HAG_Hagspawn_Husband_Feet_B |  |
-| 880 | FOR_OwlBear_HeavyMove_Approach |  |
-| 881 | ORI_Karlach_AvatarOverdrive_Overdrive_Loop_Stop |  |
-| 882 | CAMP_AstarionHunger_IVB_SCO_Avatar_Choice_PushOffFoley |  |
-| 883 | CAMP_DarkUrge_KilledIsobel_SD_SpellSummonCircle |  |
-| 884 | Camp_Mizora_SD_ROM_SFX_PlayerPicksDis |  |
-| 885 | CAMP_DarkUrge_KilledIsobel_SD_PlayerReaction |  |
-| 886 | UND_DuergarCamp_RotheDiscussion_RotheVoice03 |  |
-| 887 | GOB_GoblinPriest_Branding_DarkWhoosh |  |
-| 888 | CAMP_WyllConfrontation_NotRecruited_CFM_RecallBattle_C |  |
-| 889 | FOR_OwlBear__HeavyPaws_01 |  |
-| 890 | CAMP_OrinAbduction_CFM_Yenna_ThrowFood |  |
-| 891 | DEN_DruidAttack_LINE_DruidToCombat_TieflingDaggerUnsheath |  |
-| 892 | CAMP_GoblinHuntCelebration_SD_ROM_NightWithDrow_PlayLegOver |  |
-| 893 | CAMP_Shadowheart_IVB_CFM_LaezelFight_Ground_Punch |  |
-| 894 | CAMP_GoblinHuntCelebration_ParentsAndDruidLeader_KaghaStabbed_B |  |
-| 895 | CAMP_GoblinHuntCelebration_SC_NightWithLaezel_PullHand |  |
-| 896 | UND_DuergarCamp_Checkpoint_DockImpact |  |
-| 897 | CAMP_DarkUrge_Bloodwedding_SD_PlayerGetUp |  |
+| 880 | FOR_OwlBear_HeavyMove_Approach | 57143428 |
+| 881 | ORI_Karlach_AvatarOverdrive_Overdrive_Loop_Stop | 697388524 |
+| 882 | CAMP_AstarionHunger_IVB_SCO_Avatar_Choice_PushOffFoley | 854275058 |
+| 883 | CAMP_DarkUrge_KilledIsobel_SD_SpellSummonCircle | 67941751 |
+| 884 | Camp_Mizora_SD_ROM_SFX_PlayerPicksDis | 580845007 |
+| 885 | CAMP_DarkUrge_KilledIsobel_SD_PlayerReaction | 776284298 |
+| 886 | UND_DuergarCamp_RotheDiscussion_RotheVoice03 | 561462378 |
+| 887 | GOB_GoblinPriest_Branding_DarkWhoosh | 622776653 |
+| 888 | CAMP_WyllConfrontation_NotRecruited_CFM_RecallBattle_C | 405399366 |
+| 889 | FOR_OwlBear__HeavyPaws_01 | 853166741 |
+| 890 | CAMP_OrinAbduction_CFM_Yenna_ThrowFood | 673546356 |
+| 891 | DEN_DruidAttack_LINE_DruidToCombat_TieflingDaggerUnsheath | 466720091 |
+| 892 | CAMP_GoblinHuntCelebration_SD_ROM_NightWithDrow_PlayLegOver | 704050836 |
+| 893 | CAMP_Shadowheart_IVB_CFM_LaezelFight_Ground_Punch | 792970209 |
+| 894 | CAMP_GoblinHuntCelebration_ParentsAndDruidLeader_KaghaStabbed_B | 284119057 |
+| 895 | CAMP_GoblinHuntCelebration_SC_NightWithLaezel_PullHand | 98505443 |
+| 896 | UND_DuergarCamp_Checkpoint_DockImpact | 770570713 |
+| 897 | CAMP_DarkUrge_Bloodwedding_SD_PlayerGetUp | 814838292 |
 | 898 | HAG_Hagspawn_Husband_Feet_D2 |  |
-| 899 | CAMP_OrinAbduction_CFM_Halsin_KnifeThrow |  |
-| 900 | CAMP_WyllConfrontation_NotRecruited_CFM_RecallBattle_A |  |
-| 901 | Camp_Mizora_SD_ROM_MizoraEmerges |  |
-| 902 | FOR_PriestOfTheConqueringGod_Cultists_Move10 |  |
+| 899 | CAMP_OrinAbduction_CFM_Halsin_KnifeThrow | 688401701 |
+| 900 | CAMP_WyllConfrontation_NotRecruited_CFM_RecallBattle_A | 42711083 |
+| 901 | Camp_Mizora_SD_ROM_MizoraEmerges | 476084495 |
+| 902 | FOR_PriestOfTheConqueringGod_Cultists_Move10 | 779228080 |
 | 903 | DEN_AttackOnDen_MindMeldAfterCombat_MM_MixOutro |  |
-| 904 | CAMP_GaleTressymJoin_SD_A |  |
-| 905 | CAMP_GoblinHuntCelebration_SD_ROM_NightWithShadowheart_SHBottleDown |  |
-| 906 | GOB_ChickenChase_Owlbear_VocalIdle_C |  |
-| 907 | FOR_PriestOfTheConqueringGod_Cultists_GrassMove04 |  |
-| 908 | Wyll_Recruitment_PostEA_KidStepC |  |
-| 909 | UND_UnfortunateGnome_AxeRock01 |  |
-| 910 | GOB_TempleAccess_CINE_ClimbUp_SoundscapeSfx |  |
-| 911 | GOB_ChickenChase_Owlbear_VocalScreech_B |  |
-| 912 | CAMP_Wyll_CRD_Act3Romance_ROM_Foley_Kneel_A |  |
-| 913 | TUT_Lab_TrappedDevourer_BrainJump |  |
-| 914 | CAMP_Astarion_SD_ROM_BlackMassAftermath_Astarion_Grab |  |
-| 915 | DEN_DruidLair_FrescoFoundingGrove_WaterDrip_E |  |
-| 916 | DEN_DruidAttack_LINE_DruidToCombat_TieflingCollapseFoleyA |  |
-| 917 | DEN_Apprentice_Bird_Hover_B |  |
-| 918 | FOR_OwlBear_Rumble_B |  |
+| 904 | CAMP_GaleTressymJoin_SD_A | 1053902905 |
+| 905 | CAMP_GoblinHuntCelebration_SD_ROM_NightWithShadowheart_SHBottleDown | 309579582 |
+| 906 | GOB_ChickenChase_Owlbear_VocalIdle_C | 587531226 |
+| 907 | FOR_PriestOfTheConqueringGod_Cultists_GrassMove04 | 768539734 |
+| 908 | Wyll_Recruitment_PostEA_KidStepC | 528252963 |
+| 909 | UND_UnfortunateGnome_AxeRock01 | 966901743 |
+| 910 | GOB_TempleAccess_CINE_ClimbUp_SoundscapeSfx | 641736090 |
+| 911 | GOB_ChickenChase_Owlbear_VocalScreech_B | 53427039 |
+| 912 | CAMP_Wyll_CRD_Act3Romance_ROM_Foley_Kneel_A | 198302218 |
+| 913 | TUT_Lab_TrappedDevourer_BrainJump | 1072727496 |
+| 914 | CAMP_Astarion_SD_ROM_BlackMassAftermath_Astarion_Grab | 169755920 |
+| 915 | DEN_DruidLair_FrescoFoundingGrove_WaterDrip_E | 614146919 |
+| 916 | DEN_DruidAttack_LINE_DruidToCombat_TieflingCollapseFoleyA | 992413680 |
+| 917 | DEN_Apprentice_Bird_Hover_B | 994743988 |
+| 918 | FOR_OwlBear_Rumble_B | 442277363 |
 | 919 | PLA_ZhentDungeon_Dog_02_DogPant | 765463699, 1004162135 |
-| 920 | CAMP_OrinAbduction_CFM_Halsin_KnifeSlice |  |
-| 921 | Camp_Mizora_SD_ROM_MizoraCastA |  |
-| 922 | CAMP_Night3_CRD_Astarion_SitUp |  |
-| 923 | HAG_Hagspawn_Husband_Body_A |  |
-| 924 | PLA_WyllConfrontation_OM_Wyll_COM_KarlachFire_LoopStop |  |
-| 925 | CAMP_DaisyCourseCorrection_AvD_ButtMove_A |  |
-| 926 | CAMP_WyllConfrontation_NotRecruited_CFM_RecallBattle_B |  |
-| 927 | CAMP_Gale_CRD_SpellTeaching2_VFXBurst |  |
-| 928 | FOR_PriestOfTheConqueringGod_Cultists_GrassMove02 |  |
-| 929 | GOB_Checkpoint_Worg_002_Footstep_D |  |
-| 930 | DEN_DruidAttack_ElevatorBear_Foot_D |  |
-| 931 | UND_DuergarCamp_Rothe_01_Chew01 |  |
-| 932 | CAMP_Laezel_VlaakithVisit_CFM_LaezelCom_Hologram_Loop_Stop |  |
-| 933 | Camp_Mizora_SD_ROM_MizoraFlameColourChange | 851172925, 572986613, 562087983, 909605177 |
-| 934 | UND_ClericPetGrave_FlowersWind |  |
-| 935 | FOR_OwlBear_Growl_Answer |  |
-| 936 | FOR_OwlBear_Tread_A |  |
-| 937 | GOB_GoblinPriest_Branding_BrandingStop |  |
-| 938 | CAMP_Laezel_ROM_SD_Romance2_WokenUpByLaezel_LaezelStandsUp_A |  |
-| 939 | CAMP_GoblinHuntCelebration_SD_ROM_NightWithDrow_FelaB |  |
-| 940 | CAMP_OrinAbduction_CFM_Halsin_BearVocal_D |  |
-| 941 | UND_DuergarCamp_Rothe_03_Huff |  |
-| 942 | Camp_Mizora_SD_ROM_SFX_SpaceWarpActivate |  |
-| 943 | Wyll_Recruitment_PostEA_WyllStep_B |  |
-| 944 | CAMP_GoblinHuntCelebration_SD_ROM_NightWithShadowheart_SHSwirlIdle_A |  |
-| 945 | TUT_Start_OM_Shadowheart_AOM_ArmourFoley3 |  |
-| 946 | CAMP_Shadowheart_IVB_CFM_LaezelFight_Rock_Pickup_Soft |  |
-| 947 | CAMP_VampireAmbush_SCO_Avatar_AureliaStepLiftA |  |
-| 948 | FOR_OwlBear_Paws_A2 |  |
-| 949 | Camp_Mizora_SD_ROM_SFX_AfterRomanceMizoraWingFlap |  |
-| 950 | DEN_AttackOnDen_MindMeldAfterCombat_ArmourFoley_C |  |
-| 951 | DEN_DruidAttack_LINE_DruidToCombat_DruidStaffWhooshD |  |
-| 952 | CAMP_OrinAbduction_CFM_Halsin_KnifeDraw |  |
-| 953 | CAMP_Laezel_VlaakithVisit_CFM_LaezelCom_HologramFlicker_A |  |
-| 954 | CAMP_Karlach_ROM_CoolingDownForYou_Spark |  |
-| 955 | UND_DuergarCamp_RotheDiscussion_RotheVoice10 |  |
-| 956 | CAMP_GoblinHuntCelebration_CRD_Karlach_Engine |  |
-| 957 | CAMP_SchoolOgres_CFM_DebtCollection_G |  |
-| 958 | PLA_WyllConfrontation_OM_Wyll_COM_KarlachFlashBack_SnapOut |  |
-| 959 | DEN_TrainingKids_OM_Wyll_AOM_Child2FoleyA |  |
-| 960 | GOB_VoloBallad_Volo_Massacre_PocketOut |  |
-| 961 | GOB_BattleStations_WarDrum_SmallRockfall |  |
-| 962 | FOR_PriestOfTheConqueringGod_Cultists_GrassMove11 |  |
-| 963 | DEN_DruidAttack_LINE_DruidToCombat_DruidTripleStrikeImpactE |  |
-| 964 | CAMP_NightsongShadowheartVisit_CFM_NightsongStaffOffer |  |
-| 965 | CAMP_DaisyCourseCorrection_AvD_Pat |  |
-| 966 | UND_MyconidCircle_SocietyOfBrilliance_MindFlayer_TurnsBack_A |  |
-| 967 | CAMP_AstarionHunger_IVB_SCO_Avatar_Choice_BiteStinger |  |
-| 968 | Camp_Mizora_SD_ROM_SFX_MizoraMagicStrip |  |
-| 969 | GOB_Checkpoint_Worg_002_Footstep_A |  |
-| 970 | GOB_Checkpoint_Worg_002_Footstep_E |  |
-| 971 | Camp_Mizora_SD_ROM_SFX_PlayerPicksMaladomini |  |
-| 972 | DEN_AttackOnDen_MindMeldAfterCombat_WoodGate_Open |  |
-| 973 | CAMP_GoblinHuntCelebration_ParentsAndDruidLeader_KaghaBodyfall |  |
-| 974 | FOR_OwlBear_LastCub_FoleyWalk |  |
-| 975 | CAMP_GoblinHuntCelebration_SD_ROM_NightWithAstarion_TreeHit |  |
-| 976 | CAMP_Shadowheart_DreamReflection_SD_H |  |
+| 920 | CAMP_OrinAbduction_CFM_Halsin_KnifeSlice | 742144728 |
+| 921 | Camp_Mizora_SD_ROM_MizoraCastA | 323393064 |
+| 922 | CAMP_Night3_CRD_Astarion_SitUp | 654615369 |
+| 923 | HAG_Hagspawn_Husband_Body_A | 202677832 |
+| 924 | PLA_WyllConfrontation_OM_Wyll_COM_KarlachFire_LoopStop | 526438167 |
+| 925 | CAMP_DaisyCourseCorrection_AvD_ButtMove_A | 475464893 |
+| 926 | CAMP_WyllConfrontation_NotRecruited_CFM_RecallBattle_B | 522292786 |
+| 927 | CAMP_Gale_CRD_SpellTeaching2_VFXBurst | 670625288 |
+| 928 | FOR_PriestOfTheConqueringGod_Cultists_GrassMove02 | 365235067 |
+| 929 | GOB_Checkpoint_Worg_002_Footstep_D | 22116754 |
+| 930 | DEN_DruidAttack_ElevatorBear_Foot_D | 977625048 |
+| 931 | UND_DuergarCamp_Rothe_01_Chew01 | 638611102 |
+| 932 | CAMP_Laezel_VlaakithVisit_CFM_LaezelCom_Hologram_Loop_Stop | 176770646 |
+| 933 | Camp_Mizora_SD_ROM_MizoraFlameColourChange | 909605177, 572986613, 851172925, 562087983 |
+| 934 | UND_ClericPetGrave_FlowersWind | 567583802 |
+| 935 | FOR_OwlBear_Growl_Answer | 726080421 |
+| 936 | FOR_OwlBear_Tread_A | 755447375 |
+| 937 | GOB_GoblinPriest_Branding_BrandingStop | 652244299, 920997447, 682120108 |
+| 938 | CAMP_Laezel_ROM_SD_Romance2_WokenUpByLaezel_LaezelStandsUp_A | 373037499 |
+| 939 | CAMP_GoblinHuntCelebration_SD_ROM_NightWithDrow_FelaB | 194066271 |
+| 940 | CAMP_OrinAbduction_CFM_Halsin_BearVocal_D | 794810339 |
+| 941 | UND_DuergarCamp_Rothe_03_Huff | 856350312 |
+| 942 | Camp_Mizora_SD_ROM_SFX_SpaceWarpActivate | 60501896 |
+| 943 | Wyll_Recruitment_PostEA_WyllStep_B | 551785165 |
+| 944 | CAMP_GoblinHuntCelebration_SD_ROM_NightWithShadowheart_SHSwirlIdle_A | 180064846 |
+| 945 | TUT_Start_OM_Shadowheart_AOM_ArmourFoley3 | 529665157 |
+| 946 | CAMP_Shadowheart_IVB_CFM_LaezelFight_Rock_Pickup_Soft | 981063722 |
+| 947 | CAMP_VampireAmbush_SCO_Avatar_AureliaStepLiftA | 902026326 |
+| 948 | FOR_OwlBear_Paws_A2 | 961342015 |
+| 949 | Camp_Mizora_SD_ROM_SFX_AfterRomanceMizoraWingFlap | 153509026 |
+| 950 | DEN_AttackOnDen_MindMeldAfterCombat_ArmourFoley_C | 915463076 |
+| 951 | DEN_DruidAttack_LINE_DruidToCombat_DruidStaffWhooshD | 452217930 |
+| 952 | CAMP_OrinAbduction_CFM_Halsin_KnifeDraw | 648166681 |
+| 953 | CAMP_Laezel_VlaakithVisit_CFM_LaezelCom_HologramFlicker_A | 866200970 |
+| 954 | CAMP_Karlach_ROM_CoolingDownForYou_Spark | 167878982 |
+| 955 | UND_DuergarCamp_RotheDiscussion_RotheVoice10 | 109753078 |
+| 956 | CAMP_GoblinHuntCelebration_CRD_Karlach_Engine | 361480334 |
+| 957 | CAMP_SchoolOgres_CFM_DebtCollection_G | 276442706 |
+| 958 | PLA_WyllConfrontation_OM_Wyll_COM_KarlachFlashBack_SnapOut | 502768517 |
+| 959 | DEN_TrainingKids_OM_Wyll_AOM_Child2FoleyA | 824820530 |
+| 960 | GOB_VoloBallad_Volo_Massacre_PocketOut | 980836650 |
+| 961 | GOB_BattleStations_WarDrum_SmallRockfall | 769802568 |
+| 962 | FOR_PriestOfTheConqueringGod_Cultists_GrassMove11 | 804843683 |
+| 963 | DEN_DruidAttack_LINE_DruidToCombat_DruidTripleStrikeImpactE | 735459067 |
+| 964 | CAMP_NightsongShadowheartVisit_CFM_NightsongStaffOffer | 219745033 |
+| 965 | CAMP_DaisyCourseCorrection_AvD_Pat | 299845775 |
+| 966 | UND_MyconidCircle_SocietyOfBrilliance_MindFlayer_TurnsBack_A | 92492290 |
+| 967 | CAMP_AstarionHunger_IVB_SCO_Avatar_Choice_BiteStinger | 580369487 |
+| 968 | Camp_Mizora_SD_ROM_SFX_MizoraMagicStrip | 481059326 |
+| 969 | GOB_Checkpoint_Worg_002_Footstep_A | 198710139 |
+| 970 | GOB_Checkpoint_Worg_002_Footstep_E | 364496861 |
+| 971 | Camp_Mizora_SD_ROM_SFX_PlayerPicksMaladomini | 383668756 |
+| 972 | DEN_AttackOnDen_MindMeldAfterCombat_WoodGate_Open | 193137702 |
+| 973 | CAMP_GoblinHuntCelebration_ParentsAndDruidLeader_KaghaBodyfall | 451290665 |
+| 974 | FOR_OwlBear_LastCub_FoleyWalk | 473289695 |
+| 975 | CAMP_GoblinHuntCelebration_SD_ROM_NightWithAstarion_TreeHit | 365163597 |
+| 976 | CAMP_Shadowheart_DreamReflection_SD_H | 92428570 |
 | 977 | Items_Objects_Destroy_Necklace_Mute |  |
-| 978 | CAMP_DarkUrge_MurderOfAlfira_SD_BloodOnHands_SensesBack |  |
-| 979 | TUT_LowerDeck_AfterImpFight_ImpFlyA |  |
-| 980 | GOB_DrunkGoblin_FistFight_ArmBrush02 |  |
-| 981 | DEN_DruidAttack_ElevatorBear_Foot_B |  |
-| 982 | CAMP_Shadowheart_IVB_CFM_LaezelFight_InfernalBox_Drop_Ground |  |
-| 983 | UND_FearfulRothe_Rothe_002_Bellow_01 | 1029816007, 9787739, 37298422 |
-| 984 | PLA_Refugee_001_PostEA_SkullGrabOut |  |
-| 985 | TUT_LowerDeck_AfterImpFight_Jump |  |
-| 986 | DEN_DruidPet_002_Wolf_Foley_Lay |  |
-| 987 | CAMP_Wyll_CRD_Act3Romance_ROM_ImpactMovement_A |  |
-| 988 | DEN_DruidLair_FrescoVictory_WaterDrip_B |  |
-| 989 | CAMP_Astarion_SD_ROM_BlackMassAftermath_Astarion_Kiss_Single |  |
-| 990 | CAMP_Laezel_VlaakithVisit_CFM_LaezelAvatar_E |  |
-| 991 | CAMP_Laezel_VossCampConfrontation_SCO_LaezelCom_HandleFoley |  |
-| 992 | CAMP_OrinAbduction_CFM_Laezel_ChildScreamB |  |
-| 993 | CAMP_MizorasJudgement_CFM_PortalAppearance |  |
-| 994 | CAMP_DarkUrge_KilledIsobel_SD_ButlerImpaled_B |  |
-| 995 | CAMP_Karlach_SD_ROM_ForgingOfTheHeart_KissB |  |
-| 996 | UND_ElevatorGuards_CupGrab |  |
-| 997 | PLA_Refugee_001_PostEA_SkullGrab |  |
-| 998 | TUT_LowerDeck_AfterImpFight_ImpEatingB |  |
-| 999 | Camp_Mizora_SD_ROM_AfterRomanceMizoraWingFlap |  |
-| 1000 | CAMP_Laezel_VlaakithVisit_CFM_LaezelAvatar_A |  |
-| 1001 | CAMP_GoblinHuntCelebration_SD_ROM_NightWithDrow_MinArmNeck |  |
-| 1002 | GOB_Festivities_Goblin004_DrinkSlosh_A |  |
-| 1003 | Camp_Mizora_SD_ROM_MizoraMagicStrip |  |
-| 1004 | GOB_ShadowHeart_Recruitment_Gob_PocketIn |  |
-| 1005 | CAMP_DaisyCourseCorrection_AvD_Headache |  |
-| 1006 | CAMP_WyllConfrontation_NotRecruited_CFM_StopRecallBattle_B |  |
-| 1007 | HAG_GurHunter_D_Steps_A | 421430244, 549702221, 953693412, 871907998, 930762700 |
-| 1008 | CAMP_GoblinHuntCelebration_SD_ROM_NightWithShadowheart_SHSitWIthMeSwirl |  |
-| 1009 | CAMP_VampireAmbush_SCO_Avatar_LeonSneakStepB |  |
-| 1010 | DEN_DruidAttack_LINE_DruidToCombat_DruidStaffWhooshC |  |
-| 1011 | GOB_TempleAccess_CINE_ClimbUp_AllSound |  |
-| 1012 | GOB_RaiderChieftain_ScryingEye_B |  |
+| 978 | CAMP_DarkUrge_MurderOfAlfira_SD_BloodOnHands_SensesBack | 213742451 |
+| 979 | TUT_LowerDeck_AfterImpFight_ImpFlyA | 435310822 |
+| 980 | GOB_DrunkGoblin_FistFight_ArmBrush02 | 323331454 |
+| 981 | DEN_DruidAttack_ElevatorBear_Foot_B | 859742662 |
+| 982 | CAMP_Shadowheart_IVB_CFM_LaezelFight_InfernalBox_Drop_Ground | 848777045 |
+| 983 | UND_FearfulRothe_Rothe_002_Bellow_01 | 37298422, 9787739, 1029816007 |
+| 984 | PLA_Refugee_001_PostEA_SkullGrabOut | 211810475 |
+| 985 | TUT_LowerDeck_AfterImpFight_Jump | 516645256 |
+| 986 | DEN_DruidPet_002_Wolf_Foley_Lay | 855310517 |
+| 987 | CAMP_Wyll_CRD_Act3Romance_ROM_ImpactMovement_A | 893045220 |
+| 988 | DEN_DruidLair_FrescoVictory_WaterDrip_B | 874939235 |
+| 989 | CAMP_Astarion_SD_ROM_BlackMassAftermath_Astarion_Kiss_Single | 438833518 |
+| 990 | CAMP_Laezel_VlaakithVisit_CFM_LaezelAvatar_E | 869589304 |
+| 991 | CAMP_Laezel_VossCampConfrontation_SCO_LaezelCom_HandleFoley | 799058473 |
+| 992 | CAMP_OrinAbduction_CFM_Laezel_ChildScreamB | 772910370 |
+| 993 | CAMP_MizorasJudgement_CFM_PortalAppearance | 841766070 |
+| 994 | CAMP_DarkUrge_KilledIsobel_SD_ButlerImpaled_B | 994246661 |
+| 995 | CAMP_Karlach_SD_ROM_ForgingOfTheHeart_KissB | 573034186 |
+| 996 | UND_ElevatorGuards_CupGrab | 652437895 |
+| 997 | PLA_Refugee_001_PostEA_SkullGrab | 453141686 |
+| 998 | TUT_LowerDeck_AfterImpFight_ImpEatingB | 36438514 |
+| 999 | Camp_Mizora_SD_ROM_AfterRomanceMizoraWingFlap | 328213145 |
+| 1000 | CAMP_Laezel_VlaakithVisit_CFM_LaezelAvatar_A | 502959968 |
+| 1001 | CAMP_GoblinHuntCelebration_SD_ROM_NightWithDrow_MinArmNeck | 988897596 |
+| 1002 | GOB_Festivities_Goblin004_DrinkSlosh_A | 1004766767 |
+| 1003 | Camp_Mizora_SD_ROM_MizoraMagicStrip | 117684674 |
+| 1004 | GOB_ShadowHeart_Recruitment_Gob_PocketIn | 78663602 |
+| 1005 | CAMP_DaisyCourseCorrection_AvD_Headache | 891878208 |
+| 1006 | CAMP_WyllConfrontation_NotRecruited_CFM_StopRecallBattle_B | 522292786 |
+| 1007 | HAG_GurHunter_D_Steps_A | 953693412, 549702221, 421430244, 871907998, 930762700 |
+| 1008 | CAMP_GoblinHuntCelebration_SD_ROM_NightWithShadowheart_SHSitWIthMeSwirl | 566605083 |
+| 1009 | CAMP_VampireAmbush_SCO_Avatar_LeonSneakStepB | 64374342 |
+| 1010 | DEN_DruidAttack_LINE_DruidToCombat_DruidStaffWhooshC | 433783582 |
+| 1011 | GOB_TempleAccess_CINE_ClimbUp_AllSound | 4116669 |
+| 1012 | GOB_RaiderChieftain_ScryingEye_B | 724357610 |
 | 1013 | CAMP_Astarion_SD_ROM_BlackMassAftermath_Astarion_Dagger_Carve_Big | 521190379, 1036045794 |
-| 1014 | CAMP_VampireAmbush_SCO_Avatar_LeonSneakStepA |  |
-| 1015 | DEN_ShadowDruid_SnakesCourt_DruidGrabFoley |  |
-| 1016 | DEN_DruidAttack_LINE_DruidToCombat_TieflingDaggerWhooshA |  |
-| 1017 | CAMP_MizorasJudgement_CFM_Footsteps |  |
-| 1018 | UND_DuergarCamp_RotheDiscussion_Grunt04 |  |
-| 1019 | CAMP_Shadowheart_IVB_CFM_LaezelFight_Dagger_Fall_Dirt |  |
-| 1020 | UND_MonkAmulet_EquipAmulet_Glow_A |  |
-| 1021 | UND_DuergarRebelMason_01_HandoverB |  |
-| 1022 | DEN_GuardedEntrance_Guard2_BearRoar_01 |  |
-| 1023 | UND_DuergarCamp_Checkpoint_ShadowCrawl |  |
-| 1024 | DEN_DruidAttack_LINE_DruidToCombat_DruidStaffWhooshE |  |
-| 1025 | CAMP_OrinAbduction_CFM_Halsin_PlayerFoley_D |  |
-| 1026 | CAMP_DarkUrge_Bloodwedding_SD_SkullLoop |  |
-| 1027 | CAMP_OrinAbduction_CFM_Gale_FakeExplosion |  |
-| 1028 | Camp_Mizora_SD_ROM_SFX_SpaceWarp |  |
-| 1029 | CAMP_AstarionHunger_IVB_SCO_Avatar_Choice_Splat |  |
-| 1030 | DEN_DruidAttack_LINE_DruidToCombat_DruidStandbackFoley |  |
-| 1031 | FOR_OwlBear_Paws_A4 |  |
-| 1032 | UND_DuergarCamp_RotheDiscussion_RotheVoice06 |  |
-| 1033 | CAMP_DarkUrge_KilledIsobel_SD_ButlerSent_A |  |
-| 1034 | CAMP_Shadowheart_IVB_CFM_LaezelFight_Tadpole_Foley_Death |  |
-| 1035 | PLA_WyllConfrontation_OM_Wyll_COM_KarlachFlashBack_RunA |  |
-| 1036 | UND_MonkAmulet_EquipAmulet_Laughter_A |  |
-| 1037 | FOR_PriestOfTheConqueringGod_Cultists_GrassMove08 |  |
-| 1038 | UND_PetrifiedDrow_CINE_SpectatorReveal_Drone |  |
-| 1039 | CAMP_Shadowheart_IVB_CFM_LaezelFight_Knife_Ground_Stab_In_01 |  |
-| 1040 | TUT_DarkUrge_Start_PlayerGettingOut |  |
-| 1041 | DEN_DruidAttack_LINE_DruidToCombat_TieflingCollapseFoleyB |  |
-| 1042 | Goblin_WarDrum_Hand_B | 1062438847, 649927561, 212974708, 531258503, 457976358, 1057240931 |
-| 1043 | GOB_DrunkGoblin_FistFight_KissLong |  |
-| 1044 | UND_DarkLake_DuergarBoatAtCamp_EnterBoat |  |
-| 1045 | CAMP_GoblinHuntCelebration_Goblin001_A |  |
+| 1014 | CAMP_VampireAmbush_SCO_Avatar_LeonSneakStepA | 470588562 |
+| 1015 | DEN_ShadowDruid_SnakesCourt_DruidGrabFoley | 1058738259 |
+| 1016 | DEN_DruidAttack_LINE_DruidToCombat_TieflingDaggerWhooshA | 786669905 |
+| 1017 | CAMP_MizorasJudgement_CFM_Footsteps | 700879321 |
+| 1018 | UND_DuergarCamp_RotheDiscussion_Grunt04 | 439721861 |
+| 1019 | CAMP_Shadowheart_IVB_CFM_LaezelFight_Dagger_Fall_Dirt | 997003419 |
+| 1020 | UND_MonkAmulet_EquipAmulet_Glow_A | 60317642 |
+| 1021 | UND_DuergarRebelMason_01_HandoverB | 977824777 |
+| 1022 | DEN_GuardedEntrance_Guard2_BearRoar_01 | 692131748 |
+| 1023 | UND_DuergarCamp_Checkpoint_ShadowCrawl | 279722027 |
+| 1024 | DEN_DruidAttack_LINE_DruidToCombat_DruidStaffWhooshE | 742145673 |
+| 1025 | CAMP_OrinAbduction_CFM_Halsin_PlayerFoley_D | 267998221 |
+| 1026 | CAMP_DarkUrge_Bloodwedding_SD_SkullLoop | 1016167405 |
+| 1027 | CAMP_OrinAbduction_CFM_Gale_FakeExplosion | 912951851 |
+| 1028 | Camp_Mizora_SD_ROM_SFX_SpaceWarp | 755482699 |
+| 1029 | CAMP_AstarionHunger_IVB_SCO_Avatar_Choice_Splat | 583433721 |
+| 1030 | DEN_DruidAttack_LINE_DruidToCombat_DruidStandbackFoley | 391228239 |
+| 1031 | FOR_OwlBear_Paws_A4 | 148096957 |
+| 1032 | UND_DuergarCamp_RotheDiscussion_RotheVoice06 | 241539392 |
+| 1033 | CAMP_DarkUrge_KilledIsobel_SD_ButlerSent_A | 30910377 |
+| 1034 | CAMP_Shadowheart_IVB_CFM_LaezelFight_Tadpole_Foley_Death | 840525979 |
+| 1035 | PLA_WyllConfrontation_OM_Wyll_COM_KarlachFlashBack_RunA | 763138992 |
+| 1036 | UND_MonkAmulet_EquipAmulet_Laughter_A | 576287597 |
+| 1037 | FOR_PriestOfTheConqueringGod_Cultists_GrassMove08 | 866980447 |
+| 1038 | UND_PetrifiedDrow_CINE_SpectatorReveal_Drone | 268842177 |
+| 1039 | CAMP_Shadowheart_IVB_CFM_LaezelFight_Knife_Ground_Stab_In_01 | 896754982 |
+| 1040 | TUT_DarkUrge_Start_PlayerGettingOut | 77890172 |
+| 1041 | DEN_DruidAttack_LINE_DruidToCombat_TieflingCollapseFoleyB | 639239507 |
+| 1042 | Goblin_WarDrum_Hand_B | 1057240931, 531258503, 212974708, 457976358, 1062438847, 649927561 |
+| 1043 | GOB_DrunkGoblin_FistFight_KissLong | 61964187 |
+| 1044 | UND_DarkLake_DuergarBoatAtCamp_EnterBoat | 1060425612 |
+| 1045 | CAMP_GoblinHuntCelebration_Goblin001_A | 64494035 |
 | 1046 | GOB_GoblinHeretic_UnMute_Sword_SFX_Global |  |
-| 1047 | GOB_DrunkGoblin_BoneCrunch_A |  |
-| 1048 | CAMP_DarkUrge_ButlerIntro_SD_DarkUrgeStinger |  |
-| 1049 | CAMP_GoblinHuntCelebration_SD_ROM_NightWithDrow_PlayMove |  |
-| 1050 | DEN_AttackOnDen_RaidersArriveBeforeFight_m_BigGoblin_A |  |
-| 1051 | UND_MyconidCircle_SocietyOfBrilliance_MindFlayer_DrinksPotionVocalNoise_A |  |
-| 1052 | FOR_OwlBear_Rumble_C |  |
-| 1053 | CAMP_GoblinHuntCelebration_CRD_Karlach_Fire_Heartbeat_LoopStop |  |
-| 1054 | FOR_OwlBear_Drop_B |  |
-| 1055 | Wyll_Recruitment_PostEA_WyllStep_A |  |
-| 1056 | CAMP_Shadowheart_IVB_CFM_LaezelFight_InfernalBox_Magic_Start |  |
-| 1057 | CRA_AvatarWakesUp_Large_Tentacles_A |  |
-| 1058 | GOB_WolfPens_AfterRelease_Bear_Step_A |  |
-| 1059 | CAMP_AstarionHunger_IVB_SCO_Avatar_Choice_StandUp |  |
-| 1060 | GOB_VoloBallad_Volo_Massacre_BookOut |  |
-| 1061 | CAMP_MizorasJudgement_CFM_Portal |  |
-| 1062 | CAMP_Gale_CRD_SpellTeaching2_WeaveFades |  |
-| 1063 | CAMP_MizorasJudgement_CFM_MizouraLeave |  |
+| 1047 | GOB_DrunkGoblin_BoneCrunch_A | 988852684 |
+| 1048 | CAMP_DarkUrge_ButlerIntro_SD_DarkUrgeStinger | 915700828 |
+| 1049 | CAMP_GoblinHuntCelebration_SD_ROM_NightWithDrow_PlayMove | 126818614 |
+| 1050 | DEN_AttackOnDen_RaidersArriveBeforeFight_m_BigGoblin_A | 964787667 |
+| 1051 | UND_MyconidCircle_SocietyOfBrilliance_MindFlayer_DrinksPotionVocalNoise_A | 299048276 |
+| 1052 | FOR_OwlBear_Rumble_C | 760455044 |
+| 1053 | CAMP_GoblinHuntCelebration_CRD_Karlach_Fire_Heartbeat_LoopStop | 903146310 |
+| 1054 | FOR_OwlBear_Drop_B | 310312053 |
+| 1055 | Wyll_Recruitment_PostEA_WyllStep_A | 229022160 |
+| 1056 | CAMP_Shadowheart_IVB_CFM_LaezelFight_InfernalBox_Magic_Start | 265301593 |
+| 1057 | CRA_AvatarWakesUp_Large_Tentacles_A | 535809393 |
+| 1058 | GOB_WolfPens_AfterRelease_Bear_Step_A | 624185763 |
+| 1059 | CAMP_AstarionHunger_IVB_SCO_Avatar_Choice_StandUp | 260898164 |
+| 1060 | GOB_VoloBallad_Volo_Massacre_BookOut | 1024646146 |
+| 1061 | CAMP_MizorasJudgement_CFM_Portal | 246857582 |
+| 1062 | CAMP_Gale_CRD_SpellTeaching2_WeaveFades | 4458237 |
+| 1063 | CAMP_MizorasJudgement_CFM_MizouraLeave | 87146494 |
 | 1064 | CAMP_Astarion_SD_ROM_BlackMassAftermath_Astarion_Hands_Pat | 1034741247, 129400067 |
 | 1065 | CAMP_DaisyStelmane_AvD_InfernalCHainsLeft_LoopStart | 146185117 |
-| 1066 | CAMP_FallAsleepCutscene_Foley_A |  |
-| 1067 | TUT_DarkUrge_Start_Tremor |  |
-| 1068 | CAMP_DarkUrge_Bloodwedding_SD_SlayerSingleScream |  |
-| 1069 | Wyll_Recruitment_PostEA_WyllStep_F |  |
-| 1070 | DEN_DruidAttack_LINE_DruidToCombat_DruidFoleyStrikeC |  |
-| 1071 | DEN_ShadowDruid_SnakesCourt_incurable_wound |  |
-| 1072 | DEN_DruidAttack_LINE_DruidToCombat_TieflingDaggerStrikeC |  |
-| 1073 | CAMP_GoblinHuntCelebration_SD_ROM_NightWithShadowheart_WaterfallSweetener_D |  |
-| 1074 | CAMP_ArabellaPowers_ThreeWay_ArabellaJergal_AngerLoop_Stop |  |
-| 1075 | UND_MyconidCircle_injuredGnome_SporeServant_LoopStop |  |
-| 1076 | CRA_AvatarWakesUp_Scratching_Foley_A |  |
-| 1077 | CAMP_OrinAbduction_CFM_Halsin_BearVocal_B |  |
-| 1078 | DEN_AttackOnDen_RaidersArriveBeforeFight_m_GoblinRush_Armour_A |  |
-| 1079 | UND_PetrifiedDrow_CINE_SpectatorReveal_SpawnEyeOpen |  |
-| 1080 | DEN_AttackOnDen_RaidersArriveBeforeFight_s_CineImpact_B |  |
-| 1081 | GOB_TempleAccess_CINE_ClimbDown_AllSound |  |
-| 1082 | CAMP_GoblinHuntCelebration_SC_NightWithLaezel_KissNeckA |  |
-| 1083 | Goblin_WarDrum_Hand_A | 164528011, 658478765, 771816657, 855496479, 639932026, 139911735 |
-| 1084 | Camp_Mizora_SD_ROM_AfterRomancePlayerSlipFOL_A |  |
-| 1085 | TUT_Start_OM_Shadowheart_AOM_KneeTouch |  |
-| 1086 | CAMP_Laezel_VossCampConfrontation_SCO_LaezelAvatar_WakeUp |  |
-| 1087 | DEN_DruidAttack_LINE_DruidToCombat_DruidTripleStrikeImpactC |  |
-| 1088 | CAMP_Laezel_VossCampConfrontation_SCO_LaezelCom_BladeFoley |  |
-| 1089 | FOR_OwlBear_Paws_A5 |  |
-| 1090 | CAMP_GoblinHuntCelebration_SD_ROM_NightWithDrow_MinHandBackB |  |
-| 1091 | CAMP_DarkUrge_MurderOfAlfira_SD_BloodOnHands_Sleepingbag_A |  |
-| 1092 | GOB_ChickenChase_Owlbear_VocalCoo_A |  |
-| 1093 | GOB_ChickenChase_Owlbear_FootShuffle |  |
-| 1094 | DEN_General_Rat_Eek01 |  |
-| 1095 | GOB_ChickenChase_Owlbear_VocalIdle_A |  |
-| 1096 | CAMP_DarkUrge_ButlerIntro_SD_PlayerInventory |  |
-| 1097 | FOR_OwlBear_Paws_A3 |  |
-| 1098 | CAMP_Astarion_RaphaelsRevelation_CFM_Raphael_ClickingFingers_A |  |
-| 1099 | UND_MonkAmulet_EquipAmulet_Laughter_D |  |
-| 1100 | CAMP_MizorasJudgement_CFM_FireRingGift |  |
-| 1101 | CAMP_Astarion_SD_ROM_BlackMassAftermath_Astarion_Burn |  |
-| 1102 | TUT_Start_OM_Shadowheart_AOM_BoxPickup |  |
-| 1103 | CAMP_Gale_Tressym_CRD_LastNightAlive_FollowedMystra_TakeOff_A |  |
-| 1104 | CAMP_ArabellaPowers_ThreeWay_ArabellaJergal_AngerLoop |  |
-| 1105 | CAMP_GaleTressymJoin_SD_M |  |
-| 1106 | PLA_Refugee_001_PostEA_SwordHandle01 |  |
-| 1107 | CAMP_Shadowheart_DreamReflection_SD_I |  |
-| 1108 | CAMP_GoblinHuntCelebration_ParentsAndDruidLeader_SFX_KomiraStabRiser |  |
+| 1066 | CAMP_FallAsleepCutscene_Foley_A | 424970544 |
+| 1067 | TUT_DarkUrge_Start_Tremor | 381583597 |
+| 1068 | CAMP_DarkUrge_Bloodwedding_SD_SlayerSingleScream | 914247849 |
+| 1069 | Wyll_Recruitment_PostEA_WyllStep_F | 749843324 |
+| 1070 | DEN_DruidAttack_LINE_DruidToCombat_DruidFoleyStrikeC | 917488373 |
+| 1071 | DEN_ShadowDruid_SnakesCourt_incurable_wound | 1039296217 |
+| 1072 | DEN_DruidAttack_LINE_DruidToCombat_TieflingDaggerStrikeC | 603080408 |
+| 1073 | CAMP_GoblinHuntCelebration_SD_ROM_NightWithShadowheart_WaterfallSweetener_D | 1071955354 |
+| 1074 | CAMP_ArabellaPowers_ThreeWay_ArabellaJergal_AngerLoop_Stop | 821122890 |
+| 1075 | UND_MyconidCircle_injuredGnome_SporeServant_LoopStop | 103924798 |
+| 1076 | CRA_AvatarWakesUp_Scratching_Foley_A | 424881483 |
+| 1077 | CAMP_OrinAbduction_CFM_Halsin_BearVocal_B | 363283044 |
+| 1078 | DEN_AttackOnDen_RaidersArriveBeforeFight_m_GoblinRush_Armour_A | 179074218 |
+| 1079 | UND_PetrifiedDrow_CINE_SpectatorReveal_SpawnEyeOpen | 611274701 |
+| 1080 | DEN_AttackOnDen_RaidersArriveBeforeFight_s_CineImpact_B | 21889379 |
+| 1081 | GOB_TempleAccess_CINE_ClimbDown_AllSound | 524907176 |
+| 1082 | CAMP_GoblinHuntCelebration_SC_NightWithLaezel_KissNeckA | 364204772 |
+| 1083 | Goblin_WarDrum_Hand_A | 139911735, 855496479, 639932026, 771816657, 658478765, 164528011 |
+| 1084 | Camp_Mizora_SD_ROM_AfterRomancePlayerSlipFOL_A | 79443197 |
+| 1085 | TUT_Start_OM_Shadowheart_AOM_KneeTouch | 460355796 |
+| 1086 | CAMP_Laezel_VossCampConfrontation_SCO_LaezelAvatar_WakeUp | 502124009 |
+| 1087 | DEN_DruidAttack_LINE_DruidToCombat_DruidTripleStrikeImpactC | 240452456 |
+| 1088 | CAMP_Laezel_VossCampConfrontation_SCO_LaezelCom_BladeFoley | 690806307 |
+| 1089 | FOR_OwlBear_Paws_A5 | 911067330 |
+| 1090 | CAMP_GoblinHuntCelebration_SD_ROM_NightWithDrow_MinHandBackB | 150268101 |
+| 1091 | CAMP_DarkUrge_MurderOfAlfira_SD_BloodOnHands_Sleepingbag_A | 495191535 |
+| 1092 | GOB_ChickenChase_Owlbear_VocalCoo_A | 591837657 |
+| 1093 | GOB_ChickenChase_Owlbear_FootShuffle | 290104413 |
+| 1094 | DEN_General_Rat_Eek01 | 317658093 |
+| 1095 | GOB_ChickenChase_Owlbear_VocalIdle_A | 604033773 |
+| 1096 | CAMP_DarkUrge_ButlerIntro_SD_PlayerInventory | 152061080 |
+| 1097 | FOR_OwlBear_Paws_A3 | 675138313 |
+| 1098 | CAMP_Astarion_RaphaelsRevelation_CFM_Raphael_ClickingFingers_A | 148018905 |
+| 1099 | UND_MonkAmulet_EquipAmulet_Laughter_D | 1009597008 |
+| 1100 | CAMP_MizorasJudgement_CFM_FireRingGift | 428365749 |
+| 1101 | CAMP_Astarion_SD_ROM_BlackMassAftermath_Astarion_Burn | 430540697 |
+| 1102 | TUT_Start_OM_Shadowheart_AOM_BoxPickup | 508422994 |
+| 1103 | CAMP_Gale_Tressym_CRD_LastNightAlive_FollowedMystra_TakeOff_A | 3537182 |
+| 1104 | CAMP_ArabellaPowers_ThreeWay_ArabellaJergal_AngerLoop | 821122890 |
+| 1105 | CAMP_GaleTressymJoin_SD_M | 351453495 |
+| 1106 | PLA_Refugee_001_PostEA_SwordHandle01 | 190237399 |
+| 1107 | CAMP_Shadowheart_DreamReflection_SD_I | 234709389 |
+| 1108 | CAMP_GoblinHuntCelebration_ParentsAndDruidLeader_SFX_KomiraStabRiser | 335425032 |
 | 1109 | Wyll_Recruitment_PostEA_UnMuteSword |  |
-| 1110 | CAMP_DarkUrge_KilledIsobel_SD_SlayerRemove |  |
-| 1111 | DEN_Apprentice_WoundedBird_Flinch |  |
-| 1112 | Camp_Mizora_SD_ROM_AfterRomancePlayerSlipFOL_B |  |
-| 1113 | DEN_TrainingKids_OM_Wyll_AOM_Child2FoleyB |  |
-| 1114 | CAMP_MizorasJudgement_CFM_FireRingCurse |  |
-| 1115 | DEN_AttackOnDen_RaidersArriveBeforeFight_GobVox_A |  |
-| 1116 | UND_DuergarCamp_RotheDiscussion_Grunt02 |  |
-| 1117 | CAMP_GoblinHuntTieflingCelebration_CRD_ROM_Wyll_PostEA_B |  |
-| 1118 | DEN_TrainingKids_OM_Wyll_AOM_Child3FoleyA |  |
-| 1119 | TUT_LowerDeck_AfterImpFight_ImpFlyB |  |
-| 1120 | DEN_DruidLair_FrescoVictory_WaterDrip_F |  |
-| 1121 | PLA_WyllConfrontation_OM_Wyll_AOM_OOM_WyllWeaponSheath |  |
-| 1122 | CAMP_DarkUrge_MurderOfAlfira_SD_BloodOnHands_BucketRun |  |
-| 1123 | PLA_ZhentDungeon_Zhent02_Trap_KillRugan |  |
-| 1124 | UND_ElevatorGuards_CupThrow |  |
-| 1125 | DEN_AttackOnDen_RaidersArriveBeforeFight_m_BigGoblin_B |  |
-| 1126 | CAMP_Gale_Tressym_CRD_LastNightAlive_FollowedMystra_WingsFlapping | 977274668, 622439646, 699522227, 330873445, 816134223 |
-| 1127 | FOR_PriestOfTheConqueringGod_Cultists_Move11 |  |
-| 1128 | GOB_Festivities_Goblin004_DrinkSlosh_C |  |
-| 1129 | CAMP_DarkUrge_SkippedTempleFinale_SD_SceleritasHandSpell |  |
-| 1130 | UND_UnfortunateGnome_AxeRock07 |  |
-| 1131 | CAMP_DarkUrge_KilledIsobel_SD_TrySpeak |  |
-| 1132 | UND_DuergarCamp_Checkpoint_Dagger_Spin |  |
-| 1133 | CAMP_GaleTressymJoin_SD_K |  |
-| 1134 | CAMP_BurningUpForYou_CFM_ROM_FireExtra |  |
-| 1135 | CAMP_Astarion_SD_ROM_BlackMassAftermath_Astarion_Clean_Grave_B |  |
-| 1136 | DEN_DruidAttack_LINE_DruidToCombat_DruidStaffGround |  |
-| 1137 | GOB_ChickenChase_Owlbear_VocalIdle_E |  |
-| 1138 | CAMP_GaleTressymJoin_SD_J |  |
-| 1139 | FOR_OwlBear_Rumble_Waterfall_Stop |  |
-| 1140 | CAMP_GoblinHuntCelebration_SD_ROM_NightWithShadowheart_WaterfallLoop_Stop |  |
-| 1141 | Wyll_Recruitment_PostEA_SwordA |  |
-| 1142 | DEN_DevilishOx_MeetAtDruidsGrove_Low_A |  |
-| 1143 | CRA_LaezelWakingUp_Drone |  |
-| 1144 | CAMP_GoblinHuntCelebration_SD_ROM_NightWithDrow_MinStandUp |  |
-| 1145 | CAMP_DaisyCourseCorrection_AvD_Pain |  |
-| 1146 | ORI_Karlach_AvatarOverdrive_FingerSnip_A |  |
-| 1147 | DEN_AttackOnDen_RaidersArriveBeforeFight_m_LoRumble_GoblinRush_A |  |
-| 1148 | DEN_AttackOnDen_RaidersArriveBeforeFight_m_LoRumble_GateClose |  |
-| 1149 | CAMP_DarkUrge_Bloodwedding_SD_OrinMovement |  |
-| 1150 | CAMP_GoblinHuntCelebration_SD_ROM_NightWithShadowheart_SHSwirlIdle_C |  |
+| 1110 | CAMP_DarkUrge_KilledIsobel_SD_SlayerRemove | 483255375 |
+| 1111 | DEN_Apprentice_WoundedBird_Flinch | 471267177 |
+| 1112 | Camp_Mizora_SD_ROM_AfterRomancePlayerSlipFOL_B | 910638256 |
+| 1113 | DEN_TrainingKids_OM_Wyll_AOM_Child2FoleyB | 169637200 |
+| 1114 | CAMP_MizorasJudgement_CFM_FireRingCurse | 723563499 |
+| 1115 | DEN_AttackOnDen_RaidersArriveBeforeFight_GobVox_A | 772341972 |
+| 1116 | UND_DuergarCamp_RotheDiscussion_Grunt02 | 41297082 |
+| 1117 | CAMP_GoblinHuntTieflingCelebration_CRD_ROM_Wyll_PostEA_B | 65296225 |
+| 1118 | DEN_TrainingKids_OM_Wyll_AOM_Child3FoleyA | 310463502 |
+| 1119 | TUT_LowerDeck_AfterImpFight_ImpFlyB | 709952178 |
+| 1120 | DEN_DruidLair_FrescoVictory_WaterDrip_F | 596227651 |
+| 1121 | PLA_WyllConfrontation_OM_Wyll_AOM_OOM_WyllWeaponSheath | 267669558 |
+| 1122 | CAMP_DarkUrge_MurderOfAlfira_SD_BloodOnHands_BucketRun | 652743810 |
+| 1123 | PLA_ZhentDungeon_Zhent02_Trap_KillRugan | 266434659 |
+| 1124 | UND_ElevatorGuards_CupThrow | 670607223 |
+| 1125 | DEN_AttackOnDen_RaidersArriveBeforeFight_m_BigGoblin_B | 1677966 |
+| 1126 | CAMP_Gale_Tressym_CRD_LastNightAlive_FollowedMystra_WingsFlapping | 699522227, 816134223, 622439646, 977274668, 330873445 |
+| 1127 | FOR_PriestOfTheConqueringGod_Cultists_Move11 | 685296687 |
+| 1128 | GOB_Festivities_Goblin004_DrinkSlosh_C | 23957498 |
+| 1129 | CAMP_DarkUrge_SkippedTempleFinale_SD_SceleritasHandSpell | 959145886 |
+| 1130 | UND_UnfortunateGnome_AxeRock07 | 607436721 |
+| 1131 | CAMP_DarkUrge_KilledIsobel_SD_TrySpeak | 649920917 |
+| 1132 | UND_DuergarCamp_Checkpoint_Dagger_Spin | 353063885 |
+| 1133 | CAMP_GaleTressymJoin_SD_K | 287119991 |
+| 1134 | CAMP_BurningUpForYou_CFM_ROM_FireExtra | 944414420 |
+| 1135 | CAMP_Astarion_SD_ROM_BlackMassAftermath_Astarion_Clean_Grave_B | 109286401 |
+| 1136 | DEN_DruidAttack_LINE_DruidToCombat_DruidStaffGround | 165150338 |
+| 1137 | GOB_ChickenChase_Owlbear_VocalIdle_E | 866531466 |
+| 1138 | CAMP_GaleTressymJoin_SD_J | 248927962 |
+| 1139 | FOR_OwlBear_Rumble_Waterfall_Stop | 364473795 |
+| 1140 | CAMP_GoblinHuntCelebration_SD_ROM_NightWithShadowheart_WaterfallLoop_Stop | 945262659 |
+| 1141 | Wyll_Recruitment_PostEA_SwordA | 755906285 |
+| 1142 | DEN_DevilishOx_MeetAtDruidsGrove_Low_A | 520888866 |
+| 1143 | CRA_LaezelWakingUp_Drone | 596248890 |
+| 1144 | CAMP_GoblinHuntCelebration_SD_ROM_NightWithDrow_MinStandUp | 608615183 |
+| 1145 | CAMP_DaisyCourseCorrection_AvD_Pain | 1050809406 |
+| 1146 | ORI_Karlach_AvatarOverdrive_FingerSnip_A | 479020427 |
+| 1147 | DEN_AttackOnDen_RaidersArriveBeforeFight_m_LoRumble_GoblinRush_A | 588706418 |
+| 1148 | DEN_AttackOnDen_RaidersArriveBeforeFight_m_LoRumble_GateClose | 77074236 |
+| 1149 | CAMP_DarkUrge_Bloodwedding_SD_OrinMovement | 166796138 |
+| 1150 | CAMP_GoblinHuntCelebration_SD_ROM_NightWithShadowheart_SHSwirlIdle_C | 691548102 |
 | 1151 | CAMP_Astarion_SD_ROM_BlackMassAftermath_Player_Knee | 544572355, 170541329 |
-| 1152 | UND_DuergarCamp_Checkpoint_GateOpen |  |
-| 1153 | CAMP_Shadowheart_DreamReflection_SD_B |  |
-| 1154 | DEN_ShadowDruid_SnakesCourt_KhagaPushFoley |  |
-| 1155 | ORI_Karlach_AvatarOverdrive_Soulcoin_Bounce |  |
-| 1156 | DEN_Apprentice_WoundedBird_Revive |  |
-| 1157 | FOR_OwlBear__HeavyPaws_03 |  |
-| 1158 | CAMP_Shadowheart_IVB_CFM_LaezelFight_Knife_Ground_Stab_In_Tadpole |  |
-| 1159 | CAMP_GoblinHuntCelebration_SD_ROM_NightWithDrow_MinHandHair |  |
-| 1160 | Camp_Mizora_SD_ROM_AfterRomancePlayerLands |  |
-| 1161 | CAMP_DarkUrge_SkippedTempleFinale_SD_Whispers_A |  |
-| 1162 | UND_DuergarCamp_Checkpoint_BoatPylonLeftC |  |
-| 1163 | CAMP_BurningUpForYou_CFM_ROM_Burn |  |
-| 1164 | CAMP_AstarionHunger_IVB_SCO_Avatar_Choice_Pulse |  |
-| 1165 | HAG_Hagspawn_Husband_Body_B |  |
-| 1166 | CAMP_GaleTressymJoin_SD_C |  |
-| 1167 | CAMP_GoblinHuntCelebration_CRD_Karlach_ChestTap |  |
-| 1168 | DEN_General_TieflingGuard5_GuardAttemptsStanding_B |  |
-| 1169 | DEN_DruidLair_FrescoAlliance_WaterDrip_C |  |
-| 1170 | UND_DuergarCamp_Rothe_01_Chew02 |  |
-| 1171 | UND_SussurTree_IVB_Aura_Sorcerer_GaleOrb |  |
-| 1172 | CAMP_DarkUrge_ButlerIntro_SD_VFXEnd |  |
-| 1173 | CAMP_GoblinHuntCelebration_SD_ROM_NightWithDrow_HandDownLegOver |  |
-| 1174 | DEN_AttackOnDen_RaidersArriveBeforeFight_m_GoblinRush_Armour_B |  |
-| 1175 | CAMP_AstarionHunger_IVB_SCO_Avatar_Choice_LaezelDeath |  |
-| 1176 | CAMP_GoblinHuntCelebration_SD_ROM_NightWithDrow_MinSit_A |  |
-| 1177 | CAMP_DarkUrge_MurderOfAlfira_SD_BloodOnHands_DryRise |  |
-| 1178 | CAMP_DarkUrge_Bloodwedding_SD_CityLoop |  |
-| 1179 | CAMP_Astarion_SD_ROM_BlackMassAftermath_Astarion_Hands_Pants_Pat | 959426299, 562169691, 509577655 |
-| 1180 | CAMP_GoblinHuntCelebration_ParentsAndDruidLeader_KaghaChaliceDrop |  |
-| 1181 | Gale_InParty2_Spell_Orb |  |
-| 1182 | GOB_ChickenChase_Owlbear_VocalScreech_C |  |
-| 1183 | GOB_RaiderChieftain_ScryingEye_A |  |
-| 1184 | CAMP_DarkUrge_SkippedTempleFinale_SD_SceleritasRise |  |
-| 1185 | DEN_General_Mule2_C |  |
-| 1186 | CAMP_Astarion_SD_ROM_BlackMassAftermath_Astarion_Dagger_Carve_Med |  |
-| 1187 | FOR_OwlBear_Growl_A |  |
+| 1152 | UND_DuergarCamp_Checkpoint_GateOpen | 17713979 |
+| 1153 | CAMP_Shadowheart_DreamReflection_SD_B | 704355041 |
+| 1154 | DEN_ShadowDruid_SnakesCourt_KhagaPushFoley | 41000462 |
+| 1155 | ORI_Karlach_AvatarOverdrive_Soulcoin_Bounce | 1031180664 |
+| 1156 | DEN_Apprentice_WoundedBird_Revive | 630391474 |
+| 1157 | FOR_OwlBear__HeavyPaws_03 | 611284678 |
+| 1158 | CAMP_Shadowheart_IVB_CFM_LaezelFight_Knife_Ground_Stab_In_Tadpole | 859160115 |
+| 1159 | CAMP_GoblinHuntCelebration_SD_ROM_NightWithDrow_MinHandHair | 648695013 |
+| 1160 | Camp_Mizora_SD_ROM_AfterRomancePlayerLands | 773775402 |
+| 1161 | CAMP_DarkUrge_SkippedTempleFinale_SD_Whispers_A | 661721070 |
+| 1162 | UND_DuergarCamp_Checkpoint_BoatPylonLeftC | 268410653 |
+| 1163 | CAMP_BurningUpForYou_CFM_ROM_Burn | 689099841 |
+| 1164 | CAMP_AstarionHunger_IVB_SCO_Avatar_Choice_Pulse | 1065359696 |
+| 1165 | HAG_Hagspawn_Husband_Body_B | 261277459 |
+| 1166 | CAMP_GaleTressymJoin_SD_C | 401698406 |
+| 1167 | CAMP_GoblinHuntCelebration_CRD_Karlach_ChestTap | 227007453 |
+| 1168 | DEN_General_TieflingGuard5_GuardAttemptsStanding_B | 505319825 |
+| 1169 | DEN_DruidLair_FrescoAlliance_WaterDrip_C | 870527018 |
+| 1170 | UND_DuergarCamp_Rothe_01_Chew02 | 20486924 |
+| 1171 | UND_SussurTree_IVB_Aura_Sorcerer_GaleOrb | 835920838 |
+| 1172 | CAMP_DarkUrge_ButlerIntro_SD_VFXEnd | 220045721 |
+| 1173 | CAMP_GoblinHuntCelebration_SD_ROM_NightWithDrow_HandDownLegOver | 816892423 |
+| 1174 | DEN_AttackOnDen_RaidersArriveBeforeFight_m_GoblinRush_Armour_B | 582128918 |
+| 1175 | CAMP_AstarionHunger_IVB_SCO_Avatar_Choice_LaezelDeath | 747199318 |
+| 1176 | CAMP_GoblinHuntCelebration_SD_ROM_NightWithDrow_MinSit_A | 389408053 |
+| 1177 | CAMP_DarkUrge_MurderOfAlfira_SD_BloodOnHands_DryRise | 658414960 |
+| 1178 | CAMP_DarkUrge_Bloodwedding_SD_CityLoop | 937613690 |
+| 1179 | CAMP_Astarion_SD_ROM_BlackMassAftermath_Astarion_Hands_Pants_Pat | 562169691, 959426299, 509577655 |
+| 1180 | CAMP_GoblinHuntCelebration_ParentsAndDruidLeader_KaghaChaliceDrop | 599041242 |
+| 1181 | Gale_InParty2_Spell_Orb | 422235289 |
+| 1182 | GOB_ChickenChase_Owlbear_VocalScreech_C | 293309701 |
+| 1183 | GOB_RaiderChieftain_ScryingEye_A | 481821543 |
+| 1184 | CAMP_DarkUrge_SkippedTempleFinale_SD_SceleritasRise | 1000301038 |
+| 1185 | DEN_General_Mule2_C | 22985649 |
+| 1186 | CAMP_Astarion_SD_ROM_BlackMassAftermath_Astarion_Dagger_Carve_Med | 622191836 |
+| 1187 | FOR_OwlBear_Growl_A | 881995733 |
 | 1188 | GOB_GoblinPriest_Branding_AmbMute |  |
 | 1189 | CAMP_Gale_CRD_SpellTeaching2_WaterfallLoopRND | 285550179 |
-| 1190 | CAMP_AstarionHunger_IVB_SCO_Avatar_Choice_Unbite |  |
-| 1191 | TUT_Start_OM_Shadowheart_AOM_ArmourFoley1 |  |
-| 1192 | DEN_ShadowDruid_SnakesCourt_GirlReleaseFoley |  |
-| 1193 | DEN_DruidPet_002_Wolf_Voice_Growl_B |  |
-| 1194 | FOR_OwlBear_Standup_B_002 |  |
-| 1195 | CAMP_OrinAbduction_CFM_Gale_ExplosionStinger |  |
-| 1196 | CAMP_GoblinHuntCelebration_SD_ROM_NightWithDrow_PlaySit |  |
-| 1197 | DEN_AttackOnDen_RaidersArriveBeforeFight_GobVox_D |  |
-| 1198 | DEN_ShadowDruid_001_RatSqueak_A | 465121735, 526155075, 640576105, 321350921 |
-| 1199 | CAMP_Laezel_VlaakithVisit_CFM_LaezelCom_HologramFlicker_C |  |
-| 1200 | UND_DuergarCamp_Checkpoint_BoatTravelC |  |
-| 1201 | CAMP_Laezel_ROM_Romance3_MorningIVB_GetUp |  |
-| 1202 | UND_DarkLake_DuergarBoatAtCamp_BoatIdleLoop |  |
-| 1203 | Camp_Mizora_SD_ROM_SFX_Float |  |
-| 1204 | CAMP_Shadowheart_IVB_CFM_LaezelFight_InfernalBox_Magic_Blast |  |
-| 1205 | UND_PetrifiedDrow_CINE_SpectatorReveal_VocalScreamFX |  |
-| 1206 | FOR_Village_OM_ShadowHeart_COM_PostEA_Shadowheart_Pain4 |  |
-| 1207 | CAMP_BurningUpForYou_CFM_ROM_KarlachSit |  |
-| 1208 | GOB_TempleAccess_CINE_ClimbUp_LadderCreaks |  |
-| 1209 | TUT_Lab_TrappedDevourer_ManStruggle_E |  |
-| 1210 | CAMP_DarkUrge_Bloodwedding_SD_Transformation |  |
-| 1211 | CAMP_Astarion_SD_ROM_BlackMassAftermath_Astarion_Kiss_Long |  |
-| 1212 | CAMP_Karlach_SD_ROM_ForgingOfTheHeart_SkinA |  |
-| 1213 | CAMP_Laezel_VlaakithVisit_CFM_LaezelAvatar_J |  |
-| 1214 | CAMP_Laezel_VlaakithVisit_CFM_LaezelAvatar_G |  |
-| 1215 | CAMP_MizorasJudgement_CFM_MizouraHand |  |
-| 1216 | DEN_AttackOnDen_DruidOpposed_Recieved |  |
-| 1217 | CAMP_Karlach_SD_ROM_ForgingOfTheHeart_FoleyD |  |
-| 1218 | CAMP_Laezel_ROM_SD_Romance2_WokenUpByLaezel_PlayerStandsUp_A |  |
-| 1219 | UND_MonkAmulet_EquipAmulet_Glow_C |  |
-| 1220 | CAMP_Karlach_CRD_PaladinsOfTyrAndEngine_Engine |  |
-| 1221 | CAMP_Night3_CRD_Astarion_StandUp |  |
-| 1222 | CAMP_Gale_CRD_SpellTeaching2_GaleGreeting_B |  |
-| 1223 | Wyll_Recruitment_PostEA_WyllStep_E |  |
-| 1224 | CAMP_DarkUrge_MurderOfAlfira_SD_BloodOnHands_DripingRise_ |  |
-| 1225 | GOB_GoblinPriest_Branding_BrandingStart |  |
-| 1226 | TUT_DarkUrge_Start_PlayerDrop |  |
-| 1227 | DEN_DruidPet_002_Wolf_Voice_Growl_C |  |
-| 1228 | CAMP_DarkUrge_SkippedTempleFinale_SD_PlayerSpellReaction |  |
-| 1229 | DEN_TrainingKids_OM_Wyll_AOM_Child3VoiceA |  |
-| 1230 | CAMP_GoblinHuntTieflingCelebration_CRD_Astarion_PLAYERDRINK |  |
-| 1231 | CAMP_DarkUrge_KilledIsobel_SD_SpellSummonCircleIncoming |  |
-| 1232 | UND_PetrifiedDrow_CINE_SpectatorReveal_VocalScream |  |
-| 1233 | CAMP_Karlach_SD_ROM_ForgingOfTheHeart_FoleyB |  |
-| 1234 | ORI_Karlach_AvatarOverdrive_Snip_B_Finger |  |
-| 1235 | UND_DuergarCamp_RotheDiscussion_RotheVoice05 |  |
-| 1236 | DEN_AttackOnDen_MindMeldAfterCombat_GoblinCheers |  |
-| 1237 | GOB_DrunkGoblin_FistFight_GestureUp |  |
-| 1238 | HAG_Hagspawn_ResurrectHusband_WandSnap |  |
-| 1239 | DEN_DruidAttack_LINE_DruidToCombat_TieflingDaggerGrab |  |
-| 1240 | UND_MyconidCircle_SocietyOfBrilliance_MindFlayer_PassesPotion_A |  |
-| 1241 | CAMP_GoblinHuntCelebration_SD_ROM_NightWithShadowheart_SHSwirlIdle_E |  |
-| 1242 | GOB_VoloBallad_Volo_Massacre_ClothPats |  |
-| 1243 | CAMP_GoblinHuntCelebration_SC_NightWithLaezel_Kissing |  |
-| 1244 | CAMP_Shadowheart_IVB_CFM_LaezelFight_Knife_Ground_Stab_Out_02 |  |
-| 1245 | CAMP_GoblinHuntCelebration_SD_ROM_NightWithShadowheart_SHSwirlIdle_D |  |
-| 1246 | FOR_PriestOfTheConqueringGod_Cultists_GrassMove09 |  |
-| 1247 | TUT_Start_Brinepool_Splash |  |
-| 1248 | CAMP_GoblinHuntCelebration_SD_ROM_NightWithDrow_LegOverB |  |
-| 1249 | CAMP_Laezel_VlaakithVisit_CFM_LaezelAvatar_Hologram_Loop_B |  |
-| 1250 | UND_DuergarCamp_Rothe_01_Chew04 |  |
-| 1251 | GOB_VoloBallad_Volo_Massacre_ClothBow |  |
-| 1252 | CAMP_DarkUrge_KilledIsobel_SD_SlayerTail_B |  |
-| 1253 | UND_ClericPetGrave_FlowersDown |  |
-| 1254 | CAMP_Shadowheart_IVB_CFM_LaezelFight_Knife_Standing_Stab_Out |  |
+| 1190 | CAMP_AstarionHunger_IVB_SCO_Avatar_Choice_Unbite | 978089376, 1022417739 |
+| 1191 | TUT_Start_OM_Shadowheart_AOM_ArmourFoley1 | 534761896 |
+| 1192 | DEN_ShadowDruid_SnakesCourt_GirlReleaseFoley | 561132949 |
+| 1193 | DEN_DruidPet_002_Wolf_Voice_Growl_B | 266785479 |
+| 1194 | FOR_OwlBear_Standup_B_002 | 1053077063 |
+| 1195 | CAMP_OrinAbduction_CFM_Gale_ExplosionStinger | 421349224 |
+| 1196 | CAMP_GoblinHuntCelebration_SD_ROM_NightWithDrow_PlaySit | 865515027 |
+| 1197 | DEN_AttackOnDen_RaidersArriveBeforeFight_GobVox_D | 299058563 |
+| 1198 | DEN_ShadowDruid_001_RatSqueak_A | 526155075, 321350921, 465121735, 640576105 |
+| 1199 | CAMP_Laezel_VlaakithVisit_CFM_LaezelCom_HologramFlicker_C | 711501647 |
+| 1200 | UND_DuergarCamp_Checkpoint_BoatTravelC | 681789601 |
+| 1201 | CAMP_Laezel_ROM_Romance3_MorningIVB_GetUp | 1025379837 |
+| 1202 | UND_DarkLake_DuergarBoatAtCamp_BoatIdleLoop | 764694796 |
+| 1203 | Camp_Mizora_SD_ROM_SFX_Float | 667411715 |
+| 1204 | CAMP_Shadowheart_IVB_CFM_LaezelFight_InfernalBox_Magic_Blast | 560796042 |
+| 1205 | UND_PetrifiedDrow_CINE_SpectatorReveal_VocalScreamFX | 817282526 |
+| 1206 | FOR_Village_OM_ShadowHeart_COM_PostEA_Shadowheart_Pain4 | 1073546170 |
+| 1207 | CAMP_BurningUpForYou_CFM_ROM_KarlachSit | 204638547 |
+| 1208 | GOB_TempleAccess_CINE_ClimbUp_LadderCreaks | 406001623 |
+| 1209 | TUT_Lab_TrappedDevourer_ManStruggle_E | 1010335349 |
+| 1210 | CAMP_DarkUrge_Bloodwedding_SD_Transformation | 855774387 |
+| 1211 | CAMP_Astarion_SD_ROM_BlackMassAftermath_Astarion_Kiss_Long | 606902336 |
+| 1212 | CAMP_Karlach_SD_ROM_ForgingOfTheHeart_SkinA | 727019824 |
+| 1213 | CAMP_Laezel_VlaakithVisit_CFM_LaezelAvatar_J | 401147931 |
+| 1214 | CAMP_Laezel_VlaakithVisit_CFM_LaezelAvatar_G | 845839164 |
+| 1215 | CAMP_MizorasJudgement_CFM_MizouraHand | 474146519 |
+| 1216 | DEN_AttackOnDen_DruidOpposed_Recieved | 564594201 |
+| 1217 | CAMP_Karlach_SD_ROM_ForgingOfTheHeart_FoleyD | 321632332 |
+| 1218 | CAMP_Laezel_ROM_SD_Romance2_WokenUpByLaezel_PlayerStandsUp_A | 237698200 |
+| 1219 | UND_MonkAmulet_EquipAmulet_Glow_C | 41254724 |
+| 1220 | CAMP_Karlach_CRD_PaladinsOfTyrAndEngine_Engine | 1022328896 |
+| 1221 | CAMP_Night3_CRD_Astarion_StandUp | 853056104 |
+| 1222 | CAMP_Gale_CRD_SpellTeaching2_GaleGreeting_B | 438070389 |
+| 1223 | Wyll_Recruitment_PostEA_WyllStep_E | 290647818 |
+| 1224 | CAMP_DarkUrge_MurderOfAlfira_SD_BloodOnHands_DripingRise_ | 620985894 |
+| 1225 | GOB_GoblinPriest_Branding_BrandingStart | 194724453, 920997447, 682120108 |
+| 1226 | TUT_DarkUrge_Start_PlayerDrop | 911873884 |
+| 1227 | DEN_DruidPet_002_Wolf_Voice_Growl_C | 54040131 |
+| 1228 | CAMP_DarkUrge_SkippedTempleFinale_SD_PlayerSpellReaction | 1035303415 |
+| 1229 | DEN_TrainingKids_OM_Wyll_AOM_Child3VoiceA | 384267391 |
+| 1230 | CAMP_GoblinHuntTieflingCelebration_CRD_Astarion_PLAYERDRINK | 509369057 |
+| 1231 | CAMP_DarkUrge_KilledIsobel_SD_SpellSummonCircleIncoming | 958543788 |
+| 1232 | UND_PetrifiedDrow_CINE_SpectatorReveal_VocalScream | 712136875 |
+| 1233 | CAMP_Karlach_SD_ROM_ForgingOfTheHeart_FoleyB | 14735236 |
+| 1234 | ORI_Karlach_AvatarOverdrive_Snip_B_Finger | 40437579 |
+| 1235 | UND_DuergarCamp_RotheDiscussion_RotheVoice05 | 454069858 |
+| 1236 | DEN_AttackOnDen_MindMeldAfterCombat_GoblinCheers | 26892985 |
+| 1237 | GOB_DrunkGoblin_FistFight_GestureUp | 387785619 |
+| 1238 | HAG_Hagspawn_ResurrectHusband_WandSnap | 869504279 |
+| 1239 | DEN_DruidAttack_LINE_DruidToCombat_TieflingDaggerGrab | 604785250 |
+| 1240 | UND_MyconidCircle_SocietyOfBrilliance_MindFlayer_PassesPotion_A | 1034177771 |
+| 1241 | CAMP_GoblinHuntCelebration_SD_ROM_NightWithShadowheart_SHSwirlIdle_E | 129030531 |
+| 1242 | GOB_VoloBallad_Volo_Massacre_ClothPats | 197295033 |
+| 1243 | CAMP_GoblinHuntCelebration_SC_NightWithLaezel_Kissing | 82903309 |
+| 1244 | CAMP_Shadowheart_IVB_CFM_LaezelFight_Knife_Ground_Stab_Out_02 | 711866029 |
+| 1245 | CAMP_GoblinHuntCelebration_SD_ROM_NightWithShadowheart_SHSwirlIdle_D | 699393002 |
+| 1246 | FOR_PriestOfTheConqueringGod_Cultists_GrassMove09 | 484208258 |
+| 1247 | TUT_Start_Brinepool_Splash | 802440785 |
+| 1248 | CAMP_GoblinHuntCelebration_SD_ROM_NightWithDrow_LegOverB | 1054366124 |
+| 1249 | CAMP_Laezel_VlaakithVisit_CFM_LaezelAvatar_Hologram_Loop_B | 839129688 |
+| 1250 | UND_DuergarCamp_Rothe_01_Chew04 | 827458133 |
+| 1251 | GOB_VoloBallad_Volo_Massacre_ClothBow | 343727442 |
+| 1252 | CAMP_DarkUrge_KilledIsobel_SD_SlayerTail_B | 44386894 |
+| 1253 | UND_ClericPetGrave_FlowersDown | 410380723 |
+| 1254 | CAMP_Shadowheart_IVB_CFM_LaezelFight_Knife_Standing_Stab_Out | 91657250 |
