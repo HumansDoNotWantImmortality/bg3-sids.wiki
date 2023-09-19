@@ -1,977 +1,978 @@
+# 975/975 indexed
 | Index | Name |  WEM ID |
 | :---: | --- | --- |
-| 1 | TWN_Hospital_Surgeon_HANDS_3DMigrate_ATB |  |
-| 2 | TWN_Distillery_Brewer_Cheers |  |
-| 3 | INT_EmperorRevealed_AfterOrpheus_TadpoleVocal_A |  |
-| 4 | MOO_Assault_FirstKethericInterruption_InfernalBox |  |
-| 5 | MOO_Assault_FirstKethericInterruption_3DMigrate_ElderBrainRoar |  |
-| 6 | SHA_NightsongPrison_NightsongsFate_Intro |  |
-| 7 | TWN_Hospital_Surgeon_NURSES_AH |  |
-| 8 | INT_EmperorRevealed_AfterOrpheus_BoneCrack_B |  |
-| 9 | INT_EmperorRevealed_AfterOrpheus_EndRiserWhoosh |  |
-| 10 | INT_EmperorRevealed_AfterOrpheus_MindFlayerVocal_B |  |
-| 11 | INT_EmperorRevealed_EmperorPlea_OrbDom_B |  |
-| 12 | TWN_Hospital_Surgeon_FLY_AI |  |
-| 13 | INT_EmperorRevealed_AfterOrpheus_EndRiser |  |
-| 14 | TWN_Hospital_Surgeon_SFX_AH |  |
-| 15 | TWN_Hospital_Surgeon_HANDS_3DMigrate_BI |  |
-| 16 | CRE_ChainOfCommand_Vlaakith_HologramAppearImpact |  |
-| 17 | INT_EmperorRevealed_AfterOrpheus_DoorSmash |  |
-| 18 | INT_EmperorRevealed_EmperorPlea_MonkFlourish_A |  |
-| 19 | COL_KethericShowdown_KethericDefeated_KethericArmour_B |  |
-| 20 | INT_EmperorRevealed_AfterOrpheus_OrbLoopEnd |  |
-| 21 | TWN_Hospital_Surgeon_HANDS_3DMigrate_BU |  |
-| 22 | MOO_Execution_HalberdPickup |  |
-| 23 | TWN_Distillery_Brewer_Sittingdown |  |
-| 24 | HAV_TakingIsobel_SpyCapture_GhoulsFlyIn_Center_B |  |
-| 25 | SHA_NightsongPrison_NightsongsFate_SpearHolster |  |
-| 26 | TWN_Hospital_Surgeon_HANDS_3DMigrate_AC |  |
-| 27 | INT_EmperorRevealed_AfterOrpheus_MindFlayerAttack_B |  |
-| 28 | MOO_Execution_HalberdImpactA |  |
-| 29 | TWN_Hospital_Surgeon_VICTIM_3DMigrate_AG |  |
-| 30 | CRE_ChainOfCommand_Vlaakith_PlanecasterLoop |  |
-| 31 | TWN_Hospital_Surgeon_FLY_AC |  |
-| 32 | TWN_Distillery_Brewer_Thirdpour |  |
-| 33 | COL_KethericShowdown_ChosenThree_Tentacles_A |  |
-| 34 | TWN_Hospital_Surgeon_HANDS_3DMigrate_AD |  |
-| 35 | TWN_Hospital_Surgeon_SFX_3DMigrate_B |  |
-| 36 | CRE_Lance_Escape_Lance_final_explosion |  |
-| 37 | TWN_Hospital_Surgeon_VICTIM_3DMigrate_AQ |  |
-| 38 | INT_EmperorRevealed_AfterOrpheus_EndRiserHit |  |
-| 39 | INT_EmperorRevealed_EmperorPlea_PlayerCollapse |  |
-| 40 | TWN_Hospital_Surgeon_HANDS_3DMigrate_BP_B |  |
-| 41 | TWN_Hospital_Surgeon_SFX_3DMigrate_AH |  |
-| 42 | CRE_ChainOfCommand_Vlaakith_VlaakithLoom |  |
-| 43 | ORI_Shadowheart_WolfDream_GirlNoise_E |  |
-| 44 | COL_KethericShowdown_ChosenThree_TentacleWhoosh_A |  |
-| 45 | TWN_Hospital_Surgeon_FLY_3DMigrate_AJ |  |
-| 46 | TWN_Hospital_Surgeon_FLY_AJ |  |
-| 47 | TWN_Hospital_Surgeon_NURSES_AB |  |
-| 48 | CRE_Lance_Escape_Debris_smallRocks_Loop |  |
-| 49 | INT_EmperorRevealed_AfterOrpheus_ElderBrainVocal_B |  |
-| 50 | MOO_Audience_Altar_Teleport |  |
-| 51 | INT_EmperorRevealed_EmperorPlea_PlayerFallProstrate |  |
-| 52 | SHA_Nightsong_CINE_NightsongsDeath_BarrierClose |  |
-| 53 | MOO_Assault_FirstKethericInterruption_3DMigrate_KethericNetherstoneGlowStart |  |
-| 54 | TWN_Hospital_Surgeon_FLY_3DMigrate_AF |  |
-| 55 | TWN_Hospital_Surgeon_NURSES_3DMigrate_AH_B |  |
-| 56 | COL_KethericShowdown_ChosenThree_NetherbrainTentacleSlither_B |  |
-| 57 | TWN_Distillery_Brewer_BrewerTurn |  |
-| 58 | INT_EmperorRevealed_AfterOrpheus_OrbBuild |  |
-| 59 | INT_EmperorRevealed_EmperorPlea_IntDev_E |  |
-| 60 | COL_KethericShowdown_ChosenThree_SingleRiser |  |
-| 61 | COL_KethericShowdown_KethericApostle_FX_SoulExplosion |  |
-| 62 | ORI_Shadowheart_WolfDream_GirlNoise_C |  |
-| 63 | ORI_Shadowheart_WolfDream_GirlNoise_D |  |
-| 64 | INT_EmperorRevealed_EmperorPlea_Telekinesis_C |  |
-| 65 | ORI_Shadowheart_WolfDream_DirtScuff_A |  |
-| 66 | TWN_Hospital_Surgeon_SFX_3DMigrate_AD |  |
-| 67 | INT_EmperorRevealed_AfterOrpheus_CameraWhoosh_B |  |
-| 68 | TWN_Hospital_Surgeon_NURSES_AI |  |
-| 69 | SHA_Nightsong_CINE_NightsongsDeath_Torch |  |
-| 70 | COL_KethericShowdown_KethericDefeated_EarthquakeLong |  |
-| 71 | TWN_Hospital_Surgeon_FLY_3DMigrate_AE |  |
-| 72 | TWN_Hospital_Surgeon_VICTIM_3DMigrate_AH |  |
-| 73 | INT_EmperorRevealed_AfterOrpheus_WalkConcFeet | 313047297, 712331025, 858070083, 978551149 |
-| 74 | TWN_Hospital_Surgeon_FLY_3DMigrate_AC |  |
-| 75 | INT_EmperorRevealed_AfterOrpheus_ConcBodyfall_A |  |
+| 1 | TWN_Hospital_Surgeon_HANDS_3DMigrate_ATB | 953053057 |
+| 2 | TWN_Distillery_Brewer_Cheers | 310987331 |
+| 3 | INT_EmperorRevealed_AfterOrpheus_TadpoleVocal_A | 667887293 |
+| 4 | MOO_Assault_FirstKethericInterruption_InfernalBox | 779185730 |
+| 5 | MOO_Assault_FirstKethericInterruption_3DMigrate_ElderBrainRoar | 569589065 |
+| 6 | SHA_NightsongPrison_NightsongsFate_Intro | 151729319 |
+| 7 | TWN_Hospital_Surgeon_NURSES_AH | 305194789 |
+| 8 | INT_EmperorRevealed_AfterOrpheus_BoneCrack_B | 827390342 |
+| 9 | INT_EmperorRevealed_AfterOrpheus_EndRiserWhoosh | 672751733 |
+| 10 | INT_EmperorRevealed_AfterOrpheus_MindFlayerVocal_B | 243233059 |
+| 11 | INT_EmperorRevealed_EmperorPlea_OrbDom_B | 1024690709 |
+| 12 | TWN_Hospital_Surgeon_FLY_AI | 439703842 |
+| 13 | INT_EmperorRevealed_AfterOrpheus_EndRiser | 248692164 |
+| 14 | TWN_Hospital_Surgeon_SFX_AH | 692889947 |
+| 15 | TWN_Hospital_Surgeon_HANDS_3DMigrate_BI | 405661843 |
+| 16 | CRE_ChainOfCommand_Vlaakith_HologramAppearImpact | 855591410 |
+| 17 | INT_EmperorRevealed_AfterOrpheus_DoorSmash | 888030736 |
+| 18 | INT_EmperorRevealed_EmperorPlea_MonkFlourish_A | 248900226 |
+| 19 | COL_KethericShowdown_KethericDefeated_KethericArmour_B | 565347304 |
+| 20 | INT_EmperorRevealed_AfterOrpheus_OrbLoopEnd | 207287542 |
+| 21 | TWN_Hospital_Surgeon_HANDS_3DMigrate_BU | 822997065 |
+| 22 | MOO_Execution_HalberdPickup | 308851413 |
+| 23 | TWN_Distillery_Brewer_Sittingdown | 263443964 |
+| 24 | HAV_TakingIsobel_SpyCapture_GhoulsFlyIn_Center_B | 870851462 |
+| 25 | SHA_NightsongPrison_NightsongsFate_SpearHolster | 930735384 |
+| 26 | TWN_Hospital_Surgeon_HANDS_3DMigrate_AC | 599379098 |
+| 27 | INT_EmperorRevealed_AfterOrpheus_MindFlayerAttack_B | 469458804 |
+| 28 | MOO_Execution_HalberdImpactA | 765786853 |
+| 29 | TWN_Hospital_Surgeon_VICTIM_3DMigrate_AG | 143485375 |
+| 30 | CRE_ChainOfCommand_Vlaakith_PlanecasterLoop | 505108895 |
+| 31 | TWN_Hospital_Surgeon_FLY_AC | 439058529 |
+| 32 | TWN_Distillery_Brewer_Thirdpour | 744387546 |
+| 33 | COL_KethericShowdown_ChosenThree_Tentacles_A | 451833375 |
+| 34 | TWN_Hospital_Surgeon_HANDS_3DMigrate_AD | 708166444 |
+| 35 | TWN_Hospital_Surgeon_SFX_3DMigrate_B | 130070347 |
+| 36 | CRE_Lance_Escape_Lance_final_explosion | 591923322 |
+| 37 | TWN_Hospital_Surgeon_VICTIM_3DMigrate_AQ | 279270539 |
+| 38 | INT_EmperorRevealed_AfterOrpheus_EndRiserHit | 860007697 |
+| 39 | INT_EmperorRevealed_EmperorPlea_PlayerCollapse | 1071099214 |
+| 40 | TWN_Hospital_Surgeon_HANDS_3DMigrate_BP_B | 228600247 |
+| 41 | TWN_Hospital_Surgeon_SFX_3DMigrate_AH | 983817931 |
+| 42 | CRE_ChainOfCommand_Vlaakith_VlaakithLoom | 325493519 |
+| 43 | ORI_Shadowheart_WolfDream_GirlNoise_E | 208714471 |
+| 44 | COL_KethericShowdown_ChosenThree_TentacleWhoosh_A | 800780509 |
+| 45 | TWN_Hospital_Surgeon_FLY_3DMigrate_AJ | 1056362018 |
+| 46 | TWN_Hospital_Surgeon_FLY_AJ | 733447504 |
+| 47 | TWN_Hospital_Surgeon_NURSES_AB | 363959894 |
+| 48 | CRE_Lance_Escape_Debris_smallRocks_Loop | 841291599 |
+| 49 | INT_EmperorRevealed_AfterOrpheus_ElderBrainVocal_B | 798216121 |
+| 50 | MOO_Audience_Altar_Teleport | 716569297 |
+| 51 | INT_EmperorRevealed_EmperorPlea_PlayerFallProstrate | 684307652 |
+| 52 | SHA_Nightsong_CINE_NightsongsDeath_BarrierClose | 268828842 |
+| 53 | MOO_Assault_FirstKethericInterruption_3DMigrate_KethericNetherstoneGlowStart | 545902061 |
+| 54 | TWN_Hospital_Surgeon_FLY_3DMigrate_AF | 239845554 |
+| 55 | TWN_Hospital_Surgeon_NURSES_3DMigrate_AH_B | 588272500 |
+| 56 | COL_KethericShowdown_ChosenThree_NetherbrainTentacleSlither_B | 253677028 |
+| 57 | TWN_Distillery_Brewer_BrewerTurn | 686576347 |
+| 58 | INT_EmperorRevealed_AfterOrpheus_OrbBuild | 786213620 |
+| 59 | INT_EmperorRevealed_EmperorPlea_IntDev_E | 514652343 |
+| 60 | COL_KethericShowdown_ChosenThree_SingleRiser | 620433435 |
+| 61 | COL_KethericShowdown_KethericApostle_FX_SoulExplosion | 430482410 |
+| 62 | ORI_Shadowheart_WolfDream_GirlNoise_C | 407230902 |
+| 63 | ORI_Shadowheart_WolfDream_GirlNoise_D | 308761639 |
+| 64 | INT_EmperorRevealed_EmperorPlea_Telekinesis_C | 401370129 |
+| 65 | ORI_Shadowheart_WolfDream_DirtScuff_A | 774914275 |
+| 66 | TWN_Hospital_Surgeon_SFX_3DMigrate_AD | 696322660 |
+| 67 | INT_EmperorRevealed_AfterOrpheus_CameraWhoosh_B | 229193504 |
+| 68 | TWN_Hospital_Surgeon_NURSES_AI | 312032771 |
+| 69 | SHA_Nightsong_CINE_NightsongsDeath_Torch | 1007460699 |
+| 70 | COL_KethericShowdown_KethericDefeated_EarthquakeLong | 724794421 |
+| 71 | TWN_Hospital_Surgeon_FLY_3DMigrate_AE | 691383493 |
+| 72 | TWN_Hospital_Surgeon_VICTIM_3DMigrate_AH | 808820071 |
+| 73 | INT_EmperorRevealed_AfterOrpheus_WalkConcFeet | 858070083, 712331025, 978551149, 313047297 |
+| 74 | TWN_Hospital_Surgeon_FLY_3DMigrate_AC | 737780232 |
+| 75 | INT_EmperorRevealed_AfterOrpheus_ConcBodyfall_A | 756011815 |
 | 76 | HAV_TakingIsobel_SpyCapture_Feet_Loud_Reset |  |
-| 77 | COL_KethericShowdown_ChosenThree_s_CineHits_A |  |
-| 78 | INT_EmperorRevealed_AfterOrpheus_MindFlayerVocal_H |  |
-| 79 | COL_KethericShowdown_ChosenThree_s_Netherbrain_Uprise |  |
-| 80 | TWN_Distillery_Brewer_FirstPlayerPullMug_Fail |  |
-| 81 | SHA_NightsongPrison_NightsongsFate_PrisonLoop_Stop |  |
-| 82 | MOO_Audience_Altar_TentacleMovementC |  |
-| 83 | TWN_Hospital_Surgeon_VICTIM_AD |  |
-| 84 | TWN_Hospital_Surgeon_HANDS_BW |  |
-| 85 | INT_EmperorRevealed_AfterOrpheus_ManJumpWhoosh |  |
-| 86 | CRE_Lance_Escape_creche_collapse_env_debris_stage2_trim_3D |  |
-| 87 | TWN_Hospital_Surgeon_FLY_AK |  |
-| 88 | COL_KethericShowdown_ChosenThree_s_SpellOrin |  |
-| 89 | ORI_Shadowheart_WolfDream_CameraShift_D |  |
-| 90 | HAV_TakingIsobel_SpyCapture_GhoulsFlyIn_Rear |  |
-| 91 | COL_KethericShowdown_KethericDefeated_NightsongWings_B |  |
-| 92 | INT_EmperorRevealed_OrbExplodes_GithJumpland_E |  |
-| 93 | MOO_Assault_FirstKethericInterruption_3DMigrate_NightSongTurnFoley |  |
-| 94 | MOO_Assault_FirstKethericInterruption_3DMigrate_NightsongLaunch |  |
-| 95 | MOO_Assault_FirstKethericInterruption_3DMigrate_KethericStomp |  |
-| 96 | COL_KethericShowdown_ChosenThree_s_March_Troll |  |
-| 97 | TWN_Hospital_Surgeon_SFX_3DMigrate_AE |  |
-| 98 | MOO_Execution_HalberdGrab |  |
-| 99 | CRE_ChainOfCommand_Vlaakith_HologramLoopStop |  |
-| 100 | COL_KethericShowdown_KethericApostle_FX_Fall |  |
+| 77 | COL_KethericShowdown_ChosenThree_s_CineHits_A | 712163445 |
+| 78 | INT_EmperorRevealed_AfterOrpheus_MindFlayerVocal_H | 838083415 |
+| 79 | COL_KethericShowdown_ChosenThree_s_Netherbrain_Uprise | 686263975 |
+| 80 | TWN_Distillery_Brewer_FirstPlayerPullMug_Fail | 563999587 |
+| 81 | SHA_NightsongPrison_NightsongsFate_PrisonLoop_Stop | 582076545, 592377517, 12142118, 696318186, 591409224 |
+| 82 | MOO_Audience_Altar_TentacleMovementC | 968045828 |
+| 83 | TWN_Hospital_Surgeon_VICTIM_AD | 374588739 |
+| 84 | TWN_Hospital_Surgeon_HANDS_BW | 193034569 |
+| 85 | INT_EmperorRevealed_AfterOrpheus_ManJumpWhoosh | 529457363 |
+| 86 | CRE_Lance_Escape_creche_collapse_env_debris_stage2_trim_3D | 350001293 |
+| 87 | TWN_Hospital_Surgeon_FLY_AK | 436365008 |
+| 88 | COL_KethericShowdown_ChosenThree_s_SpellOrin | 973341319 |
+| 89 | ORI_Shadowheart_WolfDream_CameraShift_D | 986357712 |
+| 90 | HAV_TakingIsobel_SpyCapture_GhoulsFlyIn_Rear | 167108798 |
+| 91 | COL_KethericShowdown_KethericDefeated_NightsongWings_B | 624323976 |
+| 92 | INT_EmperorRevealed_OrbExplodes_GithJumpland_E | 260277733 |
+| 93 | MOO_Assault_FirstKethericInterruption_3DMigrate_NightSongTurnFoley | 560491910 |
+| 94 | MOO_Assault_FirstKethericInterruption_3DMigrate_NightsongLaunch | 825768626 |
+| 95 | MOO_Assault_FirstKethericInterruption_3DMigrate_KethericStomp | 1017788256 |
+| 96 | COL_KethericShowdown_ChosenThree_s_March_Troll | 998061837 |
+| 97 | TWN_Hospital_Surgeon_SFX_3DMigrate_AE | 403657907 |
+| 98 | MOO_Execution_HalberdGrab | 189609615 |
+| 99 | CRE_ChainOfCommand_Vlaakith_HologramLoopStop | 247476542 |
+| 100 | COL_KethericShowdown_KethericApostle_FX_Fall | 318683963 |
 | 101 | INT_EmperorRevealed_AfterOrpheus_InfernalChainsRight_LoopStart | 802495594 |
-| 102 | COL_KethericShowdown_KethericApostle_FX_ReverSoul |  |
-| 103 | COL_KethericShowdown_ChosenThree_s_Netherbrain_Float2 |  |
-| 104 | ORI_Shadowheart_WolfDream_OtherPath_Cloth_A |  |
-| 105 | CRE_Lance_Escape_laser_Loop_High |  |
-| 106 | COL_KethericShowdown_ChosenThree_m_KethericAdvance |  |
-| 107 | CRE_Lance_Escape_laser_Loop_Low |  |
-| 108 | COL_KethericShowdown_ChosenThree_s_InsertTadpole_Thump |  |
-| 109 | TWN_Hospital_Surgeon_HANDS_3DMigrate_AO |  |
-| 110 | CRE_ChainOfCommand_Vlaakith_ArtefactDisappear |  |
-| 111 | INT_EmperorRevealed_AfterOrpheus_FireCrackle |  |
-| 112 | INT_EmperorRevealed_AfterOrpheus_ConcBodyfall_B |  |
-| 113 | TWN_Hospital_Surgeon_HANDS_BP_03 |  |
-| 114 | ORI_Shadowheart_WolfDream_WolfDeath_F |  |
-| 115 | INT_EmperorRevealed_OrbExplodes_OrbPunches |  |
-| 116 | INT_EmperorRevealed_AfterOrpheus_EmpFeet_B |  |
-| 117 | COL_KethericShowdown_CrownController_PlayerDaggerCarve |  |
-| 118 | TWN_Hospital_Surgeon_VICTIM_3DMigrate_PatientReacts |  |
-| 119 | TWN_Finale_LeavingAct_Birds_B4 |  |
-| 120 | INT_EmperorRevealed_AfterOrpheus_CameraWhoosh_J |  |
-| 121 | MOO_Audience_Altar_PlayerStand |  |
-| 122 | MOO_Audience_Altar_TentacleVocalsB |  |
-| 123 | TWN_Hospital_Surgeon_SFX_AG |  |
-| 124 | TWN_Hospital_Surgeon_HANDS_AG |  |
-| 125 | MOO_Execution_HalberdPullOutA |  |
-| 126 | MOO_Assault_FirstKethericInterruption_3DMigrate_KethericHammerRaiseA |  |
-| 127 | MOO_Execution_HalberdDropB |  |
-| 128 | INT_EmperorRevealed_EmperorPlea_HandOrb_C |  |
+| 102 | COL_KethericShowdown_KethericApostle_FX_ReverSoul | 1066750199, 947850275 |
+| 103 | COL_KethericShowdown_ChosenThree_s_Netherbrain_Float2 | 221701586 |
+| 104 | ORI_Shadowheart_WolfDream_OtherPath_Cloth_A | 575524267 |
+| 105 | CRE_Lance_Escape_laser_Loop_High | 940235324 |
+| 106 | COL_KethericShowdown_ChosenThree_m_KethericAdvance | 55726072 |
+| 107 | CRE_Lance_Escape_laser_Loop_Low | 102035767 |
+| 108 | COL_KethericShowdown_ChosenThree_s_InsertTadpole_Thump | 990683579 |
+| 109 | TWN_Hospital_Surgeon_HANDS_3DMigrate_AO | 755306639 |
+| 110 | CRE_ChainOfCommand_Vlaakith_ArtefactDisappear | 136773387 |
+| 111 | INT_EmperorRevealed_AfterOrpheus_FireCrackle | 965777398 |
+| 112 | INT_EmperorRevealed_AfterOrpheus_ConcBodyfall_B | 568071650 |
+| 113 | TWN_Hospital_Surgeon_HANDS_BP_03 | 196213736 |
+| 114 | ORI_Shadowheart_WolfDream_WolfDeath_F | 998190495 |
+| 115 | INT_EmperorRevealed_OrbExplodes_OrbPunches | 301613430 |
+| 116 | INT_EmperorRevealed_AfterOrpheus_EmpFeet_B | 121902515 |
+| 117 | COL_KethericShowdown_CrownController_PlayerDaggerCarve | 395020489 |
+| 118 | TWN_Hospital_Surgeon_VICTIM_3DMigrate_PatientReacts | 754698779 |
+| 119 | TWN_Finale_LeavingAct_Birds_B4 | 926063964 |
+| 120 | INT_EmperorRevealed_AfterOrpheus_CameraWhoosh_J | 109354621 |
+| 121 | MOO_Audience_Altar_PlayerStand | 79511864 |
+| 122 | MOO_Audience_Altar_TentacleVocalsB | 201105606 |
+| 123 | TWN_Hospital_Surgeon_SFX_AG | 648091682 |
+| 124 | TWN_Hospital_Surgeon_HANDS_AG | 301257239 |
+| 125 | MOO_Execution_HalberdPullOutA | 513035655 |
+| 126 | MOO_Assault_FirstKethericInterruption_3DMigrate_KethericHammerRaiseA | 352147450 |
+| 127 | MOO_Execution_HalberdDropB | 147686778 |
+| 128 | INT_EmperorRevealed_EmperorPlea_HandOrb_C | 700673101 |
 | 129 | INT_EmperorRevealed_AfterOrpheus_GlassOrbStart | 604675513 |
-| 130 | SHA_NightsongPrison_NightsongsFate_PrisonLoop_E_Updated | 592377517, 696318186, 12142118, 591409224, 582076545 |
-| 131 | CRE_ChainOfCommand_Vlaakith_Wish_01 |  |
+| 130 | SHA_NightsongPrison_NightsongsFate_PrisonLoop_E_Updated | 582076545, 592377517, 12142118, 696318186, 591409224 |
+| 131 | CRE_ChainOfCommand_Vlaakith_Wish_01 | 921761190 |
 | 132 | TWN_Finale_LeavingAct_GlobalExit |  |
-| 133 | COL_KethericShowdown_KethericDefeated_NightsongStomps |  |
-| 134 | TWN_Finale_LeavingAct_Birds_B3 |  |
-| 135 | TWN_Hospital_Surgeon_HANDS_3DMigrate_BC |  |
-| 136 | MOO_Assault_FirstKethericInterruption_3DMigrate_TentacleDescend |  |
-| 137 | TWN_Hospital_Surgeon_FLY_AD |  |
-| 138 | TWN_Distillery_Brewer_FirstDrinkSuccess |  |
-| 139 | TWN_Finale_LeavingAct_Tree_A_Loop |  |
-| 140 | COL_KethericShowdown_KethericDefeated_NightsongGrunt |  |
-| 141 | TWN_Finale_LeavingAct_Crows_B |  |
-| 142 | TWN_Finale_LeavingAct_CineSFX_A4 |  |
-| 143 | TWN_Hospital_Surgeon_VICTIM_AC |  |
-| 144 | MOO_Execution_HalberdDropA |  |
-| 145 | SHA_Nightsong_CINE_NightsongsDeath_Barrier |  |
-| 146 | TWN_Hospital_Surgeon_HANDS_BP_01 |  |
-| 147 | INT_EmperorRevealed_EmperorPlea_HandOrb_B |  |
-| 148 | MOO_Assault_FirstKethericInterruption_3DMigrate_EruptRockB |  |
-| 149 | TWN_Hospital_Surgeon_HANDS_3DMigrate_AL |  |
-| 150 | COL_KethericShowdown_KethericApostle_FLY_ApostleRaise |  |
-| 151 | TWN_Hospital_Surgeon_SFX_3DMigrate_C |  |
-| 152 | ORI_Shadowheart_WolfDream_OtherPath_WolfBark_A |  |
-| 153 | INT_EmperorRevealed_EmperorPlea_OrbDom_C |  |
-| 154 | COL_KethericShowdown_ChosenThree_s_Netherbrain_CrownEmerge |  |
-| 155 | TWN_Hospital_Surgeon_HANDS_AA |  |
-| 156 | TWN_Hospital_Surgeon_HANDS_3DMigrate_AW |  |
+| 133 | COL_KethericShowdown_KethericDefeated_NightsongStomps | 569205578 |
+| 134 | TWN_Finale_LeavingAct_Birds_B3 | 412412244 |
+| 135 | TWN_Hospital_Surgeon_HANDS_3DMigrate_BC | 867345502 |
+| 136 | MOO_Assault_FirstKethericInterruption_3DMigrate_TentacleDescend | 681685214 |
+| 137 | TWN_Hospital_Surgeon_FLY_AD | 541738062 |
+| 138 | TWN_Distillery_Brewer_FirstDrinkSuccess | 251618216 |
+| 139 | TWN_Finale_LeavingAct_Tree_A_Loop | 213308157 |
+| 140 | COL_KethericShowdown_KethericDefeated_NightsongGrunt | 1008584128 |
+| 141 | TWN_Finale_LeavingAct_Crows_B | 202991640 |
+| 142 | TWN_Finale_LeavingAct_CineSFX_A4 | 398382982 |
+| 143 | TWN_Hospital_Surgeon_VICTIM_AC | 171767600 |
+| 144 | MOO_Execution_HalberdDropA | 824005360 |
+| 145 | SHA_Nightsong_CINE_NightsongsDeath_Barrier | 222560071 |
+| 146 | TWN_Hospital_Surgeon_HANDS_BP_01 | 916528032 |
+| 147 | INT_EmperorRevealed_EmperorPlea_HandOrb_B | 906382279 |
+| 148 | MOO_Assault_FirstKethericInterruption_3DMigrate_EruptRockB | 334127515 |
+| 149 | TWN_Hospital_Surgeon_HANDS_3DMigrate_AL | 699372884 |
+| 150 | COL_KethericShowdown_KethericApostle_FLY_ApostleRaise | 682870411 |
+| 151 | TWN_Hospital_Surgeon_SFX_3DMigrate_C | 942537313 |
+| 152 | ORI_Shadowheart_WolfDream_OtherPath_WolfBark_A | 771131318 |
+| 153 | INT_EmperorRevealed_EmperorPlea_OrbDom_C | 665177154 |
+| 154 | COL_KethericShowdown_ChosenThree_s_Netherbrain_CrownEmerge | 276405533 |
+| 155 | TWN_Hospital_Surgeon_HANDS_AA | 324087473 |
+| 156 | TWN_Hospital_Surgeon_HANDS_3DMigrate_AW | 368783694 |
 | 157 | TWN_Finale_LeavingAct_VfxSpell_UnMute |  |
-| 158 | COL_KethericShowdown_ChosenThree_m_Armor6 |  |
-| 159 | COL_KethericShowdown_KethericDefeated_SkeletonDeath |  |
-| 160 | MOO_Assault_FirstKethericInterruption_3DMigrate_KethericTurnFoley |  |
-| 161 | ORI_Shadowheart_WolfDream_StartImpact |  |
-| 162 | MOO_Assault_FirstKethericInterruption_3DMigrate_EruptRockC |  |
-| 163 | TWN_Hospital_Surgeon_NURSES_AJ |  |
-| 164 | CRE_Lance_Escape_destruction_Loop_Stop |  |
-| 165 | TWN_Hospital_Surgeon_HANDS_AZ |  |
-| 166 | HAV_TakingIsobel_SpyCapture_Amb_Fight_Stop |  |
-| 167 | SHA_NightsongPrison_NightsongsFate_PrisonLoop_B_Updated | 592377517, 696318186, 12142118, 591409224, 582076545 |
-| 168 | COL_KethericShowdown_ChosenThree_s_Teleport |  |
-| 169 | INT_EmperorRevealed_AfterOrpheus_TadSqueak_B |  |
-| 170 | MOO_Execution_KethericStandUp |  |
-| 171 | INT_EmperorRevealed_OrbExplodes_OrbWide_A |  |
-| 172 | ORI_Shadowheart_WolfDream_OtherPath_GirlBreath |  |
-| 173 | INT_EmperorRevealed_AfterOrpheus_EmpSpell_B |  |
+| 158 | COL_KethericShowdown_ChosenThree_m_Armor6 | 83998069 |
+| 159 | COL_KethericShowdown_KethericDefeated_SkeletonDeath | 777652593 |
+| 160 | MOO_Assault_FirstKethericInterruption_3DMigrate_KethericTurnFoley | 227247272 |
+| 161 | ORI_Shadowheart_WolfDream_StartImpact | 891811287 |
+| 162 | MOO_Assault_FirstKethericInterruption_3DMigrate_EruptRockC | 962408104 |
+| 163 | TWN_Hospital_Surgeon_NURSES_AJ | 402560514 |
+| 164 | CRE_Lance_Escape_destruction_Loop_Stop | 912953960 |
+| 165 | TWN_Hospital_Surgeon_HANDS_AZ | 318156258 |
+| 166 | HAV_TakingIsobel_SpyCapture_Amb_Fight_Stop | 552456713, 324085317, 395515815, 805609327, 57757636, 277107961, 164436733, 338906939 |
+| 167 | SHA_NightsongPrison_NightsongsFate_PrisonLoop_B_Updated | 582076545, 592377517, 12142118, 696318186, 591409224 |
+| 168 | COL_KethericShowdown_ChosenThree_s_Teleport | 922458617 |
+| 169 | INT_EmperorRevealed_AfterOrpheus_TadSqueak_B | 734270826 |
+| 170 | MOO_Execution_KethericStandUp | 171319445 |
+| 171 | INT_EmperorRevealed_OrbExplodes_OrbWide_A | 478293829 |
+| 172 | ORI_Shadowheart_WolfDream_OtherPath_GirlBreath | 1037600916 |
+| 173 | INT_EmperorRevealed_AfterOrpheus_EmpSpell_B | 466787913 |
 | 174 | INT_EmperorRevealed_AfterOrpheus_OrbLoopStart | 207287542 |
-| 175 | TWN_Distillery_Brewer_FirstDrinkSuccessPlaceMug |  |
-| 176 | TWN_Hospital_Surgeon_SFX_3DMigrate_AB_A |  |
-| 177 | COL_KethericShowdown_KethericDefeated_EyesBurn |  |
-| 178 | INT_EmperorRevealed_AfterOrpheus_ManPantingVocal_B |  |
-| 179 | INT_EmperorRevealed_AfterOrpheus_EmpWhoosh_E |  |
-| 180 | INT_EmperorRevealed_AfterOrpheus_ManPantingVocal_A |  |
-| 181 | ORI_Shadowheart_WolfDream_OtherPath_GirlNoise |  |
-| 182 | TWN_Distillery_Brewer_SecondDrinkSuccess |  |
-| 183 | CRE_Lance_Escape_creche_collapse_env_debris_stage1_2D |  |
-| 184 | COL_KethericShowdown_KethericDefeated_NightsongStompsRND | 592836217, 759585832, 196602356, 742574539, 936957214, 455408827, 569205578, 911768923, 153253305 |
-| 185 | INT_EmperorRevealed_EmperorPlea_RockTossImpactLeft |  |
-| 186 | MOO_Audience_Altar_InfernalBoxLoop |  |
-| 187 | TWN_Hospital_Surgeon_FLY_AG |  |
-| 188 | MOO_Assault_FirstKethericInterruption_TentacleBurst |  |
-| 189 | CRE_Lance_Escape_death_shockwave_close_blast |  |
-| 190 | CRE_ChainOfCommand_Vlaakith_OM_Laezel_AOM_OOM_LaezelKneel |  |
-| 191 | TWN_Finale_LeavingAct_HighChime |  |
-| 192 | MOO_Assault_FirstKethericInterruption_Main_B_01 |  |
-| 193 | INT_EmperorRevealed_OrbExplodes_TeleportIn |  |
-| 194 | INT_EmperorRevealed_EmperorPlea_MonkFlourish_B |  |
-| 195 | COL_KethericShowdown_KethericDefeated_KethericRiser |  |
-| 196 | SHA_NightsongPrison_NightsongFreed_GroundPunch_B_Sweetener |  |
-| 197 | INT_EmperorRevealed_AfterOrpheus_ManStruggleVocal_C |  |
-| 198 | INT_EmperorRevealed_EmperorPlea_InfernalChainCloseLeft |  |
-| 199 | INT_EmperorRevealed_AfterOrpheus_MindFlayerVocal_A |  |
-| 200 | INT_EmperorRevealed_OrbExplodes_Explosion |  |
-| 201 | MOO_Audience_Altar_NetherstoneGlow |  |
-| 202 | TWN_Hospital_Surgeon_HANDS_3DMigrate_BM |  |
-| 203 | TWN_Hospital_Surgeon_NURSES_3DMigrate_AK |  |
-| 204 | TWN_Finale_LeavingAct_Birds_B2 |  |
-| 205 | TWN_Hospital_Surgeon_VICTIM_3DMigrate_AI |  |
-| 206 | CRE_ChainOfCommand_Vlaakith_OM_Laezel_AOM_OOM_LaezelStand |  |
-| 207 | TWN_Hospital_Surgeon_HANDS_3DMigrate_BJ |  |
-| 208 | CRE_ChainOfCommand_Vlaakith_OM_Laezel_AOM_OOM_WargazKneel |  |
-| 209 | MOO_Assault_FirstKethericInterruption_3DMigrate_KethericNetherstoneChestGlowB |  |
-| 210 | TWN_Hospital_Surgeon_FLY_3DMigrate_AH |  |
-| 211 | SHA_NightsongPrison_NightsongFreed_NightsongRaiseUp |  |
-| 212 | TWN_Hospital_Surgeon_HANDS_AI |  |
-| 213 | CRE_ChainOfCommand_Vlaakith_HologramAppearRiser |  |
-| 214 | TWN_Hospital_Surgeon_HANDS_3DMigrate_AB |  |
-| 215 | MOO_Assault_FirstKethericInterruption_3DMigrate_TentacleRockSpray |  |
-| 216 | CRE_ChainOfCommand_Vlaakith_OM_Laezel_AOM_OOM_Wave |  |
-| 217 | COL_KethericShowdown_ChosenThree_m_FoleyFist |  |
-| 218 | MOO_Execution_ChokeStart |  |
-| 219 | INT_EmperorRevealed_OrbExplodes_GithJumpland_B |  |
-| 220 | INT_EmperorRevealed_AfterOrpheus_ThroughOrbWhoosh |  |
-| 221 | HAV_TakingIsobel_SpyCapture_HehAlreadyHasWingFold_Marcus_FLY_Front |  |
-| 222 | TWN_Hospital_Surgeon_FLY_3DMigrate_AL_A |  |
-| 223 | INT_EmperorRevealed_AfterOrpheus_CameraWhoosh_F |  |
+| 175 | TWN_Distillery_Brewer_FirstDrinkSuccessPlaceMug | 1034358199 |
+| 176 | TWN_Hospital_Surgeon_SFX_3DMigrate_AB_A | 562188365 |
+| 177 | COL_KethericShowdown_KethericDefeated_EyesBurn | 618796145 |
+| 178 | INT_EmperorRevealed_AfterOrpheus_ManPantingVocal_B | 971070503 |
+| 179 | INT_EmperorRevealed_AfterOrpheus_EmpWhoosh_E | 202509598 |
+| 180 | INT_EmperorRevealed_AfterOrpheus_ManPantingVocal_A | 118034367 |
+| 181 | ORI_Shadowheart_WolfDream_OtherPath_GirlNoise | 610085673 |
+| 182 | TWN_Distillery_Brewer_SecondDrinkSuccess | 119567052 |
+| 183 | CRE_Lance_Escape_creche_collapse_env_debris_stage1_2D | 12444295 |
+| 184 | COL_KethericShowdown_KethericDefeated_NightsongStompsRND | 759585832, 196602356, 455408827, 742574539, 911768923, 153253305, 592836217, 569205578, 936957214 |
+| 185 | INT_EmperorRevealed_EmperorPlea_RockTossImpactLeft | 169153311 |
+| 186 | MOO_Audience_Altar_InfernalBoxLoop | 140477644 |
+| 187 | TWN_Hospital_Surgeon_FLY_AG | 714786442 |
+| 188 | MOO_Assault_FirstKethericInterruption_TentacleBurst | 461064058 |
+| 189 | CRE_Lance_Escape_death_shockwave_close_blast | 186264795 |
+| 190 | CRE_ChainOfCommand_Vlaakith_OM_Laezel_AOM_OOM_LaezelKneel | 3928873 |
+| 191 | TWN_Finale_LeavingAct_HighChime | 706560672 |
+| 192 | MOO_Assault_FirstKethericInterruption_Main_B_01 | 745581588 |
+| 193 | INT_EmperorRevealed_OrbExplodes_TeleportIn | 344975106 |
+| 194 | INT_EmperorRevealed_EmperorPlea_MonkFlourish_B | 202341357 |
+| 195 | COL_KethericShowdown_KethericDefeated_KethericRiser | 844046109 |
+| 196 | SHA_NightsongPrison_NightsongFreed_GroundPunch_B_Sweetener | 584044954 |
+| 197 | INT_EmperorRevealed_AfterOrpheus_ManStruggleVocal_C | 340580485 |
+| 198 | INT_EmperorRevealed_EmperorPlea_InfernalChainCloseLeft | 1021910489 |
+| 199 | INT_EmperorRevealed_AfterOrpheus_MindFlayerVocal_A | 131806724 |
+| 200 | INT_EmperorRevealed_OrbExplodes_Explosion | 619699488 |
+| 201 | MOO_Audience_Altar_NetherstoneGlow | 365083001 |
+| 202 | TWN_Hospital_Surgeon_HANDS_3DMigrate_BM | 799744516 |
+| 203 | TWN_Hospital_Surgeon_NURSES_3DMigrate_AK | 7028700 |
+| 204 | TWN_Finale_LeavingAct_Birds_B2 | 345538926 |
+| 205 | TWN_Hospital_Surgeon_VICTIM_3DMigrate_AI | 762623328 |
+| 206 | CRE_ChainOfCommand_Vlaakith_OM_Laezel_AOM_OOM_LaezelStand | 686081262 |
+| 207 | TWN_Hospital_Surgeon_HANDS_3DMigrate_BJ | 1007915145 |
+| 208 | CRE_ChainOfCommand_Vlaakith_OM_Laezel_AOM_OOM_WargazKneel | 658920229 |
+| 209 | MOO_Assault_FirstKethericInterruption_3DMigrate_KethericNetherstoneChestGlowB | 402244017 |
+| 210 | TWN_Hospital_Surgeon_FLY_3DMigrate_AH | 275439686 |
+| 211 | SHA_NightsongPrison_NightsongFreed_NightsongRaiseUp | 167529695 |
+| 212 | TWN_Hospital_Surgeon_HANDS_AI | 1041595743 |
+| 213 | CRE_ChainOfCommand_Vlaakith_HologramAppearRiser | 413178139 |
+| 214 | TWN_Hospital_Surgeon_HANDS_3DMigrate_AB | 587818564 |
+| 215 | MOO_Assault_FirstKethericInterruption_3DMigrate_TentacleRockSpray | 539642274 |
+| 216 | CRE_ChainOfCommand_Vlaakith_OM_Laezel_AOM_OOM_Wave | 1018469661 |
+| 217 | COL_KethericShowdown_ChosenThree_m_FoleyFist | 958244450 |
+| 218 | MOO_Execution_ChokeStart | 710303103, 910692355 |
+| 219 | INT_EmperorRevealed_OrbExplodes_GithJumpland_B | 1027880570 |
+| 220 | INT_EmperorRevealed_AfterOrpheus_ThroughOrbWhoosh | 780024697 |
+| 221 | HAV_TakingIsobel_SpyCapture_HehAlreadyHasWingFold_Marcus_FLY_Front | 284419077 |
+| 222 | TWN_Hospital_Surgeon_FLY_3DMigrate_AL_A | 685096609 |
+| 223 | INT_EmperorRevealed_AfterOrpheus_CameraWhoosh_F | 271366427 |
 | 224 | COL_KethericShowdown_KethericApostle_Mute_FLY |  |
-| 225 | TWN_Hospital_Surgeon_FLY_AE |  |
-| 226 | INT_EmperorRevealed_EmperorPlea_IntDev_G |  |
-| 227 | INT_EmperorRevealed_EmperorPlea_MonkVox_B |  |
-| 228 | COL_KethericShowdown_KethericDefeated_KethericArmour_C |  |
-| 229 | COL_KethericShowdown_KethericDefeated_KethericArmour_E |  |
-| 230 | TWN_Hospital_Surgeon_HANDS_AM |  |
-| 231 | TWN_Hospital_Surgeon_VICTIM_AJ |  |
-| 232 | TWN_Hospital_Surgeon_HANDS_3DMigrate_AS |  |
-| 233 | INT_EmperorRevealed_AfterOrpheus_ElderBrainVocal_A |  |
-| 234 | INT_EmperorRevealed_AfterOrpheus_CameraWhoosh_C |  |
-| 235 | MOO_Execution_KethericSmash |  |
-| 236 | TWN_Hospital_Surgeon_FLY_AM |  |
-| 237 | TWN_Hospital_Surgeon_NURSES_3DMigrate_AB |  |
-| 238 | MOO_Assault_FirstKethericInterruption_3DMigrate_NightsongWhooshby |  |
-| 239 | INT_EmperorRevealed_OrbExplodes_OrbWide_B |  |
-| 240 | CRE_Lance_Escape_Lance_charge |  |
-| 241 | INT_EmperorRevealed_AfterOrpheus_ElderBrainAtmos_A |  |
-| 242 | TWN_Hospital_Surgeon_FLY_3DMigrate_AL |  |
-| 243 | TWN_Hospital_Surgeon_FLY_3DMigrate_AL_G |  |
-| 244 | TWN_Hospital_Surgeon_NURSES_3DMigrate_AJ_D |  |
-| 245 | CRE_ChainOfCommand_Vlaakith_OM_Laezel_AOM_OOM_VlaakithLoom |  |
-| 246 | COL_KethericShowdown_ChosenThree_WhiteStarGale |  |
-| 247 | TWN_Finale_LeavingAct_Crows_A |  |
-| 248 | TWN_Hospital_Surgeon_SFX_AB |  |
-| 249 | INT_EmperorRevealed_AfterOrpheus_CameraWhoosh_A |  |
-| 250 | COL_KethericShowdown_ChosenThree_s_Netherbrain_Float1 |  |
-| 251 | CRE_Lance_Escape_creche_collapse_env_debris_stage2_3D_Stop |  |
-| 252 | COL_KethericShowdown_KethericApostle_FX_RiseToSoulStop |  |
-| 253 | TWN_Distillery_Brewer_BrewerAngry_MugSpill |  |
-| 254 | MOO_Assault_FirstKethericInterruption_NetherstoneCharge |  |
-| 255 | INT_EmperorRevealed_AfterOrpheus_EmpSlithers |  |
-| 256 | TWN_Hospital_Surgeon_HANDS_AS |  |
-| 257 | MOO_Audience_Altar_NetherstoneLoopStop |  |
-| 258 | MOO_Assault_FirstKethericInterruption_3DMigrate_NightsongGlideLeft |  |
-| 259 | COL_KethericShowdown_ChosenThree_s_Netherbrain_CrownLoop |  |
-| 260 | INT_EmperorRevealed_EmperorPlea_IntDev_B |  |
-| 261 | ORI_Shadowheart_WolfDream_ManDirt_A |  |
+| 225 | TWN_Hospital_Surgeon_FLY_AE | 670575038 |
+| 226 | INT_EmperorRevealed_EmperorPlea_IntDev_G | 231500716 |
+| 227 | INT_EmperorRevealed_EmperorPlea_MonkVox_B | 176012889 |
+| 228 | COL_KethericShowdown_KethericDefeated_KethericArmour_C | 210379212 |
+| 229 | COL_KethericShowdown_KethericDefeated_KethericArmour_E | 14982588 |
+| 230 | TWN_Hospital_Surgeon_HANDS_AM | 713430788 |
+| 231 | TWN_Hospital_Surgeon_VICTIM_AJ | 105815676 |
+| 232 | TWN_Hospital_Surgeon_HANDS_3DMigrate_AS | 246517876 |
+| 233 | INT_EmperorRevealed_AfterOrpheus_ElderBrainVocal_A | 408599743 |
+| 234 | INT_EmperorRevealed_AfterOrpheus_CameraWhoosh_C | 880020041 |
+| 235 | MOO_Execution_KethericSmash | 471327881 |
+| 236 | TWN_Hospital_Surgeon_FLY_AM | 1005822658 |
+| 237 | TWN_Hospital_Surgeon_NURSES_3DMigrate_AB | 701198310 |
+| 238 | MOO_Assault_FirstKethericInterruption_3DMigrate_NightsongWhooshby | 143849157 |
+| 239 | INT_EmperorRevealed_OrbExplodes_OrbWide_B | 1052953895 |
+| 240 | CRE_Lance_Escape_Lance_charge | 475513234 |
+| 241 | INT_EmperorRevealed_AfterOrpheus_ElderBrainAtmos_A | 792862467 |
+| 242 | TWN_Hospital_Surgeon_FLY_3DMigrate_AL | 635255339 |
+| 243 | TWN_Hospital_Surgeon_FLY_3DMigrate_AL_G | 1040363546 |
+| 244 | TWN_Hospital_Surgeon_NURSES_3DMigrate_AJ_D | 403445864 |
+| 245 | CRE_ChainOfCommand_Vlaakith_OM_Laezel_AOM_OOM_VlaakithLoom | 895656719 |
+| 246 | COL_KethericShowdown_ChosenThree_WhiteStarGale | 198104652 |
+| 247 | TWN_Finale_LeavingAct_Crows_A | 435868080 |
+| 248 | TWN_Hospital_Surgeon_SFX_AB | 408591773 |
+| 249 | INT_EmperorRevealed_AfterOrpheus_CameraWhoosh_A | 405274617 |
+| 250 | COL_KethericShowdown_ChosenThree_s_Netherbrain_Float1 | 516946201 |
+| 251 | CRE_Lance_Escape_creche_collapse_env_debris_stage2_3D_Stop | 83938791 |
+| 252 | COL_KethericShowdown_KethericApostle_FX_RiseToSoulStop | 967520351 |
+| 253 | TWN_Distillery_Brewer_BrewerAngry_MugSpill | 632248722 |
+| 254 | MOO_Assault_FirstKethericInterruption_NetherstoneCharge | 326037005 |
+| 255 | INT_EmperorRevealed_AfterOrpheus_EmpSlithers | 885251668 |
+| 256 | TWN_Hospital_Surgeon_HANDS_AS | 961512204 |
+| 257 | MOO_Audience_Altar_NetherstoneLoopStop | 296323185 |
+| 258 | MOO_Assault_FirstKethericInterruption_3DMigrate_NightsongGlideLeft | 875948667 |
+| 259 | COL_KethericShowdown_ChosenThree_s_Netherbrain_CrownLoop | 703537241 |
+| 260 | INT_EmperorRevealed_EmperorPlea_IntDev_B | 526340577 |
+| 261 | ORI_Shadowheart_WolfDream_ManDirt_A | 518434667 |
 | 262 | COL_KethericShowdown_KethericApostle_Intro_No_Combat |  |
-| 263 | ORI_Shadowheart_WolfDream_WolfFeet_B |  |
-| 264 | TWN_Hospital_Surgeon_HANDS_BM |  |
-| 265 | ORI_Shadowheart_WolfDream_WolfShine_A |  |
-| 266 | INT_EmperorRevealed_EmperorPlea_IntDev_C |  |
-| 267 | INT_EmperorRevealed_OrbExplodes_ExplosionRamp |  |
-| 268 | TWN_Hospital_Surgeon_VICTIM_AO |  |
-| 269 | TWN_Distillery_Brewer_Cough |  |
-| 270 | INT_EmperorRevealed_AfterOrpheus_MindFlayerAttack_A |  |
-| 271 | CRE_Lance_Escape_creche_collapse_actor_foley |  |
-| 272 | MOO_Assault_FirstKethericInterruption_3DMigrate_EruptRockD |  |
-| 273 | ORI_Shadowheart_WolfDream_AfterStab |  |
-| 274 | TWN_Hospital_Surgeon_HANDS_3DMigrate_AS_B |  |
-| 275 | CRE_ChainOfCommand_Vlaakith_ArtefactAppear |  |
-| 276 | INT_EmperorRevealed_AfterOrpheus_TadpoleImpactDrop |  |
-| 277 | COL_KethericShowdown_ChosenThree_s_March_Drums2 |  |
-| 278 | TWN_Hospital_Surgeon_NURSES_AF |  |
-| 279 | MOO_Assault_FirstKethericInterruption_StumbleBack |  |
-| 280 | COL_KethericShowdown_ChosenThree_s_Tentacles_D |  |
-| 281 | MOO_Assault_FirstKethericInterruption_3DMigrate_NightsongWingsHover |  |
-| 282 | SHA_NightsongPrison_NightsongsFate_Kneel |  |
-| 283 | ORI_Shadowheart_WolfDream_DirtFeet_C |  |
-| 284 | INT_EmperorRevealed_OrbExplodes_GithJumpland_D |  |
-| 285 | TWN_Hospital_Surgeon_NURSES_3DMigrate_AF_A |  |
-| 286 | TWN_Hospital_Surgeon_FLY_3DMigrate_AL_E |  |
-| 287 | COL_KethericShowdown_KethericApostle_FX_ApostleArms |  |
-| 288 | CRE_AstralPrison_Daisy_Sheath |  |
-| 289 | CRE_ChainOfCommand_Vlaakith_OM_Laezel_AOM_OOM_VlaakithStandUp |  |
-| 290 | MOO_Audience_Altar_InfernalBox |  |
-| 291 | TWN_Distillery_Brewer_KegGlop |  |
-| 292 | HAV_TakingIsobel_SpyCapture_GuardsAlive | 1028798934 |
-| 293 | COL_KethericShowdown_KethericDefeated_LandAddition |  |
-| 294 | SHA_NightsongPrison_NightsongsFate_PrisonLoop_Enter |  |
-| 295 | COL_KethericShowdown_ChosenThree_s_CineHits_B |  |
-| 296 | INT_EmperorRevealed_AfterOrpheus_TadpoleVocal_D |  |
-| 297 | ORI_Shadowheart_WolfDream_ClothMove_A |  |
-| 298 | SHA_Nightsong_CINE_NightsongsDeath_Barrier_Stop |  |
-| 299 | ORI_Shadowheart_WolfDream_OtherPath_SpearStab |  |
-| 300 | HAV_TakingIsobel_SpyCapture_MolIsThere |  |
-| 301 | INT_EmperorRevealed_AfterOrpheus_CellarRiser |  |
-| 302 | TWN_Distillery_Brewer_Firstpour |  |
-| 303 | COL_KethericShowdown_ChosenThree_s_March_EerieWind |  |
-| 304 | INT_EmperorRevealed_EmperorPlea_MonkFX_B |  |
-| 305 | INT_EmperorRevealed_AfterOrpheus_TownAtmos |  |
-| 306 | MOO_Assault_FirstKethericInterruption_Main_C |  |
-| 307 | INT_EmperorRevealed_AfterOrpheus_MindFlayerVocal_C |  |
-| 308 | TWN_Hospital_Surgeon_SFX_3DMigrate_AB_H |  |
-| 309 | MOO_Execution_Shove |  |
-| 310 | MOO_Assault_FirstKethericInterruption_3DMigrate_TentacleEruptB_Vox |  |
-| 311 | TWN_Hospital_Surgeon_HANDS_3DMigrate_BK |  |
+| 263 | ORI_Shadowheart_WolfDream_WolfFeet_B | 736900739 |
+| 264 | TWN_Hospital_Surgeon_HANDS_BM | 442302294 |
+| 265 | ORI_Shadowheart_WolfDream_WolfShine_A | 1026443497 |
+| 266 | INT_EmperorRevealed_EmperorPlea_IntDev_C | 123461052 |
+| 267 | INT_EmperorRevealed_OrbExplodes_ExplosionRamp | 356987258 |
+| 268 | TWN_Hospital_Surgeon_VICTIM_AO | 520475113 |
+| 269 | TWN_Distillery_Brewer_Cough | 267447917, 101584341, 418191298 |
+| 270 | INT_EmperorRevealed_AfterOrpheus_MindFlayerAttack_A | 492390346 |
+| 271 | CRE_Lance_Escape_creche_collapse_actor_foley | 264171916 |
+| 272 | MOO_Assault_FirstKethericInterruption_3DMigrate_EruptRockD | 243257786 |
+| 273 | ORI_Shadowheart_WolfDream_AfterStab | 809681578 |
+| 274 | TWN_Hospital_Surgeon_HANDS_3DMigrate_AS_B | 494504808 |
+| 275 | CRE_ChainOfCommand_Vlaakith_ArtefactAppear | 801954575 |
+| 276 | INT_EmperorRevealed_AfterOrpheus_TadpoleImpactDrop | 139964410 |
+| 277 | COL_KethericShowdown_ChosenThree_s_March_Drums2 | 254506312 |
+| 278 | TWN_Hospital_Surgeon_NURSES_AF | 923564048 |
+| 279 | MOO_Assault_FirstKethericInterruption_StumbleBack | 385391546 |
+| 280 | COL_KethericShowdown_ChosenThree_s_Tentacles_D | 27232759 |
+| 281 | MOO_Assault_FirstKethericInterruption_3DMigrate_NightsongWingsHover | 772536341 |
+| 282 | SHA_NightsongPrison_NightsongsFate_Kneel | 1007126319 |
+| 283 | ORI_Shadowheart_WolfDream_DirtFeet_C | 194565759 |
+| 284 | INT_EmperorRevealed_OrbExplodes_GithJumpland_D | 457188273 |
+| 285 | TWN_Hospital_Surgeon_NURSES_3DMigrate_AF_A | 171323770 |
+| 286 | TWN_Hospital_Surgeon_FLY_3DMigrate_AL_E | 347479669 |
+| 287 | COL_KethericShowdown_KethericApostle_FX_ApostleArms | 100554008 |
+| 288 | CRE_AstralPrison_Daisy_Sheath | 292868122 |
+| 289 | CRE_ChainOfCommand_Vlaakith_OM_Laezel_AOM_OOM_VlaakithStandUp | 196221402 |
+| 290 | MOO_Audience_Altar_InfernalBox | 785487364 |
+| 291 | TWN_Distillery_Brewer_KegGlop | 274887872 |
+| 292 | HAV_TakingIsobel_SpyCapture_GuardsAlive | 1028798934, 515689253, 60026598 |
+| 293 | COL_KethericShowdown_KethericDefeated_LandAddition | 464509957 |
+| 294 | SHA_NightsongPrison_NightsongsFate_PrisonLoop_Enter | 151729319 |
+| 295 | COL_KethericShowdown_ChosenThree_s_CineHits_B | 707867626 |
+| 296 | INT_EmperorRevealed_AfterOrpheus_TadpoleVocal_D | 956605191 |
+| 297 | ORI_Shadowheart_WolfDream_ClothMove_A | 518542307 |
+| 298 | SHA_Nightsong_CINE_NightsongsDeath_Barrier_Stop | 222560071 |
+| 299 | ORI_Shadowheart_WolfDream_OtherPath_SpearStab | 714392691 |
+| 300 | HAV_TakingIsobel_SpyCapture_MolIsThere | 535442009, 623286287, 65049504, 137750254, 94753655 |
+| 301 | INT_EmperorRevealed_AfterOrpheus_CellarRiser | 998661005 |
+| 302 | TWN_Distillery_Brewer_Firstpour | 450919605 |
+| 303 | COL_KethericShowdown_ChosenThree_s_March_EerieWind | 785523043 |
+| 304 | INT_EmperorRevealed_EmperorPlea_MonkFX_B | 863541116 |
+| 305 | INT_EmperorRevealed_AfterOrpheus_TownAtmos | 875948951 |
+| 306 | MOO_Assault_FirstKethericInterruption_Main_C | 94851373 |
+| 307 | INT_EmperorRevealed_AfterOrpheus_MindFlayerVocal_C | 854561459 |
+| 308 | TWN_Hospital_Surgeon_SFX_3DMigrate_AB_H | 573878520 |
+| 309 | MOO_Execution_Shove | 789868472 |
+| 310 | MOO_Assault_FirstKethericInterruption_3DMigrate_TentacleEruptB_Vox | 65569268 |
+| 311 | TWN_Hospital_Surgeon_HANDS_3DMigrate_BK | 328806548 |
 | 312 | TWN_Finale_LeavingAct_VfxSpell_Mute |  |
-| 313 | CRE_Lance_Escape_laser_Loop_Stop |  |
-| 314 | TWN_Hospital_Surgeon_SFX_3DMigrate_AB_E |  |
-| 315 | TWN_Hospital_Surgeon_VICTIM_3DMigrate_AE |  |
-| 316 | SHA_NightsongPrison_NightsongsFate_PrisonLoop_C_Updated | 592377517, 696318186, 12142118, 591409224, 582076545 |
-| 317 | INT_EmperorRevealed_AfterOrpheus_EmpSpell_C |  |
-| 318 | INT_EmperorRevealed_EmperorPlea_MonkVox_F |  |
-| 319 | CRE_Lance_Escape_creche_collapse_env_debris_stage2_2D |  |
-| 320 | TWN_Hospital_Surgeon_NURSES_AA |  |
-| 321 | COL_KethericShowdown_KethericApostle_FLY_Braizer |  |
-| 322 | MOO_Audience_Altar_TentacleVocalsE |  |
-| 323 | SHA_NightsongPrison_NightsongsFate_MageArms_B |  |
-| 324 | INT_EmperorRevealed_EmperorPlea_MonkVox_E |  |
-| 325 | COL_KethericShowdown_KethericDefeated_NightsongFly |  |
-| 326 | COL_KethericShowdown_ChosenThree_ElderBainNoise_B |  |
-| 327 | COL_KethericShowdown_ChosenThree_ElderBainNoise_A |  |
-| 328 | CRE_Lance_Escape_Debris_Oneshot | 878308983, 433606576, 187216288 |
-| 329 | ORI_Shadowheart_WolfDream_CameraShift_B |  |
-| 330 | CRE_Lance_Escape_death_shockwave_close_explosion_FX |  |
-| 331 | INT_EmperorRevealed_AfterOrpheus_CameraWhoosh_D |  |
-| 332 | COL_KethericShowdown_ChosenThree_s_CineOrin |  |
-| 333 | ORI_Shadowheart_WolfDream_OtherPath_DirtFeet_B |  |
-| 334 | TWN_Hospital_Surgeon_SFX_3DMigrate_AB_F |  |
-| 335 | SHA_Nightsong_CINE_NightsongsDeath_ShadowCreaturesMono |  |
-| 336 | INT_EmperorRevealed_OrbExplodes_GithJump_C |  |
-| 337 | MOO_Assault_FirstKethericInterruption_3DMigrate_NightsongDash |  |
-| 338 | SHA_NightsongPrison_NightsongsFate_Outro |  |
-| 339 | TWN_Hospital_Surgeon_FLY_AL |  |
-| 340 | SHA_Nightsong_CINE_NightsongsDeath_DoorBreak |  |
-| 341 | INT_EmperorRevealed_EmperorPlea_MonkFX_A |  |
-| 342 | ORI_Shadowheart_WolfDream_CameraShift_C |  |
-| 343 | CRE_Lance_Escape_death_shockwave_close_bodyfall1 |  |
-| 344 | INT_EmperorRevealed_EmperorPlea_MonkFX_C |  |
-| 345 | CRE_ChainOfCommand_Vlaakith_Wish |  |
-| 346 | TWN_Hospital_Surgeon_HANDS_3DMigrate_BN |  |
-| 347 | MOO_Assault_FirstKethericInterruption_Main_E |  |
-| 348 | SHA_Nightsong_CINE_NightsongsDeath_BarrierStress |  |
-| 349 | TWN_Hospital_Surgeon_HANDS_3DMigrate_AK |  |
-| 350 | TWN_Hospital_Surgeon_VICTIM_AI |  |
-| 351 | SHA_Nightsong_CINE_NightsongsDeath_DoorBangs |  |
-| 352 | SHA_NightsongPrison_NightsongFreed_WingsSwordMoves |  |
-| 353 | TWN_Hospital_Surgeon_HANDS_3DMigrate_BY |  |
-| 354 | TWN_Distillery_Brewer_Brew_Loop_Player | 773236056, 615173709 |
-| 355 | TWN_Hospital_Surgeon_HANDS_3DMigrate_BL |  |
-| 356 | ORI_Shadowheart_WolfDream_StabRiser |  |
-| 357 | SHA_NightsongPrison_NightsongFreed_GroundPunch_A_Sweetener |  |
-| 358 | CRE_Lance_Escape_death_shockwave_far_bodyfall2 |  |
-| 359 | TWN_Distillery_Brewer_PlayerFirstMug_Pull |  |
-| 360 | COL_KethericShowdown_ChosenThree_m_InsertTadpole_Suffer |  |
-| 361 | MOO_Assault_FirstKethericInterruption_3DMigrate_KethericStagger |  |
-| 362 | HAV_TakingIsobel_SpyCapture_GhoulsFlyIn_Front_A |  |
-| 363 | CRE_ChainOfCommand_Vlaakith_OM_Laezel_AOM_OOM_HologramRiserGlow |  |
-| 364 | TWN_Hospital_Surgeon_HANDS_BF |  |
-| 365 | INT_EmperorRevealed_EmperorPlea_IntDev_CC |  |
-| 366 | MOO_Audience_Altar_TentacleVocalsA |  |
-| 367 | COL_KethericShowdown_ChosenThree_s_SpellGortash |  |
-| 368 | INT_EmperorRevealed_OrbExplodes_GithJump_A |  |
-| 369 | TWN_Hospital_Surgeon_HANDS_BL |  |
-| 370 | ORI_Shadowheart_WolfDream_BgAtmos_B |  |
-| 371 | MOO_Execution_MintharaDragAway |  |
-| 372 | TWN_Hospital_Surgeon_VICTIM_3DMigrate_AN |  |
-| 373 | TWN_Finale_LeavingAct_Tree_A_Loop_Stop |  |
-| 374 | MOO_Assault_FirstKethericInterruption_3DMigrate_KethericNetherstoneGlowing |  |
-| 375 | INT_EmperorRevealed_AfterOrpheus_TadpoleStompTwist |  |
-| 376 | ORI_Shadowheart_WolfDream_ManDirt_B |  |
-| 377 | SHA_NightsongPrison_NightsongFreed_GrabSword |  |
-| 378 | COL_KethericShowdown_ChosenThree_m_GortashFoley_Turn |  |
-| 379 | SHA_Nightsong_CINE_NightsongsDeath_IsobelAbility |  |
-| 380 | TWN_Hospital_Surgeon_FLY_3DMigrate_AI |  |
-| 381 | ORI_Shadowheart_WolfDream_DirtFeet_A |  |
-| 382 | COL_KethericShowdown_KethericDefeated_KethericArmour_G |  |
-| 383 | MOO_Assault_FirstKethericInterruption_Main_D |  |
-| 384 | TWN_Hospital_Surgeon_HANDS_3DMigrate_AQ |  |
-| 385 | TWN_Hospital_Surgeon_DeathGurgle |  |
-| 386 | ORI_Shadowheart_WolfDream_WolfDeath_B |  |
-| 387 | ORI_Shadowheart_WolfDream_WolfDeath_C |  |
-| 388 | COL_KethericShowdown_ChosenThree_s_March_Skeletons |  |
-| 389 | INT_EmperorRevealed_AfterOrpheus_CameraWhoosh_H |  |
-| 390 | MOO_Assault_FirstKethericInterruption_Intro |  |
-| 391 | TWN_Hospital_Surgeon_VICTIM_AP |  |
-| 392 | COL_KethericShowdown_ChosenThree_Crown |  |
-| 393 | COL_KethericShowdown_ChosenThree_m_Armor2 |  |
-| 394 | INT_EmperorRevealed_AfterOrpheus_MindFlayerAttack_C |  |
-| 395 | MOO_Assault_FirstKethericInterruption_3DMigrate_NightsongWings |  |
-| 396 | TWN_Hospital_Surgeon_VICTIM_AQ |  |
-| 397 | TWN_Distillery_Brewer_PlaceMug | 473190406, 784822018, 358992787 |
+| 313 | CRE_Lance_Escape_laser_Loop_Stop | 455520744 |
+| 314 | TWN_Hospital_Surgeon_SFX_3DMigrate_AB_E | 906496615 |
+| 315 | TWN_Hospital_Surgeon_VICTIM_3DMigrate_AE | 57026397 |
+| 316 | SHA_NightsongPrison_NightsongsFate_PrisonLoop_C_Updated | 582076545, 592377517, 12142118, 696318186, 591409224 |
+| 317 | INT_EmperorRevealed_AfterOrpheus_EmpSpell_C | 404955243 |
+| 318 | INT_EmperorRevealed_EmperorPlea_MonkVox_F | 652195449 |
+| 319 | CRE_Lance_Escape_creche_collapse_env_debris_stage2_2D | 494253705 |
+| 320 | TWN_Hospital_Surgeon_NURSES_AA | 1059011800 |
+| 321 | COL_KethericShowdown_KethericApostle_FLY_Braizer | 328331084 |
+| 322 | MOO_Audience_Altar_TentacleVocalsE | 1011716371 |
+| 323 | SHA_NightsongPrison_NightsongsFate_MageArms_B | 988365343 |
+| 324 | INT_EmperorRevealed_EmperorPlea_MonkVox_E | 427073200 |
+| 325 | COL_KethericShowdown_KethericDefeated_NightsongFly | 34807441 |
+| 326 | COL_KethericShowdown_ChosenThree_ElderBainNoise_B | 942905533 |
+| 327 | COL_KethericShowdown_ChosenThree_ElderBainNoise_A | 659958453 |
+| 328 | CRE_Lance_Escape_Debris_Oneshot | 878308983, 187216288, 433606576 |
+| 329 | ORI_Shadowheart_WolfDream_CameraShift_B | 680577241 |
+| 330 | CRE_Lance_Escape_death_shockwave_close_explosion_FX | 87477845 |
+| 331 | INT_EmperorRevealed_AfterOrpheus_CameraWhoosh_D | 388383099 |
+| 332 | COL_KethericShowdown_ChosenThree_s_CineOrin | 84522547 |
+| 333 | ORI_Shadowheart_WolfDream_OtherPath_DirtFeet_B | 976928087 |
+| 334 | TWN_Hospital_Surgeon_SFX_3DMigrate_AB_F | 436795119 |
+| 335 | SHA_Nightsong_CINE_NightsongsDeath_ShadowCreaturesMono | 651825469 |
+| 336 | INT_EmperorRevealed_OrbExplodes_GithJump_C | 657356233 |
+| 337 | MOO_Assault_FirstKethericInterruption_3DMigrate_NightsongDash | 286532785 |
+| 338 | SHA_NightsongPrison_NightsongsFate_Outro | 1059770759 |
+| 339 | TWN_Hospital_Surgeon_FLY_AL | 607272215 |
+| 340 | SHA_Nightsong_CINE_NightsongsDeath_DoorBreak | 674951971 |
+| 341 | INT_EmperorRevealed_EmperorPlea_MonkFX_A | 856733459 |
+| 342 | ORI_Shadowheart_WolfDream_CameraShift_C | 45415520 |
+| 343 | CRE_Lance_Escape_death_shockwave_close_bodyfall1 | 314439449 |
+| 344 | INT_EmperorRevealed_EmperorPlea_MonkFX_C | 845614791 |
+| 345 | CRE_ChainOfCommand_Vlaakith_Wish | 157285034 |
+| 346 | TWN_Hospital_Surgeon_HANDS_3DMigrate_BN | 1000858112 |
+| 347 | MOO_Assault_FirstKethericInterruption_Main_E | 1026621247 |
+| 348 | SHA_Nightsong_CINE_NightsongsDeath_BarrierStress | 467278248 |
+| 349 | TWN_Hospital_Surgeon_HANDS_3DMigrate_AK | 104279310 |
+| 350 | TWN_Hospital_Surgeon_VICTIM_AI | 779041220 |
+| 351 | SHA_Nightsong_CINE_NightsongsDeath_DoorBangs | 945921667 |
+| 352 | SHA_NightsongPrison_NightsongFreed_WingsSwordMoves | 548460078 |
+| 353 | TWN_Hospital_Surgeon_HANDS_3DMigrate_BY | 742895260 |
+| 354 | TWN_Distillery_Brewer_Brew_Loop_Player | 615173709, 773236056 |
+| 355 | TWN_Hospital_Surgeon_HANDS_3DMigrate_BL | 382588077 |
+| 356 | ORI_Shadowheart_WolfDream_StabRiser | 42754336 |
+| 357 | SHA_NightsongPrison_NightsongFreed_GroundPunch_A_Sweetener | 623608688 |
+| 358 | CRE_Lance_Escape_death_shockwave_far_bodyfall2 | 516656633 |
+| 359 | TWN_Distillery_Brewer_PlayerFirstMug_Pull | 681779379 |
+| 360 | COL_KethericShowdown_ChosenThree_m_InsertTadpole_Suffer | 477590165 |
+| 361 | MOO_Assault_FirstKethericInterruption_3DMigrate_KethericStagger | 285756153 |
+| 362 | HAV_TakingIsobel_SpyCapture_GhoulsFlyIn_Front_A | 594599545 |
+| 363 | CRE_ChainOfCommand_Vlaakith_OM_Laezel_AOM_OOM_HologramRiserGlow | 169840808 |
+| 364 | TWN_Hospital_Surgeon_HANDS_BF | 897421685 |
+| 365 | INT_EmperorRevealed_EmperorPlea_IntDev_CC | 30922864 |
+| 366 | MOO_Audience_Altar_TentacleVocalsA | 114021598 |
+| 367 | COL_KethericShowdown_ChosenThree_s_SpellGortash | 794961338 |
+| 368 | INT_EmperorRevealed_OrbExplodes_GithJump_A | 1000842673 |
+| 369 | TWN_Hospital_Surgeon_HANDS_BL | 179847234 |
+| 370 | ORI_Shadowheart_WolfDream_BgAtmos_B | 990372841 |
+| 371 | MOO_Execution_MintharaDragAway | 193900367 |
+| 372 | TWN_Hospital_Surgeon_VICTIM_3DMigrate_AN | 363234822 |
+| 373 | TWN_Finale_LeavingAct_Tree_A_Loop_Stop | 213308157 |
+| 374 | MOO_Assault_FirstKethericInterruption_3DMigrate_KethericNetherstoneGlowing | 1039968694 |
+| 375 | INT_EmperorRevealed_AfterOrpheus_TadpoleStompTwist | 136789007 |
+| 376 | ORI_Shadowheart_WolfDream_ManDirt_B | 479766621 |
+| 377 | SHA_NightsongPrison_NightsongFreed_GrabSword | 851315732 |
+| 378 | COL_KethericShowdown_ChosenThree_m_GortashFoley_Turn | 545938754 |
+| 379 | SHA_Nightsong_CINE_NightsongsDeath_IsobelAbility | 914033191 |
+| 380 | TWN_Hospital_Surgeon_FLY_3DMigrate_AI | 784071947 |
+| 381 | ORI_Shadowheart_WolfDream_DirtFeet_A | 374496216 |
+| 382 | COL_KethericShowdown_KethericDefeated_KethericArmour_G | 118505163 |
+| 383 | MOO_Assault_FirstKethericInterruption_Main_D | 75525310 |
+| 384 | TWN_Hospital_Surgeon_HANDS_3DMigrate_AQ | 709767144 |
+| 385 | TWN_Hospital_Surgeon_DeathGurgle | 527012016 |
+| 386 | ORI_Shadowheart_WolfDream_WolfDeath_B | 362102484 |
+| 387 | ORI_Shadowheart_WolfDream_WolfDeath_C | 49793202 |
+| 388 | COL_KethericShowdown_ChosenThree_s_March_Skeletons | 858278051 |
+| 389 | INT_EmperorRevealed_AfterOrpheus_CameraWhoosh_H | 441379372 |
+| 390 | MOO_Assault_FirstKethericInterruption_Intro | 774958687 |
+| 391 | TWN_Hospital_Surgeon_VICTIM_AP | 544999973 |
+| 392 | COL_KethericShowdown_ChosenThree_Crown | 828848868 |
+| 393 | COL_KethericShowdown_ChosenThree_m_Armor2 | 506054529 |
+| 394 | INT_EmperorRevealed_AfterOrpheus_MindFlayerAttack_C | 116566365 |
+| 395 | MOO_Assault_FirstKethericInterruption_3DMigrate_NightsongWings | 1036963115 |
+| 396 | TWN_Hospital_Surgeon_VICTIM_AQ | 313341939 |
+| 397 | TWN_Distillery_Brewer_PlaceMug | 473190406, 358992787, 784822018 |
 | 398 | INT_EmperorRevealed_AfterOrpheus_AstralPlaneAtmos_Stop |  |
-| 399 | TWN_Hospital_Surgeon_VICTIM_AG |  |
-| 400 | TWN_Hospital_Surgeon_FLY_3DMigrate_AD |  |
-| 401 | INT_EmperorRevealed_AfterOrpheus_CameraWhoosh_G |  |
-| 402 | INT_EmperorRevealed_AfterOrpheus_MindFlayerVocal_G |  |
-| 403 | CRE_AstralPrison_Daisy_PlayerStabs |  |
-| 404 | TWN_Finale_LeavingAct_CineSFX_A2 |  |
-| 405 | ORI_Shadowheart_WolfDream_GirlNoise_B |  |
-| 406 | TWN_Hospital_Surgeon_HANDS_3DMigrate_AZ |  |
-| 407 | CRE_Lance_Escape_Debris_smallRocks_Loop_Stop |  |
-| 408 | INT_EmperorRevealed_EmperorPlea_HandOrb_A |  |
-| 409 | COL_KethericShowdown_KethericDefeated_NightsongWings_A |  |
-| 410 | TWN_Hospital_Surgeon_VICTIM_3DMigrate_AK |  |
-| 411 | MOO_Audience_Altar_TentacleLoopStop |  |
-| 412 | TWN_Distillery_Brewer_LeanCreak |  |
-| 413 | TWN_Hospital_Surgeon_SFX_3DMigrate_AC_0A |  |
-| 414 | CRE_Lance_Escape_bodyfall_slide_closeup_foley |  |
-| 415 | INT_EmperorRevealed_AfterOrpheus_MovementWhoosh_A |  |
-| 416 | CRE_Lance_Escape_laser_Loop_Low_Stop |  |
-| 417 | TWN_Hospital_Surgeon_FLY_3DMigrate_AK |  |
-| 418 | COL_KethericShowdown_ChosenThree_m_Armor1 |  |
-| 419 | TWN_Hospital_Surgeon_HANDS_BE |  |
-| 420 | TWN_Distillery_Brewer_FirstDrinkFail_PlaceMug |  |
-| 421 | CRE_Lance_Escape_creche_collapse_env_debris_stage2_2D_Stop |  |
-| 422 | TWN_Hospital_Surgeon_NURSES_3DMigrate_AA_B |  |
-| 423 | COL_KethericShowdown_ChosenThree_s_Tentacles_C |  |
-| 424 | TWN_Hospital_Surgeon_HANDS_BS |  |
-| 425 | COL_KethericShowdown_KethericApostle_FX_RiseToArms |  |
-| 426 | HAV_TakingIsobel_SpyCapture_MolIsThere_Creature |  |
-| 427 | ORI_Shadowheart_WolfDream_WolfDeath_E |  |
-| 428 | TWN_Hospital_Surgeon_HANDS_3DMigrate_BP_C |  |
-| 429 | TWN_Hospital_Surgeon_NURSES_3DMigrate_AI |  |
-| 430 | TWN_Finale_LeavingAct_CineSFX_B3 |  |
-| 431 | MOO_Audience_Altar_TentacleMovementB |  |
-| 432 | ORI_Shadowheart_WolfDream_WolfFeet_C |  |
-| 433 | MOO_Audience_Altar_InfernalBoxLoopStop |  |
-| 434 | MOO_Assault_FirstKethericInterruption_3DMigrate_KethericHammerRaiseB |  |
-| 435 | TWN_Hospital_Surgeon_NURSES_3DMigrate_AF |  |
+| 399 | TWN_Hospital_Surgeon_VICTIM_AG | 626760307 |
+| 400 | TWN_Hospital_Surgeon_FLY_3DMigrate_AD | 794317890 |
+| 401 | INT_EmperorRevealed_AfterOrpheus_CameraWhoosh_G | 513616571 |
+| 402 | INT_EmperorRevealed_AfterOrpheus_MindFlayerVocal_G | 1056275863 |
+| 403 | CRE_AstralPrison_Daisy_PlayerStabs | 75853688 |
+| 404 | TWN_Finale_LeavingAct_CineSFX_A2 | 991194083 |
+| 405 | ORI_Shadowheart_WolfDream_GirlNoise_B | 625165702 |
+| 406 | TWN_Hospital_Surgeon_HANDS_3DMigrate_AZ | 4236660 |
+| 407 | CRE_Lance_Escape_Debris_smallRocks_Loop_Stop | 841291599 |
+| 408 | INT_EmperorRevealed_EmperorPlea_HandOrb_A | 917633053 |
+| 409 | COL_KethericShowdown_KethericDefeated_NightsongWings_A | 486268120 |
+| 410 | TWN_Hospital_Surgeon_VICTIM_3DMigrate_AK | 718637173 |
+| 411 | MOO_Audience_Altar_TentacleLoopStop | 622647287 |
+| 412 | TWN_Distillery_Brewer_LeanCreak | 115800556 |
+| 413 | TWN_Hospital_Surgeon_SFX_3DMigrate_AC_0A | 13841465 |
+| 414 | CRE_Lance_Escape_bodyfall_slide_closeup_foley | 901165242 |
+| 415 | INT_EmperorRevealed_AfterOrpheus_MovementWhoosh_A | 1022717297 |
+| 416 | CRE_Lance_Escape_laser_Loop_Low_Stop | 102035767 |
+| 417 | TWN_Hospital_Surgeon_FLY_3DMigrate_AK | 454039152 |
+| 418 | COL_KethericShowdown_ChosenThree_m_Armor1 | 969057617 |
+| 419 | TWN_Hospital_Surgeon_HANDS_BE | 944809197 |
+| 420 | TWN_Distillery_Brewer_FirstDrinkFail_PlaceMug | 754227255 |
+| 421 | CRE_Lance_Escape_creche_collapse_env_debris_stage2_2D_Stop | 494253705 |
+| 422 | TWN_Hospital_Surgeon_NURSES_3DMigrate_AA_B | 430305429 |
+| 423 | COL_KethericShowdown_ChosenThree_s_Tentacles_C | 859932743 |
+| 424 | TWN_Hospital_Surgeon_HANDS_BS | 255140231 |
+| 425 | COL_KethericShowdown_KethericApostle_FX_RiseToArms | 1037790709 |
+| 426 | HAV_TakingIsobel_SpyCapture_MolIsThere_Creature | 137750254, 65049504, 535442009 |
+| 427 | ORI_Shadowheart_WolfDream_WolfDeath_E | 705852511 |
+| 428 | TWN_Hospital_Surgeon_HANDS_3DMigrate_BP_C | 1070389546 |
+| 429 | TWN_Hospital_Surgeon_NURSES_3DMigrate_AI | 94997322 |
+| 430 | TWN_Finale_LeavingAct_CineSFX_B3 | 21781847 |
+| 431 | MOO_Audience_Altar_TentacleMovementB | 555989270 |
+| 432 | ORI_Shadowheart_WolfDream_WolfFeet_C | 742584800 |
+| 433 | MOO_Audience_Altar_InfernalBoxLoopStop | 140477644 |
+| 434 | MOO_Assault_FirstKethericInterruption_3DMigrate_KethericHammerRaiseB | 811844274 |
+| 435 | TWN_Hospital_Surgeon_NURSES_3DMigrate_AF | 27183530 |
 | 436 | COL_KethericShowdown_KethericApostle_UnMute_AMB |  |
-| 437 | INT_EmperorRevealed_AfterOrpheus_ManStruggleVocal_A |  |
-| 438 | TWN_Hospital_Surgeon_NURSES_3DMigrate_AF_B |  |
-| 439 | CRE_Lance_Escape_death_rock_crush1 |  |
-| 440 | INT_EmperorRevealed_AfterOrpheus_EmpWhoosh_D |  |
+| 437 | INT_EmperorRevealed_AfterOrpheus_ManStruggleVocal_A | 501265000 |
+| 438 | TWN_Hospital_Surgeon_NURSES_3DMigrate_AF_B | 285920069 |
+| 439 | CRE_Lance_Escape_death_rock_crush1 | 298396542 |
+| 440 | INT_EmperorRevealed_AfterOrpheus_EmpWhoosh_D | 696693188 |
 | 441 | HAV_TakingIsobel_SpyCapture_Amb_Off |  |
-| 442 | TWN_Hospital_Surgeon_SFX_3DMigrate_AC |  |
+| 442 | TWN_Hospital_Surgeon_SFX_3DMigrate_AC | 929096632 |
 | 443 | ORI_Shadowheart_WolfDream_Mix_Outro_MuteFoley |  |
-| 444 | TWN_Hospital_Surgeon_HANDS_AD |  |
-| 445 | CRE_Lance_Escape_death_shockwave_far_bodyfall1 |  |
-| 446 | TWN_Hospital_Surgeon_NURSES_3DMigrate_AE_B |  |
-| 447 | TWN_Hospital_Surgeon_FLY_3DMigrate_AM |  |
-| 448 | SHA_NightsongPrison_NightsongsFate_HandsLoop |  |
-| 449 | COL_KethericShowdown_KethericApostle_FX_ScytheSwish |  |
-| 450 | TWN_Hospital_Surgeon_HANDS_BR |  |
-| 451 | SHA_NightsongPrison_NightsongFreed_ArmourAppears |  |
-| 452 | TWN_Hospital_Surgeon_HANDS_BJ |  |
-| 453 | TWN_Hospital_Surgeon_VICTIM_AB |  |
-| 454 | ORI_Shadowheart_WolfDream_OtherPath_DirtFeet_A |  |
+| 444 | TWN_Hospital_Surgeon_HANDS_AD | 740227991 |
+| 445 | CRE_Lance_Escape_death_shockwave_far_bodyfall1 | 86864535 |
+| 446 | TWN_Hospital_Surgeon_NURSES_3DMigrate_AE_B | 500758325 |
+| 447 | TWN_Hospital_Surgeon_FLY_3DMigrate_AM | 141149645 |
+| 448 | SHA_NightsongPrison_NightsongsFate_HandsLoop | 373921614 |
+| 449 | COL_KethericShowdown_KethericApostle_FX_ScytheSwish | 273925298 |
+| 450 | TWN_Hospital_Surgeon_HANDS_BR | 736281629 |
+| 451 | SHA_NightsongPrison_NightsongFreed_ArmourAppears | 250214645 |
+| 452 | TWN_Hospital_Surgeon_HANDS_BJ | 142391540 |
+| 453 | TWN_Hospital_Surgeon_VICTIM_AB | 937246825 |
+| 454 | ORI_Shadowheart_WolfDream_OtherPath_DirtFeet_A | 149447118 |
 | 455 | HAV_TakingIsobel_SpyCapture_Amb_On |  |
-| 456 | TWN_Hospital_Surgeon_HANDS_BO |  |
-| 457 | TWN_Hospital_Surgeon_HANDS_BU |  |
-| 458 | INT_EmperorRevealed_AfterOrpheus_EmpWhoosh_A |  |
-| 459 | TWN_Hospital_Surgeon_SFX_AA |  |
-| 460 | MOO_Audience_Altar_PlayerTurn |  |
-| 461 | TWN_Hospital_Surgeon_NURSES_AC |  |
-| 462 | HAV_TakingIsobel_SpyCapture_HehAlreadyHas_Marcus_FX_Front |  |
-| 463 | ORI_Shadowheart_WolfDream_MaskOff |  |
-| 464 | TWN_Hospital_Surgeon_NURSES_AK |  |
-| 465 | CRE_AstralPrison_Daisy_Kneels |  |
-| 466 | TWN_Hospital_Surgeon_HANDS_3DMigrate_BR |  |
-| 467 | MOO_Assault_FirstKethericInterruption_3DMigrate_EruptRockA |  |
-| 468 | CRE_Lance_Escape_death_rock_crush2 |  |
-| 469 | MOO_Assault_FirstKethericInterruption_3DMigrate_NightsongStandFoley |  |
-| 470 | COL_KethericShowdown_KethericApostle_FX_ApostleMoanArmStretch |  |
-| 471 | MOO_Assault_FirstKethericInterruption_TentacleBurst_B |  |
-| 472 | COL_KethericShowdown_ChosenThree_VO_3dB_High |  |
-| 473 | CRE_Lance_Escape_laser_Loop |  |
-| 474 | TWN_Distillery_Brewer_Secondpour |  |
-| 475 | INT_EmperorRevealed_AfterOrpheus_TadpoleHandDrop |  |
-| 476 | COL_KethericShowdown_ChosenThree_GaleEnergy_Stop |  |
-| 477 | TWN_Hospital_Surgeon_HANDS_AU |  |
-| 478 | INT_EmperorRevealed_AfterOrpheus_CellarWhoosh |  |
-| 479 | CRE_ChainOfCommand_Vlaakith_ArtefactAppear_01 |  |
-| 480 | COL_KethericShowdown_ChosenThree_m_March_Werewolf1 |  |
-| 481 | MOO_Assault_FirstKethericInterruption_3DMigrate_KethericFlyingRaise |  |
-| 482 | HAV_TakingIsobel_SpyCapture_Wings_Marcus_FLY_Front |  |
-| 483 | CRE_Lance_Escape_creche_collapse_env_debris_stage2_trim_3D_Stop |  |
-| 484 | INT_EmperorRevealed_AfterOrpheus_TadpolePassWhoosh |  |
-| 485 | TWN_Hospital_Surgeon_HANDS_3DMigrate_BP_AA |  |
-| 486 | COL_KethericShowdown_KethericDefeated_NightsongPass |  |
-| 487 | TWN_Hospital_Surgeon_HANDS_AR |  |
-| 488 | SHA_NightsongPrison_NightsongsFate_ShoulderTouch_01 |  |
+| 456 | TWN_Hospital_Surgeon_HANDS_BO | 193457401 |
+| 457 | TWN_Hospital_Surgeon_HANDS_BU | 693603607 |
+| 458 | INT_EmperorRevealed_AfterOrpheus_EmpWhoosh_A | 396937363 |
+| 459 | TWN_Hospital_Surgeon_SFX_AA | 719942609 |
+| 460 | MOO_Audience_Altar_PlayerTurn | 937865143 |
+| 461 | TWN_Hospital_Surgeon_NURSES_AC | 977675765 |
+| 462 | HAV_TakingIsobel_SpyCapture_HehAlreadyHas_Marcus_FX_Front | 650883073 |
+| 463 | ORI_Shadowheart_WolfDream_MaskOff | 698532320 |
+| 464 | TWN_Hospital_Surgeon_NURSES_AK | 40062980 |
+| 465 | CRE_AstralPrison_Daisy_Kneels | 128529363 |
+| 466 | TWN_Hospital_Surgeon_HANDS_3DMigrate_BR | 277651947 |
+| 467 | MOO_Assault_FirstKethericInterruption_3DMigrate_EruptRockA | 392810428 |
+| 468 | CRE_Lance_Escape_death_rock_crush2 | 463088448 |
+| 469 | MOO_Assault_FirstKethericInterruption_3DMigrate_NightsongStandFoley | 121580163 |
+| 470 | COL_KethericShowdown_KethericApostle_FX_ApostleMoanArmStretch | 128811067 |
+| 471 | MOO_Assault_FirstKethericInterruption_TentacleBurst_B | 519757163 |
+| 472 | COL_KethericShowdown_ChosenThree_VO_3dB_High | 774958687 |
+| 473 | CRE_Lance_Escape_laser_Loop | 455520744 |
+| 474 | TWN_Distillery_Brewer_Secondpour | 375826247 |
+| 475 | INT_EmperorRevealed_AfterOrpheus_TadpoleHandDrop | 1057325776 |
+| 476 | COL_KethericShowdown_ChosenThree_GaleEnergy_Stop | 154381929 |
+| 477 | TWN_Hospital_Surgeon_HANDS_AU | 1028585900 |
+| 478 | INT_EmperorRevealed_AfterOrpheus_CellarWhoosh | 506443328 |
+| 479 | CRE_ChainOfCommand_Vlaakith_ArtefactAppear_01 | 206384677 |
+| 480 | COL_KethericShowdown_ChosenThree_m_March_Werewolf1 | 621042786 |
+| 481 | MOO_Assault_FirstKethericInterruption_3DMigrate_KethericFlyingRaise | 401140474 |
+| 482 | HAV_TakingIsobel_SpyCapture_Wings_Marcus_FLY_Front | 787256174 |
+| 483 | CRE_Lance_Escape_creche_collapse_env_debris_stage2_trim_3D_Stop | 350001293 |
+| 484 | INT_EmperorRevealed_AfterOrpheus_TadpolePassWhoosh | 518768155 |
+| 485 | TWN_Hospital_Surgeon_HANDS_3DMigrate_BP_AA | 1025866892 |
+| 486 | COL_KethericShowdown_KethericDefeated_NightsongPass | 237738878 |
+| 487 | TWN_Hospital_Surgeon_HANDS_AR | 617931099 |
+| 488 | SHA_NightsongPrison_NightsongsFate_ShoulderTouch_01 | 201984254 |
 | 489 | INT_EmperorRevealed_AfterOrpheus_InfernalChains_UnMute |  |
-| 490 | MOO_Assault_FirstKethericInterruption_NightsongFly |  |
-| 491 | CRE_Lance_Escape_Fire_movement_Loop | 474005723, 316525435, 795222849, 129092447 |
-| 492 | TWN_Finale_LeavingAct_Wind_Loop_A |  |
-| 493 | TWN_Hospital_Surgeon_HANDS_3DMigrate_AY |  |
-| 494 | SHA_NightsongPrison_NightsongsFate_MageArms_C |  |
-| 495 | TWN_Hospital_Surgeon_NURSES_3DMigrate_AE |  |
-| 496 | INT_EmperorRevealed_EmperorPlea_GithMonk_MaleKick_A |  |
-| 497 | INT_EmperorRevealed_AfterOrpheus_CellarAtmos |  |
-| 498 | COL_KethericShowdown_ChosenThree_Sparks_Start | 732890593, 349599187, 518267521, 861753717, 207709650, 778663720, 916957616, 1045215547, 881978215 |
+| 490 | MOO_Assault_FirstKethericInterruption_NightsongFly | 537603893 |
+| 491 | CRE_Lance_Escape_Fire_movement_Loop | 316525435, 795222849, 129092447, 474005723 |
+| 492 | TWN_Finale_LeavingAct_Wind_Loop_A | 152300273 |
+| 493 | TWN_Hospital_Surgeon_HANDS_3DMigrate_AY | 666247700 |
+| 494 | SHA_NightsongPrison_NightsongsFate_MageArms_C | 1011339383 |
+| 495 | TWN_Hospital_Surgeon_NURSES_3DMigrate_AE | 518520984 |
+| 496 | INT_EmperorRevealed_EmperorPlea_GithMonk_MaleKick_A | 985017528 |
+| 497 | INT_EmperorRevealed_AfterOrpheus_CellarAtmos | 595404628 |
+| 498 | COL_KethericShowdown_ChosenThree_Sparks_Start | 1045215547, 207709650, 518267521, 349599187, 916957616, 881978215, 861753717, 778663720, 732890593 |
 | 499 | ORI_Shadowheart_WolfDream_Mix_Intro_MuteFootsteps |  |
-| 500 | MOO_Assault_FirstKethericInterruption_3DMigrate_KethericNetherstoneGlowStop |  |
-| 501 | INT_EmperorRevealed_AfterOrpheus_ChurchBells |  |
-| 502 | INT_EmperorRevealed_EmperorPlea_Rocks_C |  |
-| 503 | TWN_Hospital_Surgeon_HANDS_BX |  |
-| 504 | INT_EmperorRevealed_AfterOrpheus_ClothStruggle |  |
-| 505 | INT_EmperorRevealed_EmperorPlea_MonkFX_E |  |
-| 506 | TWN_Hospital_Surgeon_VICTIM_AH |  |
-| 507 | MOO_Execution_Bodyfall |  |
-| 508 | COL_KethericShowdown_ChosenThree_DistantExp |  |
-| 509 | SHA_NightsongPrison_NightsongFreed_NightsongFlyAway_NEW |  |
-| 510 | SHA_Nightsong_CINE_NightsongsDeath_IsobelBarrier_Stop |  |
-| 511 | TWN_Hospital_Surgeon_HANDS_AN |  |
-| 512 | INT_EmperorRevealed_OrbExplodes_GithFoleyBy |  |
-| 513 | COL_KethericShowdown_CrownController_PlayerNetherstoneLoose |  |
-| 514 | TWN_Distillery_Brewer_BrewerAngry |  |
-| 515 | INT_EmperorRevealed_AfterOrpheus_ConcScuff |  |
-| 516 | TWN_Hospital_Surgeon_NURSES_3DMigrate_AA |  |
-| 517 | ORI_Shadowheart_WolfDream_OtherPath_WolfFeet |  |
-| 518 | COL_KethericShowdown_KethericDefeated_NightsongArmour_B |  |
-| 519 | COL_KethericShowdown_KethericDefeated_KethericArmour_D |  |
-| 520 | INT_EmperorRevealed_AfterOrpheus_ManUpStone |  |
-| 521 | MOO_Assault_FirstKethericInterruption_TentacleDrop |  |
-| 522 | HAV_TakingIsobel_SpyCapture_BodyFall | 191063160, 237887895, 1012127777, 607863932 |
-| 523 | TWN_Hospital_Surgeon_HANDS_AX |  |
-| 524 | TWN_Hospital_Surgeon_HANDS_BH |  |
-| 525 | INT_EmperorRevealed_EmperorPlea_OrbDom_D |  |
+| 500 | MOO_Assault_FirstKethericInterruption_3DMigrate_KethericNetherstoneGlowStop | 711060637 |
+| 501 | INT_EmperorRevealed_AfterOrpheus_ChurchBells | 63741526 |
+| 502 | INT_EmperorRevealed_EmperorPlea_Rocks_C | 114773347 |
+| 503 | TWN_Hospital_Surgeon_HANDS_BX | 638441654 |
+| 504 | INT_EmperorRevealed_AfterOrpheus_ClothStruggle | 369671161 |
+| 505 | INT_EmperorRevealed_EmperorPlea_MonkFX_E | 282227330 |
+| 506 | TWN_Hospital_Surgeon_VICTIM_AH | 463628612 |
+| 507 | MOO_Execution_Bodyfall | 196553823 |
+| 508 | COL_KethericShowdown_ChosenThree_DistantExp | 466917758 |
+| 509 | SHA_NightsongPrison_NightsongFreed_NightsongFlyAway_NEW | 921611912 |
+| 510 | SHA_Nightsong_CINE_NightsongsDeath_IsobelBarrier_Stop | 646975589 |
+| 511 | TWN_Hospital_Surgeon_HANDS_AN | 39595927 |
+| 512 | INT_EmperorRevealed_OrbExplodes_GithFoleyBy | 637532132 |
+| 513 | COL_KethericShowdown_CrownController_PlayerNetherstoneLoose | 811904257 |
+| 514 | TWN_Distillery_Brewer_BrewerAngry | 785475213 |
+| 515 | INT_EmperorRevealed_AfterOrpheus_ConcScuff | 614701207 |
+| 516 | TWN_Hospital_Surgeon_NURSES_3DMigrate_AA | 488951936 |
+| 517 | ORI_Shadowheart_WolfDream_OtherPath_WolfFeet | 938897140 |
+| 518 | COL_KethericShowdown_KethericDefeated_NightsongArmour_B | 936238252 |
+| 519 | COL_KethericShowdown_KethericDefeated_KethericArmour_D | 1053932756 |
+| 520 | INT_EmperorRevealed_AfterOrpheus_ManUpStone | 148912199 |
+| 521 | MOO_Assault_FirstKethericInterruption_TentacleDrop | 263856005 |
+| 522 | HAV_TakingIsobel_SpyCapture_BodyFall | 191063160, 237887895, 607863932, 1012127777 |
+| 523 | TWN_Hospital_Surgeon_HANDS_AX | 74383968 |
+| 524 | TWN_Hospital_Surgeon_HANDS_BH | 250814348 |
+| 525 | INT_EmperorRevealed_EmperorPlea_OrbDom_D | 878857176 |
 | 526 | INT_EmperorRevealed_AfterOrpheus_OLDInfernalChain_Mute |  |
-| 527 | TWN_Hospital_Surgeon_VICTIM_AF |  |
-| 528 | COL_KethericShowdown_ChosenThree_EndLads |  |
-| 529 | COL_KethericShowdown_KethericDefeated_NightsongPreStomp |  |
-| 530 | TWN_Hospital_Surgeon_SFX_AD |  |
-| 531 | COL_KethericShowdown_KethericApostle_FX_Whisper_02 |  |
-| 532 | TWN_Hospital_Surgeon_HANDS_BA |  |
-| 533 | MOO_Audience_Altar_TentacleVocalsD |  |
-| 534 | TWN_Hospital_Surgeon_VICTIM_3DMigrate_AC |  |
-| 535 | TWN_Finale_LeavingAct_CineSFX_A1 |  |
-| 536 | ORI_Shadowheart_WolfDream_WolfBarks_B |  |
-| 537 | TWN_Distillery_Brewer_Brew_Loop_Brewer |  |
-| 538 | TWN_Hospital_Surgeon_HANDS_AP |  |
-| 539 | COL_KethericShowdown_KethericApostle_FX_SummonScythe |  |
-| 540 | TWN_Hospital_Surgeon_NURSES_AG |  |
+| 527 | TWN_Hospital_Surgeon_VICTIM_AF | 920949863 |
+| 528 | COL_KethericShowdown_ChosenThree_EndLads | 315980580 |
+| 529 | COL_KethericShowdown_KethericDefeated_NightsongPreStomp | 122856651 |
+| 530 | TWN_Hospital_Surgeon_SFX_AD | 234565224 |
+| 531 | COL_KethericShowdown_KethericApostle_FX_Whisper_02 | 12076534 |
+| 532 | TWN_Hospital_Surgeon_HANDS_BA | 682634274 |
+| 533 | MOO_Audience_Altar_TentacleVocalsD | 186796198 |
+| 534 | TWN_Hospital_Surgeon_VICTIM_3DMigrate_AC | 270612969 |
+| 535 | TWN_Finale_LeavingAct_CineSFX_A1 | 719600177 |
+| 536 | ORI_Shadowheart_WolfDream_WolfBarks_B | 213454990 |
+| 537 | TWN_Distillery_Brewer_Brew_Loop_Brewer | 615173709, 773236056 |
+| 538 | TWN_Hospital_Surgeon_HANDS_AP | 1025257953 |
+| 539 | COL_KethericShowdown_KethericApostle_FX_SummonScythe | 194397393 |
+| 540 | TWN_Hospital_Surgeon_NURSES_AG | 871562853 |
 | 541 | INT_EmperorRevealed_AfterOrpheus_AstralPlaneAtmos_Start |  |
-| 542 | INT_EmperorRevealed_AfterOrpheus_GlassOrbStop |  |
-| 543 | ORI_Shadowheart_WolfDream_WolfGrowl_A |  |
-| 544 | TWN_Hospital_Surgeon_FLY_AA |  |
+| 542 | INT_EmperorRevealed_AfterOrpheus_GlassOrbStop | 604675513 |
+| 543 | ORI_Shadowheart_WolfDream_WolfGrowl_A | 675701143 |
+| 544 | TWN_Hospital_Surgeon_FLY_AA | 744082458 |
 | 545 | INT_EmperorRevealed_OrbExplodes_OrbLoopRND | 737636059 |
-| 546 | TWN_Hospital_Surgeon_HANDS_3DMigrate_BG |  |
-| 547 | CRE_AstralPrison_Daisy_Glow |  |
-| 548 | INT_EmperorRevealed_AfterOrpheus_MindFlayerVocal_I |  |
-| 549 | INT_EmperorRevealed_AfterOrpheus_HeadCrunch |  |
-| 550 | ORI_Shadowheart_WolfDream_BgAtmos_C |  |
-| 551 | CRE_AstralPrison_Daisy_SwordConjure |  |
-| 552 | INT_EmperorRevealed_AfterOrpheus_ElderBrainVocal_C |  |
-| 553 | TWN_Hospital_Surgeon_HANDS_AJ |  |
-| 554 | ORI_Shadowheart_WolfDream_ClothMove_B |  |
-| 555 | TWN_Distillery_Brewer_BrewerSloshMugA |  |
-| 556 | INT_EmperorRevealed_AfterOrpheus_BoneCrack_A |  |
-| 557 | INT_EmperorRevealed_AfterOrpheus_TadSqueak_A |  |
-| 558 | ORI_Shadowheart_WolfDream_WolfDeath_D |  |
-| 559 | INT_EmperorRevealed_OrbExplodes_GithJumpland_A |  |
-| 560 | SHA_Nightsong_CINE_NightsongsDeath_IsobelAbilityActivate |  |
-| 561 | INT_EmperorRevealed_AfterOrpheus_EmpFeet_C |  |
-| 562 | SHA_NightsongPrison_NightsongsFate_ShoulderTouch |  |
-| 563 | SHA_Nightsong_CINE_NightsongsDeath_Candle_C |  |
-| 564 | TWN_Hospital_Surgeon_HANDS_BT |  |
-| 565 | CRE_Lance_Escape_destruction_Loop |  |
-| 566 | MOO_Execution_HalberdKethericGrabA |  |
-| 567 | INT_EmperorRevealed_AfterOrpheus_EmpFeet_A |  |
-| 568 | TWN_Hospital_Surgeon_HANDS_AT |  |
-| 569 | TWN_Hospital_Surgeon_NURSES_3DMigrate_AD |  |
-| 570 | TWN_Hospital_Surgeon_FLY_3DMigrate_AL_C |  |
-| 571 | TWN_Hospital_Surgeon_HANDS_BD |  |
+| 546 | TWN_Hospital_Surgeon_HANDS_3DMigrate_BG | 29002732 |
+| 547 | CRE_AstralPrison_Daisy_Glow | 343963738 |
+| 548 | INT_EmperorRevealed_AfterOrpheus_MindFlayerVocal_I | 568117005 |
+| 549 | INT_EmperorRevealed_AfterOrpheus_HeadCrunch | 289865107 |
+| 550 | ORI_Shadowheart_WolfDream_BgAtmos_C | 195427722 |
+| 551 | CRE_AstralPrison_Daisy_SwordConjure | 933702615 |
+| 552 | INT_EmperorRevealed_AfterOrpheus_ElderBrainVocal_C | 600279161 |
+| 553 | TWN_Hospital_Surgeon_HANDS_AJ | 314501604 |
+| 554 | ORI_Shadowheart_WolfDream_ClothMove_B | 311531355 |
+| 555 | TWN_Distillery_Brewer_BrewerSloshMugA | 205516057 |
+| 556 | INT_EmperorRevealed_AfterOrpheus_BoneCrack_A | 592461460 |
+| 557 | INT_EmperorRevealed_AfterOrpheus_TadSqueak_A | 609771894 |
+| 558 | ORI_Shadowheart_WolfDream_WolfDeath_D | 1063945131 |
+| 559 | INT_EmperorRevealed_OrbExplodes_GithJumpland_A | 556315857 |
+| 560 | SHA_Nightsong_CINE_NightsongsDeath_IsobelAbilityActivate | 652193284 |
+| 561 | INT_EmperorRevealed_AfterOrpheus_EmpFeet_C | 125174193 |
+| 562 | SHA_NightsongPrison_NightsongsFate_ShoulderTouch | 201984254 |
+| 563 | SHA_Nightsong_CINE_NightsongsDeath_Candle_C | 113760969 |
+| 564 | TWN_Hospital_Surgeon_HANDS_BT | 340479976 |
+| 565 | CRE_Lance_Escape_destruction_Loop | 912953960 |
+| 566 | MOO_Execution_HalberdKethericGrabA | 481140916 |
+| 567 | INT_EmperorRevealed_AfterOrpheus_EmpFeet_A | 239220254 |
+| 568 | TWN_Hospital_Surgeon_HANDS_AT | 969155207 |
+| 569 | TWN_Hospital_Surgeon_NURSES_3DMigrate_AD | 188262759 |
+| 570 | TWN_Hospital_Surgeon_FLY_3DMigrate_AL_C | 961460931 |
+| 571 | TWN_Hospital_Surgeon_HANDS_BD | 295217342 |
 | 572 | TWN_Finale_LeavingAct_GlobalEnter |  |
-| 573 | INT_EmperorRevealed_EmperorPlea_Standup |  |
-| 574 | CRE_Lance_Escape_creche_collapse_boulder_slam |  |
-| 575 | INT_EmperorRevealed_AfterOrpheus_TadpoleConsume |  |
-| 576 | SHA_Nightsong_CINE_NightsongsDeath_BarrierCrack_A |  |
-| 577 | COL_KethericShowdown_ChosenThree_TentacleRocks |  |
-| 578 | CRE_ChainOfCommand_Vlaakith_LargeArtefactDisappear |  |
-| 579 | TWN_Hospital_Surgeon_VICTIM_3DMigrate_AF |  |
-| 580 | INT_EmperorRevealed_AfterOrpheus_CameraWhoosh_E |  |
-| 581 | MOO_Execution_KnifeSlice |  |
-| 582 | TWN_Hospital_Surgeon_NURSES_3DMigrate_AG_B |  |
-| 583 | ORI_Shadowheart_WolfDream_ManNoise_A |  |
-| 584 | SHA_Nightsong_CINE_NightsongsDeath_BarrierCrack_B |  |
-| 585 | SHA_NightsongPrison_NightsongsFate_PrisonLoop_D_Updated | 592377517, 696318186, 12142118, 591409224, 582076545 |
-| 586 | SHA_NightsongPrison_NightsongsFate_HandsRelease |  |
-| 587 | CRE_Lance_Escape_creche_collapse_shockwave_blast_glass |  |
+| 573 | INT_EmperorRevealed_EmperorPlea_Standup | 817548476 |
+| 574 | CRE_Lance_Escape_creche_collapse_boulder_slam | 1042815179 |
+| 575 | INT_EmperorRevealed_AfterOrpheus_TadpoleConsume | 565184723 |
+| 576 | SHA_Nightsong_CINE_NightsongsDeath_BarrierCrack_A | 332304919 |
+| 577 | COL_KethericShowdown_ChosenThree_TentacleRocks | 732196629 |
+| 578 | CRE_ChainOfCommand_Vlaakith_LargeArtefactDisappear | 919036731 |
+| 579 | TWN_Hospital_Surgeon_VICTIM_3DMigrate_AF | 560781717 |
+| 580 | INT_EmperorRevealed_AfterOrpheus_CameraWhoosh_E | 887320349 |
+| 581 | MOO_Execution_KnifeSlice | 719431050 |
+| 582 | TWN_Hospital_Surgeon_NURSES_3DMigrate_AG_B | 854974974 |
+| 583 | ORI_Shadowheart_WolfDream_ManNoise_A | 915175520 |
+| 584 | SHA_Nightsong_CINE_NightsongsDeath_BarrierCrack_B | 683257915 |
+| 585 | SHA_NightsongPrison_NightsongsFate_PrisonLoop_D_Updated | 582076545, 592377517, 12142118, 696318186, 591409224 |
+| 586 | SHA_NightsongPrison_NightsongsFate_HandsRelease | 42222285 |
+| 587 | CRE_Lance_Escape_creche_collapse_shockwave_blast_glass | 680142958 |
 | 588 | COL_KethericShowdown_KethericApostle_OutroReset |  |
-| 589 | HAV_TakingIsobel_SpyCapture_Greeting_Marcus |  |
-| 590 | INT_EmperorRevealed_EmperorPlea_IntDev_F |  |
-| 591 | INT_EmperorRevealed_EmperorPlea_MonkFlourish_C |  |
-| 592 | TWN_Hospital_Surgeon_HANDS_3DMigrate_BT |  |
+| 589 | HAV_TakingIsobel_SpyCapture_Greeting_Marcus | 848240354, 703598883, 486058691, 892012879, 120477318 |
+| 590 | INT_EmperorRevealed_EmperorPlea_IntDev_F | 386578333 |
+| 591 | INT_EmperorRevealed_EmperorPlea_MonkFlourish_C | 948937025 |
+| 592 | TWN_Hospital_Surgeon_HANDS_3DMigrate_BT | 929283105 |
 | 593 | ORI_Shadowheart_WolfDream_Mix_Intro_MuteFoley |  |
-| 594 | TWN_Distillery_Brewer_DrinkandFall |  |
-| 595 | MOO_Assault_FirstKethericInterruption_3DMigrate_KethericHammerLowerA |  |
-| 596 | MOO_Assault_FirstKethericInterruption_3DMigrate_EruptRockD_Impact |  |
-| 597 | CRE_Lance_Escape_Fire_movement_Loop_Stop |  |
-| 598 | TWN_Hospital_Surgeon_NURSES_3DMigrate_AG_A |  |
-| 599 | INT_EmperorRevealed_AfterOrpheus_MindFlayerVocal_F |  |
-| 600 | CRE_Lance_Escape_Lance_first_blast |  |
-| 601 | MOO_Assault_FirstKethericInterruption_3DMigrate_TentacleEruptB_Rocks |  |
-| 602 | INT_EmperorRevealed_AfterOrpheus_ManJump |  |
-| 603 | TWN_Hospital_Surgeon_HANDS_3DMigrate_AM |  |
-| 604 | INT_EmperorRevealed_AfterOrpheus_MindFlayerVocal_E |  |
-| 605 | MOO_Assault_FirstKethericInterruption_3DMigrate_KethericHammerLowerB |  |
-| 606 | MOO_Execution_ChokeLoop |  |
-| 607 | INT_EmperorRevealed_OrbExplodes_OrbWide_C |  |
-| 608 | TWN_Hospital_Surgeon_SFX_AE |  |
-| 609 | ORI_Shadowheart_WolfDream_WolfTransform |  |
-| 610 | TWN_Hospital_Surgeon_SFX_3DMigrate_AA |  |
-| 611 | INT_EmperorRevealed_AfterOrpheus_ConcRun | 406402247, 323354371, 516353274, 601207622 |
-| 612 | HAV_TakingIsobel_SpyCapture_Amb_Fight |  |
-| 613 | TWN_Hospital_Surgeon_HANDS_BV |  |
-| 614 | HAV_TakingIsobel_SpyCapture_MarcusLand |  |
-| 615 | TWN_Hospital_Surgeon_VICTIM_3DMigrate_AD |  |
-| 616 | TWN_Hospital_Surgeon_VICTIM_3DMigrate_AL |  |
-| 617 | INT_EmperorRevealed_AfterOrpheus_EmpWhoosh_B |  |
-| 618 | SHA_NightsongPrison_NightsongsFate_PrisonLoop_Leave |  |
-| 619 | TWN_Hospital_Surgeon_NURSES_3DMigrate_AA_A |  |
-| 620 | MOO_Audience_Altar_NetherstoneLoop |  |
-| 621 | TWN_Hospital_Surgeon_SFX_3DMigrate_AC_C |  |
-| 622 | COL_KethericShowdown_KethericDefeated_KethericArmour_F |  |
-| 623 | TWN_Hospital_Surgeon_HANDS_3DMigrate_BB |  |
-| 624 | MOO_Execution_HalberdImpactB |  |
-| 625 | INT_EmperorRevealed_AfterOrpheus_PaperMove_A |  |
-| 626 | COL_KethericShowdown_KethericDefeated_NightsongLand |  |
-| 627 | TWN_Hospital_Surgeon_SFX_3DMigrate_AB |  |
-| 628 | TWN_Hospital_Surgeon_SFX_3DMigrate_AB_D |  |
-| 629 | INT_EmperorRevealed_OrbExplodes_OrbKick |  |
-| 630 | TWN_Hospital_Surgeon_FLY_3DMigrate_AG_B |  |
-| 631 | SHA_NightsongPrison_NightsongFreed_SwordLower |  |
-| 632 | INT_EmperorRevealed_AfterOrpheus_PaperMove_B |  |
-| 633 | MOO_Assault_FirstKethericInterruption_3DMigrate_TentacleSlamRoar |  |
-| 634 | INT_EmperorRevealed_EmperorPlea_Rocks_A |  |
-| 635 | SHA_Nightsong_CINE_NightsongsDeath_IsobelAbilityDeActivate |  |
+| 594 | TWN_Distillery_Brewer_DrinkandFall | 992445115 |
+| 595 | MOO_Assault_FirstKethericInterruption_3DMigrate_KethericHammerLowerA | 897829552 |
+| 596 | MOO_Assault_FirstKethericInterruption_3DMigrate_EruptRockD_Impact | 121984302 |
+| 597 | CRE_Lance_Escape_Fire_movement_Loop_Stop | 316525435, 795222849, 129092447, 474005723 |
+| 598 | TWN_Hospital_Surgeon_NURSES_3DMigrate_AG_A | 559248413 |
+| 599 | INT_EmperorRevealed_AfterOrpheus_MindFlayerVocal_F | 1019158017 |
+| 600 | CRE_Lance_Escape_Lance_first_blast | 1039921007 |
+| 601 | MOO_Assault_FirstKethericInterruption_3DMigrate_TentacleEruptB_Rocks | 202411299 |
+| 602 | INT_EmperorRevealed_AfterOrpheus_ManJump | 989007596 |
+| 603 | TWN_Hospital_Surgeon_HANDS_3DMigrate_AM | 183425171 |
+| 604 | INT_EmperorRevealed_AfterOrpheus_MindFlayerVocal_E | 853616425 |
+| 605 | MOO_Assault_FirstKethericInterruption_3DMigrate_KethericHammerLowerB | 983034571 |
+| 606 | MOO_Execution_ChokeLoop | 910692355 |
+| 607 | INT_EmperorRevealed_OrbExplodes_OrbWide_C | 882090167 |
+| 608 | TWN_Hospital_Surgeon_SFX_AE | 953759467 |
+| 609 | ORI_Shadowheart_WolfDream_WolfTransform | 34668495 |
+| 610 | TWN_Hospital_Surgeon_SFX_3DMigrate_AA | 765197376 |
+| 611 | INT_EmperorRevealed_AfterOrpheus_ConcRun | 406402247, 516353274, 601207622, 323354371 |
+| 612 | HAV_TakingIsobel_SpyCapture_Amb_Fight | 552456713, 324085317, 395515815, 805609327, 57757636, 277107961, 164436733, 338906939 |
+| 613 | TWN_Hospital_Surgeon_HANDS_BV | 426447078 |
+| 614 | HAV_TakingIsobel_SpyCapture_MarcusLand | 215571685 |
+| 615 | TWN_Hospital_Surgeon_VICTIM_3DMigrate_AD | 470774437 |
+| 616 | TWN_Hospital_Surgeon_VICTIM_3DMigrate_AL | 892538000 |
+| 617 | INT_EmperorRevealed_AfterOrpheus_EmpWhoosh_B | 1019912464 |
+| 618 | SHA_NightsongPrison_NightsongsFate_PrisonLoop_Leave | 1059770759 |
+| 619 | TWN_Hospital_Surgeon_NURSES_3DMigrate_AA_A | 354532754 |
+| 620 | MOO_Audience_Altar_NetherstoneLoop | 296323185 |
+| 621 | TWN_Hospital_Surgeon_SFX_3DMigrate_AC_C | 657541113 |
+| 622 | COL_KethericShowdown_KethericDefeated_KethericArmour_F | 743615073 |
+| 623 | TWN_Hospital_Surgeon_HANDS_3DMigrate_BB | 823341714 |
+| 624 | MOO_Execution_HalberdImpactB | 131563401 |
+| 625 | INT_EmperorRevealed_AfterOrpheus_PaperMove_A | 851947494 |
+| 626 | COL_KethericShowdown_KethericDefeated_NightsongLand | 356770502 |
+| 627 | TWN_Hospital_Surgeon_SFX_3DMigrate_AB | 494383217 |
+| 628 | TWN_Hospital_Surgeon_SFX_3DMigrate_AB_D | 503327166 |
+| 629 | INT_EmperorRevealed_OrbExplodes_OrbKick | 240972963 |
+| 630 | TWN_Hospital_Surgeon_FLY_3DMigrate_AG_B | 920982792 |
+| 631 | SHA_NightsongPrison_NightsongFreed_SwordLower | 124713689 |
+| 632 | INT_EmperorRevealed_AfterOrpheus_PaperMove_B | 810391316 |
+| 633 | MOO_Assault_FirstKethericInterruption_3DMigrate_TentacleSlamRoar | 743059637 |
+| 634 | INT_EmperorRevealed_EmperorPlea_Rocks_A | 739168802 |
+| 635 | SHA_Nightsong_CINE_NightsongsDeath_IsobelAbilityDeActivate | 836324659 |
 | 636 | HAV_TakingIsobel_SpyCapture_Feet_Loud |  |
-| 637 | COL_KethericShowdown_ChosenThree_Nautiloid |  |
-| 638 | TWN_Hospital_Surgeon_VICTIM_3DMigrate_AO |  |
-| 639 | SHA_NightsongPrison_NightsongFreed_NightsongLowersDown |  |
-| 640 | TWN_Hospital_Surgeon_VICTIM_AN |  |
-| 641 | INT_EmperorRevealed_AfterOrpheus_ManStruggleVocal_B |  |
-| 642 | SHA_NightsongPrison_NightsongFreed_GroundPunch_A |  |
-| 643 | TWN_Hospital_Surgeon_HANDS_3DMigrate_BX |  |
-| 644 | TWN_Hospital_Surgeon_SFX_3DMigrate_AC_B |  |
-| 645 | HAV_TakingIsobel_SpyCapture_GhoulsFlyIn |  |
-| 646 | MOO_Execution_ChokeEnd |  |
+| 637 | COL_KethericShowdown_ChosenThree_Nautiloid | 369661315 |
+| 638 | TWN_Hospital_Surgeon_VICTIM_3DMigrate_AO | 1009274269 |
+| 639 | SHA_NightsongPrison_NightsongFreed_NightsongLowersDown | 1020432795 |
+| 640 | TWN_Hospital_Surgeon_VICTIM_AN | 394794027 |
+| 641 | INT_EmperorRevealed_AfterOrpheus_ManStruggleVocal_B | 347567291 |
+| 642 | SHA_NightsongPrison_NightsongFreed_GroundPunch_A | 725877662 |
+| 643 | TWN_Hospital_Surgeon_HANDS_3DMigrate_BX | 1068640545 |
+| 644 | TWN_Hospital_Surgeon_SFX_3DMigrate_AC_B | 127318787 |
+| 645 | HAV_TakingIsobel_SpyCapture_GhoulsFlyIn | 19956748, 167108798, 594599545, 870851462, 501952174, 38071085 |
+| 646 | MOO_Execution_ChokeEnd | 910692355, 782035044 |
 | 647 | COL_KethericShowdown_KethericApostle_Mute_AMB |  |
-| 648 | COL_KethericShowdown_CrownController_PlayerNetherstoneHold |  |
-| 649 | INT_EmperorRevealed_AfterOrpheus_InfernalChainsLeft_LoopStop |  |
-| 650 | COL_KethericShowdown_KethericApostle_FX_ApostleArms_01 |  |
-| 651 | TWN_Hospital_Suregon_PatientSliced |  |
-| 652 | MOO_Assault_FirstKethericInterruption_Stomp |  |
-| 653 | INT_EmperorRevealed_AfterOrpheus_TadSqueak_C |  |
-| 654 | ORI_Shadowheart_WolfDream_OtherPath_DirtFeet_C |  |
-| 655 | HAV_TakingIsobel_SpyCapture_MarcusRoar | 814846178 |
-| 656 | TWN_Hospital_Surgeon_HANDS_BQ |  |
+| 648 | COL_KethericShowdown_CrownController_PlayerNetherstoneHold | 743947688 |
+| 649 | INT_EmperorRevealed_AfterOrpheus_InfernalChainsLeft_LoopStop | 674840385 |
+| 650 | COL_KethericShowdown_KethericApostle_FX_ApostleArms_01 | 806365945 |
+| 651 | TWN_Hospital_Suregon_PatientSliced | 548179731 |
+| 652 | MOO_Assault_FirstKethericInterruption_Stomp | 130132039 |
+| 653 | INT_EmperorRevealed_AfterOrpheus_TadSqueak_C | 150058530 |
+| 654 | ORI_Shadowheart_WolfDream_OtherPath_DirtFeet_C | 12933383 |
+| 655 | HAV_TakingIsobel_SpyCapture_MarcusRoar | 142354385, 814846178 |
+| 656 | TWN_Hospital_Surgeon_HANDS_BQ | 66256240 |
 | 657 | INT_EmperorRevealed_AfterOrpheus_InfernalChains_Mute |  |
-| 658 | SHA_NightsongPrison_NightsongsFate_Hands_Leave |  |
-| 659 | TWN_Finale_LeavingAct_HighChime_Stop |  |
-| 660 | INT_EmperorRevealed_AfterOrpheus_BoneLong |  |
-| 661 | INT_EmperorRevealed_AfterOrpheus_ElderBrainAtmos_B |  |
-| 662 | TWN_Distillery_Brewer_BrewerSecondDrink |  |
-| 663 | CRE_Lance_Escape_death_shockwave_close_bodyfall2 |  |
-| 664 | ORI_Shadowheart_WolfDream_ClothMove_D |  |
-| 665 | COL_KethericShowdown_ChosenThree_ExpRiser |  |
-| 666 | MOO_Assault_FirstKethericInterruption_Outro |  |
-| 667 | TWN_Hospital_Surgeon_HANDS_3DMigrate_AR |  |
-| 668 | TWN_Hospital_Surgeon_HANDS_3DMigrate_AT |  |
-| 669 | TWN_Hospital_Surgeon_NURSES_3DMigrate_AC |  |
-| 670 | TWN_Hospital_Surgeon_HANDS_AY |  |
-| 671 | TWN_Hospital_Surgeon_VICTIM_3DMigrate_AP |  |
-| 672 | TWN_Hospital_Surgeon_HANDS_3DMigrate_BP |  |
-| 673 | COL_KethericShowdown_KethericDefeated_RocksAdd |  |
-| 674 | TWN_Distillery_Brewer_SecondPlayerPullMug_Fail |  |
-| 675 | COL_KethericShowdown_KethericApostle_FX_ApostleRaise |  |
-| 676 | COL_KethericShowdown_KethericApostle_FX_SoulStop |  |
-| 677 | INT_EmperorRevealed_AfterOrpheus_TadpoleVocal_C |  |
-| 678 | TWN_Hospital_Surgeon_HANDS_3DMigrate_BO |  |
-| 679 | TWN_Hospital_Surgeon_NURSES_3DMigrate_AH_A |  |
-| 680 | TWN_Hospital_Surgeon_FLY_3DMigrate_AG_A |  |
-| 681 | TWN_Hospital_Surgeon_NURSES_AD |  |
-| 682 | MOO_Execution_GoblinWorried_LoopStop |  |
-| 683 | INT_EmperorRevealed_AfterOrpheus_AboveTownAtmos |  |
-| 684 | INT_EmperorRevealed_AfterOrpheus_FeatherFallCast |  |
-| 685 | COL_KethericShowdown_KethericApostle_NoCombat_FLY_MoveBack |  |
-| 686 | INT_EmperorRevealed_EmperorPlea_MF_Jumpkick |  |
-| 687 | INT_EmperorRevealed_AfterOrpheus_EmpWhoosh_C |  |
-| 688 | TWN_Hospital_Surgeon_HANDS_3DMigrate_AN |  |
-| 689 | CRE_AstralPrison_Daisy_Reappear |  |
-| 690 | TWN_Hospital_Surgeon_VICTIM_3DMigrate_AM |  |
-| 691 | TWN_Hospital_Surgeon_SFX_AF_C |  |
-| 692 | COL_KethericShowdown_ChosenThree_VO_Reset |  |
-| 693 | ORI_Shadowheart_WolfDream_ClothMove_E |  |
-| 694 | TWN_Distillery_Brewer_ThirdDrinkSuccessPlaceMug |  |
-| 695 | INT_EmperorRevealed_AfterOrpheus_AfterTadpoleConsume |  |
-| 696 | INT_EmperorRevealed_EmperorPlea_OrbDom_A |  |
-| 697 | ORI_Shadowheart_WolfDream_WolfBarks_A |  |
-| 698 | TWN_Hospital_Surgeon_HANDS_BI |  |
-| 699 | INT_EmperorRevealed_AfterOrpheus_OrbCreate |  |
-| 700 | MOO_Assault_FirstKethericInterruption_3DMigrate_PlayerCollapse |  |
-| 701 | MOO_Audience_Altar_TentacleLoop |  |
-| 702 | TWN_Hospital_Surgeon_HANDS_3DMigrate_AF |  |
-| 703 | TWN_Hospital_Surgeon_FLY_3DMigrate_AG_C |  |
-| 704 | TWN_Hospital_Surgeon_NURSES_AE |  |
-| 705 | TWN_Finale_LeavingAct_Abstract_GoldenLeaves |  |
-| 706 | SHA_NightsongPrison_NightsongsFate_NightsongSpit |  |
-| 707 | CRE_ChainOfCommand_Vlaakith_OM_Laezel_AOM_OOM_VlaakithAnger |  |
-| 708 | TWN_Distillery_Brewer_BrewerExplode |  |
-| 709 | COL_KethericShowdown_ChosenThree_NetherbrainTentacleSlither_A |  |
-| 710 | MOO_Assault_FirstKethericInterruption_3DMigrate_EruptRockE |  |
-| 711 | INT_EmperorRevealed_AfterOrpheus_RoofLand_A |  |
-| 712 | MOO_Assault_FirstKethericInterruption_3DMigrate_TentacleEruptA |  |
-| 713 | COL_KethericShowdown_ChosenThree_Tentacles_B |  |
-| 714 | CRE_ChainOfCommand_Vlaakith_PlanecasterLoopStop |  |
-| 715 | ORI_Shadowheart_WolfDream_SpearStab_A |  |
-| 716 | MOO_Assault_FirstKethericInterruption_Main_B_02 |  |
-| 717 | INT_EmperorRevealed_AfterOrpheus_InfernalChainsRight_LoopStop |  |
-| 718 | TWN_Hospital_Surgeon_HANDS_BY |  |
-| 719 | TWN_Hospital_Surgeon_VICTIM_AE |  |
-| 720 | MOO_Execution_Blast |  |
-| 721 | CRE_AstralPrison_Daisy_PlayerGrabs |  |
-| 722 | HAV_TakingIsobel_SpyCapture_GhoulsFlyIn_Front_B |  |
-| 723 | CRE_Lance_Escape_Bonfire_Loop_Stop |  |
-| 724 | ORI_Shadowheart_WolfDream_OtherPath_FoilageMove |  |
-| 725 | MOO_Assault_FirstKethericInterruption_PortalSummon |  |
-| 726 | TWN_Distillery_Brewer_BrewerFirstDrink |  |
-| 727 | COL_KethericShowdown_CrownController_ShadowVoidFX |  |
-| 728 | TWN_Hospital_Surgeon_HANDS_3DMigrate_AA_B |  |
-| 729 | SHA_Nightsong_CINE_NightsongsDeath_IsobelBarrier |  |
-| 730 | TWN_Hospital_Surgeon_FLY_3DMigrate_AL_B |  |
-| 731 | TWN_Hospital_Surgeon_HANDS_3DMigrate_AU |  |
-| 732 | TWN_Hospital_Surgeon_NURSES_3DMigrate_AJ_A |  |
-| 733 | TWN_Hospital_Surgeon_SFX_AF |  |
-| 734 | SHA_Nightsong_CINE_NightsongsDeath_Candle_A |  |
-| 735 | COL_KethericShowdown_ChosenThree_s_March_Drums1 |  |
-| 736 | SHA_NightsongPrison_NightsongsFate_SpearOut |  |
-| 737 | INT_EmperorRevealed_EmperorPlea_Telekinesis_B |  |
-| 738 | INT_EmperorRevealed_AfterOrpheus_EmpSpell_A |  |
-| 739 | TWN_Hospital_Surgeon_SFX_AF_B |  |
-| 740 | CRE_Lance_Escape_Lance_first_blast_env_debris |  |
-| 741 | MOO_Execution_HalberdPullOutB |  |
-| 742 | SHA_NightsongPrison_NightsongFreed_NightsongFlyAway |  |
-| 743 | TWN_Hospital_Surgeon_FLY_3DMigrate_AA_B |  |
-| 744 | MOO_Assault_FirstKethericInterruption_3DMigrate_NightsongStandVox |  |
-| 745 | COL_KethericShowdown_KethericDefeated_NightsongWings_C |  |
-| 746 | TWN_Hospital_Surgeon_HANDS_3DMigrate_AA_C |  |
-| 747 | ORI_Shadowheart_WolfDream_CameraShift_A |  |
-| 748 | INT_EmperorRevealed_EmperorPlea_MonkVox_D |  |
-| 749 | TWN_Hospital_Surgeon_HANDS_AW |  |
-| 750 | MOO_Assault_FirstKethericInterruption_3DMigrate_KethericGloatFoley |  |
-| 751 | HAV_TakingIsobel_SpyCapture_GhoulsFlyIn_Center_A |  |
-| 752 | INT_EmperorRevealed_AfterOrpheus_CameraWhoosh_I |  |
-| 753 | INT_EmperorRevealed_EmperorPlea_InfernalChainCloseRight |  |
-| 754 | TWN_Hospital_Surgeon_HANDS_BN |  |
-| 755 | TWN_Hospital_Surgeon_HANDS_3DMigrate_AA_A |  |
-| 756 | TWN_Distillery_Brewer_BrewerFourthDrink |  |
-| 757 | CRE_Lance_Escape_death_shockwave_far_explosion_FX |  |
-| 758 | MOO_Assault_FirstKethericInterruption_3DMigrate_KethericHammerRaiseC |  |
-| 759 | COL_KethericShowdown_ChosenThree_m_March_Werewolf2 |  |
-| 760 | INT_EmperorRevealed_EmperorPlea_MonkFX_D |  |
-| 761 | MOO_Execution_HalberdKethericGrabB |  |
-| 762 | MOO_Audience_Altar_TentacleVocalsC |  |
-| 763 | TWN_Hospital_Surgeon_HANDS_3DMigrate_BW |  |
-| 764 | INT_EmperorRevealed_OrbExplodes_GithJump_B |  |
-| 765 | CRE_ChainOfCommand_Vlaakith_HologramLoop |  |
-| 766 | INT_EmperorRevealed_AfterOrpheus_PurpleScreenRiser |  |
-| 767 | CRE_ChainOfCommand_Vlaakith_OM_Laezel_AOM_OOM_LargeArtefactAppear |  |
-| 768 | TWN_Hospital_Surgeon_NURSES_3DMigrate_AJ_B |  |
-| 769 | TWN_Hospital_Surgeon_SFX_3DMigrate_AB_B |  |
-| 770 | TWN_Hospital_Surgeon_VICTIM_AK |  |
-| 771 | COL_KethericShowdown_ChosenThree_WhiteStarImpact |  |
-| 772 | TWN_Hospital_Surgeon_HANDS_BB |  |
-| 773 | INT_EmperorRevealed_EmperorPlea_Rocks_B |  |
-| 774 | ORI_Shadowheart_WolfDream_GirlNoise_A |  |
-| 775 | TWN_Hospital_Surgeon_FLY_3DMigrate_AA_A |  |
-| 776 | CRE_Lance_Escape_laser_Loop_High_Stop |  |
-| 777 | INT_EmperorRevealed_OrbExplodes_OrbCrack |  |
-| 778 | COL_KethericShowdown_ChosenThree_m_AdvanceFoley |  |
-| 779 | ORI_Shadowheart_WolfDream_ClothMove_C |  |
-| 780 | COL_KethericShowdown_CrownController_PlayerTurnoverKetheric |  |
-| 781 | TWN_Hospital_Surgeon_HANDS_BG |  |
-| 782 | COL_KethericShowdown_ChosenThree_s_March |  |
-| 783 | COL_KethericShowdown_ChosenThree_s_CaveDrips |  |
-| 784 | TWN_Hospital_Surgeon_HANDS_3DMigrate_AS_A |  |
-| 785 | CRE_ChainOfCommand_Vlaakith_VlaakithStandUp |  |
-| 786 | ORI_Shadowheart_WolfDream_OtherPath_AtmosA |  |
-| 787 | SHA_NightsongPrison_NightsongsFate_HandsGrab_A |  |
-| 788 | TWN_Hospital_Surgeon_FLY_3DMigrate_PatientSliced |  |
-| 789 | MOO_Audience_Altar_PlayerTouchGlassR |  |
-| 790 | INT_EmperorRevealed_AfterOrpheus_TadpoleStomp |  |
-| 791 | COL_KethericShowdown_KethericDefeated_NightsongArmour_A |  |
-| 792 | TWN_Hospital_Surgeon_FLY_3DMigrate_AL_D |  |
-| 793 | TWN_Hospital_Surgeon_HANDS_3DMigrate_BV |  |
-| 794 | CRE_Lance_Escape_Lance_final_explosion_env_debris |  |
-| 795 | TWN_Distillery_Brewer_ThirdDrinkSuccess |  |
-| 796 | CRE_AstralPrison_Daisy_Explode |  |
-| 797 | TWN_Finale_LeavingAct_CineSFX_B1 |  |
+| 658 | SHA_NightsongPrison_NightsongsFate_Hands_Leave | 498880013 |
+| 659 | TWN_Finale_LeavingAct_HighChime_Stop | 706560672 |
+| 660 | INT_EmperorRevealed_AfterOrpheus_BoneLong | 80528940 |
+| 661 | INT_EmperorRevealed_AfterOrpheus_ElderBrainAtmos_B | 345063690 |
+| 662 | TWN_Distillery_Brewer_BrewerSecondDrink | 14130826, 939264291 |
+| 663 | CRE_Lance_Escape_death_shockwave_close_bodyfall2 | 324757482 |
+| 664 | ORI_Shadowheart_WolfDream_ClothMove_D | 338887657 |
+| 665 | COL_KethericShowdown_ChosenThree_ExpRiser | 86521993 |
+| 666 | MOO_Assault_FirstKethericInterruption_Outro | 774958687 |
+| 667 | TWN_Hospital_Surgeon_HANDS_3DMigrate_AR | 529871353 |
+| 668 | TWN_Hospital_Surgeon_HANDS_3DMigrate_AT | 482643504 |
+| 669 | TWN_Hospital_Surgeon_NURSES_3DMigrate_AC | 770330542 |
+| 670 | TWN_Hospital_Surgeon_HANDS_AY | 1019789863 |
+| 671 | TWN_Hospital_Surgeon_VICTIM_3DMigrate_AP | 799507641 |
+| 672 | TWN_Hospital_Surgeon_HANDS_3DMigrate_BP | 886204022 |
+| 673 | COL_KethericShowdown_KethericDefeated_RocksAdd | 712056034 |
+| 674 | TWN_Distillery_Brewer_SecondPlayerPullMug_Fail | 380036065 |
+| 675 | COL_KethericShowdown_KethericApostle_FX_ApostleRaise | 144096400 |
+| 676 | COL_KethericShowdown_KethericApostle_FX_SoulStop | 348424440, 988327681 |
+| 677 | INT_EmperorRevealed_AfterOrpheus_TadpoleVocal_C | 821735914 |
+| 678 | TWN_Hospital_Surgeon_HANDS_3DMigrate_BO | 205142604 |
+| 679 | TWN_Hospital_Surgeon_NURSES_3DMigrate_AH_A | 652673563 |
+| 680 | TWN_Hospital_Surgeon_FLY_3DMigrate_AG_A | 549404658 |
+| 681 | TWN_Hospital_Surgeon_NURSES_AD | 151412390 |
+| 682 | MOO_Execution_GoblinWorried_LoopStop | 930394557 |
+| 683 | INT_EmperorRevealed_AfterOrpheus_AboveTownAtmos | 383637796 |
+| 684 | INT_EmperorRevealed_AfterOrpheus_FeatherFallCast | 469248304 |
+| 685 | COL_KethericShowdown_KethericApostle_NoCombat_FLY_MoveBack | 1070047411 |
+| 686 | INT_EmperorRevealed_EmperorPlea_MF_Jumpkick | 197168602 |
+| 687 | INT_EmperorRevealed_AfterOrpheus_EmpWhoosh_C | 185063346 |
+| 688 | TWN_Hospital_Surgeon_HANDS_3DMigrate_AN | 545200037 |
+| 689 | CRE_AstralPrison_Daisy_Reappear | 49261161 |
+| 690 | TWN_Hospital_Surgeon_VICTIM_3DMigrate_AM | 525475683 |
+| 691 | TWN_Hospital_Surgeon_SFX_AF_C | 355435433 |
+| 692 | COL_KethericShowdown_ChosenThree_VO_Reset | 774958687 |
+| 693 | ORI_Shadowheart_WolfDream_ClothMove_E | 1044463809 |
+| 694 | TWN_Distillery_Brewer_ThirdDrinkSuccessPlaceMug | 922345855 |
+| 695 | INT_EmperorRevealed_AfterOrpheus_AfterTadpoleConsume | 240897474 |
+| 696 | INT_EmperorRevealed_EmperorPlea_OrbDom_A | 883267507 |
+| 697 | ORI_Shadowheart_WolfDream_WolfBarks_A | 333526038 |
+| 698 | TWN_Hospital_Surgeon_HANDS_BI | 696562319 |
+| 699 | INT_EmperorRevealed_AfterOrpheus_OrbCreate | 555738616 |
+| 700 | MOO_Assault_FirstKethericInterruption_3DMigrate_PlayerCollapse | 801019933 |
+| 701 | MOO_Audience_Altar_TentacleLoop | 622647287 |
+| 702 | TWN_Hospital_Surgeon_HANDS_3DMigrate_AF | 186103378 |
+| 703 | TWN_Hospital_Surgeon_FLY_3DMigrate_AG_C | 536476405 |
+| 704 | TWN_Hospital_Surgeon_NURSES_AE | 203379384 |
+| 705 | TWN_Finale_LeavingAct_Abstract_GoldenLeaves | 203260378 |
+| 706 | SHA_NightsongPrison_NightsongsFate_NightsongSpit | 268127259 |
+| 707 | CRE_ChainOfCommand_Vlaakith_OM_Laezel_AOM_OOM_VlaakithAnger | 254530299 |
+| 708 | TWN_Distillery_Brewer_BrewerExplode | 642434861 |
+| 709 | COL_KethericShowdown_ChosenThree_NetherbrainTentacleSlither_A | 326910683 |
+| 710 | MOO_Assault_FirstKethericInterruption_3DMigrate_EruptRockE | 900566826 |
+| 711 | INT_EmperorRevealed_AfterOrpheus_RoofLand_A | 555845262 |
+| 712 | MOO_Assault_FirstKethericInterruption_3DMigrate_TentacleEruptA | 41148494 |
+| 713 | COL_KethericShowdown_ChosenThree_Tentacles_B | 742842880 |
+| 714 | CRE_ChainOfCommand_Vlaakith_PlanecasterLoopStop | 505108895 |
+| 715 | ORI_Shadowheart_WolfDream_SpearStab_A | 915237541 |
+| 716 | MOO_Assault_FirstKethericInterruption_Main_B_02 | 593847945 |
+| 717 | INT_EmperorRevealed_AfterOrpheus_InfernalChainsRight_LoopStop | 802495594 |
+| 718 | TWN_Hospital_Surgeon_HANDS_BY | 495611061 |
+| 719 | TWN_Hospital_Surgeon_VICTIM_AE | 780116121 |
+| 720 | MOO_Execution_Blast | 796859593 |
+| 721 | CRE_AstralPrison_Daisy_PlayerGrabs | 60210443 |
+| 722 | HAV_TakingIsobel_SpyCapture_GhoulsFlyIn_Front_B | 501952174 |
+| 723 | CRE_Lance_Escape_Bonfire_Loop_Stop | 563532148 |
+| 724 | ORI_Shadowheart_WolfDream_OtherPath_FoilageMove | 863783237 |
+| 725 | MOO_Assault_FirstKethericInterruption_PortalSummon | 375651279 |
+| 726 | TWN_Distillery_Brewer_BrewerFirstDrink | 939264291 |
+| 727 | COL_KethericShowdown_CrownController_ShadowVoidFX | 278314460 |
+| 728 | TWN_Hospital_Surgeon_HANDS_3DMigrate_AA_B | 346899348 |
+| 729 | SHA_Nightsong_CINE_NightsongsDeath_IsobelBarrier | 646975589 |
+| 730 | TWN_Hospital_Surgeon_FLY_3DMigrate_AL_B | 263921821 |
+| 731 | TWN_Hospital_Surgeon_HANDS_3DMigrate_AU | 904546522 |
+| 732 | TWN_Hospital_Surgeon_NURSES_3DMigrate_AJ_A | 803278005 |
+| 733 | TWN_Hospital_Surgeon_SFX_AF | 145560787 |
+| 734 | SHA_Nightsong_CINE_NightsongsDeath_Candle_A | 174163789 |
+| 735 | COL_KethericShowdown_ChosenThree_s_March_Drums1 | 171333405 |
+| 736 | SHA_NightsongPrison_NightsongsFate_SpearOut | 570287477 |
+| 737 | INT_EmperorRevealed_EmperorPlea_Telekinesis_B | 554597463 |
+| 738 | INT_EmperorRevealed_AfterOrpheus_EmpSpell_A | 834166624 |
+| 739 | TWN_Hospital_Surgeon_SFX_AF_B | 200645847 |
+| 740 | CRE_Lance_Escape_Lance_first_blast_env_debris | 852742608 |
+| 741 | MOO_Execution_HalberdPullOutB | 324972646 |
+| 742 | SHA_NightsongPrison_NightsongFreed_NightsongFlyAway | 1034657462 |
+| 743 | TWN_Hospital_Surgeon_FLY_3DMigrate_AA_B | 595922391 |
+| 744 | MOO_Assault_FirstKethericInterruption_3DMigrate_NightsongStandVox | 204202924 |
+| 745 | COL_KethericShowdown_KethericDefeated_NightsongWings_C | 567014287 |
+| 746 | TWN_Hospital_Surgeon_HANDS_3DMigrate_AA_C | 438136564 |
+| 747 | ORI_Shadowheart_WolfDream_CameraShift_A | 402168522 |
+| 748 | INT_EmperorRevealed_EmperorPlea_MonkVox_D | 489388957 |
+| 749 | TWN_Hospital_Surgeon_HANDS_AW | 335146536 |
+| 750 | MOO_Assault_FirstKethericInterruption_3DMigrate_KethericGloatFoley | 316589688 |
+| 751 | HAV_TakingIsobel_SpyCapture_GhoulsFlyIn_Center_A | 19956748 |
+| 752 | INT_EmperorRevealed_AfterOrpheus_CameraWhoosh_I | 309047679 |
+| 753 | INT_EmperorRevealed_EmperorPlea_InfernalChainCloseRight | 236314511 |
+| 754 | TWN_Hospital_Surgeon_HANDS_BN | 535932022 |
+| 755 | TWN_Hospital_Surgeon_HANDS_3DMigrate_AA_A | 70585852 |
+| 756 | TWN_Distillery_Brewer_BrewerFourthDrink | 188145771, 939264291 |
+| 757 | CRE_Lance_Escape_death_shockwave_far_explosion_FX | 151612949 |
+| 758 | MOO_Assault_FirstKethericInterruption_3DMigrate_KethericHammerRaiseC | 504561162 |
+| 759 | COL_KethericShowdown_ChosenThree_m_March_Werewolf2 | 217510682 |
+| 760 | INT_EmperorRevealed_EmperorPlea_MonkFX_D | 437189405 |
+| 761 | MOO_Execution_HalberdKethericGrabB | 583844307 |
+| 762 | MOO_Audience_Altar_TentacleVocalsC | 32418721 |
+| 763 | TWN_Hospital_Surgeon_HANDS_3DMigrate_BW | 420123020 |
+| 764 | INT_EmperorRevealed_OrbExplodes_GithJump_B | 597959175 |
+| 765 | CRE_ChainOfCommand_Vlaakith_HologramLoop | 247476542 |
+| 766 | INT_EmperorRevealed_AfterOrpheus_PurpleScreenRiser | 30950269 |
+| 767 | CRE_ChainOfCommand_Vlaakith_OM_Laezel_AOM_OOM_LargeArtefactAppear | 1009774548 |
+| 768 | TWN_Hospital_Surgeon_NURSES_3DMigrate_AJ_B | 1017677910 |
+| 769 | TWN_Hospital_Surgeon_SFX_3DMigrate_AB_B | 850369483 |
+| 770 | TWN_Hospital_Surgeon_VICTIM_AK | 1039555962 |
+| 771 | COL_KethericShowdown_ChosenThree_WhiteStarImpact | 564959793 |
+| 772 | TWN_Hospital_Surgeon_HANDS_BB | 605362343 |
+| 773 | INT_EmperorRevealed_EmperorPlea_Rocks_B | 915737990 |
+| 774 | ORI_Shadowheart_WolfDream_GirlNoise_A | 338913639 |
+| 775 | TWN_Hospital_Surgeon_FLY_3DMigrate_AA_A | 470966883 |
+| 776 | CRE_Lance_Escape_laser_Loop_High_Stop | 940235324 |
+| 777 | INT_EmperorRevealed_OrbExplodes_OrbCrack | 862028774 |
+| 778 | COL_KethericShowdown_ChosenThree_m_AdvanceFoley | 284084897 |
+| 779 | ORI_Shadowheart_WolfDream_ClothMove_C | 545634534 |
+| 780 | COL_KethericShowdown_CrownController_PlayerTurnoverKetheric | 54158820 |
+| 781 | TWN_Hospital_Surgeon_HANDS_BG | 185258884 |
+| 782 | COL_KethericShowdown_ChosenThree_s_March | 323120314 |
+| 783 | COL_KethericShowdown_ChosenThree_s_CaveDrips | 742696608 |
+| 784 | TWN_Hospital_Surgeon_HANDS_3DMigrate_AS_A | 897085428 |
+| 785 | CRE_ChainOfCommand_Vlaakith_VlaakithStandUp | 112100246 |
+| 786 | ORI_Shadowheart_WolfDream_OtherPath_AtmosA | 176956519 |
+| 787 | SHA_NightsongPrison_NightsongsFate_HandsGrab_A | 854844990 |
+| 788 | TWN_Hospital_Surgeon_FLY_3DMigrate_PatientSliced | 377504521 |
+| 789 | MOO_Audience_Altar_PlayerTouchGlassR | 597324964 |
+| 790 | INT_EmperorRevealed_AfterOrpheus_TadpoleStomp | 707997615 |
+| 791 | COL_KethericShowdown_KethericDefeated_NightsongArmour_A | 758438743 |
+| 792 | TWN_Hospital_Surgeon_FLY_3DMigrate_AL_D | 551676614 |
+| 793 | TWN_Hospital_Surgeon_HANDS_3DMigrate_BV | 729153681 |
+| 794 | CRE_Lance_Escape_Lance_final_explosion_env_debris | 39875770 |
+| 795 | TWN_Distillery_Brewer_ThirdDrinkSuccess | 320232955 |
+| 796 | CRE_AstralPrison_Daisy_Explode | 543202237 |
+| 797 | TWN_Finale_LeavingAct_CineSFX_B1 | 153392056 |
 | 798 | COL_KethericShowdown_KethericDefeated_SpellMute |  |
-| 799 | SHA_NightsongPrison_NightsongsFate_HandsGrab_A_01 |  |
-| 800 | SHA_Nightsong_CINE_NightsongsDeath_ShadowCreatures |  |
-| 801 | TWN_Hospital_Surgeon_FLY_3DMigrate_AG_D |  |
-| 802 | SHA_Nightsong_CINE_NightsongsDeath_Candle_B |  |
-| 803 | ORI_Shadowheart_WolfDream_OtherPath_WolfFeet_RND | 169519324, 669064525, 153276539, 768987731, 609377273, 938897140, 59506675, 192551592, 252186941, 149118727, 56349274, 1046654826 |
-| 804 | INT_EmperorRevealed_AfterOrpheus_JumpVocal |  |
-| 805 | TWN_Distillery_Brewer_BrewerSloshMugB |  |
-| 806 | TWN_Hospital_Surgeon_HANDS_BP_02 |  |
-| 807 | MOO_Execution_KnifeDraw |  |
-| 808 | TWN_Hospital_Surgeon_HANDS_3DMigrate_BH |  |
-| 809 | TWN_Hospital_Surgeon_SFX_AC |  |
-| 810 | INT_EmperorRevealed_EmperorPlea_IntDev_D |  |
-| 811 | TWN_Distillery_Brewer_MugGlop | 864441494, 169189148, 949856426 |
-| 812 | COL_KethericShowdown_ChosenThree_DistantWind |  |
-| 813 | COL_KethericShowdown_KethericApostle_FX_Souls |  |
-| 814 | TWN_Hospital_Surgeon_NURSES_3DMigrate_AJ_C |  |
-| 815 | ORI_Shadowheart_WolfDream_ManNoise_B |  |
-| 816 | ORI_Shadowheart_WolfDream_WolfDeath_A |  |
-| 817 | MOO_Assault_FirstKethericInterruption_3DMigrate_NightsongWhooshTurn |  |
-| 818 | COL_KethericShowdown_ChosenThree_TentacleWhoosh_B |  |
-| 819 | COL_KethericShowdown_ChosenThree_DistantCrow |  |
-| 820 | INT_EmperorRevealed_AfterOrpheus_MindFlayerVocal_D |  |
-| 821 | MOO_Assault_FirstKethericInterruption_Main_B |  |
-| 822 | TWN_Hospital_Surgeon_HANDS_3DMigrate_BE |  |
-| 823 | MOO_Assault_FirstKethericInterruption_3DMigrate_NightsongSlam |  |
-| 824 | TWN_Distillery_Brewer_BrewerThirdDrink |  |
-| 825 | INT_EmperorRevealed_EmperorPlea_IntDev_A |  |
-| 826 | TWN_Distillery_Brewer_PlayerSecondMug_Pull |  |
-| 827 | TWN_Hospital_Surgeon_HANDS_BC |  |
-| 828 | TWN_Distillery_Brewer_BellyCreak |  |
-| 829 | COL_KethericShowdown_ChosenThree_m_Armor5 |  |
-| 830 | COL_KethericShowdown_ChosenThree_m_Armor4 |  |
-| 831 | INT_EmperorRevealed_EmperorPlea_MonkVox_C |  |
-| 832 | COL_KethericShowdown_KethericApostle_FLY_ArmRaise |  |
-| 833 | INT_EmperorRevealed_AfterOrpheus_TadEndRiser |  |
-| 834 | TWN_Hospital_Surgeon_SFX_3DMigrate_AB_G |  |
-| 835 | INT_EmperorRevealed_AfterOrpheus_ElderBrainHit |  |
-| 836 | INT_EmperorRevealed_OrbExplodes_GithJumpland_C |  |
-| 837 | COL_KethericShowdown_KethericDefeated_KethericArmour_A |  |
-| 838 | TWN_Hospital_Surgeon_HANDS_3DMigrate_AP |  |
-| 839 | INT_EmperorRevealed_AfterOrpheus_RoofLand_B |  |
-| 840 | TWN_Hospital_Surgeon_SFX_3DMigrate_AG |  |
-| 841 | MOO_Assault_FirstKethericInterruption_3DMigrate_TentacleGloat |  |
-| 842 | TWN_Hospital_Surgeon_HANDS_AV |  |
-| 843 | TWN_Finale_LeavingAct_CineSFX_B2 |  |
-| 844 | INT_EmperorRevealed_AfterOrpheus_TadpoleVocal_B |  |
-| 845 | TWN_Hospital_Surgeon_SFX_3DMigrate_AC_AA |  |
-| 846 | TWN_Finale_LeavingAct_Birds_B1 |  |
-| 847 | SHA_Nightsong_CINE_NightsongsDeath_BarrierDown |  |
-| 848 | MOO_Assault_FirstKethericInterruption_Main_PostExplosion |  |
-| 849 | HAV_TakingIsobel_SpyCapture_MarcusWing_B |  |
-| 850 | TWN_Hospital_Surgeon_HANDS_3DMigrate_BP_A |  |
-| 851 | COL_KethericShowdown_ChosenThree_s_SpellKetheric |  |
-| 852 | CRE_Lance_Escape_death_shockwave_far_blast |  |
-| 853 | COL_KethericShowdown_ChosenThree_m_GortashClap |  |
-| 854 | COL_KethericShowdown_KethericDefeated_KethericEyes |  |
-| 855 | TWN_Hospital_Surgeon_FLY_AF |  |
-| 856 | INT_EmperorRevealed_AfterOrpheus_WoodCreak |  |
-| 857 | TWN_Hospital_Surgeon_HANDS_3DMigrate_BA |  |
-| 858 | SHA_Nightsong_CINE_NightsongsDeath_BarrierStress_Stop |  |
-| 859 | TWN_Finale_LeavingAct_CineSFX_A3 |  |
-| 860 | TWN_Hospital_Surgeon_VICTIM_3DMigrate_AJ |  |
-| 861 | TWN_Hospital_Surgeon_HANDS_3DMigrate_AG |  |
-| 862 | HAV_TakingIsobel_SpyCapture_MarcusWing_A |  |
-| 863 | INT_EmperorRevealed_EmperorPlea_Telekinesis_A |  |
-| 864 | CRE_ChainOfCommand_Vlaakith_LargeArtefactAppear |  |
-| 865 | TWN_Hospital_Surgeon_FLY_3DMigrate_AA |  |
-| 866 | TWN_Hospital_Surgeon_FLY_AH |  |
-| 867 | TWN_Hospital_Surgeon_FLY_3DMigrate_AG |  |
-| 868 | CRE_Lance_Escape_death_shockwave_far_bodyfall3 |  |
-| 869 | COL_KethericShowdown_KethericDefeated_EyesWhoosh |  |
-| 870 | MOO_Audience_Altar_TentacleMovementA |  |
-| 871 | MOO_Audience_Altar_PlayerTouchGlassL |  |
-| 872 | COL_KethericShowdown_CrownController_PlayerCrouch |  |
-| 873 | HAV_TakingIsobel_SpyCapture_Stop |  |
-| 874 | TWN_Hospital_Surgeon_HANDS_BP |  |
-| 875 | ORI_Shadowheart_WolfDream_OtherPath_GhostWhispers |  |
-| 876 | CRE_Lance_Escape_Debris_dust_Loop |  |
-| 877 | TWN_Hospital_Surgeon_VICTIM_3DMigrate_DeathGurgle |  |
-| 878 | TWN_Hospital_Surgeon_HANDS_3DMigrate_AI |  |
-| 879 | SHA_NightsongPrison_NightsongsFate_HandsGrab_B |  |
-| 880 | INT_EmperorRevealed_AfterOrpheus_DrinkSlosh |  |
-| 881 | SHA_NightsongPrison_NightsongFreed_GroundPunch_C_ExtendedMix |  |
+| 799 | SHA_NightsongPrison_NightsongsFate_HandsGrab_A_01 | 410281546 |
+| 800 | SHA_Nightsong_CINE_NightsongsDeath_ShadowCreatures | 872126114 |
+| 801 | TWN_Hospital_Surgeon_FLY_3DMigrate_AG_D | 907853184 |
+| 802 | SHA_Nightsong_CINE_NightsongsDeath_Candle_B | 838436685 |
+| 803 | ORI_Shadowheart_WolfDream_OtherPath_WolfFeet_RND | 252186941, 153276539, 192551592, 768987731, 609377273, 59506675, 56349274, 938897140, 149118727, 169519324, 669064525, 1046654826 |
+| 804 | INT_EmperorRevealed_AfterOrpheus_JumpVocal | 814615820 |
+| 805 | TWN_Distillery_Brewer_BrewerSloshMugB | 513622440 |
+| 806 | TWN_Hospital_Surgeon_HANDS_BP_02 | 367355156 |
+| 807 | MOO_Execution_KnifeDraw | 810017545 |
+| 808 | TWN_Hospital_Surgeon_HANDS_3DMigrate_BH | 639792347 |
+| 809 | TWN_Hospital_Surgeon_SFX_AC | 242689073 |
+| 810 | INT_EmperorRevealed_EmperorPlea_IntDev_D | 270961843 |
+| 811 | TWN_Distillery_Brewer_MugGlop | 949856426, 169189148, 864441494 |
+| 812 | COL_KethericShowdown_ChosenThree_DistantWind | 1001143189 |
+| 813 | COL_KethericShowdown_KethericApostle_FX_Souls | 782045521, 280427674 |
+| 814 | TWN_Hospital_Surgeon_NURSES_3DMigrate_AJ_C | 868048463 |
+| 815 | ORI_Shadowheart_WolfDream_ManNoise_B | 244240707 |
+| 816 | ORI_Shadowheart_WolfDream_WolfDeath_A | 753938309 |
+| 817 | MOO_Assault_FirstKethericInterruption_3DMigrate_NightsongWhooshTurn | 957958289 |
+| 818 | COL_KethericShowdown_ChosenThree_TentacleWhoosh_B | 795488851 |
+| 819 | COL_KethericShowdown_ChosenThree_DistantCrow | 767394275 |
+| 820 | INT_EmperorRevealed_AfterOrpheus_MindFlayerVocal_D | 859397590 |
+| 821 | MOO_Assault_FirstKethericInterruption_Main_B | 187394597 |
+| 822 | TWN_Hospital_Surgeon_HANDS_3DMigrate_BE | 559954826 |
+| 823 | MOO_Assault_FirstKethericInterruption_3DMigrate_NightsongSlam | 583967258 |
+| 824 | TWN_Distillery_Brewer_BrewerThirdDrink | 972863943, 939264291 |
+| 825 | INT_EmperorRevealed_EmperorPlea_IntDev_A | 237671800 |
+| 826 | TWN_Distillery_Brewer_PlayerSecondMug_Pull | 647646034 |
+| 827 | TWN_Hospital_Surgeon_HANDS_BC | 632128155 |
+| 828 | TWN_Distillery_Brewer_BellyCreak | 525144146 |
+| 829 | COL_KethericShowdown_ChosenThree_m_Armor5 | 678795313 |
+| 830 | COL_KethericShowdown_ChosenThree_m_Armor4 | 76470044 |
+| 831 | INT_EmperorRevealed_EmperorPlea_MonkVox_C | 39450739 |
+| 832 | COL_KethericShowdown_KethericApostle_FLY_ArmRaise | 630674783 |
+| 833 | INT_EmperorRevealed_AfterOrpheus_TadEndRiser | 361956453 |
+| 834 | TWN_Hospital_Surgeon_SFX_3DMigrate_AB_G | 719048473 |
+| 835 | INT_EmperorRevealed_AfterOrpheus_ElderBrainHit | 608792484 |
+| 836 | INT_EmperorRevealed_OrbExplodes_GithJumpland_C | 647637660 |
+| 837 | COL_KethericShowdown_KethericDefeated_KethericArmour_A | 476282952 |
+| 838 | TWN_Hospital_Surgeon_HANDS_3DMigrate_AP | 609203667 |
+| 839 | INT_EmperorRevealed_AfterOrpheus_RoofLand_B | 851343589 |
+| 840 | TWN_Hospital_Surgeon_SFX_3DMigrate_AG | 390140122 |
+| 841 | MOO_Assault_FirstKethericInterruption_3DMigrate_TentacleGloat | 324164958 |
+| 842 | TWN_Hospital_Surgeon_HANDS_AV | 72256385 |
+| 843 | TWN_Finale_LeavingAct_CineSFX_B2 | 205097203 |
+| 844 | INT_EmperorRevealed_AfterOrpheus_TadpoleVocal_B | 404140401 |
+| 845 | TWN_Hospital_Surgeon_SFX_3DMigrate_AC_AA | 490424821 |
+| 846 | TWN_Finale_LeavingAct_Birds_B1 | 342093511 |
+| 847 | SHA_Nightsong_CINE_NightsongsDeath_BarrierDown | 878731322 |
+| 848 | MOO_Assault_FirstKethericInterruption_Main_PostExplosion | 611853855 |
+| 849 | HAV_TakingIsobel_SpyCapture_MarcusWing_B | 466143909 |
+| 850 | TWN_Hospital_Surgeon_HANDS_3DMigrate_BP_A | 726134568 |
+| 851 | COL_KethericShowdown_ChosenThree_s_SpellKetheric | 274101998 |
+| 852 | CRE_Lance_Escape_death_shockwave_far_blast | 265759630 |
+| 853 | COL_KethericShowdown_ChosenThree_m_GortashClap | 1023057500 |
+| 854 | COL_KethericShowdown_KethericDefeated_KethericEyes | 740152106 |
+| 855 | TWN_Hospital_Surgeon_FLY_AF | 991119279 |
+| 856 | INT_EmperorRevealed_AfterOrpheus_WoodCreak | 587858919 |
+| 857 | TWN_Hospital_Surgeon_HANDS_3DMigrate_BA | 2456473 |
+| 858 | SHA_Nightsong_CINE_NightsongsDeath_BarrierStress_Stop | 467278248 |
+| 859 | TWN_Finale_LeavingAct_CineSFX_A3 | 706109884 |
+| 860 | TWN_Hospital_Surgeon_VICTIM_3DMigrate_AJ | 149840660 |
+| 861 | TWN_Hospital_Surgeon_HANDS_3DMigrate_AG | 330277354 |
+| 862 | HAV_TakingIsobel_SpyCapture_MarcusWing_A | 134065629 |
+| 863 | INT_EmperorRevealed_EmperorPlea_Telekinesis_A | 635326068 |
+| 864 | CRE_ChainOfCommand_Vlaakith_LargeArtefactAppear | 367370524 |
+| 865 | TWN_Hospital_Surgeon_FLY_3DMigrate_AA | 889276364 |
+| 866 | TWN_Hospital_Surgeon_FLY_AH | 5710562 |
+| 867 | TWN_Hospital_Surgeon_FLY_3DMigrate_AG | 1037178086 |
+| 868 | CRE_Lance_Escape_death_shockwave_far_bodyfall3 | 272970063 |
+| 869 | COL_KethericShowdown_KethericDefeated_EyesWhoosh | 380821389 |
+| 870 | MOO_Audience_Altar_TentacleMovementA | 422139248 |
+| 871 | MOO_Audience_Altar_PlayerTouchGlassL | 440551983 |
+| 872 | COL_KethericShowdown_CrownController_PlayerCrouch | 862961843 |
+| 873 | HAV_TakingIsobel_SpyCapture_Stop | 814846178, 191063160, 284419077, 650883073, 38071085, 94753655, 892012879, 142354385, 515689253, 60026598, 848240354, 167108798, 594599545, 787256174, 288964115, 703598883, 1012127777, 607863932, 137750254, 19956748, 237887895, 1028798934, 65049504, 535442009, 623286287, 870851462, 501952174, 486058691, 120477318 |
+| 874 | TWN_Hospital_Surgeon_HANDS_BP | 565616637 |
+| 875 | ORI_Shadowheart_WolfDream_OtherPath_GhostWhispers | 666905238 |
+| 876 | CRE_Lance_Escape_Debris_dust_Loop | 339851406 |
+| 877 | TWN_Hospital_Surgeon_VICTIM_3DMigrate_DeathGurgle | 408793749 |
+| 878 | TWN_Hospital_Surgeon_HANDS_3DMigrate_AI | 90112870 |
+| 879 | SHA_NightsongPrison_NightsongsFate_HandsGrab_B | 1025076108 |
+| 880 | INT_EmperorRevealed_AfterOrpheus_DrinkSlosh | 956091150 |
+| 881 | SHA_NightsongPrison_NightsongFreed_GroundPunch_C_ExtendedMix | 395478261 |
 | 882 | COL_KethericShowdown_ChosenThree_GaleEnergy_Start | 154381929 |
-| 883 | COL_KethericShowdown_ChosenThree_Sparks_Stop |  |
-| 884 | TWN_Hospital_Surgeon_HANDS_3DMigrate_AV |  |
-| 885 | TWN_Hospital_Surgeon_HANDS_AB |  |
-| 886 | SHA_NightsongPrison_NightsongFreed_Hands |  |
+| 883 | COL_KethericShowdown_ChosenThree_Sparks_Stop | 1045215547, 207709650, 518267521, 349599187, 916957616, 881978215, 861753717, 778663720, 732890593 |
+| 884 | TWN_Hospital_Surgeon_HANDS_3DMigrate_AV | 998589240 |
+| 885 | TWN_Hospital_Surgeon_HANDS_AB | 310748867 |
+| 886 | SHA_NightsongPrison_NightsongFreed_Hands | 455595289 |
 | 887 | ORI_Shadowheart_WolfDream_Mix_Outro_MuteFootsteps |  |
-| 888 | MOO_Assault_FirstKethericInterruption_3DMigrate_InfernalBoxSequence |  |
-| 889 | CRE_Lance_Escape_creche_collapse_env_debris_stage2_3D |  |
-| 890 | CRE_Lance_Escape_Debris_dust_Loop_Stop |  |
-| 891 | TWN_Hospital_Surgeon_HANDS_3DMigrate_BD |  |
-| 892 | TWN_Hospital_Surgeon_VICTIM_AM |  |
-| 893 | COL_KethericShowdown_KethericDefeated_SkeletonDeathRev |  |
-| 894 | TWN_Hospital_Surgeon_HANDS_AH |  |
-| 895 | MOO_Assault_FirstKethericInterruption_Main |  |
-| 896 | TWN_Hospital_Surgeon_FLY_3DMigrate_AB |  |
-| 897 | TWN_Hospital_Surgeon_HANDS_AQ |  |
-| 898 | COL_KethericShowdown_KethericApostle_FX_Whisper_01 |  |
-| 899 | TWN_Finale_LeavingAct_Wind_Loop_A_Stop |  |
-| 900 | MOO_Assault_FirstKethericInterruption_3DMigrate_KethericNetherstoneCastA |  |
-| 901 | INT_EmperorRevealed_EmperorPlea_MonkVox_A |  |
-| 902 | MOO_Assault_FirstKethericInterruption_3DMigrate_PortalCast |  |
+| 888 | MOO_Assault_FirstKethericInterruption_3DMigrate_InfernalBoxSequence | 921920793 |
+| 889 | CRE_Lance_Escape_creche_collapse_env_debris_stage2_3D | 83938791 |
+| 890 | CRE_Lance_Escape_Debris_dust_Loop_Stop | 339851406 |
+| 891 | TWN_Hospital_Surgeon_HANDS_3DMigrate_BD | 1047698636 |
+| 892 | TWN_Hospital_Surgeon_VICTIM_AM | 135650466 |
+| 893 | COL_KethericShowdown_KethericDefeated_SkeletonDeathRev | 856622476 |
+| 894 | TWN_Hospital_Surgeon_HANDS_AH | 60943019 |
+| 895 | MOO_Assault_FirstKethericInterruption_Main | 816848875 |
+| 896 | TWN_Hospital_Surgeon_FLY_3DMigrate_AB | 756158186 |
+| 897 | TWN_Hospital_Surgeon_HANDS_AQ | 452900238 |
+| 898 | COL_KethericShowdown_KethericApostle_FX_Whisper_01 | 61480681 |
+| 899 | TWN_Finale_LeavingAct_Wind_Loop_A_Stop | 152300273 |
+| 900 | MOO_Assault_FirstKethericInterruption_3DMigrate_KethericNetherstoneCastA | 1013718311 |
+| 901 | INT_EmperorRevealed_EmperorPlea_MonkVox_A | 263970130 |
+| 902 | MOO_Assault_FirstKethericInterruption_3DMigrate_PortalCast | 1621931 |
 | 903 | INT_EmperorRevealed_AfterOrpheus_InfernalChainsLeft_LoopStart | 674840385 |
-| 904 | MOO_Audience_Altar_TentacleMovementD |  |
-| 905 | TWN_Hospital_Surgeon_HANDS_3DMigrate_AE |  |
-| 906 | CRE_AstralPrison_Daisy_GrabSword |  |
-| 907 | COL_KethericShowdown_CrownController_PlayerDaggerUnsheath |  |
-| 908 | CRE_Lance_Escape_Bonfire_Loop |  |
-| 909 | ORI_Shadowheart_WolfDream_BgAtmos_A |  |
-| 910 | SHA_Nightsong_CINE_NightsongsDeath_Candle_E |  |
-| 911 | TWN_Hospital_Surgeon_HANDS_3DMigrate_AH |  |
-| 912 | ORI_Shadowheart_WolfDream_OtherPath_WolfBark_B |  |
-| 913 | TWN_Hospital_Surgeon_FLY_3DMigrate_AL_F |  |
-| 914 | MOO_Audience_Altar_PlayerKneel |  |
-| 915 | TWN_Hospital_Surgeon_HANDS_AL |  |
-| 916 | SHA_Nightsong_CINE_NightsongsDeath_Candle_D |  |
-| 917 | TWN_Finale_LeavingAct_Tree_B |  |
-| 918 | TWN_Hospital_Surgeon_NURSES_3DMigrate_AJ_F |  |
-| 919 | SHA_NightsongPrison_NightsongsFate_MageArms_A |  |
-| 920 | TWN_Hospital_Surgeon_NURSES_3DMigrate_AJ |  |
-| 921 | TWN_Hospital_Surgeon_NURSES_3DMigrate_AG |  |
-| 922 | CRE_Lance_Escape_creche_collapse_distant_implosion |  |
-| 923 | COL_KethericShowdown_ChosenThree_m_Armor3 |  |
+| 904 | MOO_Audience_Altar_TentacleMovementD | 694908391 |
+| 905 | TWN_Hospital_Surgeon_HANDS_3DMigrate_AE | 556803539 |
+| 906 | CRE_AstralPrison_Daisy_GrabSword | 75732300 |
+| 907 | COL_KethericShowdown_CrownController_PlayerDaggerUnsheath | 925187739 |
+| 908 | CRE_Lance_Escape_Bonfire_Loop | 563532148 |
+| 909 | ORI_Shadowheart_WolfDream_BgAtmos_A | 191303959 |
+| 910 | SHA_Nightsong_CINE_NightsongsDeath_Candle_E | 190511183 |
+| 911 | TWN_Hospital_Surgeon_HANDS_3DMigrate_AH | 659210918 |
+| 912 | ORI_Shadowheart_WolfDream_OtherPath_WolfBark_B | 270186320 |
+| 913 | TWN_Hospital_Surgeon_FLY_3DMigrate_AL_F | 275980303 |
+| 914 | MOO_Audience_Altar_PlayerKneel | 32088110 |
+| 915 | TWN_Hospital_Surgeon_HANDS_AL | 125674721 |
+| 916 | SHA_Nightsong_CINE_NightsongsDeath_Candle_D | 300962472 |
+| 917 | TWN_Finale_LeavingAct_Tree_B | 323990837 |
+| 918 | TWN_Hospital_Surgeon_NURSES_3DMigrate_AJ_F | 202214374 |
+| 919 | SHA_NightsongPrison_NightsongsFate_MageArms_A | 491206705 |
+| 920 | TWN_Hospital_Surgeon_NURSES_3DMigrate_AJ | 446371449 |
+| 921 | TWN_Hospital_Surgeon_NURSES_3DMigrate_AG | 785692285 |
+| 922 | CRE_Lance_Escape_creche_collapse_distant_implosion | 464680120 |
+| 923 | COL_KethericShowdown_ChosenThree_m_Armor3 | 336785295 |
 | 924 | HAV_TakingIsobel_SpyCapture_PlayerTurn | 288964115 |
-| 925 | ORI_Shadowheart_WolfDream_WolfFeet_A |  |
-| 926 | MOO_Assault_FirstKethericInterruption_3DMigrate_KethericNetherstoneChestGlowA |  |
-| 927 | TWN_Hospital_Surgeon_HANDS_3DMigrate_AJ |  |
-| 928 | TWN_Hospital_Surgeon_HANDS_AE |  |
-| 929 | TWN_Hospital_Surgeon_HANDS_BK |  |
-| 930 | TWN_Hospital_Surgeon_HANDS_3DMigrate_BS |  |
-| 931 | TWN_Hospital_Surgeon_HANDS_AC |  |
-| 932 | MOO_Assault_FirstKethericInterruption_3DMigrate_TentacleEruptC |  |
-| 933 | TWN_Hospital_Surgeon_NURSES_3DMigrate_AE_A |  |
-| 934 | TWN_Hospital_Surgeon_VICTIM_3DMigrate_AA |  |
-| 935 | TWN_Hospital_Surgeon_SFX_3DMigrate_AB_C |  |
-| 936 | TWN_Distillery_Brewer_FirstDrinkFail |  |
-| 937 | SHA_NightsongPrison_NightsongFreed_GroundPunch_C |  |
-| 938 | ORI_Shadowheart_WolfDream_DirtFeet_B |  |
-| 939 | MOO_Assault_FirstKethericInterruption_3DMigrate_TentacleGrowlLeft |  |
-| 940 | MOO_Assault_FirstKethericInterruption_Main_A |  |
+| 925 | ORI_Shadowheart_WolfDream_WolfFeet_A | 198095823 |
+| 926 | MOO_Assault_FirstKethericInterruption_3DMigrate_KethericNetherstoneChestGlowA | 294343579 |
+| 927 | TWN_Hospital_Surgeon_HANDS_3DMigrate_AJ | 818229075 |
+| 928 | TWN_Hospital_Surgeon_HANDS_AE | 32791686 |
+| 929 | TWN_Hospital_Surgeon_HANDS_BK | 282524431 |
+| 930 | TWN_Hospital_Surgeon_HANDS_3DMigrate_BS | 313857380 |
+| 931 | TWN_Hospital_Surgeon_HANDS_AC | 256018318 |
+| 932 | MOO_Assault_FirstKethericInterruption_3DMigrate_TentacleEruptC | 971217987 |
+| 933 | TWN_Hospital_Surgeon_NURSES_3DMigrate_AE_A | 926919124 |
+| 934 | TWN_Hospital_Surgeon_VICTIM_3DMigrate_AA | 1026442372 |
+| 935 | TWN_Hospital_Surgeon_SFX_3DMigrate_AB_C | 857500920 |
+| 936 | TWN_Distillery_Brewer_FirstDrinkFail | 433634540 |
+| 937 | SHA_NightsongPrison_NightsongFreed_GroundPunch_C | 994265683 |
+| 938 | ORI_Shadowheart_WolfDream_DirtFeet_B | 784613338 |
+| 939 | MOO_Assault_FirstKethericInterruption_3DMigrate_TentacleGrowlLeft | 125298653 |
+| 940 | MOO_Assault_FirstKethericInterruption_Main_A | 660003877 |
 | 941 | INT_EmperorRevealed_AfterOrpheus_OLDInfernalChain_UnMute |  |
-| 942 | TWN_Hospital_Surgeon_HANDS_3DMigrate_BF |  |
-| 943 | COL_KethericShowdown_ChosenThree_s_Netherbrain_CrownLoop_Stop |  |
-| 944 | TWN_Hospital_Surgeon_HANDS_3DMigrate_AX |  |
+| 942 | TWN_Hospital_Surgeon_HANDS_3DMigrate_BF | 932506694 |
+| 943 | COL_KethericShowdown_ChosenThree_s_Netherbrain_CrownLoop_Stop | 703537241 |
+| 944 | TWN_Hospital_Surgeon_HANDS_3DMigrate_AX | 235929623 |
 | 945 | MOO_Execution_GoblinWorried_LoopStart | 930394557 |
-| 946 | TWN_Hospital_Surgeon_HANDS_AF |  |
-| 947 | SHA_NightsongPrison_NightsongsFate_PrisonLoop_A_Updated | 592377517, 696318186, 12142118, 591409224, 582076545 |
-| 948 | TWN_Hospital_Surgeon_HANDS_AO |  |
+| 946 | TWN_Hospital_Surgeon_HANDS_AF | 807252244 |
+| 947 | SHA_NightsongPrison_NightsongsFate_PrisonLoop_A_Updated | 582076545, 592377517, 12142118, 696318186, 591409224 |
+| 948 | TWN_Hospital_Surgeon_HANDS_AO | 735167364 |
 | 949 | COL_KethericShowdown_KethericDefeated_SpellUnMute |  |
-| 950 | MOO_Assault_FirstKethericInterruption_3DMigrate_KethericNetherstoneCastB |  |
-| 951 | CRE_ChainOfCommand_Vlaakith_OM_Laezel_AOM_OOM_HologramEnd |  |
-| 952 | TWN_Hospital_Surgeon_HANDS_AK |  |
-| 953 | COL_KethericShowdown_ChosenThree_m_InsertTadpole_Screech |  |
-| 954 | INT_EmperorRevealed_AfterOrpheus_ManGrab |  |
-| 955 | TWN_Hospital_Surgeon_HANDS_3DMigrate_BQ |  |
-| 956 | INT_EmperorRevealed_AfterOrpheus_CameraWhoosh_K |  |
-| 957 | TWN_Hospital_Surgeon_SFX_3DMigrate_AF |  |
-| 958 | TWN_Distillery_Brewer_BrewerFirstMug_Pull |  |
-| 959 | COL_KethericShowdown_ChosenThrees_s_Cine_SpellBuildup |  |
-| 960 | INT_EmperorRevealed_AfterOrpheus_HeadCrunchRiser |  |
-| 961 | CRE_Lance_Escape_death_shockwave_close_bodyfall3 |  |
-| 962 | TWN_Hospital_Surgeon_NURSES_3DMigrate_AJ_E |  |
-| 963 | CRE_Lance_Escape_Lance_mech_breakdown |  |
-| 964 | MOO_Execution_KnifeStab |  |
-| 965 | HAV_TakingIsobel_SpyCapture_MolIsThere_Girl |  |
-| 966 | SHA_NightsongPrison_NightsongFreed_GroundPunch_B |  |
-| 967 | SHA_NightsongPrison_NightsongFreed_PrisonDisappear |  |
-| 968 | TWN_Hospital_Surgeon_VICTIM_AA |  |
-| 969 | TWN_Hospital_Suregon_PatientReacts |  |
-| 970 | TWN_Hospital_Surgeon_SFX_3DMigrate_AC_A |  |
-| 971 | SHA_NightsongPrison_NightsongsFate_Hands_Enter |  |
-| 972 | TWN_Hospital_Surgeon_NURSES_3DMigrate_AH |  |
-| 973 | TWN_Hospital_Surgeon_FLY_AB |  |
-| 974 | TWN_Hospital_Surgeon_VICTIM_AL |  |
-| 975 | ORI_Shadowheart_WolfDream_OtherPath_WolfBark_C |  |
+| 950 | MOO_Assault_FirstKethericInterruption_3DMigrate_KethericNetherstoneCastB | 611424359 |
+| 951 | CRE_ChainOfCommand_Vlaakith_OM_Laezel_AOM_OOM_HologramEnd | 523963083 |
+| 952 | TWN_Hospital_Surgeon_HANDS_AK | 278567906 |
+| 953 | COL_KethericShowdown_ChosenThree_m_InsertTadpole_Screech | 553504862 |
+| 954 | INT_EmperorRevealed_AfterOrpheus_ManGrab | 840971744 |
+| 955 | TWN_Hospital_Surgeon_HANDS_3DMigrate_BQ | 804087857 |
+| 956 | INT_EmperorRevealed_AfterOrpheus_CameraWhoosh_K | 175016474 |
+| 957 | TWN_Hospital_Surgeon_SFX_3DMigrate_AF | 704312923 |
+| 958 | TWN_Distillery_Brewer_BrewerFirstMug_Pull | 547991831 |
+| 959 | COL_KethericShowdown_ChosenThrees_s_Cine_SpellBuildup | 422314403 |
+| 960 | INT_EmperorRevealed_AfterOrpheus_HeadCrunchRiser | 278969702 |
+| 961 | CRE_Lance_Escape_death_shockwave_close_bodyfall3 | 227086832 |
+| 962 | TWN_Hospital_Surgeon_NURSES_3DMigrate_AJ_E | 1026509512 |
+| 963 | CRE_Lance_Escape_Lance_mech_breakdown | 371221917 |
+| 964 | MOO_Execution_KnifeStab | 731391414 |
+| 965 | HAV_TakingIsobel_SpyCapture_MolIsThere_Girl | 623286287, 94753655 |
+| 966 | SHA_NightsongPrison_NightsongFreed_GroundPunch_B | 11751587 |
+| 967 | SHA_NightsongPrison_NightsongFreed_PrisonDisappear | 696350095 |
+| 968 | TWN_Hospital_Surgeon_VICTIM_AA | 321366580 |
+| 969 | TWN_Hospital_Suregon_PatientReacts | 615112102 |
+| 970 | TWN_Hospital_Surgeon_SFX_3DMigrate_AC_A | 958532481 |
+| 971 | SHA_NightsongPrison_NightsongsFate_Hands_Enter | 777917433 |
+| 972 | TWN_Hospital_Surgeon_NURSES_3DMigrate_AH | 458593707 |
+| 973 | TWN_Hospital_Surgeon_FLY_AB | 144452376 |
+| 974 | TWN_Hospital_Surgeon_VICTIM_AL | 549576000 |
+| 975 | ORI_Shadowheart_WolfDream_OtherPath_WolfBark_C | 119876300 |
