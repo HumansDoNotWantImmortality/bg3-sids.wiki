@@ -1,6 +1,7 @@
+# 32/32 indexed
 | Index | Name |  WEM ID |
 | :---: | --- | --- |
-| 1 | Instrument_Bard_CounterCharm_Loop |  |
-| 2 | Instrument_Bard_CounterCharm_Impact |  |
-| 3 | Instrument_Bard_CounterCharm_Prepare |  |
-| 4 | Instrument_Bard_CounterCharm_Cast |  |
+| 1 | Instrument_Bard_CounterCharm_Loop | 35056981, 630664406, 708723080, 692908200, 493093219, 972416060, 578162116, 860177454 |
+| 2 | Instrument_Bard_CounterCharm_Impact | 647922362, 437635828, 11279203, 933516007, 289811237, 122593187, 146387212, 696560637 |
+| 3 | Instrument_Bard_CounterCharm_Prepare | 243095181, 559327921, 461296824, 490668816, 43601978, 907415718, 435773971, 856142023 |
+| 4 | Instrument_Bard_CounterCharm_Cast | 671118313, 972604652, 943454159, 485852899, 839998010, 664582040, 416901326, 1012097544 |
