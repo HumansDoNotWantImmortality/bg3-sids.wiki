@@ -1,1525 +1,3051 @@
+# 1734/1734 indexed
 | Index | Name |  WEM ID |
 | :---: | --- | --- |
-| 1 | SHA_Nightsong_CINE_NightsongsFlight_NS_Wings10 |  |
-| 2 | CRE_Lance_Disarm_CageForcefield_Loop_Stop |  |
-| 3 | CRE_Lance_Disarm_GyroCrystalLaser_Loop |  |
-| 4 | MOO_MintharaFate_Torture_Mind_Loop |  |
-| 5 | SHA_NightsongPrison_CINE_EnterWater_Vox |  |
-| 6 | CRE_BloodOfLathander_BigCrystalCharge |  |
-| 7 | SHA_Nightsong_CINE_NightsongsFlight_NsFlyBy_C |  |
-| 8 | HAV_WrootRequest_UnfortunateGnome_BodyFall_D |  |
-| 9 | HAV_Cat_Feet_D |  |
-| 10 | COL_Kitchen_Butcher_ChoppingVision |  |
-| 11 | MOO_KitchenFight_GnollMaster_Vox6_new |  |
-| 12 | SHA_NightsongPrison_ArriveAtShadowfell_ArrivalVOX |  |
-| 13 | HAV_HalsinQuest_PortalEmerge_Emerge |  |
-| 14 | SHA_NightsongPrison_NecroAndNightsong_SpellRiserA |  |
-| 15 | CRE_YouthTraining_Teacher_TeacherBat |  |
-| 16 | SCL_HarperScouts_SC_Creature_Gore_A |  |
-| 17 | SHA_NightsongsFate_OM_Shadowheart_AOM_OOM_COM_SpearGripFoley |  |
-| 18 | SHA_Necromancer_Barricade_Skull |  |
-| 19 | SCL_Drider_CaravanStart_Drider2D_DetractLegFX |  |
+| 1 | SHA_Nightsong_CINE_NightsongsFlight_NS_Wings10 | 725003567 |
+| 2 | CRE_Lance_Disarm_CageForcefield_Loop_Stop | 324642123 |
+| 3 | CRE_Lance_Disarm_GyroCrystalLaser_Loop | 651360082 |
+| 4 | MOO_MintharaFate_Torture_Mind_Loop | 667814033 |
+| 5 | SHA_NightsongPrison_CINE_EnterWater_Vox | 618818296, 976593362, 222408296 |
+| 6 | CRE_BloodOfLathander_BigCrystalCharge | 873822833 |
+| 7 | SHA_Nightsong_CINE_NightsongsFlight_NsFlyBy_C | 383910865 |
+| 8 | HAV_WrootRequest_UnfortunateGnome_BodyFall_D | 286999053 |
+| 9 | HAV_Cat_Feet_D | 684299600 |
+| 10 | COL_Kitchen_Butcher_ChoppingVision | 840710030 |
+| 11 | MOO_KitchenFight_GnollMaster_Vox6_new | 229882346 |
+| 12 | SHA_NightsongPrison_ArriveAtShadowfell_ArrivalVOX | 850737394, 717087171, 151372313 |
+| 13 | HAV_HalsinQuest_PortalEmerge_Emerge | 438787752 |
+| 14 | SHA_NightsongPrison_NecroAndNightsong_SpellRiserA | 376733465 |
+| 15 | CRE_YouthTraining_Teacher_TeacherBat | 624498116 |
+| 16 | SCL_HarperScouts_SC_Creature_Gore_A | 212358108 |
+| 17 | SHA_NightsongsFate_OM_Shadowheart_AOM_OOM_COM_SpearGripFoley | 658193246 |
+| 18 | SHA_Necromancer_Barricade_Skull | 463703843 |
+| 19 | SCL_Drider_CaravanStart_Drider2D_DetractLegFX | 874891733 |
 | 20 | SCL_HarperScouts_ShadowCreatures_Torches_On |  |
-| 21 | SHA_NightsongsFate_OM_Shadowheart_AOM_OOM_COM_SFX_ShaDarkVisionBegin |  |
-| 22 | COL_MizorasRescue_Break_Success_A |  |
-| 23 | MOO_Docks_Vat_A |  |
-| 24 | CRE_ChainOfCommand_Templar_InfernalBoxPullOut |  |
+| 21 | SHA_NightsongsFate_OM_Shadowheart_AOM_OOM_COM_SFX_ShaDarkVisionBegin | 633586494 |
+| 22 | COL_MizorasRescue_Break_Success_A | 915221058 |
+| 23 | MOO_Docks_Vat_A | 512943992, 446946496, 710250921 |
+| 24 | CRE_ChainOfCommand_Templar_InfernalBoxPullOut | 322639544 |
 | 25 | MOO_BalthazarLab_Circle_TelepathyVFX_LoopRND_01 | 929061917 |
-| 26 | SHA_NightsongsFate_OM_Shadowheart_AOM_OOM_COM_SFX_StingerStabB |  |
-| 27 | TWN_Tollhouse_Face_Regret_Loop |  |
-| 28 | CRE_RooftopEagles_SWA_Vox_6 |  |
-| 29 | SHA_NightsongPrison_NecroAndNightsong_HandsLoop |  |
-| 30 | SCL_Drider_Caravan_HalfOrcCaster_Lyre_Equip |  |
-| 31 | COL_BrainReader_Memory_Raptured_StartMachine |  |
-| 32 | HAV_Tieflingsurvivors_Weaponsmith_Forging_Loop |  |
-| 33 | SCL_EntryPoint_Mountain_TorchFlame_LoopEnd |  |
-| 34 | MOO_Executioner_L |  |
-| 35 | HAV_CursedFist_D |  |
-| 36 | SCL_Pixie_InsideLantern_LanternTurn_A |  |
-| 37 | CRE_ChainOfCommand_CultistsCapture_DoorOpen |  |
-| 38 | SHA_SpiderMeatHunk_CarcassLeak |  |
-| 39 | SHA_NightsongPrison_ArriveAtShadowfell_Tornado_Amb_Stereo |  |
-| 40 | SHA_LastJusticiar_RatsCalm_RatSqueak_C |  |
-| 41 | SHA_NightsongPrison_NecroAndNightsong_HandsRelease |  |
+| 26 | SHA_NightsongsFate_OM_Shadowheart_AOM_OOM_COM_SFX_StingerStabB | 262650417 |
+| 27 | TWN_Tollhouse_Face_Regret_Loop | 258027306 |
+| 28 | CRE_RooftopEagles_SWA_Vox_6 | 293799138 |
+| 29 | SHA_NightsongPrison_NecroAndNightsong_HandsLoop | 31932757 |
+| 30 | SCL_Drider_Caravan_HalfOrcCaster_Lyre_Equip | 1040175715 |
+| 31 | COL_BrainReader_Memory_Raptured_StartMachine | 892700380 |
+| 32 | HAV_Tieflingsurvivors_Weaponsmith_Forging_Loop | 77921960 |
+| 33 | SCL_EntryPoint_Mountain_TorchFlame_LoopEnd | 861985578 |
+| 34 | MOO_Executioner_L | 538420684 |
+| 35 | HAV_CursedFist_D | 1009629588 |
+| 36 | SCL_Pixie_InsideLantern_LanternTurn_A | 392788594 |
+| 37 | CRE_ChainOfCommand_CultistsCapture_DoorOpen | 418396369 |
+| 38 | SHA_SpiderMeatHunk_CarcassLeak | 953887348 |
+| 39 | SHA_NightsongPrison_ArriveAtShadowfell_Tornado_Amb_Stereo | 707556907 |
+| 40 | SHA_LastJusticiar_RatsCalm_RatSqueak_C | 91162474 |
+| 41 | SHA_NightsongPrison_NecroAndNightsong_HandsRelease | 129258521 |
 | 42 | SHA_NightsongPrison_ArriveAtShadowfell_Arrival_MuteAMB |  |
-| 43 | MOO_CatBusiness_CatPurr_B |  |
-| 44 | SHA_SpiderMeatHunk_StomachGurgle_B |  |
-| 45 | INT_MeanwhileInTheCity_ConcRevFoot | 253185921, 989789821, 941052419, 393560917, 994321563, 692493696 |
-| 46 | HAV_LastLightOx002_SFX_Horror |  |
-| 47 | SCL_HarperScouts_ShadowCreatures_YonasTran_Fail |  |
-| 48 | TWN_Tollhouse_TollhouseMaster_FirstConsume_FLY_B_01 |  |
-| 49 | HAV_LastLightOx002_FLY_SingleHoof_L |  |
-| 50 | CRE_Hatchery_Egg_A |  |
-| 51 | HAV_EnteringHaven_TadpoleCheckpoint_RootRemoved |  |
-| 52 | TWN_ArabellasPowers_TownIntroduction_VinesStab2 |  |
-| 53 | MOO_KitchenFight_GnollMaster_Vox2 |  |
-| 54 | SCL_HarperScouts_ShadowCreatures_EndNode |  |
-| 55 | CRE_RooftopEagles_SWA_Feet_3 |  |
-| 56 | HAV_LastLightOx002_WALLA_OxVocals_D |  |
-| 57 | TWN_Tollhouse_Face_Greed_Mouth_16 |  |
-| 58 | MOO_EntranceCheckpoint_Drider_DriderSteps_4 |  |
-| 59 | MOO_MintharaFate_Torture_MintharaPain_Mute |  |
-| 60 | MOO_InfernalVendor_OM_Astarion_COM_Bite_A_01 |  |
-| 61 | HAV_EnteringHaven_TadpoleCheckpoint_RetriveBottle_A |  |
-| 62 | CRE_BloodOfLathander_GyroCrystalLaser_Loop_Stop |  |
-| 63 | SCL_Pixie_InsideLantern_Agony_A |  |
-| 64 | CRE_YouthTraining_GithBoy_Book_Player_Hand |  |
-| 65 | MOO_Jailbreak_Boat_RiverCave |  |
-| 66 | MOO_EntranceCheckpoint_Drider_DriderSteps_5 |  |
-| 67 | SHA_Necromancer_Barricade_EarthquakeBang_A |  |
-| 68 | HAV_TakingIsobel_BriefInRoom_OrbImpactSweetener |  |
-| 69 | SCL_Drider_HarperRanger_001_AfterAmbush_LanternStow_1 |  |
-| 70 | TWN_ArabellasPowers_TownIntroduction_ShadowRise1 |  |
-| 71 | SHA_SharWrath_OM_Shadowheart_AOM_HandLoop |  |
-| 72 | SCL_Drider_CINE_CaravanIntro_5 |  |
-| 73 | CRE_Lance_Disarm_GyroDescendAndSpin |  |
-| 74 | CRE_Lance_Disarm_Lance_PowerDown_Crystal |  |
-| 75 | SHA_Orthon_TrespassLair_SwordOut |  |
-| 76 | TWN_CentralSquare_SharAltar_Cut_Wrist |  |
-| 77 | SHA_LastJusticiar_RatsUltimatum | 914533421, 184253253, 938621686, 258691200, 782452595 |
-| 78 | SHA_NightsongsFate_OM_Shadowheart_AOM_OOM_COM_SoulCageHandGrab | 769657972, 1037056467, 570381712 |
-| 79 | MOO_FlyingGhoul_E |  |
-| 80 | SHA_LastJusticiar_JusticiarAppears_Foley_H |  |
-| 81 | SCL_ServantOfTheRaven_ShadarKai_Wing2 |  |
+| 43 | MOO_CatBusiness_CatPurr_B | 487023422 |
+| 44 | SHA_SpiderMeatHunk_StomachGurgle_B | 737760500 |
+| 45 | INT_MeanwhileInTheCity_ConcRevFoot | 253185921, 393560917, 994321563, 941052419, 692493696, 989789821 |
+| 46 | HAV_LastLightOx002_SFX_Horror | 532681921 |
+| 47 | SCL_HarperScouts_ShadowCreatures_YonasTran_Fail | 97306861, 1053036046, 225491537, 766071822, 916751488, 253935260, 491768950, 699237152, 494080039, 39710158, 86766106, 815406536, 782087163, 316958714, 626194150, 110962136, 629314685, 934240257, 903260625, 336619513, 98398548, 874324874, 889797240, 127267417, 719757455 |
+| 48 | TWN_Tollhouse_TollhouseMaster_FirstConsume_FLY_B_01 | 456996861 |
+| 49 | HAV_LastLightOx002_FLY_SingleHoof_L | 878159234 |
+| 50 | CRE_Hatchery_Egg_A | 57487241 |
+| 51 | HAV_EnteringHaven_TadpoleCheckpoint_RootRemoved | 420154477 |
+| 52 | TWN_ArabellasPowers_TownIntroduction_VinesStab2 | 829672749 |
+| 53 | MOO_KitchenFight_GnollMaster_Vox2 | 623031549 |
+| 54 | SCL_HarperScouts_ShadowCreatures_EndNode | 66356830 |
+| 55 | CRE_RooftopEagles_SWA_Feet_3 | 793407519 |
+| 56 | HAV_LastLightOx002_WALLA_OxVocals_D | 231669736 |
+| 57 | TWN_Tollhouse_Face_Greed_Mouth_16 | 273590279 |
+| 58 | MOO_EntranceCheckpoint_Drider_DriderSteps_4 | 381124668 |
+| 59 | MOO_MintharaFate_Torture_MintharaPain_Mute | 860056165, 575868485, 278432282, 808819416, 501357262, 554948999, 345178143, 39795976, 221488565, 1038453937, 903859119, 766920692 |
+| 60 | MOO_InfernalVendor_OM_Astarion_COM_Bite_A_01 | 58193737 |
+| 61 | HAV_EnteringHaven_TadpoleCheckpoint_RetriveBottle_A | 972624874, 722187336 |
+| 62 | CRE_BloodOfLathander_GyroCrystalLaser_Loop_Stop | 347438300 |
+| 63 | SCL_Pixie_InsideLantern_Agony_A | 822990296 |
+| 64 | CRE_YouthTraining_GithBoy_Book_Player_Hand | 484426545 |
+| 65 | MOO_Jailbreak_Boat_RiverCave | 141395698 |
+| 66 | MOO_EntranceCheckpoint_Drider_DriderSteps_5 | 231939403 |
+| 67 | SHA_Necromancer_Barricade_EarthquakeBang_A | 517339587 |
+| 68 | HAV_TakingIsobel_BriefInRoom_OrbImpactSweetener | 1071924366 |
+| 69 | SCL_Drider_HarperRanger_001_AfterAmbush_LanternStow_1 | 234368334 |
+| 70 | TWN_ArabellasPowers_TownIntroduction_ShadowRise1 | 201028831 |
+| 71 | SHA_SharWrath_OM_Shadowheart_AOM_HandLoop | 340300074 |
+| 72 | SCL_Drider_CINE_CaravanIntro_5 | 193828489 |
+| 73 | CRE_Lance_Disarm_GyroDescendAndSpin | 676022364 |
+| 74 | CRE_Lance_Disarm_Lance_PowerDown_Crystal | 860061163 |
+| 75 | SHA_Orthon_TrespassLair_SwordOut | 523253186 |
+| 76 | TWN_CentralSquare_SharAltar_Cut_Wrist | 269360097 |
+| 77 | SHA_LastJusticiar_RatsUltimatum | 258691200, 184253253, 914533421, 938621686, 782452595 |
+| 78 | SHA_NightsongsFate_OM_Shadowheart_AOM_OOM_COM_SoulCageHandGrab | 1037056467, 570381712, 769657972 |
+| 79 | MOO_FlyingGhoul_E | 219137420 |
+| 80 | SHA_LastJusticiar_JusticiarAppears_Foley_H | 556006373 |
+| 81 | SCL_ServantOfTheRaven_ShadarKai_Wing2 | 249271317 |
 | 82 | SCL_Pixie_InsideLantern_LoopRND | 166283390 |
-| 83 | CRE_Lance_Disarm_ForcefieldDisarm |  |
-| 84 | CRE_RooftopEagles_SWA_WingFold_2 |  |
-| 85 | SHA_Necromancer_Barricade_Earthquake1 |  |
-| 86 | INT_GithyankiAmbush_ArriveIntermezzo_CityAtmos_A | 323706724, 119722933 |
-| 87 | HAV_CursedFist_L |  |
-| 88 | SHA_Necromancer_Barricade_EyeStinger |  |
-| 89 | MOO_Assault_BossFightIntro_PlayerGetUp |  |
-| 90 | SHA_Nightsong_CINE_NightsongsFlight_LongWhoosh_B |  |
-| 91 | SHA_Necromancer_Barricade_Earthquake2 |  |
-| 92 | SCL_OliversDiary_OliverShadow_GravelScuff |  |
-| 93 | SHA_SpiderMeatHunk_MeatLick_B |  |
-| 94 | SHA_Orthon_TrespassLair_CrossbowMoves_L |  |
-| 95 | MOO_Executioner_G |  |
-| 96 | CRE_GithInfirmary_Device_MindProbe_Stronger |  |
-| 97 | SCE_IsobelNightsongReunion_IsobelHandGraze |  |
-| 98 | CRE_BloodOfLathander_BigCrystalLaserShoot |  |
-| 99 | SHA_Necromancer_Chosen_FleshGolemReaction_C |  |
-| 100 | SCL_Drider_Caravan_HalfOrcCaster_Success_Lantern |  |
-| 101 | CRE_YouthTraining_Teacher_GargleBodyFall |  |
-| 102 | SHA_NightsongsFate_OM_Shadowheart_AOM_OOM_COM_SFX_SharranDarkMagicEnvelope |  |
-| 103 | MOO_KitchenFight_GnollMaster_ArmorFoley_Movement_Stop |  |
-| 104 | HAV_LastLightOx002_WALLA_OxVocals_I |  |
-| 105 | HAV_CursedFist_E |  |
-| 106 | SHA_SpiderMeatHunk_CarcassDecay |  |
-| 107 | MOO_WallTentacle_Tentacle_F_Tentacle |  |
-| 108 | HAV_Jaheira_WineCupDown_C |  |
-| 109 | TWN_Tollhouse_Face_Greed_Mouth_14 |  |
-| 110 | SHA_Orthon_TrespassLair_CrossbowMoves_G |  |
-| 111 | SHA_Nightsong_CINE_NightsongsFlight_NS_Passby3 |  |
-| 112 | CRE_GithInfirmary_Device_MindChair_Loop |  |
-| 113 | CRE_RooftopEagles_SWA_SecondaryEagle_Wings_2 |  |
-| 114 | SHA_Orthon_RaphaelFeet_D |  |
+| 83 | CRE_Lance_Disarm_ForcefieldDisarm | 240100289 |
+| 84 | CRE_RooftopEagles_SWA_WingFold_2 | 570669771 |
+| 85 | SHA_Necromancer_Barricade_Earthquake1 | 143370086 |
+| 86 | INT_GithyankiAmbush_ArriveIntermezzo_CityAtmos_A | 201159954, 119722933, 323706724 |
+| 87 | HAV_CursedFist_L | 716144698 |
+| 88 | SHA_Necromancer_Barricade_EyeStinger | 986508469 |
+| 89 | MOO_Assault_BossFightIntro_PlayerGetUp | 551219886 |
+| 90 | SHA_Nightsong_CINE_NightsongsFlight_LongWhoosh_B | 352736916 |
+| 91 | SHA_Necromancer_Barricade_Earthquake2 | 395309921 |
+| 92 | SCL_OliversDiary_OliverShadow_GravelScuff | 480780517 |
+| 93 | SHA_SpiderMeatHunk_MeatLick_B | 610915498 |
+| 94 | SHA_Orthon_TrespassLair_CrossbowMoves_L | 183761042 |
+| 95 | MOO_Executioner_G | 509990618 |
+| 96 | CRE_GithInfirmary_Device_MindProbe_Stronger | 683317040, 395208335 |
+| 97 | SCE_IsobelNightsongReunion_IsobelHandGraze | 1028332077 |
+| 98 | CRE_BloodOfLathander_BigCrystalLaserShoot | 858958515 |
+| 99 | SHA_Necromancer_Chosen_FleshGolemReaction_C | 54257213 |
+| 100 | SCL_Drider_Caravan_HalfOrcCaster_Success_Lantern | 39533873 |
+| 101 | CRE_YouthTraining_Teacher_GargleBodyFall | 457194383 |
+| 102 | SHA_NightsongsFate_OM_Shadowheart_AOM_OOM_COM_SFX_SharranDarkMagicEnvelope | 403981818 |
+| 103 | MOO_KitchenFight_GnollMaster_ArmorFoley_Movement_Stop | 774958687 |
+| 104 | HAV_LastLightOx002_WALLA_OxVocals_I | 261300970 |
+| 105 | HAV_CursedFist_E | 43349348 |
+| 106 | SHA_SpiderMeatHunk_CarcassDecay | 462015282 |
+| 107 | MOO_WallTentacle_Tentacle_F_Tentacle | 1012125604 |
+| 108 | HAV_Jaheira_WineCupDown_C | 135935289 |
+| 109 | TWN_Tollhouse_Face_Greed_Mouth_14 | 937382278 |
+| 110 | SHA_Orthon_TrespassLair_CrossbowMoves_G | 4500399 |
+| 111 | SHA_Nightsong_CINE_NightsongsFlight_NS_Passby3 | 199404334 |
+| 112 | CRE_GithInfirmary_Device_MindChair_Loop | 534019090 |
+| 113 | CRE_RooftopEagles_SWA_SecondaryEagle_Wings_2 | 68748412 |
+| 114 | SHA_Orthon_RaphaelFeet_D | 865567818 |
 | 115 | SCL_HarperScouts_ShadowCreatures_ShadowMute |  |
-| 116 | CRE_Lance_Disarm_MaceAuraSparks_Loop |  |
-| 117 | TWN_MizorasCapture_Hologram_002_Disappear |  |
-| 118 | SHA_LastJusticiar_JusticiarAppears_Foley_C |  |
-| 119 | SCL_Drider_Caravan_HalfOrcCaster_DriderGaze |  |
+| 116 | CRE_Lance_Disarm_MaceAuraSparks_Loop | 570728514 |
+| 117 | TWN_MizorasCapture_Hologram_002_Disappear | 502401732 |
+| 118 | SHA_LastJusticiar_JusticiarAppears_Foley_C | 412197419 |
+| 119 | SCL_Drider_Caravan_HalfOrcCaster_DriderGaze | 340075829, 377258696 |
 | 120 | SHA_NightsongPrison_ArriveAtShadowfell_Arrival_UnmuteMX |  |
-| 121 | SCL_Drider_CaravanStart_Goblin3D_BreakBoneFLY |  |
-| 122 | SCL_ServantOfTheRaven_Memories_LoopStop |  |
-| 123 | SCL_Hyena_J_Fly |  |
-| 124 | CRE_YouthTraining_Teacher_DaggerStab |  |
-| 125 | INT_EmperorRevealed_WokenUpAtNight_SCO_GithVoiceA |  |
+| 121 | SCL_Drider_CaravanStart_Goblin3D_BreakBoneFLY | 607052340 |
+| 122 | SCL_ServantOfTheRaven_Memories_LoopStop | 896306856 |
+| 123 | SCL_Hyena_J_Fly | 867052064 |
+| 124 | CRE_YouthTraining_Teacher_DaggerStab | 85032095 |
+| 125 | INT_EmperorRevealed_WokenUpAtNight_SCO_GithVoiceA | 890953324 |
 | 126 | TWN_Tollhouse_Face_Regret_Skull_Flame | 807591775 |
-| 127 | HAV_MolsDeal_Lanceboard_ThreeWay_RaphaelPoofout |  |
-| 128 | COL_MizorasRescue_Mizora_Stretch_A |  |
-| 129 | MOO_Docks_Vat_D_Tadpole_Stop |  |
-| 130 | SCL_OliversDiary_OliverShadow_PocketMove_A |  |
-| 131 | HAV_LastLightOx002_FLY_SingleHoof_N |  |
+| 127 | HAV_MolsDeal_Lanceboard_ThreeWay_RaphaelPoofout | 925070091 |
+| 128 | COL_MizorasRescue_Mizora_Stretch_A | 778179419 |
+| 129 | MOO_Docks_Vat_D_Tadpole_Stop | 446946496 |
+| 130 | SCL_OliversDiary_OliverShadow_PocketMove_A | 334472641 |
+| 131 | HAV_LastLightOx002_FLY_SingleHoof_N | 981759676 |
 | 132 | SCL_ServantOfTheRaven_ShadarKai_WingsLoop | 577348635 |
-| 133 | CRE_ChainOfCommand_CultistsCapture_Bodyfall |  |
-| 134 | SCL_Drider_HarpersAndPlayersAmbush_OrcUnsheath |  |
+| 133 | CRE_ChainOfCommand_CultistsCapture_Bodyfall | 365170164 |
+| 134 | SCL_Drider_HarpersAndPlayersAmbush_OrcUnsheath | 1037302894 |
 | 135 | SCL_Drider_HarperRanger_001_AfterAmbush_Loop | 1003934900 |
-| 136 | SCL_Pixie_InsideLantern_FlyOut |  |
-| 137 | CRE_BloodOfLathander_TakeMaceFoley |  |
-| 138 | TWN_Tollhouse_TollhouseMaster_SecondConsume_FLY_02 |  |
-| 139 | SHA_Nightsong_CINE_NightsongsFlight_NS_Fly13 |  |
-| 140 | CRE_BloodOfLathander_TakeMaceMagic |  |
-| 141 | MOO_BalthazarLab_Circle_TelepathyVFX_LoopRND_Stop_01 |  |
-| 142 | MOO_WallTentacle_Tentacle_J_End |  |
-| 143 | COL_TadpolingCentre_DarkUrgePod_Laugh |  |
-| 144 | MOO_Assault_Jaheira_DrawWeapons_1 |  |
-| 145 | SHA_Nightsong_CINE_NightsongsFlight_TreeShake |  |
-| 146 | HAV_TakingIsobel_BriefInRoom_IsobelBuffPlayerCast |  |
+| 136 | SCL_Pixie_InsideLantern_FlyOut | 897314555 |
+| 137 | CRE_BloodOfLathander_TakeMaceFoley | 945540504 |
+| 138 | TWN_Tollhouse_TollhouseMaster_SecondConsume_FLY_02 | 870932135 |
+| 139 | SHA_Nightsong_CINE_NightsongsFlight_NS_Fly13 | 337708275 |
+| 140 | CRE_BloodOfLathander_TakeMaceMagic | 702354228 |
+| 141 | MOO_BalthazarLab_Circle_TelepathyVFX_LoopRND_Stop_01 | 929061917 |
+| 142 | MOO_WallTentacle_Tentacle_J_End | 449609764 |
+| 143 | COL_TadpolingCentre_DarkUrgePod_Laugh | 320215919 |
+| 144 | MOO_Assault_Jaheira_DrawWeapons_1 | 276565792 |
+| 145 | SHA_Nightsong_CINE_NightsongsFlight_TreeShake | 768143825 |
+| 146 | HAV_TakingIsobel_BriefInRoom_IsobelBuffPlayerCast | 451860774 |
 | 147 | HAV_EnteringHaven_TadpoleCheckpoint_FS_Mute |  |
-| 148 | HAV_CursedFist_K |  |
-| 149 | SHA_Necromancer_Chosen_TakeBellOut_A |  |
-| 150 | HAV_HalsinQuest_Portal_Summon_Start |  |
-| 151 | MOO_Docks_Vat_D_Stop |  |
-| 152 | INT_GithyankiAmbush_ArriveIntermezzo_CampsiteSetup_F |  |
-| 153 | CRE_RooftopEagles_SWA_Wings_8 |  |
-| 154 | CRE_GithInfirmary_Doctor_PsionicSphrereLeave |  |
-| 155 | SHA_PathOfDarknessTrial_StoneSlide |  |
-| 156 | HAV_CursedFist_B |  |
-| 157 | MOO_Assault_Jaheira_Gen_Victory_EN_2_P2 |  |
-| 158 | TWN_CentralSquare_PlaqueOfCharisma_A |  |
-| 159 | MOO_Assault_TentaclelessJump_DarkWhoosh |  |
-| 160 | CRE_UpperGuards_MainCheckpointTrespassing_PocketOut |  |
-| 161 | HAV_TakingIsobel_BriefInRoom_AmbSweetenIntro |  |
-| 162 | CRE_BloodOfLathander_GyroSpin_Loop_Stop |  |
-| 163 | TWN_Tollhouse_Face_Greed_Mouth_2 |  |
-| 164 | CRE_ChainOfCommand_Captain_C |  |
+| 148 | HAV_CursedFist_K | 288432243 |
+| 149 | SHA_Necromancer_Chosen_TakeBellOut_A | 138278778 |
+| 150 | HAV_HalsinQuest_Portal_Summon_Start | 261267010 |
+| 151 | MOO_Docks_Vat_D_Stop | 446946496, 710250921 |
+| 152 | INT_GithyankiAmbush_ArriveIntermezzo_CampsiteSetup_F | 353774338 |
+| 153 | CRE_RooftopEagles_SWA_Wings_8 | 230796697 |
+| 154 | CRE_GithInfirmary_Doctor_PsionicSphrereLeave | 194239068 |
+| 155 | SHA_PathOfDarknessTrial_StoneSlide | 363351383 |
+| 156 | HAV_CursedFist_B | 783346949 |
+| 157 | MOO_Assault_Jaheira_Gen_Victory_EN_2_P2 | 518966211 |
+| 158 | TWN_CentralSquare_PlaqueOfCharisma_A | 624670994 |
+| 159 | MOO_Assault_TentaclelessJump_DarkWhoosh | 531495794 |
+| 160 | CRE_UpperGuards_MainCheckpointTrespassing_PocketOut | 602505838 |
+| 161 | HAV_TakingIsobel_BriefInRoom_AmbSweetenIntro | 992594897 |
+| 162 | CRE_BloodOfLathander_GyroSpin_Loop_Stop | 1060845448 |
+| 163 | TWN_Tollhouse_Face_Greed_Mouth_2 | 538969251 |
+| 164 | CRE_ChainOfCommand_Captain_C | 981000609 |
 | 165 | CRE_GithInfirmary_Device_Chair | 749722957 |
-| 166 | SCL_Pixie_InsideLantern_LanternOpen |  |
-| 167 | COL_KethericShowdown_KethericIntro_Footsteps |  |
-| 168 | HAV_Cat_Feet_WalkAway |  |
-| 169 | CRE_GithInfirmary_Doctor_PsionicSphrereEnter |  |
-| 170 | CRE_RooftopEagles_SWA_Wings_2 |  |
-| 171 | SHA_Orthon_RaphaelFeet_E |  |
-| 172 | MOO_WallTentacle_Tentacle_N |  |
-| 173 | HAV_ProdigyLament_Rolan_Drink_H_New |  |
-| 174 | SCL_DriderCaravan_GoblinMelee_001_Checkpoint_Hyena_Run_3D |  |
-| 175 | COL_MizorasRescue_OM_Wyll_COM_AOM_OOM_FireRingCurse |  |
-| 176 | HAV_ProdigyLament_Hologram_HoloStart_B |  |
-| 177 | HAV_CursedFist_J |  |
-| 178 | MOO_WallTentacle_Tentacle_Close_A |  |
-| 179 | CRE_BloodOfLathander_MaceAura_Loop |  |
-| 180 | HAV_LastLightOx002_FLY_Hooves_A |  |
-| 181 | HAV_ProdigyLament_Rolan_Drink_M_New |  |
-| 182 | HAV_LastLightOx002_WALLA_OxVocals_C |  |
-| 183 | SHA_NightsongPrison_ArriveAtShadowfell_NecromancerArrive |  |
-| 184 | HAV_TakingIsobel_BriefInRoom_IsobelMoonlanternHandover |  |
-| 185 | SCL_Drider_HarpersAndPlayersAmbush_DriderSteps_12 |  |
-| 186 | TWN_Tollhouse_Face_Cowardice_4 |  |
-| 187 | MOO_Executioner_C |  |
-| 188 | MOO_EntranceCheckpoint_FLY_A |  |
-| 189 | SHA_Necromancer_Barricade_Chandelier |  |
-| 190 | SHA_SpiderMeatHunk_MeatLick |  |
-| 191 | CRE_ChainOfCommand_Captain_F |  |
-| 192 | SHA_LastJusticiar_JusticiarAppears_RatSqueaks |  |
-| 193 | CRE_RooftopEagles_SWA_Eating |  |
-| 194 | CRE_GithInfirmary_Doctor_TelekineticTouch |  |
-| 195 | SCL_Drider_CaravanStart_Goblin3D_PainVOX |  |
-| 196 | CRE_BloodOfLathander_BigCrystalLaserRedirect |  |
-| 197 | SCL_Drider_CINE_CaravanIntro_2 |  |
-| 198 | SCL_OliversDiary_OliverShadow_SceneExit_B |  |
-| 199 | SHA_Displacer_TailWhoosh_A |  |
-| 200 | SHA_LastJusticiar_RatsPanicked_Rat_Squeak_Short1 |  |
-| 201 | SHA_Necromancer_Barricade_Earthquake2_A |  |
-| 202 | SCL_EntryPoint_Underdark_DoorOpenClose_D |  |
-| 203 | INT_MeanwhileInTheCity_IntroSounds |  |
-| 204 | COL_WyllDeath_PSIONIC |  |
-| 205 | MOO_Executioner_K |  |
-| 206 | SCL_ServantOfTheRaven_Memories_Stab_3 |  |
-| 207 | TWN_MizorasCapture_OM_Wyll_COM_AOM_OOM_Mizora_Loop_Stop |  |
-| 208 | SHA_LastJusticiar_RatsNegotiate_2 |  |
-| 209 | SHA_Nightsong_CINE_NightsongsFlight_NsOneShot |  |
-| 210 | MOO_Jailbreak_Warden_1 |  |
-| 211 | SCL_ServantOfTheRaven_Memories_SpeakWithDeadSpell_5 |  |
-| 212 | SHA_Nightsong_CINE_NightsongsFlight_LongWhoosh_A |  |
-| 213 | SCL_Drider_HarpersAndPlayersAmbush_DriderSteps_11 |  |
-| 214 | SHA_AcademyAltar_E |  |
-| 215 | SCL_Drider_CaravanStart_Hyena2D_DeathFLY |  |
-| 216 | SHA_NightsongsFate_OM_Shadowheart_AOM_OOM_COM_SFX_RiserStabA |  |
-| 217 | HAV_MolsDeal_Lanceboard_ThreeWay_ChessboardPoofout |  |
-| 218 | COL_WyllDeath_OM_Wyll_COM_Demon_Screams |  |
-| 219 | SCL_ServantOfTheRaven_Memories_DropDagger_2 |  |
+| 166 | SCL_Pixie_InsideLantern_LanternOpen | 690276585 |
+| 167 | COL_KethericShowdown_KethericIntro_Footsteps | 229157433 |
+| 168 | HAV_Cat_Feet_WalkAway | 562338208 |
+| 169 | CRE_GithInfirmary_Doctor_PsionicSphrereEnter | 361586167 |
+| 170 | CRE_RooftopEagles_SWA_Wings_2 | 476468981 |
+| 171 | SHA_Orthon_RaphaelFeet_E | 705666764 |
+| 172 | MOO_WallTentacle_Tentacle_N | 561817320 |
+| 173 | HAV_ProdigyLament_Rolan_Drink_H_New | 76925112 |
+| 174 | SCL_DriderCaravan_GoblinMelee_001_Checkpoint_Hyena_Run_3D | 923707649 |
+| 175 | COL_MizorasRescue_OM_Wyll_COM_AOM_OOM_FireRingCurse | 194448115 |
+| 176 | HAV_ProdigyLament_Hologram_HoloStart_B | 939310981 |
+| 177 | HAV_CursedFist_J | 104579041 |
+| 178 | MOO_WallTentacle_Tentacle_Close_A | 218288493 |
+| 179 | CRE_BloodOfLathander_MaceAura_Loop | 848119150 |
+| 180 | HAV_LastLightOx002_FLY_Hooves_A | 759834685 |
+| 181 | HAV_ProdigyLament_Rolan_Drink_M_New | 1066867335 |
+| 182 | HAV_LastLightOx002_WALLA_OxVocals_C | 379080944 |
+| 183 | SHA_NightsongPrison_ArriveAtShadowfell_NecromancerArrive | 347653507 |
+| 184 | HAV_TakingIsobel_BriefInRoom_IsobelMoonlanternHandover | 822041415 |
+| 185 | SCL_Drider_HarpersAndPlayersAmbush_DriderSteps_12 | 550460591 |
+| 186 | TWN_Tollhouse_Face_Cowardice_4 | 305736331 |
+| 187 | MOO_Executioner_C | 160383224 |
+| 188 | MOO_EntranceCheckpoint_FLY_A | 478294587 |
+| 189 | SHA_Necromancer_Barricade_Chandelier | 1012769275 |
+| 190 | SHA_SpiderMeatHunk_MeatLick | 470626482 |
+| 191 | CRE_ChainOfCommand_Captain_F | 535931647 |
+| 192 | SHA_LastJusticiar_JusticiarAppears_RatSqueaks | 801729995 |
+| 193 | CRE_RooftopEagles_SWA_Eating | 456858641 |
+| 194 | CRE_GithInfirmary_Doctor_TelekineticTouch | 532950883 |
+| 195 | SCL_Drider_CaravanStart_Goblin3D_PainVOX | 686722352 |
+| 196 | CRE_BloodOfLathander_BigCrystalLaserRedirect | 982668095 |
+| 197 | SCL_Drider_CINE_CaravanIntro_2 | 869590113 |
+| 198 | SCL_OliversDiary_OliverShadow_SceneExit_B | 63353521 |
+| 199 | SHA_Displacer_TailWhoosh_A | 379948862 |
+| 200 | SHA_LastJusticiar_RatsPanicked_Rat_Squeak_Short1 | 151909952 |
+| 201 | SHA_Necromancer_Barricade_Earthquake2_A | 194355260 |
+| 202 | SCL_EntryPoint_Underdark_DoorOpenClose_D | 278153456, 249355792 |
+| 203 | INT_MeanwhileInTheCity_IntroSounds | 747582831 |
+| 204 | COL_WyllDeath_PSIONIC | 865169034 |
+| 205 | MOO_Executioner_K | 243504747 |
+| 206 | SCL_ServantOfTheRaven_Memories_Stab_3 | 151734472 |
+| 207 | TWN_MizorasCapture_OM_Wyll_COM_AOM_OOM_Mizora_Loop_Stop | 24469943 |
+| 208 | SHA_LastJusticiar_RatsNegotiate_2 | 442764373 |
+| 209 | SHA_Nightsong_CINE_NightsongsFlight_NsOneShot | 933061665 |
+| 210 | MOO_Jailbreak_Warden_1 | 935693663 |
+| 211 | SCL_ServantOfTheRaven_Memories_SpeakWithDeadSpell_5 | 6566009 |
+| 212 | SHA_Nightsong_CINE_NightsongsFlight_LongWhoosh_A | 52680452 |
+| 213 | SCL_Drider_HarpersAndPlayersAmbush_DriderSteps_11 | 191898783 |
+| 214 | SHA_AcademyAltar_E | 314634506 |
+| 215 | SCL_Drider_CaravanStart_Hyena2D_DeathFLY | 306598497 |
+| 216 | SHA_NightsongsFate_OM_Shadowheart_AOM_OOM_COM_SFX_RiserStabA | 878667682 |
+| 217 | HAV_MolsDeal_Lanceboard_ThreeWay_ChessboardPoofout | 925070091 |
+| 218 | COL_WyllDeath_OM_Wyll_COM_Demon_Screams | 149671194 |
+| 219 | SCL_ServantOfTheRaven_Memories_DropDagger_2 | 663440681 |
 | 220 | SCL_HarperScouts_ShadowCreatures_AMB_Off |  |
-| 221 | MOO_InfernalVendor_OM_Astarion_COM_FingerPrick_A_01 |  |
-| 222 | HAV_LastLightOx002_HeadStabD |  |
-| 223 | SCL_OliversDiary_OliverShadow_KidAppear |  |
-| 224 | SHA_Orthon_CrossbowMoves_A |  |
-| 225 | SHA_Orthon_TrespassLair_NessaDisplacerBeast_A |  |
-| 226 | SHA_NightsongPrison_ArriveAtShadowfell_Thunder_Stereo |  |
+| 221 | MOO_InfernalVendor_OM_Astarion_COM_FingerPrick_A_01 | 771519314 |
+| 222 | HAV_LastLightOx002_HeadStabD | 672956932 |
+| 223 | SCL_OliversDiary_OliverShadow_KidAppear | 580904157 |
+| 224 | SHA_Orthon_CrossbowMoves_A | 254391735 |
+| 225 | SHA_Orthon_TrespassLair_NessaDisplacerBeast_A | 646817973 |
+| 226 | SHA_NightsongPrison_ArriveAtShadowfell_Thunder_Stereo | 108163881 |
 | 227 | SCL_HarperScouts_ShadowCreatures_FLY_On |  |
-| 228 | SHA_Orthon_RaphaelFeet_C |  |
-| 229 | HAV_ProdigyLament_Rolan_Drink_B_New |  |
-| 230 | CRE_BloodOfLathander_CageForcefield_Loop_Stop |  |
-| 231 | MOO_InfernalVendor_A |  |
-| 232 | HAV_MolsDeal_Lanceboard_ThreeWay_ChessPiece_A |  |
-| 233 | MOO_FlyingGhoul_C |  |
-| 234 | TWN_CentralSquare_SharAltar_Stash_Dagger |  |
-| 235 | TWN_MizorasCapture_OM_Wyll_AOM_OOM_PortalOpen |  |
-| 236 | SCL_Drider_HarpersAndPlayersAmbush_DriderSteps_9 |  |
-| 237 | SHA_NightsongsFate_OM_Shadowheart_AOM_OOM_COM_SpearGrabFoley |  |
-| 238 | MOO_InfernalVendor_TakesOutAndPassesPotion_A |  |
-| 239 | TWN_Tollhouse_Face_Regret_Skull_Flame_Stop |  |
-| 240 | COL_WyllDeath_OM_Wyll_AOM_OOM_POD_INIT |  |
-| 241 | SHA_LastJusticiar_RatsCalm_RatSqueak_D |  |
-| 242 | HAV_ProdigyLament_Hologram_Loop_End |  |
-| 243 | TWN_Tollhouse_Face_Regret_Mouth_2 |  |
-| 244 | CRE_RooftopEagles_SWA_Feet_8 |  |
+| 228 | SHA_Orthon_RaphaelFeet_C | 880620649 |
+| 229 | HAV_ProdigyLament_Rolan_Drink_B_New | 475666673 |
+| 230 | CRE_BloodOfLathander_CageForcefield_Loop_Stop | 962812894 |
+| 231 | MOO_InfernalVendor_A | 587602963 |
+| 232 | HAV_MolsDeal_Lanceboard_ThreeWay_ChessPiece_A | 246326214 |
+| 233 | MOO_FlyingGhoul_C | 458804411 |
+| 234 | TWN_CentralSquare_SharAltar_Stash_Dagger | 404290183 |
+| 235 | TWN_MizorasCapture_OM_Wyll_AOM_OOM_PortalOpen | 1022243197 |
+| 236 | SCL_Drider_HarpersAndPlayersAmbush_DriderSteps_9 | 527856545 |
+| 237 | SHA_NightsongsFate_OM_Shadowheart_AOM_OOM_COM_SpearGrabFoley | 444308599 |
+| 238 | MOO_InfernalVendor_TakesOutAndPassesPotion_A | 594596292 |
+| 239 | TWN_Tollhouse_Face_Regret_Skull_Flame_Stop | 807591775 |
+| 240 | COL_WyllDeath_OM_Wyll_AOM_OOM_POD_INIT | 97424296 |
+| 241 | SHA_LastJusticiar_RatsCalm_RatSqueak_D | 394308611 |
+| 242 | HAV_ProdigyLament_Hologram_Loop_End | 168358092 |
+| 243 | TWN_Tollhouse_Face_Regret_Mouth_2 | 766060754 |
+| 244 | CRE_RooftopEagles_SWA_Feet_8 | 15350020 |
 | 245 | HAV_Siege_Outro_Mix_Outro_MuteFootsteps_01 |  |
-| 246 | MOO_Executioner_E |  |
-| 247 | HAV_EnteringHaven_TadpoleCheckpoint_RootCast |  |
-| 248 | SHA_NightsongsFate_OM_Shadowheart_AOM_OOM_COM_BodyFall_B |  |
-| 249 | HAV_TieflingSurvivors_Mattis_ClothPats_B |  |
-| 250 | INT_MeanwhileInTheCity_Transformation |  |
-| 251 | HAV_TakingIsobel_FollowUpSaved_SpellUse |  |
-| 252 | MOO_EntranceCheckpoint_FLY_H |  |
-| 253 | SHA_NightsongsFate_OM_Shadowheart_AOM_OOM_COM__SpearRaiseSweet |  |
-| 254 | SHA_Displacer_Feet_C |  |
-| 255 | HAV_Jaheira_GrabCup1 |  |
-| 256 | SHA_NightsongPrison_ArriveAtShadowfell_Tornado_Mono |  |
-| 257 | SHA_LastJusticiar_RatsCalm_RatSqueak_B |  |
-| 258 | MOO_Assault_BossFightIntro_KethericArmorRun |  |
-| 259 | MOO_KitchenFight_GnollAttack_StepBack |  |
-| 260 | CRE_RooftopEagles_SWA_Vox_4 |  |
-| 261 | SCL_Drider_HarpersAndPlayersAmbush_DriderSteps_6 |  |
-| 262 | HAV_ProdigyLament_Rolan_Drink_E_New |  |
-| 263 | CRE_GithInfirmary_Device_MindProbe_Stronger_Stop |  |
-| 264 | HAV_EnteringHaven_TadpoleCheckpoint_Outro |  |
-| 265 | SHA_Necromancer_Barricade_SwordShing |  |
-| 266 | CRE_RooftopEagles_SWA_SecondaryEagle_Wings_4 |  |
-| 267 | HAV_EnteringHaven_TadpoleCheckpoint_FailedRootFree |  |
-| 268 | MOO_Jailbreak_Warden_2 |  |
-| 269 | SHA_DoublesEncounterTrial_DaggerOut |  |
-| 270 | TWN_Tollhouse_TollhouseMaster_GreetingWhatdidyouBringViolence_FLY |  |
-| 271 | MOO_FlyingGhoul_D |  |
+| 246 | MOO_Executioner_E | 842003931 |
+| 247 | HAV_EnteringHaven_TadpoleCheckpoint_RootCast | 262535805 |
+| 248 | SHA_NightsongsFate_OM_Shadowheart_AOM_OOM_COM_BodyFall_B | 670179555 |
+| 249 | HAV_TieflingSurvivors_Mattis_ClothPats_B | 375320801 |
+| 250 | INT_MeanwhileInTheCity_Transformation | 831103702 |
+| 251 | HAV_TakingIsobel_FollowUpSaved_SpellUse | 708550328 |
+| 252 | MOO_EntranceCheckpoint_FLY_H | 251114463 |
+| 253 | SHA_NightsongsFate_OM_Shadowheart_AOM_OOM_COM__SpearRaiseSweet | 644393119 |
+| 254 | SHA_Displacer_Feet_C | 117911228 |
+| 255 | HAV_Jaheira_GrabCup1 | 561479552 |
+| 256 | SHA_NightsongPrison_ArriveAtShadowfell_Tornado_Mono | 32393554 |
+| 257 | SHA_LastJusticiar_RatsCalm_RatSqueak_B | 413586276 |
+| 258 | MOO_Assault_BossFightIntro_KethericArmorRun | 1063790066 |
+| 259 | MOO_KitchenFight_GnollAttack_StepBack | 819317469 |
+| 260 | CRE_RooftopEagles_SWA_Vox_4 | 329127648 |
+| 261 | SCL_Drider_HarpersAndPlayersAmbush_DriderSteps_6 | 631118608 |
+| 262 | HAV_ProdigyLament_Rolan_Drink_E_New | 678106707 |
+| 263 | CRE_GithInfirmary_Device_MindProbe_Stronger_Stop | 534019090, 395208335 |
+| 264 | HAV_EnteringHaven_TadpoleCheckpoint_Outro | 722187336, 463104996, 658161730 |
+| 265 | SHA_Necromancer_Barricade_SwordShing | 932356446 |
+| 266 | CRE_RooftopEagles_SWA_SecondaryEagle_Wings_4 | 445512822 |
+| 267 | HAV_EnteringHaven_TadpoleCheckpoint_FailedRootFree | 496875490 |
+| 268 | MOO_Jailbreak_Warden_2 | 146577297 |
+| 269 | SHA_DoublesEncounterTrial_DaggerOut | 813930531 |
+| 270 | TWN_Tollhouse_TollhouseMaster_GreetingWhatdidyouBringViolence_FLY | 838885502 |
+| 271 | MOO_FlyingGhoul_D | 690187013 |
 | 272 | SHA_NightsongPrison_ArriveAtShadowfell_Arrival_UnmuteAMB |  |
-| 273 | SCL_Drider_CaravanStart_Goblin3D_DeathVOX |  |
+| 273 | SCL_Drider_CaravanStart_Goblin3D_DeathVOX | 78160444 |
 | 274 | SHA_NightsongPrison_ArriveAtShadowfell_Arrival_MuteFLY |  |
-| 275 | MOO_Assault_Jaheira_Angel_1b |  |
-| 276 | SCL_Drider_HarperRanger_001_AfterAmbush_BowDraw_4 |  |
-| 277 | SCL_Hyena_C_Vox |  |
-| 278 | SHA_Orthon_TrespassLair_FallToKnees_C |  |
-| 279 | SCL_HarperScouts_SC_MagicLoad_ |  |
-| 280 | HAV_MolsDeal_Lanceboard_ThreeWay_SeatScuff |  |
-| 281 | HAV_Jaheira_WineCupDown_A |  |
-| 282 | SCL_HarperScouts_SC_Rumble_B |  |
-| 283 | HAV_EnteringHaven_TadpoleCheckpoint_Marcus_B |  |
-| 284 | SHA_Raphael_LeanStand |  |
-| 285 | CRE_RooftopEagles_SWA_Vox_3 |  |
-| 286 | CRE_Lance_Disarm_HolyAura_Loop |  |
-| 287 | MOO_MintharaFate_Torture_Torture_Loop |  |
-| 288 | HAV_LoneLover_Reunited_TakePaper |  |
-| 289 | HAV_LastLightOx002_HeadStabB |  |
-| 290 | INT_EmperorRevealed_WokenUpAtNight_SCO_GithVoiceC |  |
-| 291 | SHA_NightsongPrison_NecroAndNightsong_HandsLeaveA |  |
-| 292 | MOO_Assault_BossFightIntro_PlayerPain |  |
-| 293 | TWN_CentralSquare_PlaqueOfCharisma_A_1 |  |
-| 294 | HAV_LastLightOx002_WALLA_OxVocals_E |  |
-| 295 | SCL_Drider_HarperRanger_001_AfterAmbush_BowLower_2 |  |
-| 296 | SHA_DoublesEncounterTrial_StatueConfirm |  |
-| 297 | MOO_Assault_Jaheira_Angel_2 |  |
-| 298 | SCL_Drider_HarperNarrator_AfterAmbush_B |  |
-| 299 | HAV_CursedFist_G |  |
-| 300 | SCL_Drider_HarpersAndPlayersAmbush_DriderSteps_3 |  |
-| 301 | SCL_Drider_HarperRanger_001_AfterAmbush_HandLantern_4 |  |
-| 302 | MOO_KethericHound_Hound_SwA_SniffB |  |
-| 303 | HAV_Jaheira_JaheiraHandMagic_A |  |
-| 304 | MOO_Assault_CrestfallenHound_SwA_SniffB |  |
-| 305 | SHA_NightsongPrison_NecroAndNightsong_SpellRiserB |  |
-| 306 | TWN_Tollhouse_TollhouseMaster_GreetingWhatdidyouBringViolence_FX |  |
-| 307 | MOO_Assault_BossFightIntro_KethericArmorGetUp_B |  |
-| 308 | SHA_DoublesEncounterTrial_ShadowheartVox |  |
-| 309 | SHA_Necromancer_GolemInvitation_FleshGolemReaction_E |  |
-| 310 | SHA_Orthon_TrespassLair_CrossbowMoves_B |  |
-| 311 | SCL_HarperScouts_SC_Creature_Rumbles_A |  |
-| 312 | SCL_Drider_HarpersAndPlayersAmbush_DriderSteps_18 |  |
-| 313 | TWN_Tollhouse_TollhouseMaster_ThirdConsume_FLY |  |
-| 314 | MOO_CatBusiness_CatFeet_G |  |
-| 315 | SCL_Drider_HarpersAndPlayersAmbush_DriderSteps_14 |  |
-| 316 | SHA_NightsongsFate_OM_Shadowheart_AOM_OOM_COM__SoulCageHandsAppear_C |  |
-| 317 | SHA_Orthon_TrespassLair_CrossbowFire |  |
-| 318 | MOO_WallTentacle_Tentacle_F_Pull |  |
-| 319 | TWN_ArabellasPowers_TownIntroduction_VinesStab1 |  |
-| 320 | SCE_IsobelNightsongReunion_Lift |  |
-| 321 | TWN_CentralSquare_SharAltar_Rockfall |  |
-| 322 | SHA_NightsongsFate_OM_Shadowheart_AOM_OOM_COM_Nightsong_Combat_Pain_EN_2_P |  |
-| 323 | SHA_NightsongPrison_ArriveAtShadowfell_Arrival |  |
-| 324 | SHA_Orthon_TrespassLair_CrossbowMoves_D |  |
-| 325 | HAV_CursedFist_M |  |
-| 326 | CRE_RooftopEagles_SWA_Feet_5 |  |
-| 327 | CRE_YouthTraining_Teacher_BodyFall |  |
-| 328 | MOO_WallTentacle_Tentacle_K_Box |  |
-| 329 | CRE_General_VlaakithPortrait_Bodyfall |  |
-| 330 | HAV_EnteringHaven_TadpoleCheckpoint_TadpoleBottle_A |  |
-| 331 | INT_MeanwhileInTheCity_ManGaspPanic |  |
-| 332 | CRE_Lance_Disarm_GyroCrystalLaser_Loop_Stop |  |
-| 333 | HAV_LastLightOx000_IdleFeet_Vox |  |
-| 334 | CRE_RooftopEagles_SWA_SecondaryEagle_Feet_3 |  |
-| 335 | SHA_Necromancer_GolemInvitation_FleshGolemReaction_D |  |
-| 336 | HAV_LastLightOx002_StabStinger |  |
-| 337 | SHA_NightsongPrison_ArriveAtShadowfell_Thunder_Amb_Stereo |  |
-| 338 | MOO_Docks_GuardJumper_EerieWorms_A |  |
-| 339 | TWN_Distillery_ResearchNotes_BookUp |  |
-| 340 | CRE_BloodOfLathander_GyroSpinStart |  |
-| 341 | CRE_GithInfirmary_Device_Paralizer |  |
-| 342 | TWN_Tollhouse_Face_Cowardice_3 |  |
-| 343 | SHA_LastJusticiar_JusticiarAppears_Foley_A |  |
-| 344 | CRE_BloodOfLathander_GyroSpin_Loop |  |
-| 345 | SCL_Drider_CaravanStart_Goblin3D_DeathWithStopVOX |  |
-| 346 | SHA_Nightsong_CINE_NightsongsFlight_NS_Wings14 |  |
-| 347 | SCL_Drider_HarperRanger_001_AfterAmbush_BowDraw_2 |  |
-| 348 | SCL_Drider_HarpersAndPlayersAmbush_DriderSteps_16 |  |
-| 349 | MOO_Assault_TentaclelessJump_PulsatingLoop_A | 744265368, 510110927, 297323574 |
-| 350 | SHA_LastJusticiar_RatsUltimatum_RatSwarm |  |
-| 351 | MOO_InfernalVendor_OM_Astarion_COM_ThrowingUp_A |  |
-| 352 | HAV_ProdigyLament_Rolan_Drink_N_New |  |
-| 353 | SHA_AcademyAltar_C |  |
-| 354 | CRE_YouthTraining_Teacher_DaggerDrop |  |
-| 355 | SHA_Nightsong_CINE_NightsongsFlight_NS_Passby2 |  |
-| 356 | HAV_CursedFist_I |  |
+| 275 | MOO_Assault_Jaheira_Angel_1b | 235455777 |
+| 276 | SCL_Drider_HarperRanger_001_AfterAmbush_BowDraw_4 | 741406352 |
+| 277 | SCL_Hyena_C_Vox | 120163982 |
+| 278 | SHA_Orthon_TrespassLair_FallToKnees_C | 748691850 |
+| 279 | SCL_HarperScouts_SC_MagicLoad_ | 91796381 |
+| 280 | HAV_MolsDeal_Lanceboard_ThreeWay_SeatScuff | 69932404 |
+| 281 | HAV_Jaheira_WineCupDown_A | 385385865 |
+| 282 | SCL_HarperScouts_SC_Rumble_B | 324460006 |
+| 283 | HAV_EnteringHaven_TadpoleCheckpoint_Marcus_B | 284419077 |
+| 284 | SHA_Raphael_LeanStand | 784950484 |
+| 285 | CRE_RooftopEagles_SWA_Vox_3 | 513388901 |
+| 286 | CRE_Lance_Disarm_HolyAura_Loop | 619083890 |
+| 287 | MOO_MintharaFate_Torture_Torture_Loop | 449138713 |
+| 288 | HAV_LoneLover_Reunited_TakePaper | 812294954 |
+| 289 | HAV_LastLightOx002_HeadStabB | 537782241 |
+| 290 | INT_EmperorRevealed_WokenUpAtNight_SCO_GithVoiceC | 245761816 |
+| 291 | SHA_NightsongPrison_NecroAndNightsong_HandsLeaveA | 330691268 |
+| 292 | MOO_Assault_BossFightIntro_PlayerPain | 852751629 |
+| 293 | TWN_CentralSquare_PlaqueOfCharisma_A_1 | 969311988 |
+| 294 | HAV_LastLightOx002_WALLA_OxVocals_E | 464939502 |
+| 295 | SCL_Drider_HarperRanger_001_AfterAmbush_BowLower_2 | 928694223 |
+| 296 | SHA_DoublesEncounterTrial_StatueConfirm | 723177897 |
+| 297 | MOO_Assault_Jaheira_Angel_2 | 662203509 |
+| 298 | SCL_Drider_HarperNarrator_AfterAmbush_B | 894292596 |
+| 299 | HAV_CursedFist_G | 868570450 |
+| 300 | SCL_Drider_HarpersAndPlayersAmbush_DriderSteps_3 | 1027932928 |
+| 301 | SCL_Drider_HarperRanger_001_AfterAmbush_HandLantern_4 | 269884678 |
+| 302 | MOO_KethericHound_Hound_SwA_SniffB | 198458747 |
+| 303 | HAV_Jaheira_JaheiraHandMagic_A | 329882395 |
+| 304 | MOO_Assault_CrestfallenHound_SwA_SniffB | 198458747 |
+| 305 | SHA_NightsongPrison_NecroAndNightsong_SpellRiserB | 449644501 |
+| 306 | TWN_Tollhouse_TollhouseMaster_GreetingWhatdidyouBringViolence_FX | 306423883 |
+| 307 | MOO_Assault_BossFightIntro_KethericArmorGetUp_B | 399307782 |
+| 308 | SHA_DoublesEncounterTrial_ShadowheartVox | 21635594 |
+| 309 | SHA_Necromancer_GolemInvitation_FleshGolemReaction_E | 692642418 |
+| 310 | SHA_Orthon_TrespassLair_CrossbowMoves_B | 70544194 |
+| 311 | SCL_HarperScouts_SC_Creature_Rumbles_A | 264034130 |
+| 312 | SCL_Drider_HarpersAndPlayersAmbush_DriderSteps_18 | 99482153 |
+| 313 | TWN_Tollhouse_TollhouseMaster_ThirdConsume_FLY | 338476754 |
+| 314 | MOO_CatBusiness_CatFeet_G | 579638400 |
+| 315 | SCL_Drider_HarpersAndPlayersAmbush_DriderSteps_14 | 626912478 |
+| 316 | SHA_NightsongsFate_OM_Shadowheart_AOM_OOM_COM__SoulCageHandsAppear_C | 296424289 |
+| 317 | SHA_Orthon_TrespassLair_CrossbowFire | 277011272 |
+| 318 | MOO_WallTentacle_Tentacle_F_Pull | 5837658 |
+| 319 | TWN_ArabellasPowers_TownIntroduction_VinesStab1 | 21960299 |
+| 320 | SCE_IsobelNightsongReunion_Lift | 506746705 |
+| 321 | TWN_CentralSquare_SharAltar_Rockfall | 242433970 |
+| 322 | SHA_NightsongsFate_OM_Shadowheart_AOM_OOM_COM_Nightsong_Combat_Pain_EN_2_P | 414132674 |
+| 323 | SHA_NightsongPrison_ArriveAtShadowfell_Arrival | 648816037, 737298455, 969942119, 396871196, 856178582, 820333046, 911082869, 387269876 |
+| 324 | SHA_Orthon_TrespassLair_CrossbowMoves_D | 382758091 |
+| 325 | HAV_CursedFist_M | 102993904 |
+| 326 | CRE_RooftopEagles_SWA_Feet_5 | 1060764492 |
+| 327 | CRE_YouthTraining_Teacher_BodyFall | 284780533 |
+| 328 | MOO_WallTentacle_Tentacle_K_Box | 1053103628 |
+| 329 | CRE_General_VlaakithPortrait_Bodyfall | 35599399 |
+| 330 | HAV_EnteringHaven_TadpoleCheckpoint_TadpoleBottle_A | 83677135 |
+| 331 | INT_MeanwhileInTheCity_ManGaspPanic | 348037909 |
+| 332 | CRE_Lance_Disarm_GyroCrystalLaser_Loop_Stop | 651360082 |
+| 333 | HAV_LastLightOx000_IdleFeet_Vox | 1071168952 |
+| 334 | CRE_RooftopEagles_SWA_SecondaryEagle_Feet_3 | 15279067 |
+| 335 | SHA_Necromancer_GolemInvitation_FleshGolemReaction_D | 520264340 |
+| 336 | HAV_LastLightOx002_StabStinger | 117980896 |
+| 337 | SHA_NightsongPrison_ArriveAtShadowfell_Thunder_Amb_Stereo | 913971800 |
+| 338 | MOO_Docks_GuardJumper_EerieWorms_A | 1007871093 |
+| 339 | TWN_Distillery_ResearchNotes_BookUp | 975581362 |
+| 340 | CRE_BloodOfLathander_GyroSpinStart | 547983640 |
+| 341 | CRE_GithInfirmary_Device_Paralizer | 296087261 |
+| 342 | TWN_Tollhouse_Face_Cowardice_3 | 936797646 |
+| 343 | SHA_LastJusticiar_JusticiarAppears_Foley_A | 13515810 |
+| 344 | CRE_BloodOfLathander_GyroSpin_Loop | 1060845448 |
+| 345 | SCL_Drider_CaravanStart_Goblin3D_DeathWithStopVOX | 78160444, 470775575 |
+| 346 | SHA_Nightsong_CINE_NightsongsFlight_NS_Wings14 | 534993818 |
+| 347 | SCL_Drider_HarperRanger_001_AfterAmbush_BowDraw_2 | 942170099 |
+| 348 | SCL_Drider_HarpersAndPlayersAmbush_DriderSteps_16 | 1053140191 |
+| 349 | MOO_Assault_TentaclelessJump_PulsatingLoop_A | 297323574, 510110927, 744265368 |
+| 350 | SHA_LastJusticiar_RatsUltimatum_RatSwarm | 139305517 |
+| 351 | MOO_InfernalVendor_OM_Astarion_COM_ThrowingUp_A | 966587438 |
+| 352 | HAV_ProdigyLament_Rolan_Drink_N_New | 603091925 |
+| 353 | SHA_AcademyAltar_C | 525021618 |
+| 354 | CRE_YouthTraining_Teacher_DaggerDrop | 847734314 |
+| 355 | SHA_Nightsong_CINE_NightsongsFlight_NS_Passby2 | 290303750 |
+| 356 | HAV_CursedFist_I | 890023378 |
 | 357 | SHA_NightsongPrison_ArriveAtShadowfell_Arrival_MuteMX |  |
-| 358 | SHA_Displacer_Feet_G |  |
+| 358 | SHA_Displacer_Feet_G | 574658031 |
 | 359 | TWN_MizorasCapture_OM_Wyll_COM_AOM_OOM_Mizora_Loop_Start | 24469943 |
-| 360 | COL_MizorasRescue_OM_Wyll_COM_AOM_OOM_WyllCurse |  |
+| 360 | COL_MizorasRescue_OM_Wyll_COM_AOM_OOM_WyllCurse | 1071142683 |
 | 361 | SHA_NightsongPrison_CINE_EnterWater_MuteMIX |  |
-| 362 | SHA_PathOfDarknessTrial_DaggerIn |  |
-| 363 | SHA_NightsongsFate_OM_Shadowheart_AOM_OOM_COM_ShaDarkVisionBegin |  |
-| 364 | SHA_ObjectOfDarknessTrial_VoiceOfSharGlow |  |
-| 365 | SHA_NightsongsFate_OM_Shadowheart_AOM_OOM_COM_Stab_A |  |
-| 366 | CRE_RooftopEagles_SWA_Wings_6 |  |
-| 367 | HAV_LastLightOx002_FLY_SingleHoof_A |  |
-| 368 | SCL_ServantOfTheRaven_Memories_RemoveDagger_4 |  |
-| 369 | MOO_EntranceCheckpoint_Drider_DriderSteps_1 |  |
-| 370 | SHA_Orthon_TrespassLair_CrossbowMoves_F |  |
-| 371 | MOO_MintharaFate_Torture_Torture_End |  |
-| 372 | SCL_Pixie_InsideLantern_FlyUp |  |
-| 373 | MOO_KitchenFight_GnollMaster_Feet3 |  |
-| 374 | CRE_ChainOfCommand_CultistsCapture_CrossBowFire |  |
-| 375 | TWN_Tollhouse_Face_Cowardice_1 |  |
+| 362 | SHA_PathOfDarknessTrial_DaggerIn | 536944818 |
+| 363 | SHA_NightsongsFate_OM_Shadowheart_AOM_OOM_COM_ShaDarkVisionBegin | 796905783 |
+| 364 | SHA_ObjectOfDarknessTrial_VoiceOfSharGlow | 117253891 |
+| 365 | SHA_NightsongsFate_OM_Shadowheart_AOM_OOM_COM_Stab_A | 116482916 |
+| 366 | CRE_RooftopEagles_SWA_Wings_6 | 142039330 |
+| 367 | HAV_LastLightOx002_FLY_SingleHoof_A | 761281986 |
+| 368 | SCL_ServantOfTheRaven_Memories_RemoveDagger_4 | 185249532 |
+| 369 | MOO_EntranceCheckpoint_Drider_DriderSteps_1 | 471211517 |
+| 370 | SHA_Orthon_TrespassLair_CrossbowMoves_F | 554785717 |
+| 371 | MOO_MintharaFate_Torture_Torture_End | 860056165, 575868485, 278432282, 449138713, 808819416, 501357262, 554948999, 345178143, 39795976, 221488565, 1038453937, 903859119, 545353811, 766920692 |
+| 372 | SCL_Pixie_InsideLantern_FlyUp | 178246458 |
+| 373 | MOO_KitchenFight_GnollMaster_Feet3 | 122503460 |
+| 374 | CRE_ChainOfCommand_CultistsCapture_CrossBowFire | 797084883 |
+| 375 | TWN_Tollhouse_Face_Cowardice_1 | 526893756 |
 | 376 | HAV_LastLightOx002_UnMuteMX_Global |  |
-| 377 | TWN_MarchingArmy_Arrest_ArmyCamp |  |
-| 378 | INT_EmperorRevealed_WokenUpAtNight_SCO_GithFootstepsB |  |
-| 379 | HAV_Cat_Feet_C |  |
-| 380 | CRE_ChainOfCommand_CaptainSpeaksToTemplar_JewelGrab |  |
-| 381 | TWN_ArabellasPowers_TownIntroduction_ShadowRise2 |  |
-| 382 | HAV_Siege_Outro_ChildrenWeeps |  |
-| 383 | SHA_PathOfDarknessTrial_BloodSpill |  |
-| 384 | SHA_NightsongsFate_OM_Shadowheart_AOM_OOM_COM_SFX_SpearAppear |  |
-| 385 | SCL_Drider_HarpersAndPlayersAmbush_DriderUnsheath |  |
-| 386 | TWN_Distillery_ResearchNotes_BookOpen_A |  |
-| 387 | MOO_MintharaFate_Torture_Torture_Start |  |
-| 388 | SHA_Displacer_Feet_F |  |
-| 389 | SCL_HarperScouts_SC_Creature_Grab_B_002 |  |
-| 390 | MOO_Assault_TentaclelessJump_Land_B |  |
-| 391 | HAV_TakingIsobel_FollowUpSaved_PhotoMove_A |  |
-| 392 | MOO_MintharaFate_Torture_MintharaPain | 554948999, 345178143, 1038453937, 766920692, 808819416, 501357262, 860056165, 903859119, 221488565, 575868485, 278432282, 39795976 |
-| 393 | MOO_KethericHound_Hound_SwA_BallGrab |  |
-| 394 | HAV_HalsinQuest_Portal_Start |  |
-| 395 | SHA_Nightsong_CINE_NightsongsFlight_NS_Wings4 |  |
-| 396 | HAV_LastLightOx002_FLY_SingleHoof_J |  |
-| 397 | SCL_HarperScouts_PostCombat_HarperScout_000_MapGive |  |
-| 398 | SCL_EntryPoint_Underdark_DoorOpenClose_C |  |
-| 399 | HAV_TakingIsobel_FollowUpSaved_Lantern_A |  |
-| 400 | MOO_Assault_BossFightIntro_KethericSFX_Full |  |
-| 401 | TWN_Tollhouse_Face_Obedience_4 |  |
-| 402 | SHA_PathOfDarknessTrial_StatueConfirm |  |
-| 403 | SHA_Necromancer_Barricade_Fire1 |  |
-| 404 | SCL_HarperScouts_SC_Rumble_A |  |
+| 377 | TWN_MarchingArmy_Arrest_ArmyCamp | 320081565 |
+| 378 | INT_EmperorRevealed_WokenUpAtNight_SCO_GithFootstepsB | 967498874 |
+| 379 | HAV_Cat_Feet_C | 710440396 |
+| 380 | CRE_ChainOfCommand_CaptainSpeaksToTemplar_JewelGrab | 261052813 |
+| 381 | TWN_ArabellasPowers_TownIntroduction_ShadowRise2 | 713265362 |
+| 382 | HAV_Siege_Outro_ChildrenWeeps | 777515270 |
+| 383 | SHA_PathOfDarknessTrial_BloodSpill | 444665401 |
+| 384 | SHA_NightsongsFate_OM_Shadowheart_AOM_OOM_COM_SFX_SpearAppear | 127397001 |
+| 385 | SCL_Drider_HarpersAndPlayersAmbush_DriderUnsheath | 815932651 |
+| 386 | TWN_Distillery_ResearchNotes_BookOpen_A | 712579583 |
+| 387 | MOO_MintharaFate_Torture_Torture_Start | 449138713, 858419096 |
+| 388 | SHA_Displacer_Feet_F | 608686009 |
+| 389 | SCL_HarperScouts_SC_Creature_Grab_B_002 | 857348321 |
+| 390 | MOO_Assault_TentaclelessJump_Land_B | 236064321 |
+| 391 | HAV_TakingIsobel_FollowUpSaved_PhotoMove_A | 925909763 |
+| 392 | MOO_MintharaFate_Torture_MintharaPain | 860056165, 575868485, 278432282, 808819416, 501357262, 554948999, 345178143, 39795976, 221488565, 1038453937, 903859119, 766920692 |
+| 393 | MOO_KethericHound_Hound_SwA_BallGrab | 10332578 |
+| 394 | HAV_HalsinQuest_Portal_Start | 13150957, 130657727 |
+| 395 | SHA_Nightsong_CINE_NightsongsFlight_NS_Wings4 | 358940712 |
+| 396 | HAV_LastLightOx002_FLY_SingleHoof_J | 875387567 |
+| 397 | SCL_HarperScouts_PostCombat_HarperScout_000_MapGive | 1056005956 |
+| 398 | SCL_EntryPoint_Underdark_DoorOpenClose_C | 169421380, 111683977 |
+| 399 | HAV_TakingIsobel_FollowUpSaved_Lantern_A | 232975836 |
+| 400 | MOO_Assault_BossFightIntro_KethericSFX_Full | 141765053 |
+| 401 | TWN_Tollhouse_Face_Obedience_4 | 340922731 |
+| 402 | SHA_PathOfDarknessTrial_StatueConfirm | 1005392429 |
+| 403 | SHA_Necromancer_Barricade_Fire1 | 425203420 |
+| 404 | SCL_HarperScouts_SC_Rumble_A | 1067666471 |
 | 405 | HAV_LastLightOx002_Mix_Intro |  |
-| 406 | SHA_Necromancer_Barricade_Fire4 |  |
-| 407 | MOO_Executioner_D |  |
-| 408 | HAV_LastLightOx000_Vox_B |  |
-| 409 | SCL_Drider_Caravan_HalfOrcCaster_DriderLantern_Chat |  |
-| 410 | MOO_KethericHound_Hound_SwA_FoodGrab |  |
-| 411 | CRE_General_VlaakithPortrait_Paint1 |  |
-| 412 | SHA_NightsongPrison_NecroAndNightsong_HandsLoopStop |  |
-| 413 | SCL_Drider_HarpersAndPlayersAmbush_DriderSteps_7 |  |
-| 414 | TWN_CentralSquare_SharAltar_Grab_Dagger_New_B |  |
-| 415 | COL_EntranceDoor_Stinger |  |
-| 416 | SHA_Nightsong_CINE_NightsongsFlight_NS_Wings7 |  |
-| 417 | MOO_Assault_TentaclelessJump_Land_A |  |
-| 418 | TWN_ArabellasPowers_TownIntroduction_ShadowStab2 |  |
-| 419 | MOO_Executioner_H |  |
-| 420 | CRE_RooftopEagles_SWA_Feet_1 |  |
-| 421 | INT_GithyankiAmbush_ArriveIntermezzo_NightsongIsobelHug |  |
-| 422 | SHA_Orthon_TrespassLair_CrossbowMoves_J |  |
-| 423 | HAV_Siege_Outro_ConcScuffs |  |
-| 424 | INT_MeanwhileInTheCity_ConcDryRun | 446935253, 586125582, 632239951, 432696097, 1067930164 |
-| 425 | INT_EmperorRevealed_EmperorDies_Weakened_A |  |
-| 426 | HAV_LastLightOx002_FLY_SingleHoof_F |  |
-| 427 | HAV_Jaheira_WineCupDown_D |  |
-| 428 | SHA_Necromancer_Chosen_FleshGolemReaction_E |  |
-| 429 | SCL_Drider_HarperRanger_001_AfterAmbush_HandLantern_1 |  |
-| 430 | HAV_LastLightOx002_ItemIntoPocket |  |
-| 431 | INT_GithyankiAmbush_ArriveIntermezzo_CityAtmos_Stop |  |
-| 432 | SHA_OrthonBed_Dead_Spell_Stop_Loop_A |  |
-| 433 | HAV_LastLightOx000_IdleFeet_B |  |
-| 434 | MOO_KitchenFight_GnollMaster_Hand_gift |  |
-| 435 | CRE_RooftopEagles_SWA_SecondaryEagle_Wings_3 |  |
-| 436 | SHA_NightsongsFate_OM_Shadowheart_AOM_OOM_COM_Amb_Dom_Stop |  |
-| 437 | SCL_Drider_HarperRanger_001_AfterAmbush_BowDraw_1B |  |
-| 438 | SHA_Orthon_TrespassLair_NessaDisplacerBeast_D |  |
-| 439 | INT_EmperorRevealed_EmperorDies_StepForward |  |
-| 440 | CRE_WeaponsPuzzle_GlassWindow_A |  |
-| 441 | SCL_ServantOfTheRaven_Memories_Book_Drop |  |
-| 442 | SCL_OliversDiary_OliverShadow_SceneExit_A |  |
-| 443 | SCL_Hyena_H_Fly |  |
-| 444 | HAV_Siege_Intro_GhoulWings |  |
-| 445 | SCL_Drider_HarpersAndPlayersAmbush_WeaponsUnsheath |  |
-| 446 | SHA_Nightsong_CINE_NightsongsFlight_NS_Fly5 |  |
-| 447 | MOO_Assault_Jaheira_DrawSword_New |  |
-| 448 | HAV_LastLightOx002_FLY_Hooves_F_B |  |
-| 449 | SHA_NightsongsFate_OM_Shadowheart_AOM_OOM_COM_LodgedSpearHitGround |  |
-| 450 | TWN_Tollhouse_Face_Obedience_1 |  |
-| 451 | SCL_ServantOfTheRaven_ShadarKai_Wing3 |  |
-| 452 | SHA_Nightsong_CINE_NightsongsFlight_NS_Passby1 |  |
-| 453 | SHA_NightsongPrison_OM_Shadowheart_COM_SharIntro |  |
-| 454 | MOO_CatBusiness_CatFeet_L |  |
-| 455 | SHA_ObjectOfDarknessTrial_CutWrist3 |  |
-| 456 | CRE_RooftopEagles_SWA_SecondaryEagle_Feet_5 |  |
-| 457 | HAV_Tieflingsurvivors_Weaponsmith_Forging_Loop_Meregon |  |
-| 458 | SCL_HarperScouts_PostCombat_HarperScout_000_MapTake |  |
-| 459 | TWN_ArabellasPowers_TownIntroduction_Vines2 |  |
-| 460 | TWN_Tollhouse_Face_Greed_Mouth_11 |  |
-| 461 | SHA_NightsongsFate_OM_Shadowheart_AOM_OOM_COM_ShaDarkVisionEnvelope |  |
+| 406 | SHA_Necromancer_Barricade_Fire4 | 286781485 |
+| 407 | MOO_Executioner_D | 866551358 |
+| 408 | HAV_LastLightOx000_Vox_B | 312761688 |
+| 409 | SCL_Drider_Caravan_HalfOrcCaster_DriderLantern_Chat | 1049749736 |
+| 410 | MOO_KethericHound_Hound_SwA_FoodGrab | 1011615914 |
+| 411 | CRE_General_VlaakithPortrait_Paint1 | 64904979 |
+| 412 | SHA_NightsongPrison_NecroAndNightsong_HandsLoopStop | 31932757 |
+| 413 | SCL_Drider_HarpersAndPlayersAmbush_DriderSteps_7 | 71813548 |
+| 414 | TWN_CentralSquare_SharAltar_Grab_Dagger_New_B | 450085340 |
+| 415 | COL_EntranceDoor_Stinger | 157658351 |
+| 416 | SHA_Nightsong_CINE_NightsongsFlight_NS_Wings7 | 833162892 |
+| 417 | MOO_Assault_TentaclelessJump_Land_A | 639384478 |
+| 418 | TWN_ArabellasPowers_TownIntroduction_ShadowStab2 | 576949958 |
+| 419 | MOO_Executioner_H | 838964986 |
+| 420 | CRE_RooftopEagles_SWA_Feet_1 | 722291396 |
+| 421 | INT_GithyankiAmbush_ArriveIntermezzo_NightsongIsobelHug | 731692633 |
+| 422 | SHA_Orthon_TrespassLair_CrossbowMoves_J | 140294278 |
+| 423 | HAV_Siege_Outro_ConcScuffs | 643846131 |
+| 424 | INT_MeanwhileInTheCity_ConcDryRun | 446935253, 1067930164, 432696097, 586125582, 632239951 |
+| 425 | INT_EmperorRevealed_EmperorDies_Weakened_A | 22051818 |
+| 426 | HAV_LastLightOx002_FLY_SingleHoof_F | 295924809 |
+| 427 | HAV_Jaheira_WineCupDown_D | 713215383 |
+| 428 | SHA_Necromancer_Chosen_FleshGolemReaction_E | 862441618 |
+| 429 | SCL_Drider_HarperRanger_001_AfterAmbush_HandLantern_1 | 236823177 |
+| 430 | HAV_LastLightOx002_ItemIntoPocket | 296182219 |
+| 431 | INT_GithyankiAmbush_ArriveIntermezzo_CityAtmos_Stop | 119722933, 323706724 |
+| 432 | SHA_OrthonBed_Dead_Spell_Stop_Loop_A | 1037179799 |
+| 433 | HAV_LastLightOx000_IdleFeet_B | 623271654 |
+| 434 | MOO_KitchenFight_GnollMaster_Hand_gift | 917172787 |
+| 435 | CRE_RooftopEagles_SWA_SecondaryEagle_Wings_3 | 358401657 |
+| 436 | SHA_NightsongsFate_OM_Shadowheart_AOM_OOM_COM_Amb_Dom_Stop | 1055305590, 236441274, 154157506 |
+| 437 | SCL_Drider_HarperRanger_001_AfterAmbush_BowDraw_1B | 333937313 |
+| 438 | SHA_Orthon_TrespassLair_NessaDisplacerBeast_D | 687065423 |
+| 439 | INT_EmperorRevealed_EmperorDies_StepForward | 44598215 |
+| 440 | CRE_WeaponsPuzzle_GlassWindow_A | 916284537 |
+| 441 | SCL_ServantOfTheRaven_Memories_Book_Drop | 382394882 |
+| 442 | SCL_OliversDiary_OliverShadow_SceneExit_A | 557595014 |
+| 443 | SCL_Hyena_H_Fly | 885200458 |
+| 444 | HAV_Siege_Intro_GhoulWings | 325555683 |
+| 445 | SCL_Drider_HarpersAndPlayersAmbush_WeaponsUnsheath | 294719552 |
+| 446 | SHA_Nightsong_CINE_NightsongsFlight_NS_Fly5 | 995631527 |
+| 447 | MOO_Assault_Jaheira_DrawSword_New | 713559142 |
+| 448 | HAV_LastLightOx002_FLY_Hooves_F_B | 341768309 |
+| 449 | SHA_NightsongsFate_OM_Shadowheart_AOM_OOM_COM_LodgedSpearHitGround | 408741091 |
+| 450 | TWN_Tollhouse_Face_Obedience_1 | 599547543 |
+| 451 | SCL_ServantOfTheRaven_ShadarKai_Wing3 | 936253871 |
+| 452 | SHA_Nightsong_CINE_NightsongsFlight_NS_Passby1 | 523923121 |
+| 453 | SHA_NightsongPrison_OM_Shadowheart_COM_SharIntro | 508795295 |
+| 454 | MOO_CatBusiness_CatFeet_L | 360183287 |
+| 455 | SHA_ObjectOfDarknessTrial_CutWrist3 | 343742709 |
+| 456 | CRE_RooftopEagles_SWA_SecondaryEagle_Feet_5 | 102483958 |
+| 457 | HAV_Tieflingsurvivors_Weaponsmith_Forging_Loop_Meregon | 77921960 |
+| 458 | SCL_HarperScouts_PostCombat_HarperScout_000_MapTake | 804761215 |
+| 459 | TWN_ArabellasPowers_TownIntroduction_Vines2 | 318315220 |
+| 460 | TWN_Tollhouse_Face_Greed_Mouth_11 | 776707330 |
+| 461 | SHA_NightsongsFate_OM_Shadowheart_AOM_OOM_COM_ShaDarkVisionEnvelope | 748323982 |
 | 462 | SCL_Pixie_InsideLantern_Intro |  |
-| 463 | SHA_Necromancer_Chosen_FleshGolemReaction_D |  |
-| 464 | MOO_WallTentacle_Tentacle_Q |  |
-| 465 | MOO_KitchenFight_GnollMaster_ArmorFoley_Movement |  |
-| 466 | SHA_LastJusticiar_JusticiarAppears_Foley_G |  |
-| 467 | HAV_LastLightOx002_FLY_SingleHoof_M |  |
-| 468 | SCL_DriderCaravan_GoblinMelee_001_Checkpoint_Goblin_Footsteps_2D |  |
-| 469 | CRE_RooftopEagles_SWA_SecondaryEagle_Vox_1 |  |
-| 470 | MOO_Assault_TentaclelessJump_PulsatingVeins_C |  |
-| 471 | HAV_LoneLover_Reunited_GivePaper |  |
-| 472 | HAV_LastLightOx002_FLY_SingleHoof_C |  |
-| 473 | HAV_ProdigyLament_Reunion_CoinStash |  |
-| 474 | COL_WyllDeath_OM_Wyll_COM_WyllVox |  |
-| 475 | SHA_Displacer_TailWhoosh_B |  |
-| 476 | HAV_LastLightOx002_WALLA_OxVocals_G |  |
-| 477 | MOO_Execution_CombatInterruption_A |  |
-| 478 | TWN_ArabellasPowers_TownIntroduction_ShadowStab1 |  |
-| 479 | MOO_KethericHound_Hound_SwA_StrokeDog |  |
-| 480 | SCL_HarperScouts_SC_Creature_Grab_B_001 |  |
-| 481 | MOO_Executioner_I_1 |  |
-| 482 | SCE_IsobelNightsongReunion_Swing |  |
-| 483 | SHA_Displacer_Feet_D |  |
-| 484 | SCL_OliverShadow_Acceptance_A |  |
-| 485 | MOO_EntranceCheckpoint_FLY_G |  |
-| 486 | SCL_ServantOfTheRaven_Memories_Stab_1 |  |
-| 487 | HAV_LastLightOx002_FLY_Hooves_F |  |
-| 488 | CRE_RooftopEagles_SWA_Vox_1 |  |
-| 489 | HAV_EnteringHaven_TadpoleCheckpoint_Fire_Stop |  |
-| 490 | SCL_Drider_CaravanStart_Drider2D_BodyFLY |  |
-| 491 | TWN_ArabellasPowers_TownIntroduction_Part_5_BG_Shadows_New_C |  |
-| 492 | SHA_Nightsong_CINE_NightsongsFlight_NS_Fly11 |  |
-| 493 | SCL_Drider_HarperRanger_001_AfterAmbush_HandLantern_3 |  |
-| 494 | SCL_Pixie_InsideLantern_LanternSmash |  |
-| 495 | SCL_Drider_Caravan_HalfOrcCaster_Success_DriderBodyStep |  |
-| 496 | MOO_Assault_TentaclelessJump_PulsatingLoop_Stop |  |
-| 497 | SHA_Nightsong_CINE_NightsongsFlight_NS_Wings8 |  |
-| 498 | CRE_WeaponsPuzzle_GlassWindow_Torch | 927185032, 291814014, 853812252, 77889601 |
-| 499 | SHA_Orthon_TrespassLair_Feet_G |  |
-| 500 | MOO_Assault_BossFightIntro_InfernalBoxReturn |  |
-| 501 | HAV_LastLightOx002_WALLA_OxVocals_H |  |
-| 502 | TWN_Tollhouse_Face_Greed_Mouth_17 |  |
-| 503 | SCL_PixieBell_FlutteringMO |  |
-| 504 | SHA_NightsongsFate_OM_Shadowheart_AOM_OOM_COM_SFX_SpearInspect |  |
-| 505 | SCL_Drider_CINE_CaravanIntro_4 |  |
-| 506 | SHA_Nightsong_CINE_NightsongsFlight_NsShine_Stop |  |
-| 507 | TWN_Tollhouse_Face_Obedience_2 |  |
-| 508 | SHA_Orthon_TrespassLair_CrossbowMoves_I |  |
+| 463 | SHA_Necromancer_Chosen_FleshGolemReaction_D | 606979018 |
+| 464 | MOO_WallTentacle_Tentacle_Q | 787447021 |
+| 465 | MOO_KitchenFight_GnollMaster_ArmorFoley_Movement | 595910333, 809590096, 489424889, 322669646, 695811363, 643791564, 1072105395, 949156946, 1002488886, 350855202, 99073319, 621043379, 790036300, 393554476, 381432852, 71508035, 308170329, 21072033, 418974327, 292928961, 750655146, 162610218, 145500969, 10504568, 146403445, 903848848, 857576469, 73260670, 507505827, 639426847, 917526395, 900693544, 403942146, 857362169, 147656598, 675766178, 599395948, 364694971, 1067413387, 519738939, 50798309, 771339418, 403725214, 403814313, 987273329, 204213246, 905667003, 640897466, 48374739, 370612147, 959331646, 351426400, 885976643, 456489039, 962257472, 293002302, 1002810201, 344995907, 339564227, 161353299, 809167809, 125428981, 1072739233, 51131789, 969384609, 494031858, 505637281, 340408092, 478647582, 302766619, 774877454, 256616101, 246246109, 828469600, 975879627, 634959939, 1034104503, 189843071, 886505457, 777276647, 613980160, 402791891, 508586753, 390725988, 802451419, 174755964, 60974807, 279249238, 759170107, 59471658, 436968096, 527944735, 1065695515, 457558034, 1072020455, 397880195, 476969624, 522216880, 757422211, 312105807, 819208178, 1013769267, 1000667439, 643992269, 1050210356, 847953518, 67737244, 621362047, 688283974, 638014676, 921880300, 365418255, 1050004665, 108456892, 521745760, 669722827, 256096385, 632675506, 753640489, 308233533, 959001886, 874260198, 599965387, 493344364, 611501527, 558313508, 1041880253, 970074302, 957947733, 804089253, 5438456, 857605562, 1043364303, 1030407004, 497072700, 16303902, 445754117, 233329611, 139192750, 393888480, 303007122, 696179853, 891225398, 878345563, 135775211, 977548700, 859574056, 966005150, 73284746, 416208796, 300907399, 500045232, 147850812, 132643324, 266287490, 893652778, 579173444, 670425772, 673218552, 583640767, 1047648541, 335036759, 998983211, 707833702, 52780594, 143575061, 793747621, 1059381439, 461685989, 913243326, 272649637, 504626553, 141021538, 1066406713, 552680517, 531131180, 444949572, 960658689, 601307042, 66487786, 180520595, 29181578, 137298178, 230758377, 765157404, 570909320, 995356713, 81969382, 466963441, 340077578, 886570459, 415223309, 167236588 |
+| 466 | SHA_LastJusticiar_JusticiarAppears_Foley_G | 21637410 |
+| 467 | HAV_LastLightOx002_FLY_SingleHoof_M | 477044764 |
+| 468 | SCL_DriderCaravan_GoblinMelee_001_Checkpoint_Goblin_Footsteps_2D | 531036509 |
+| 469 | CRE_RooftopEagles_SWA_SecondaryEagle_Vox_1 | 1009666036 |
+| 470 | MOO_Assault_TentaclelessJump_PulsatingVeins_C | 948608439 |
+| 471 | HAV_LoneLover_Reunited_GivePaper | 177825752 |
+| 472 | HAV_LastLightOx002_FLY_SingleHoof_C | 833002506 |
+| 473 | HAV_ProdigyLament_Reunion_CoinStash | 566689778 |
+| 474 | COL_WyllDeath_OM_Wyll_COM_WyllVox | 557328726 |
+| 475 | SHA_Displacer_TailWhoosh_B | 613845965 |
+| 476 | HAV_LastLightOx002_WALLA_OxVocals_G | 155502723 |
+| 477 | MOO_Execution_CombatInterruption_A | 411898002 |
+| 478 | TWN_ArabellasPowers_TownIntroduction_ShadowStab1 | 807900845 |
+| 479 | MOO_KethericHound_Hound_SwA_StrokeDog | 360945468 |
+| 480 | SCL_HarperScouts_SC_Creature_Grab_B_001 | 51459246 |
+| 481 | MOO_Executioner_I_1 | 196537347 |
+| 482 | SCE_IsobelNightsongReunion_Swing | 714345241 |
+| 483 | SHA_Displacer_Feet_D | 546226210 |
+| 484 | SCL_OliverShadow_Acceptance_A | 823337000 |
+| 485 | MOO_EntranceCheckpoint_FLY_G | 999172780 |
+| 486 | SCL_ServantOfTheRaven_Memories_Stab_1 | 217567321 |
+| 487 | HAV_LastLightOx002_FLY_Hooves_F | 575406315 |
+| 488 | CRE_RooftopEagles_SWA_Vox_1 | 433676395 |
+| 489 | HAV_EnteringHaven_TadpoleCheckpoint_Fire_Stop | 658161730 |
+| 490 | SCL_Drider_CaravanStart_Drider2D_BodyFLY | 711593621, 828389089, 371011579 |
+| 491 | TWN_ArabellasPowers_TownIntroduction_Part_5_BG_Shadows_New_C | 688437567 |
+| 492 | SHA_Nightsong_CINE_NightsongsFlight_NS_Fly11 | 289925010 |
+| 493 | SCL_Drider_HarperRanger_001_AfterAmbush_HandLantern_3 | 665210841 |
+| 494 | SCL_Pixie_InsideLantern_LanternSmash | 750531204 |
+| 495 | SCL_Drider_Caravan_HalfOrcCaster_Success_DriderBodyStep | 117133035 |
+| 496 | MOO_Assault_TentaclelessJump_PulsatingLoop_Stop | 297323574, 510110927, 744265368 |
+| 497 | SHA_Nightsong_CINE_NightsongsFlight_NS_Wings8 | 1036192748 |
+| 498 | CRE_WeaponsPuzzle_GlassWindow_Torch | 77889601, 927185032, 291814014, 853812252 |
+| 499 | SHA_Orthon_TrespassLair_Feet_G | 466032612 |
+| 500 | MOO_Assault_BossFightIntro_InfernalBoxReturn | 653972357 |
+| 501 | HAV_LastLightOx002_WALLA_OxVocals_H | 879430903 |
+| 502 | TWN_Tollhouse_Face_Greed_Mouth_17 | 74709628 |
+| 503 | SCL_PixieBell_FlutteringMO | 221167332 |
+| 504 | SHA_NightsongsFate_OM_Shadowheart_AOM_OOM_COM_SFX_SpearInspect | 476057063 |
+| 505 | SCL_Drider_CINE_CaravanIntro_4 | 156954579 |
+| 506 | SHA_Nightsong_CINE_NightsongsFlight_NsShine_Stop | 311171742 |
+| 507 | TWN_Tollhouse_Face_Obedience_2 | 266509327 |
+| 508 | SHA_Orthon_TrespassLair_CrossbowMoves_I | 49708214 |
 | 509 | HAV_MolsDeal_Lanceboard_ThreeWay_Mix_Outro_MuteFootsteps |  |
-| 510 | SHA_AcademyAltar_I |  |
-| 511 | MOO_KitchenFight_GnollMaster_Vox8 |  |
-| 512 | SHA_LastJusticiar_RatsNegotiate_3 |  |
-| 513 | SCL_ServantOfTheRaven_Memories_RemoveDagger_2 |  |
-| 514 | CRE_ChainOfCommand_CultistsCapture_GnomeStumble |  |
-| 515 | SHA_Nightsong_CINE_NightsongsFlight_NS_Wings11 |  |
-| 516 | SCL_Drider_HarperRanger_001_AfterAmbush_BowLower_3 |  |
-| 517 | TWN_Tollhouse_TollhouseMaster_FirstConsume_FX |  |
-| 518 | MOO_WallTentacle_Tentacle_O |  |
-| 519 | HAV_Jaheira_WineSlosh_A |  |
-| 520 | SCL_Drider_HarpersAndPlayersAmbush_DriderSteps_17 |  |
-| 521 | HAV_WrootRequest_UnfortunateGnome_BodyFall_A |  |
-| 522 | SHA_NightsongsFate_OM_Shadowheart_AOM_OOM_COM_SFX_ShaDarkVisionFade |  |
-| 523 | TWN_CentralSquare_SharAltar_Grab_Dagger_New |  |
-| 524 | SHA_Nightsong_CINE_NightsongsFlight_NS_Fly4 |  |
-| 525 | SHA_NightsongsFate_OM_Shadowheart_AOM_OOM_COM_Dome_Ambience |  |
-| 526 | MOO_InfernalVendor_Bite_A |  |
-| 527 | CRE_Lance_Disarm_HolyAura_Loop_Stop |  |
-| 528 | SHA_Orthon_TrespassLair_AxeOutOfHead |  |
-| 529 | HAV_TakingIsobel_FollowUpSaved_SpellWhole |  |
-| 530 | HAV_MolsDeal_Lanceboard_ThreeWay_TableBump |  |
-| 531 | CRE_BloodOfLathander_MaceAuraSparks_Loop_Stop |  |
-| 532 | CRE_RooftopEagles_SWA_Eating_1 |  |
-| 533 | SHA_LastJusticiar_JusticiarAppears_Foley_E |  |
-| 534 | SCL_Drider_HarperRanger_001_AfterAmbush_LanternFlicker_3 |  |
+| 510 | SHA_AcademyAltar_I | 393019775 |
+| 511 | MOO_KitchenFight_GnollMaster_Vox8 | 826361916 |
+| 512 | SHA_LastJusticiar_RatsNegotiate_3 | 790043739 |
+| 513 | SCL_ServantOfTheRaven_Memories_RemoveDagger_2 | 877213563 |
+| 514 | CRE_ChainOfCommand_CultistsCapture_GnomeStumble | 931266626 |
+| 515 | SHA_Nightsong_CINE_NightsongsFlight_NS_Wings11 | 716886307 |
+| 516 | SCL_Drider_HarperRanger_001_AfterAmbush_BowLower_3 | 452737573 |
+| 517 | TWN_Tollhouse_TollhouseMaster_FirstConsume_FX | 956634151, 377258696 |
+| 518 | MOO_WallTentacle_Tentacle_O | 419632056 |
+| 519 | HAV_Jaheira_WineSlosh_A | 284054516 |
+| 520 | SCL_Drider_HarpersAndPlayersAmbush_DriderSteps_17 | 170237205 |
+| 521 | HAV_WrootRequest_UnfortunateGnome_BodyFall_A | 667681453 |
+| 522 | SHA_NightsongsFate_OM_Shadowheart_AOM_OOM_COM_SFX_ShaDarkVisionFade | 813949912 |
+| 523 | TWN_CentralSquare_SharAltar_Grab_Dagger_New | 450085340 |
+| 524 | SHA_Nightsong_CINE_NightsongsFlight_NS_Fly4 | 299341017 |
+| 525 | SHA_NightsongsFate_OM_Shadowheart_AOM_OOM_COM_Dome_Ambience | 1055305590, 236441274, 154157506 |
+| 526 | MOO_InfernalVendor_Bite_A | 58193737 |
+| 527 | CRE_Lance_Disarm_HolyAura_Loop_Stop | 619083890 |
+| 528 | SHA_Orthon_TrespassLair_AxeOutOfHead | 690586052 |
+| 529 | HAV_TakingIsobel_FollowUpSaved_SpellWhole | 858191063 |
+| 530 | HAV_MolsDeal_Lanceboard_ThreeWay_TableBump | 628638022 |
+| 531 | CRE_BloodOfLathander_MaceAuraSparks_Loop_Stop | 943618855 |
+| 532 | CRE_RooftopEagles_SWA_Eating_1 | 470370142 |
+| 533 | SHA_LastJusticiar_JusticiarAppears_Foley_E | 380483805 |
+| 534 | SCL_Drider_HarperRanger_001_AfterAmbush_LanternFlicker_3 | 410781320 |
 | 535 | SCL_HarperScouts_ShadowCreatures_AMB_On |  |
-| 536 | CRE_Lance_Disarm_MaceAuraSparks_Loop_Stop |  |
-| 537 | TWN_MizorasCapture_OM_Wyll_AOM_OOM_MizoraAppear |  |
-| 538 | SCL_ServantOfTheRaven_ShadarKai_WingFlaps | 730191453, 273891785, 448986676, 936253871, 387140381, 487615136, 319420086, 114105506, 249271317, 100456483 |
-| 539 | MOO_WallTentacle_Tentacle_A_End |  |
-| 540 | HAV_ProdigyLament_Reunion_CoinGive |  |
-| 541 | CRE_YouthTraining_GithBoy_Book_Player_Body |  |
-| 542 | CRE_AstralPrison_DaisyCaveEntrance_ShimmeringBarrierLoop_Stop |  |
-| 543 | CRE_YouthTraining_Teacher_DaggerDraw |  |
-| 544 | SHA_SpiderMeatHunk_MeatTearOff_B |  |
-| 545 | HAV_Siege_Intro_WideShotStart |  |
-| 546 | COL_WyllDeath_OM_Wyll_COM_Hellish_Impact_A |  |
-| 547 | MOO_KitchenFight_GnollMaster_Vox4 |  |
-| 548 | SHA_Orthon_TrespassLair_Feet_E |  |
-| 549 | COL_WyllDeath_OM_Wyll_COM_BurningTransform |  |
-| 550 | HAV_Cat_Feet_A |  |
-| 551 | CRE_RooftopEagles_SWA_Eating_2 |  |
-| 552 | COL_WyllDeath_OM_Wyll_COM_Hellish_Impact_B |  |
-| 553 | INT_EmperorRevealed_WokenUpAtNight_SCO_InfernalBoxC |  |
+| 536 | CRE_Lance_Disarm_MaceAuraSparks_Loop_Stop | 570728514 |
+| 537 | TWN_MizorasCapture_OM_Wyll_AOM_OOM_MizoraAppear | 851047984 |
+| 538 | SCL_ServantOfTheRaven_ShadarKai_WingFlaps | 387140381, 100456483, 249271317, 730191453, 487615136, 936253871, 319420086, 114105506, 448986676, 273891785 |
+| 539 | MOO_WallTentacle_Tentacle_A_End | 218288493 |
+| 540 | HAV_ProdigyLament_Reunion_CoinGive | 603309977 |
+| 541 | CRE_YouthTraining_GithBoy_Book_Player_Body | 936397220 |
+| 542 | CRE_AstralPrison_DaisyCaveEntrance_ShimmeringBarrierLoop_Stop | 58476400 |
+| 543 | CRE_YouthTraining_Teacher_DaggerDraw | 437561324 |
+| 544 | SHA_SpiderMeatHunk_MeatTearOff_B | 588589391 |
+| 545 | HAV_Siege_Intro_WideShotStart | 829575630 |
+| 546 | COL_WyllDeath_OM_Wyll_COM_Hellish_Impact_A | 1033765660 |
+| 547 | MOO_KitchenFight_GnollMaster_Vox4 | 514316887 |
+| 548 | SHA_Orthon_TrespassLair_Feet_E | 726736251 |
+| 549 | COL_WyllDeath_OM_Wyll_COM_BurningTransform | 1034731285 |
+| 550 | HAV_Cat_Feet_A | 785512960 |
+| 551 | CRE_RooftopEagles_SWA_Eating_2 | 509115353 |
+| 552 | COL_WyllDeath_OM_Wyll_COM_Hellish_Impact_B | 275803675 |
+| 553 | INT_EmperorRevealed_WokenUpAtNight_SCO_InfernalBoxC | 162510119 |
 | 554 | SCL_EntryPoint_Underdark_Music_Start |  |
-| 555 | TWN_CentralSquare_PlaqueOfIntelligence_A |  |
-| 556 | TWN_MizorasCapture_Hologram_002_LoopStop |  |
-| 557 | CRE_MonasteryApproach_Bird_SWA_Voice_Screech | 520563813, 631985655, 355087328, 916691688 |
-| 558 | TWN_Tollhouse_Face_Regret_Mouth_4 |  |
-| 559 | HAV_ProdigyLament_Rolan_Drink_G_New |  |
-| 560 | HAV_TakingIsobel_FollowUpSaved_FingerSnap |  |
-| 561 | SCL_Pixie_InsideLantern_LanternTurn_B |  |
-| 562 | TWN_Tollhouse_Face_Greed_Skull_Flame_Stop |  |
-| 563 | HAV_EnteringHaven_TadpoleCheckpoint_Magic_Hand_Loop |  |
-| 564 | MOO_Assault_BossFightIntro_KethericSpell |  |
-| 565 | HAV_WrootRequest_UnfortunateGnome_BodyFall_B |  |
-| 566 | CRE_Lance_Disarm_GyroSpin_Loop |  |
-| 567 | SCL_Drider_Caravan_HalfOrcCaster_Fail |  |
-| 568 | SHA_OrthonBed_Dead_Spell_Loop_B |  |
-| 569 | SHA_PathOfDarknessTrial_DaggerCut_C |  |
-| 570 | COL_BrainReader_Memory_Raptured_StopMachine |  |
-| 571 | INT_GithyankiAmbush_ArriveIntermezzo_CampsiteSetup_D |  |
-| 572 | MOO_Assault_BossFightIntro_NightSongReveal_Impact |  |
-| 573 | MOO_Assault_BossFightIntro_KethericArmorGetUp_A |  |
-| 574 | MOO_EntranceCheckpoint_Drider_Lantern |  |
-| 575 | CRE_BloodOfLathander_TowerCrystalRaiseMech |  |
-| 576 | HAV_Cat_Feet_B |  |
-| 577 | CRE_AstralPrison_Entering_InfernalBox_New |  |
-| 578 | CRE_YouthTraining_Teacher_DaggerSpin |  |
-| 579 | TWN_CentralSquare_PlaqueOfWisdom_A |  |
+| 555 | TWN_CentralSquare_PlaqueOfIntelligence_A | 922566058 |
+| 556 | TWN_MizorasCapture_Hologram_002_LoopStop | 281566992 |
+| 557 | CRE_MonasteryApproach_Bird_SWA_Voice_Screech | 916691688, 520563813, 355087328, 631985655 |
+| 558 | TWN_Tollhouse_Face_Regret_Mouth_4 | 756246643 |
+| 559 | HAV_ProdigyLament_Rolan_Drink_G_New | 911944957 |
+| 560 | HAV_TakingIsobel_FollowUpSaved_FingerSnap | 599876436 |
+| 561 | SCL_Pixie_InsideLantern_LanternTurn_B | 634715201 |
+| 562 | TWN_Tollhouse_Face_Greed_Skull_Flame_Stop | 807591775 |
+| 563 | HAV_EnteringHaven_TadpoleCheckpoint_Magic_Hand_Loop | 463104996 |
+| 564 | MOO_Assault_BossFightIntro_KethericSpell | 105558339 |
+| 565 | HAV_WrootRequest_UnfortunateGnome_BodyFall_B | 706096829 |
+| 566 | CRE_Lance_Disarm_GyroSpin_Loop | 221935986 |
+| 567 | SCL_Drider_Caravan_HalfOrcCaster_Fail | 1057681510 |
+| 568 | SHA_OrthonBed_Dead_Spell_Loop_B | 659875200 |
+| 569 | SHA_PathOfDarknessTrial_DaggerCut_C | 868103597 |
+| 570 | COL_BrainReader_Memory_Raptured_StopMachine | 635728750 |
+| 571 | INT_GithyankiAmbush_ArriveIntermezzo_CampsiteSetup_D | 187193621 |
+| 572 | MOO_Assault_BossFightIntro_NightSongReveal_Impact | 212627474 |
+| 573 | MOO_Assault_BossFightIntro_KethericArmorGetUp_A | 346890029 |
+| 574 | MOO_EntranceCheckpoint_Drider_Lantern | 175911488 |
+| 575 | CRE_BloodOfLathander_TowerCrystalRaiseMech | 1023299527 |
+| 576 | HAV_Cat_Feet_B | 804115049 |
+| 577 | CRE_AstralPrison_Entering_InfernalBox_New | 568878167 |
+| 578 | CRE_YouthTraining_Teacher_DaggerSpin | 799697628 |
+| 579 | TWN_CentralSquare_PlaqueOfWisdom_A | 470894810 |
 | 580 | SHA_NightsongPrison_ArriveAtShadowfell_Arrival_UnmuteFLY |  |
-| 581 | SHA_OrthonBed_Dead_CorpseGape |  |
-| 582 | SHA_Mausoleum_CINE_DescendingIntoTemple_StatueFlash_B |  |
-| 583 | INT_GithyankiAmbush_ArriveIntermezzo_CampsiteSetup_G |  |
-| 584 | SCL_HarperScouts_PostCombat_HarperScout_000_MapTakeBack |  |
-| 585 | SHA_AcademyAltar_A |  |
-| 586 | CRE_GithInfirmary_Device_Explode | 508922310 |
-| 587 | SCL_Drider_CaravanStart_Drider2D_BackAwayFLY |  |
-| 588 | HAV_CursedFist_H |  |
-| 589 | TWN_Tollhouse_Face_Obedience_Skull_Flame_new |  |
-| 590 | SHA_LastJusticiar_RatsCalm_RatSqueak_I |  |
-| 591 | HAV_LastLightOx002_HeadStabA |  |
-| 592 | SCL_ServantOfTheRaven_Memories_Stab_2 |  |
-| 593 | SCL_Pixie_InsideLantern_Agony_B |  |
-| 594 | INT_GithyankiAmbush_ArriveIntermezzo_CampsiteSetup_H |  |
-| 595 | SHA_Nightsong_CINE_NightsongsFlight_NS_Fly10 |  |
-| 596 | SHA_Orthon_TrespassLair_MerregonMurder_B |  |
-| 597 | MOO_Assault_TentaclelessJump_PulsatingVeins_B |  |
-| 598 | SCL_Pixie_InsideLantern_BellRecieve |  |
+| 581 | SHA_OrthonBed_Dead_CorpseGape | 565281123 |
+| 582 | SHA_Mausoleum_CINE_DescendingIntoTemple_StatueFlash_B | 353263210 |
+| 583 | INT_GithyankiAmbush_ArriveIntermezzo_CampsiteSetup_G | 552871857 |
+| 584 | SCL_HarperScouts_PostCombat_HarperScout_000_MapTakeBack | 346258648 |
+| 585 | SHA_AcademyAltar_A | 339360528 |
+| 586 | CRE_GithInfirmary_Device_Explode | 163673784, 849557595, 508922310, 758512370, 534019090, 1068507139 |
+| 587 | SCL_Drider_CaravanStart_Drider2D_BackAwayFLY | 696071219 |
+| 588 | HAV_CursedFist_H | 40295579 |
+| 589 | TWN_Tollhouse_Face_Obedience_Skull_Flame_new | 807591775 |
+| 590 | SHA_LastJusticiar_RatsCalm_RatSqueak_I | 544187836 |
+| 591 | HAV_LastLightOx002_HeadStabA | 816226476 |
+| 592 | SCL_ServantOfTheRaven_Memories_Stab_2 | 428004078 |
+| 593 | SCL_Pixie_InsideLantern_Agony_B | 202069132 |
+| 594 | INT_GithyankiAmbush_ArriveIntermezzo_CampsiteSetup_H | 11846652 |
+| 595 | SHA_Nightsong_CINE_NightsongsFlight_NS_Fly10 | 823207833 |
+| 596 | SHA_Orthon_TrespassLair_MerregonMurder_B | 421748135 |
+| 597 | MOO_Assault_TentaclelessJump_PulsatingVeins_B | 902192409 |
+| 598 | SCL_Pixie_InsideLantern_BellRecieve | 945820386 |
 | 599 | CRE_GithInfirmary_Device_Tadpole_Vox_Stop |  |
-| 600 | SHA_PathOfDarknessTrial_ShadowheartArmour |  |
-| 601 | HAV_TakingIsobel_FollowUpSaved_Lantern_B |  |
-| 602 | SHA_PathOfDarknessTrial_StatueDeny |  |
-| 603 | SHA_Necromancer_GolemInvitation_FleshGolemReaction_F |  |
-| 604 | MOO_Assault_Jaheira_JaheiraDrawSword_2 |  |
-| 605 | COL_WyllDeath_OM_Wyll_AOM_OOM_WYLL_HELL |  |
-| 606 | SHA_Necromancer_Chosen_FleshGolemReaction_F |  |
-| 607 | CRE_RooftopEagles_SWA_Wings_12 |  |
-| 608 | CRE_ChainOfCommand_Captain_I |  |
-| 609 | SCL_Drider_HarperRanger_001_AfterAmbush_BowDraw_1 |  |
-| 610 | SHA_Necromancer_Chosen_FleshGolemReaction_B |  |
-| 611 | TWN_Tollhouse_Face_Cowardice_2 |  |
-| 612 | SHA_Orthon_TrespassLair_Feet_A |  |
-| 613 | TWN_Tollhouse_Face_Greed_Mouth_20 |  |
-| 614 | SHA_Necromancer_Chosen_BellRing |  |
-| 615 | CRE_AstralPrison_Entering_InfernalBox_BoxOpen |  |
+| 600 | SHA_PathOfDarknessTrial_ShadowheartArmour | 867261606 |
+| 601 | HAV_TakingIsobel_FollowUpSaved_Lantern_B | 743473077 |
+| 602 | SHA_PathOfDarknessTrial_StatueDeny | 846173766 |
+| 603 | SHA_Necromancer_GolemInvitation_FleshGolemReaction_F | 219854558 |
+| 604 | MOO_Assault_Jaheira_JaheiraDrawSword_2 | 34380259 |
+| 605 | COL_WyllDeath_OM_Wyll_AOM_OOM_WYLL_HELL | 454144665 |
+| 606 | SHA_Necromancer_Chosen_FleshGolemReaction_F | 1055433426 |
+| 607 | CRE_RooftopEagles_SWA_Wings_12 | 402529910 |
+| 608 | CRE_ChainOfCommand_Captain_I | 22134506 |
+| 609 | SCL_Drider_HarperRanger_001_AfterAmbush_BowDraw_1 | 244990422 |
+| 610 | SHA_Necromancer_Chosen_FleshGolemReaction_B | 564527479 |
+| 611 | TWN_Tollhouse_Face_Cowardice_2 | 871407137 |
+| 612 | SHA_Orthon_TrespassLair_Feet_A | 524622399 |
+| 613 | TWN_Tollhouse_Face_Greed_Mouth_20 | 961800290 |
+| 614 | SHA_Necromancer_Chosen_BellRing | 1001748983 |
+| 615 | CRE_AstralPrison_Entering_InfernalBox_BoxOpen | 749394935 |
 | 616 | SCL_HarperScouts_ShadowCreatures_Torches_Off |  |
-| 617 | MOO_Assault_TentaclelessJump_Land_H |  |
-| 618 | SHA_NightsongsFate_OM_Shadowheart_AOM_OOM_COM_SFXStingerBeforeSpearThrow |  |
-| 619 | SCL_Drider_CaravanAmbushed_B |  |
-| 620 | SCL_Hyena_F_Vox |  |
-| 621 | MOO_FlyingGhoul_J |  |
-| 622 | SHA_NightsongsFate_OM_Shadowheart_AOM_OOM_COM__SoulCageHandsDisappear |  |
-| 623 | SCL_ServantOfTheRaven_Raven_Caw_A |  |
-| 624 | HAV_LastLightOx002_HeadStabC |  |
-| 625 | MOO_Executioner_A |  |
-| 626 | HAV_LastLightOx000_Vox_A |  |
-| 627 | HAV_MolsDeal_Lanceboard_ThreeWay_ChessPieceFall |  |
-| 628 | HAV_LastLightOx002_FLY_Hooves_H |  |
-| 629 | HAV_LastLightOx002_FLY_SingleHoof_G |  |
-| 630 | SHA_Displacer_DisplacerBeast_Purr |  |
+| 617 | MOO_Assault_TentaclelessJump_Land_H | 109289102 |
+| 618 | SHA_NightsongsFate_OM_Shadowheart_AOM_OOM_COM_SFXStingerBeforeSpearThrow | 205540520 |
+| 619 | SCL_Drider_CaravanAmbushed_B | 396651603 |
+| 620 | SCL_Hyena_F_Vox | 683703867 |
+| 621 | MOO_FlyingGhoul_J | 518101095 |
+| 622 | SHA_NightsongsFate_OM_Shadowheart_AOM_OOM_COM__SoulCageHandsDisappear | 159105527 |
+| 623 | SCL_ServantOfTheRaven_Raven_Caw_A | 589218248 |
+| 624 | HAV_LastLightOx002_HeadStabC | 1003725420 |
+| 625 | MOO_Executioner_A | 425017533 |
+| 626 | HAV_LastLightOx000_Vox_A | 884308978 |
+| 627 | HAV_MolsDeal_Lanceboard_ThreeWay_ChessPieceFall | 186582166 |
+| 628 | HAV_LastLightOx002_FLY_Hooves_H | 149307427 |
+| 629 | HAV_LastLightOx002_FLY_SingleHoof_G | 813196768 |
+| 630 | SHA_Displacer_DisplacerBeast_Purr | 1006055982 |
 | 631 | SHA_NightsongPrison_ArriveAtShadowfell_Arrival_MuteMIX |  |
-| 632 | HAV_Jaheira_WineSlosh_B |  |
-| 633 | SCL_Drider_HarperRanger_001_AfterAmbush_BowDraw_3 |  |
-| 634 | SHA_DoublesEncounterTrial_BloodSpill_C |  |
-| 635 | CRE_RooftopEagles_SWA_Wings_5 |  |
-| 636 | MOO_CatBusiness_CatFeet_H |  |
-| 637 | HAV_CursedFist_C |  |
-| 638 | SHA_Displacer_Hiss |  |
-| 639 | HAV_Cat_PawLicks_A |  |
-| 640 | TWN_Tollhouse_TollhouseMaster_ThirdConsume_FLY_01 |  |
-| 641 | CRE_YouthTraining_Teacher_DaggerPrepare |  |
-| 642 | MOO_Assault_BossFightIntro_PlayerBlasted_A |  |
-| 643 | SHA_Displacer_Feet_A |  |
-| 644 | HAV_Siege_Intro_CurseGust |  |
+| 632 | HAV_Jaheira_WineSlosh_B | 463795768 |
+| 633 | SCL_Drider_HarperRanger_001_AfterAmbush_BowDraw_3 | 843851713 |
+| 634 | SHA_DoublesEncounterTrial_BloodSpill_C | 288380656 |
+| 635 | CRE_RooftopEagles_SWA_Wings_5 | 807936051 |
+| 636 | MOO_CatBusiness_CatFeet_H | 537095808 |
+| 637 | HAV_CursedFist_C | 479957249 |
+| 638 | SHA_Displacer_Hiss | 423408565 |
+| 639 | HAV_Cat_PawLicks_A | 70590527 |
+| 640 | TWN_Tollhouse_TollhouseMaster_ThirdConsume_FLY_01 | 300726421 |
+| 641 | CRE_YouthTraining_Teacher_DaggerPrepare | 1003079062 |
+| 642 | MOO_Assault_BossFightIntro_PlayerBlasted_A | 359184058 |
+| 643 | SHA_Displacer_Feet_A | 27882968 |
+| 644 | HAV_Siege_Intro_CurseGust | 1029841468 |
 | 645 | CRE_MonasteryApproach_Bird_SWA_Voice_CooChirp | 1011989729 |
-| 646 | SCL_ServantOfTheRaven_Memories_HandReward |  |
-| 647 | SCE_IsobelNightsongReunion_HelmetGrab |  |
+| 646 | SCL_ServantOfTheRaven_Memories_HandReward | 432033433 |
+| 647 | SCE_IsobelNightsongReunion_HelmetGrab | 148392833 |
 | 648 | SHA_NightsongPrison_CINE_EnterWater_UnmuteMIX |  |
-| 649 | HAV_HarperScouts_Harper_001_SwordStow |  |
-| 650 | CRE_RooftopEagles_SWA_Wings_1 |  |
-| 651 | CRE_Lance_Disarm_PortalActive_Loop_Stop |  |
-| 652 | SHA_ObjectOfDarknessTrial_Stow1 |  |
-| 653 | MOO_CatBusiness_CatFeet_C |  |
-| 654 | MOO_CatBusiness_CatHiss_A |  |
-| 655 | HAV_TakingIsobel_FollowUpSaved_SpellRise |  |
-| 656 | SHA_AcademyAltar_D |  |
-| 657 | HAV_Siege_Outro_Breathing |  |
-| 658 | CRE_GithInfirmary_Device_MindProbe_Loop_Stop |  |
-| 659 | SHA_NightsongPrison_NecroAndNightsong_SpellHandsA |  |
-| 660 | SCL_Drider_Caravan_HalfOrcCaster_MM_DriderBodySteps |  |
-| 661 | HAV_Siege_Intro_ShadowCurse | 192068570, 581839468, 443365209, 204464236 |
-| 662 | HAV_EnteringHaven_TadpoleCheckpoint_InfernalBox_Retrive |  |
-| 663 | SHA_NightsongPrison_NecroAndNightsong_SpellHandsB |  |
-| 664 | MOO_KitchenFight_GnollMaster_Bodyfall |  |
-| 665 | SHA_Displacer_RubDisplacer_A |  |
-| 666 | CRE_BloodOfLathander_GyroCrystalLaser_Loop |  |
-| 667 | MOO_Docks_GuardJumper_EerieWorms_B |  |
-| 668 | HAV_EnteringHaven_TadpoleCheckpoint_RetriveBottle_B |  |
-| 669 | SCL_OliversDiary_OliverShadow_WhooshMiss |  |
-| 670 | SHA_NightsongPrison_CINE_EnterWater_Feet |  |
-| 671 | COL_KethericShowdown_KethericIntro_Armor |  |
-| 672 | CRE_AstralPrison_DaisyCaveEntrance_ShimmeringBarrierLoop |  |
-| 673 | MOO_Assault_BossFightIntro_PlayerBlasted_B |  |
-| 674 | MOO_InfernalVendor_OM_Astarion_COM_PutsPotionAway_A_01 |  |
-| 675 | MOO_Executioner_I_2 |  |
-| 676 | HAV_Tieflingsurvivors_Weaponsmith_Forging_Stop |  |
-| 677 | SCL_ServantOfTheRaven_Memories_GrabDagger |  |
-| 678 | SHA_Necromancer_Chosen_BellDown |  |
-| 679 | HAV_LastLightOx002_SFX_Horror_A |  |
-| 680 | CRE_AstralPrison_Entering_InfernalBox_Blast |  |
-| 681 | SCL_Drider_CaravanStart_Goblin2D_AliveDragFLY |  |
-| 682 | MOO_Assault_Jaheira_Gen_Victory_EN_1_P |  |
-| 683 | COL_Morgue_Us_BrainLoop_Stop |  |
-| 684 | MOO_Assault_Jaheira_Gen_Victory_EN_3_P |  |
+| 649 | HAV_HarperScouts_Harper_001_SwordStow | 318956259 |
+| 650 | CRE_RooftopEagles_SWA_Wings_1 | 868140023 |
+| 651 | CRE_Lance_Disarm_PortalActive_Loop_Stop | 376074551 |
+| 652 | SHA_ObjectOfDarknessTrial_Stow1 | 154271535 |
+| 653 | MOO_CatBusiness_CatFeet_C | 518175964 |
+| 654 | MOO_CatBusiness_CatHiss_A | 601270016 |
+| 655 | HAV_TakingIsobel_FollowUpSaved_SpellRise | 156192356 |
+| 656 | SHA_AcademyAltar_D | 192277632 |
+| 657 | HAV_Siege_Outro_Breathing | 206497583 |
+| 658 | CRE_GithInfirmary_Device_MindProbe_Loop_Stop | 929695210 |
+| 659 | SHA_NightsongPrison_NecroAndNightsong_SpellHandsA | 1055737068 |
+| 660 | SCL_Drider_Caravan_HalfOrcCaster_MM_DriderBodySteps | 88795272 |
+| 661 | HAV_Siege_Intro_ShadowCurse | 443365209, 581839468, 204464236, 192068570 |
+| 662 | HAV_EnteringHaven_TadpoleCheckpoint_InfernalBox_Retrive | 198445719 |
+| 663 | SHA_NightsongPrison_NecroAndNightsong_SpellHandsB | 993693480 |
+| 664 | MOO_KitchenFight_GnollMaster_Bodyfall | 819343526 |
+| 665 | SHA_Displacer_RubDisplacer_A | 453801609 |
+| 666 | CRE_BloodOfLathander_GyroCrystalLaser_Loop | 347438300 |
+| 667 | MOO_Docks_GuardJumper_EerieWorms_B | 875962364 |
+| 668 | HAV_EnteringHaven_TadpoleCheckpoint_RetriveBottle_B | 722187336, 1051799030 |
+| 669 | SCL_OliversDiary_OliverShadow_WhooshMiss | 831464841 |
+| 670 | SHA_NightsongPrison_CINE_EnterWater_Feet | 88831996 |
+| 671 | COL_KethericShowdown_KethericIntro_Armor | 984656911 |
+| 672 | CRE_AstralPrison_DaisyCaveEntrance_ShimmeringBarrierLoop | 58476400 |
+| 673 | MOO_Assault_BossFightIntro_PlayerBlasted_B | 396721969 |
+| 674 | MOO_InfernalVendor_OM_Astarion_COM_PutsPotionAway_A_01 | 516365494 |
+| 675 | MOO_Executioner_I_2 | 560171465 |
+| 676 | HAV_Tieflingsurvivors_Weaponsmith_Forging_Stop | 77921960 |
+| 677 | SCL_ServantOfTheRaven_Memories_GrabDagger | 681224605 |
+| 678 | SHA_Necromancer_Chosen_BellDown | 631569165 |
+| 679 | HAV_LastLightOx002_SFX_Horror_A | 762906276 |
+| 680 | CRE_AstralPrison_Entering_InfernalBox_Blast | 62893410 |
+| 681 | SCL_Drider_CaravanStart_Goblin2D_AliveDragFLY | 405469664 |
+| 682 | MOO_Assault_Jaheira_Gen_Victory_EN_1_P | 692977273 |
+| 683 | COL_Morgue_Us_BrainLoop_Stop | 527599879 |
+| 684 | MOO_Assault_Jaheira_Gen_Victory_EN_3_P | 520588571 |
 | 685 | SCL_ServantOfTheRaven_ShadarKai_AggresiveWingsLoop | 31984375 |
-| 686 | SCL_Drider_CaravanStart_Drider2D_SwordDrawFLY | 153492957, 979547250 |
-| 687 | HAV_ProdigyLament_Hologram_HoloStart_A |  |
-| 688 | SCL_Drider_CaravanStart_Drider2D_FaceFLY |  |
-| 689 | SCL_ServantOfTheRaven_ShadarKai_Wing4 |  |
-| 690 | CRE_Lance_Disarm_TakeMaceFoley |  |
-| 691 | SHA_NightsongPrison_NecroAndNightsong_Scream |  |
-| 692 | SCL_Drider_CaravanStart_Drider3D_FeetFLY | 118426039, 415094892, 929989136, 886408461 |
-| 693 | TWN_Tollhouse_TollhouseMaster_SecondConsume_FLY_03 |  |
-| 694 | SHA_Orthon_CrossbowMoves_C |  |
-| 695 | SHA_LastJusticiar_JusticiarAppears_MiceBodyMorph |  |
-| 696 | HAV_WrootRequest_UnfortunateGnome_BodyFall_C |  |
-| 697 | CRE_YouthTraining_Teacher_DaggerPickup |  |
-| 698 | SHA_Displacer_RubDisplacer_B |  |
-| 699 | COL_MizorasRescue_Contract_Burns_A |  |
-| 700 | MOO_CatBusiness_CatPurr_A |  |
+| 686 | SCL_Drider_CaravanStart_Drider2D_SwordDrawFLY | 979547250, 153492957 |
+| 687 | HAV_ProdigyLament_Hologram_HoloStart_A | 167031570 |
+| 688 | SCL_Drider_CaravanStart_Drider2D_FaceFLY | 124176821, 1030696939 |
+| 689 | SCL_ServantOfTheRaven_ShadarKai_Wing4 | 100456483 |
+| 690 | CRE_Lance_Disarm_TakeMaceFoley | 943473773 |
+| 691 | SHA_NightsongPrison_NecroAndNightsong_Scream | 436505571 |
+| 692 | SCL_Drider_CaravanStart_Drider3D_FeetFLY | 886408461, 415094892, 929989136, 118426039 |
+| 693 | TWN_Tollhouse_TollhouseMaster_SecondConsume_FLY_03 | 454071588 |
+| 694 | SHA_Orthon_CrossbowMoves_C | 412541370 |
+| 695 | SHA_LastJusticiar_JusticiarAppears_MiceBodyMorph | 1014443725 |
+| 696 | HAV_WrootRequest_UnfortunateGnome_BodyFall_C | 75355913 |
+| 697 | CRE_YouthTraining_Teacher_DaggerPickup | 376939181 |
+| 698 | SHA_Displacer_RubDisplacer_B | 253420992 |
+| 699 | COL_MizorasRescue_Contract_Burns_A | 306794243 |
+| 700 | MOO_CatBusiness_CatPurr_A | 551519666 |
 | 701 | SCL_Pixie_InsideLantern_Outro |  |
-| 702 | MOO_Docks_GuardJumper_GuardRunAway |  |
-| 703 | MOO_WallTentacle_Tentacle_A |  |
-| 704 | SCL_ServantOfTheRaven_Memories_SpeakWithDeadSpell_3 |  |
-| 705 | CRE_BloodOfLathander_MaceAuraSparks_Loop |  |
-| 706 | SCL_HarperScouts_SC_Hit_A |  |
-| 707 | HAV_LastLightOx002_WALLA_OxVocals_F |  |
-| 708 | MOO_Assault_TentaclelessJump_Land_E |  |
-| 709 | SHA_Displacer_Feet_E |  |
-| 710 | SCL_Pixie_InsideLantern_PixieCrushed |  |
-| 711 | SCL_Drider_CaravanStart_Goblin3D_StruggleVOX2 |  |
-| 712 | SCL_Drider_HarperRanger_001_AfterAmbush_BowLower_4 |  |
-| 713 | HAV_TakingIsobel_FollowUpSaved_PocketIn_Photo |  |
-| 714 | CRE_BloodOfLathander_FinalEnvRiser |  |
-| 715 | SCE_Minthara_StandUp |  |
-| 716 | SCL_DriderCaravan_GoblinMelee_001_Checkpoint_Bone_Throw_2D |  |
-| 717 | SHA_NightsongsFate_OM_Shadowheart_AOM_OOM_COM_SFX_StingerShaDarkVisionEnvelope |  |
-| 718 | CRE_YouthTraining_GithBoy_Book_Body |  |
-| 719 | TWN_ArabellasPowers_TownIntroduction_Part_2_New |  |
-| 720 | CRE_RooftopEagles_SWA_Wings_15 |  |
-| 721 | CRE_ChainOfCommand_Captain_A |  |
-| 722 | CRE_MonasteryApproach_Bird_SWA_Voice_ChirpScreech | 575246750, 745784211, 30250439, 117106197 |
-| 723 | MOO_FlyingGhoul_I |  |
-| 724 | TWN_Tollhouse_Face_Greed_Mouth_15 |  |
-| 725 | SHA_SpiderMeatHunk_CarcassDetachSweetener |  |
-| 726 | CRE_RooftopEagles_SWA_Wings_4 |  |
-| 727 | HAV_MolsDeal_Mol_StashPiece |  |
-| 728 | SHA_PathOfDarknessTrial_DaggerOut |  |
-| 729 | SCL_ServantOfTheRaven_Memories_SpeakWithDeadSpell_4 |  |
-| 730 | HAV_Siege_Intro_DevaWings |  |
-| 731 | MOO_BalthazarLab_Circle_TelepathyVFX_Stop_01 | 929061917 |
-| 732 | HAV_EnteringHaven_TadpoleCheckpoint_FireCast |  |
-| 733 | MOO_KitchenFight_GnollMaster_Vox3 |  |
-| 734 | SCL_DriderCaravan_GoblinMelee_001_Checkpoint_Hyena_Start_3D |  |
-| 735 | COL_MizorasRescue_Break_Fail_A |  |
-| 736 | SHA_LastJusticiar_RatsNegotiate_1 |  |
-| 737 | TWN_Tollhouse_Face_Cowardice_Skull_Flame_Stop |  |
-| 738 | COL_TadpolingCentre_DarkUrgePod_Knocking |  |
-| 739 | HAV_CursedFist_A |  |
-| 740 | SCL_Hyena_J_Vox |  |
-| 741 | MOO_Assault_TentaclelessJump_PulsatingVeins_BlackScreen |  |
-| 742 | SCL_Drider_HarperRanger_001_AfterAmbush_LanternStow_7 |  |
-| 743 | MOO_EntranceCheckpoint_FLY_D |  |
-| 744 | HAV_Cat_Feet_F |  |
-| 745 | MOO_EntranceCheckpoint_FLY_F |  |
-| 746 | MOO_EntranceCheckpoint_Drider_DriderSteps_7 |  |
-| 747 | MOO_MintharaFate_Torture_MintharaPain_UnMute | 554948999, 345178143, 1038453937, 766920692, 808819416, 501357262, 860056165, 903859119, 221488565, 575868485, 278432282, 39795976 |
-| 748 | SHA_Orthon_TrespassLair_FallsOffLedge |  |
-| 749 | SHA_Orthon_TrespassLair_FallToKnees |  |
-| 750 | HAV_LastLightOx002_FLY_Hooves_G |  |
-| 751 | MOO_Assault_TentaclelessJump_Land_G |  |
-| 752 | CRE_Lance_Disarm_GyroSpin_Loop_Stop |  |
-| 753 | HAV_Cat_Feet_H |  |
-| 754 | SHA_Orthon_TrespassLair_CrossbowMoves_M |  |
-| 755 | SHA_SpiderMeatHunk_Sniff_A |  |
-| 756 | CRE_ChainOfCommand_Captain_G |  |
-| 757 | MOO_Assault_TentaclelessJump_PulsatingLoop_B | 744265368, 510110927, 297323574 |
-| 758 | TWN_Tollhouse_Face_Greed_Mouth_8 |  |
-| 759 | MOO_Execution_CombatInterruption_B |  |
-| 760 | CRE_AstralPrison_Entering_InfernalBox_EnergyBlast |  |
-| 761 | HAV_ProdigyLament_Rolan_Drink_J_New |  |
-| 762 | CRE_BloodOfLathander_PortalActive_Loop_Stop |  |
-| 763 | CRE_GithInfirmary_Doctor_MicroscopeAdjust_A |  |
-| 764 | MOO_Assault_BossFightIntro_KethericArmorArm |  |
-| 765 | HAV_LastLightOx002_FLY_Hooves_I |  |
-| 766 | TWN_Tollhouse_Face_Greed_Mouth_19 |  |
-| 767 | MOO_WallTentacle_Tentacle_Close_A_End |  |
-| 768 | SHA_NightsongsFate_OM_Shadowheart_AOM_OOM_COM_BloodSplatter |  |
-| 769 | INT_EmperorRevealed_WokenUpAtNight_SCO_GithVoiceB |  |
-| 770 | SHA_Orthon_TrespassLair_Feet_C |  |
-| 771 | MOO_KitchenFight_GnollMaster_Vox_New2 |  |
-| 772 | SHA_Orthon_TrespassLair_Feet_H |  |
-| 773 | COL_MizorasRescue_Machine_Open_A |  |
-| 774 | HAV_LastLightOx002_FLY_SingleHoof_O |  |
-| 775 | CRE_RooftopEagles_SWA_SecondaryEagle_Vox_3 |  |
-| 776 | SCL_Drider_Caravan_HalfOrcCaster_Fail_AppearStinger |  |
-| 777 | TWN_Tollhouse_Face_Greed_Mouth_1 |  |
-| 778 | MOO_Assault_TentaclelessJump_Land_D |  |
-| 779 | CRE_RooftopEagles_SWA_Feet_9 |  |
-| 780 | HAV_TieflingSurvivors_Mattis_ClothMove |  |
-| 781 | SHA_PathOfDarknessTrial_DaggerCut_A |  |
-| 782 | SHA_DoublesEncounterTrial_BloodSpill_A |  |
-| 783 | SHA_SpiderMeatHunk_MunchSweetener |  |
-| 784 | HAV_LoneLover_Reunited_StepBack |  |
-| 785 | CRE_ChainOfCommand_CultistsCapture_GithSteps |  |
-| 786 | MOO_InfernalVendor_PutsPotionAway_A |  |
-| 787 | SCL_Hyena_E_Vox |  |
-| 788 | MOO_WallTentacle_Tentacle_G |  |
-| 789 | SCL_DriderCaravan_GoblinMelee_001_Checkpoint_Goblin_Killed_4D |  |
-| 790 | CRE_RooftopEagles_SWA_SecondaryEagle_Feet_1 |  |
-| 791 | CRE_MonasteryApproach_Bird_SWA_Voice_Combo | 189138886, 330408398 |
-| 792 | TWN_ArabellasPowers_TownIntroduction_ShadowScreams2 |  |
-| 793 | CRE_BloodOfLathander_GyroDescend2D |  |
+| 702 | MOO_Docks_GuardJumper_GuardRunAway | 753073529 |
+| 703 | MOO_WallTentacle_Tentacle_A | 218288493 |
+| 704 | SCL_ServantOfTheRaven_Memories_SpeakWithDeadSpell_3 | 987692145 |
+| 705 | CRE_BloodOfLathander_MaceAuraSparks_Loop | 943618855 |
+| 706 | SCL_HarperScouts_SC_Hit_A | 594647506 |
+| 707 | HAV_LastLightOx002_WALLA_OxVocals_F | 844392669 |
+| 708 | MOO_Assault_TentaclelessJump_Land_E | 387667553 |
+| 709 | SHA_Displacer_Feet_E | 720220283 |
+| 710 | SCL_Pixie_InsideLantern_PixieCrushed | 761355495 |
+| 711 | SCL_Drider_CaravanStart_Goblin3D_StruggleVOX2 | 321726276 |
+| 712 | SCL_Drider_HarperRanger_001_AfterAmbush_BowLower_4 | 807392544 |
+| 713 | HAV_TakingIsobel_FollowUpSaved_PocketIn_Photo | 398032551 |
+| 714 | CRE_BloodOfLathander_FinalEnvRiser | 1045949664 |
+| 715 | SCE_Minthara_StandUp | 478932852 |
+| 716 | SCL_DriderCaravan_GoblinMelee_001_Checkpoint_Bone_Throw_2D | 601412425 |
+| 717 | SHA_NightsongsFate_OM_Shadowheart_AOM_OOM_COM_SFX_StingerShaDarkVisionEnvelope | 284552281 |
+| 718 | CRE_YouthTraining_GithBoy_Book_Body | 518978407 |
+| 719 | TWN_ArabellasPowers_TownIntroduction_Part_2_New | 216919552 |
+| 720 | CRE_RooftopEagles_SWA_Wings_15 | 635600797 |
+| 721 | CRE_ChainOfCommand_Captain_A | 958413400 |
+| 722 | CRE_MonasteryApproach_Bird_SWA_Voice_ChirpScreech | 117106197, 575246750, 745784211, 30250439 |
+| 723 | MOO_FlyingGhoul_I | 19119284 |
+| 724 | TWN_Tollhouse_Face_Greed_Mouth_15 | 843803698 |
+| 725 | SHA_SpiderMeatHunk_CarcassDetachSweetener | 849236951 |
+| 726 | CRE_RooftopEagles_SWA_Wings_4 | 1026004478 |
+| 727 | HAV_MolsDeal_Mol_StashPiece | 872380404 |
+| 728 | SHA_PathOfDarknessTrial_DaggerOut | 396791606 |
+| 729 | SCL_ServantOfTheRaven_Memories_SpeakWithDeadSpell_4 | 1029417297 |
+| 730 | HAV_Siege_Intro_DevaWings | 687851067 |
+| 731 | MOO_BalthazarLab_Circle_TelepathyVFX_Stop_01 | 929061917, 245524682 |
+| 732 | HAV_EnteringHaven_TadpoleCheckpoint_FireCast | 612888073 |
+| 733 | MOO_KitchenFight_GnollMaster_Vox3 | 865930346 |
+| 734 | SCL_DriderCaravan_GoblinMelee_001_Checkpoint_Hyena_Start_3D | 219562387 |
+| 735 | COL_MizorasRescue_Break_Fail_A | 184442156 |
+| 736 | SHA_LastJusticiar_RatsNegotiate_1 | 678442431 |
+| 737 | TWN_Tollhouse_Face_Cowardice_Skull_Flame_Stop | 807591775 |
+| 738 | COL_TadpolingCentre_DarkUrgePod_Knocking | 533587620 |
+| 739 | HAV_CursedFist_A | 913787999 |
+| 740 | SCL_Hyena_J_Vox | 777938538 |
+| 741 | MOO_Assault_TentaclelessJump_PulsatingVeins_BlackScreen | 290981558 |
+| 742 | SCL_Drider_HarperRanger_001_AfterAmbush_LanternStow_7 | 17898330 |
+| 743 | MOO_EntranceCheckpoint_FLY_D | 665660716 |
+| 744 | HAV_Cat_Feet_F | 769277173 |
+| 745 | MOO_EntranceCheckpoint_FLY_F | 355023336 |
+| 746 | MOO_EntranceCheckpoint_Drider_DriderSteps_7 | 665715178 |
+| 747 | MOO_MintharaFate_Torture_MintharaPain_UnMute | 860056165, 575868485, 278432282, 808819416, 501357262, 554948999, 345178143, 39795976, 221488565, 1038453937, 903859119, 766920692 |
+| 748 | SHA_Orthon_TrespassLair_FallsOffLedge | 111966873 |
+| 749 | SHA_Orthon_TrespassLair_FallToKnees | 983755812 |
+| 750 | HAV_LastLightOx002_FLY_Hooves_G | 377011979 |
+| 751 | MOO_Assault_TentaclelessJump_Land_G | 383173566 |
+| 752 | CRE_Lance_Disarm_GyroSpin_Loop_Stop | 221935986 |
+| 753 | HAV_Cat_Feet_H | 540170604 |
+| 754 | SHA_Orthon_TrespassLair_CrossbowMoves_M | 430138614 |
+| 755 | SHA_SpiderMeatHunk_Sniff_A | 1037039954 |
+| 756 | CRE_ChainOfCommand_Captain_G | 347213502 |
+| 757 | MOO_Assault_TentaclelessJump_PulsatingLoop_B | 297323574, 510110927, 744265368 |
+| 758 | TWN_Tollhouse_Face_Greed_Mouth_8 | 573091232 |
+| 759 | MOO_Execution_CombatInterruption_B | 867149805 |
+| 760 | CRE_AstralPrison_Entering_InfernalBox_EnergyBlast | 752554099 |
+| 761 | HAV_ProdigyLament_Rolan_Drink_J_New | 539763120 |
+| 762 | CRE_BloodOfLathander_PortalActive_Loop_Stop | 177280252 |
+| 763 | CRE_GithInfirmary_Doctor_MicroscopeAdjust_A | 915336519 |
+| 764 | MOO_Assault_BossFightIntro_KethericArmorArm | 345257521 |
+| 765 | HAV_LastLightOx002_FLY_Hooves_I | 824989599 |
+| 766 | TWN_Tollhouse_Face_Greed_Mouth_19 | 606157721 |
+| 767 | MOO_WallTentacle_Tentacle_Close_A_End | 218288493 |
+| 768 | SHA_NightsongsFate_OM_Shadowheart_AOM_OOM_COM_BloodSplatter | 73172793 |
+| 769 | INT_EmperorRevealed_WokenUpAtNight_SCO_GithVoiceB | 5413280 |
+| 770 | SHA_Orthon_TrespassLair_Feet_C | 138301364 |
+| 771 | MOO_KitchenFight_GnollMaster_Vox_New2 | 797716478 |
+| 772 | SHA_Orthon_TrespassLair_Feet_H | 280482724 |
+| 773 | COL_MizorasRescue_Machine_Open_A | 125105349 |
+| 774 | HAV_LastLightOx002_FLY_SingleHoof_O | 27881510 |
+| 775 | CRE_RooftopEagles_SWA_SecondaryEagle_Vox_3 | 350028739 |
+| 776 | SCL_Drider_Caravan_HalfOrcCaster_Fail_AppearStinger | 377258696, 161895854 |
+| 777 | TWN_Tollhouse_Face_Greed_Mouth_1 | 1036837412 |
+| 778 | MOO_Assault_TentaclelessJump_Land_D | 736405139 |
+| 779 | CRE_RooftopEagles_SWA_Feet_9 | 647864754 |
+| 780 | HAV_TieflingSurvivors_Mattis_ClothMove | 163810764 |
+| 781 | SHA_PathOfDarknessTrial_DaggerCut_A | 900040832 |
+| 782 | SHA_DoublesEncounterTrial_BloodSpill_A | 1009406772 |
+| 783 | SHA_SpiderMeatHunk_MunchSweetener | 871426455 |
+| 784 | HAV_LoneLover_Reunited_StepBack | 763656738 |
+| 785 | CRE_ChainOfCommand_CultistsCapture_GithSteps | 578020871 |
+| 786 | MOO_InfernalVendor_PutsPotionAway_A | 516365494 |
+| 787 | SCL_Hyena_E_Vox | 352279907 |
+| 788 | MOO_WallTentacle_Tentacle_G | 1032314091 |
+| 789 | SCL_DriderCaravan_GoblinMelee_001_Checkpoint_Goblin_Killed_4D | 1041006244, 299469793 |
+| 790 | CRE_RooftopEagles_SWA_SecondaryEagle_Feet_1 | 506653653 |
+| 791 | CRE_MonasteryApproach_Bird_SWA_Voice_Combo | 330408398, 189138886 |
+| 792 | TWN_ArabellasPowers_TownIntroduction_ShadowScreams2 | 12719864 |
+| 793 | CRE_BloodOfLathander_GyroDescend2D | 830568836 |
 | 794 | CRE_ChainOfCommand_CaptainSpeaksToTemplar_PortalLoopRND | 448534161 |
-| 795 | HAV_TakingIsobel_FollowUpSaved_PhotoMove_B |  |
-| 796 | SCL_HarperScouts_ShadowCreatures_Stop |  |
-| 797 | SHA_Displacer_DisplacerBeast_Growl_B |  |
-| 798 | CRE_ChainOfCommand_Captain_E |  |
-| 799 | SHA_NightsongsFate_OM_Shadowheart_AOM_OOM_COM_Amb_Dome |  |
-| 800 | HAV_Cat_PawLicks_B |  |
-| 801 | SCL_Drider_CaravanAmbushed_A |  |
-| 802 | SCL_HarperScouts_SC_Impact_A |  |
-| 803 | MOO_Assault_BossFightIntro_KethericArmorFall_B |  |
-| 804 | SCL_Drider_CaravanStart_Goblin2D_AlivePainVOX |  |
-| 805 | INT_MeanwhileInTheCity_CameraTransition |  |
-| 806 | SHA_PathOfDarknessTrial_DaggerIn_B |  |
-| 807 | SCL_Drider_Caravan_HalfOrcCaster_Fail_Lantern_Drider |  |
-| 808 | HAV_Cat_Feet_I |  |
-| 809 | TWN_ArabellasPowers_TownIntroduction_ArabellaMagicStart |  |
-| 810 | SHA_Nightsong_CINE_NightsongsFlight_NS_Wings9 |  |
-| 811 | SCL_Hyena_B_Vox |  |
-| 812 | TWN_Tollhouse_Face_Greed_Mouth_21 |  |
-| 813 | HAV_TakingIsobel_BriefInRoom_IsobelBuffPlayerStart |  |
-| 814 | SHA_Nightsong_CINE_NightsongsFlight_NS_Wings5 |  |
-| 815 | HAV_HalsinQuest_PortalEmerge_Hand_Loop |  |
-| 816 | TWN_Tollhouse_Face_Greed_Mouth_7 |  |
-| 817 | MOO_Assault_Jaheira_Gen_Victory_EN_1_P2 |  |
-| 818 | SHA_Orthon_TrespassLair_Merregon_AxePats |  |
-| 819 | MOO_KitchenFight_GnollAttack_Howl_A |  |
-| 820 | SHA_SpiderMeatHunk_MeatTearOff_A |  |
-| 821 | SCL_Hyena_H_Vox |  |
-| 822 | TWN_ArabellasPowers_TownIntroduction_ShadowScreams1 |  |
-| 823 | SCL_Drider_HarpersAndPlayersAmbush_DriderSteps_10 |  |
-| 824 | MOO_InfernalVendor_FingerPrick_A |  |
-| 825 | CRE_BloodOfLathander_MaceAura_Loop_Stop |  |
-| 826 | MOO_EntranceCheckpoint_Drider_DriderSteps_2 |  |
-| 827 | HAV_MolsDeal_Lanceboard_ThreeWay_ChessPiece_G |  |
-| 828 | SHA_Displacer_Growl |  |
+| 795 | HAV_TakingIsobel_FollowUpSaved_PhotoMove_B | 263425835 |
+| 796 | SCL_HarperScouts_ShadowCreatures_Stop | 97306861, 1053036046, 766071822, 225491537, 1034401178, 916751488, 1049153202, 253935260, 491768950, 978227108, 66356830, 902864156, 699237152, 494080039, 39710158, 120303290, 86766106, 815406536, 782087163, 949265543, 316958714, 626194150, 110962136, 452013541, 629314685, 934240257, 903260625, 336619513, 98398548, 874324874, 889797240, 499593653, 672256191, 842032439, 127267417, 719757455 |
+| 797 | SHA_Displacer_DisplacerBeast_Growl_B | 73278988 |
+| 798 | CRE_ChainOfCommand_Captain_E | 562165760 |
+| 799 | SHA_NightsongsFate_OM_Shadowheart_AOM_OOM_COM_Amb_Dome | 1055305590, 236441274, 154157506 |
+| 800 | HAV_Cat_PawLicks_B | 260852052 |
+| 801 | SCL_Drider_CaravanAmbushed_A | 743856978 |
+| 802 | SCL_HarperScouts_SC_Impact_A | 73806276 |
+| 803 | MOO_Assault_BossFightIntro_KethericArmorFall_B | 786813174 |
+| 804 | SCL_Drider_CaravanStart_Goblin2D_AlivePainVOX | 667630884, 635228045 |
+| 805 | INT_MeanwhileInTheCity_CameraTransition | 533325587 |
+| 806 | SHA_PathOfDarknessTrial_DaggerIn_B | 816270927 |
+| 807 | SCL_Drider_Caravan_HalfOrcCaster_Fail_Lantern_Drider | 19717159 |
+| 808 | HAV_Cat_Feet_I | 720311959 |
+| 809 | TWN_ArabellasPowers_TownIntroduction_ArabellaMagicStart | 449793832 |
+| 810 | SHA_Nightsong_CINE_NightsongsFlight_NS_Wings9 | 178217126 |
+| 811 | SCL_Hyena_B_Vox | 256310836 |
+| 812 | TWN_Tollhouse_Face_Greed_Mouth_21 | 15794429 |
+| 813 | HAV_TakingIsobel_BriefInRoom_IsobelBuffPlayerStart | 559744232 |
+| 814 | SHA_Nightsong_CINE_NightsongsFlight_NS_Wings5 | 289992615 |
+| 815 | HAV_HalsinQuest_PortalEmerge_Hand_Loop | 919133728 |
+| 816 | TWN_Tollhouse_Face_Greed_Mouth_7 | 731858158 |
+| 817 | MOO_Assault_Jaheira_Gen_Victory_EN_1_P2 | 510905401 |
+| 818 | SHA_Orthon_TrespassLair_Merregon_AxePats | 552441516 |
+| 819 | MOO_KitchenFight_GnollAttack_Howl_A | 142894481 |
+| 820 | SHA_SpiderMeatHunk_MeatTearOff_A | 84757772 |
+| 821 | SCL_Hyena_H_Vox | 240149005 |
+| 822 | TWN_ArabellasPowers_TownIntroduction_ShadowScreams1 | 176396225 |
+| 823 | SCL_Drider_HarpersAndPlayersAmbush_DriderSteps_10 | 50458221 |
+| 824 | MOO_InfernalVendor_FingerPrick_A | 771519314 |
+| 825 | CRE_BloodOfLathander_MaceAura_Loop_Stop | 848119150 |
+| 826 | MOO_EntranceCheckpoint_Drider_DriderSteps_2 | 530533582 |
+| 827 | HAV_MolsDeal_Lanceboard_ThreeWay_ChessPiece_G | 107070198 |
+| 828 | SHA_Displacer_Growl | 965750450 |
 | 829 | SCL_HarperScouts_ShadowCreatures_FLY_Off |  |
-| 830 | CRE_YouthTraining_Teacher_DaggerPrepareStudent |  |
-| 831 | SCL_Drider_Caravan_HalfOrcCaster_Lyre_Unequip |  |
-| 832 | CRE_RooftopEagles_SWA_Wings_3 |  |
-| 833 | INT_EmperorRevealed_EmperorDies_Weakened_B |  |
-| 834 | SCL_Drider_HarpersAndPlayersAmbush_DriderSteps_2 |  |
-| 835 | MOO_Assault_Jaheira_Angel_1 |  |
-| 836 | SHA_NightsongsFate_OM_Shadowheart_AOM_OOM_COM_StabABloodDrip |  |
-| 837 | MOO_EntranceCheckpoint_FLY_B |  |
-| 838 | HAV_Tieflingsurvivors_Weaponsmith_Loop |  |
-| 839 | COL_WyllDeath_OM_Wyll_COM_Final_Whoosh |  |
-| 840 | TWN_MizorasCapture_Hologram_002_LoopStart |  |
-| 841 | TWN_Tollhouse_TollhouseMaster_SecondConsume_FLY_01 |  |
-| 842 | HAV_ProdigyLament_Rolan_Drink_F_New |  |
-| 843 | SHA_NightsongPrison_NecroAndNightsong_HandsGrab |  |
+| 830 | CRE_YouthTraining_Teacher_DaggerPrepareStudent | 132634354 |
+| 831 | SCL_Drider_Caravan_HalfOrcCaster_Lyre_Unequip | 405085894 |
+| 832 | CRE_RooftopEagles_SWA_Wings_3 | 367378339 |
+| 833 | INT_EmperorRevealed_EmperorDies_Weakened_B | 91371196 |
+| 834 | SCL_Drider_HarpersAndPlayersAmbush_DriderSteps_2 | 922779932 |
+| 835 | MOO_Assault_Jaheira_Angel_1 | 262709368 |
+| 836 | SHA_NightsongsFate_OM_Shadowheart_AOM_OOM_COM_StabABloodDrip | 912976926 |
+| 837 | MOO_EntranceCheckpoint_FLY_B | 668904976 |
+| 838 | HAV_Tieflingsurvivors_Weaponsmith_Loop | 6529186 |
+| 839 | COL_WyllDeath_OM_Wyll_COM_Final_Whoosh | 197502178 |
+| 840 | TWN_MizorasCapture_Hologram_002_LoopStart | 281566992 |
+| 841 | TWN_Tollhouse_TollhouseMaster_SecondConsume_FLY_01 | 802502390 |
+| 842 | HAV_ProdigyLament_Rolan_Drink_F_New | 9675508 |
+| 843 | SHA_NightsongPrison_NecroAndNightsong_HandsGrab | 983865070 |
 | 844 | HAV_LastLightOx002_Mix_Outro |  |
-| 845 | CRE_Lance_Disarm_TowerCrystalRaiseMech |  |
-| 846 | SHA_LastJusticiar_RatsCalm_RatSqueak_J |  |
-| 847 | TWN_Tollhouse_TollhouseMaster_GreetingBroughtViolence_FLY |  |
-| 848 | SHA_LastJusticiar_JusticiarAppears_Foley_D |  |
-| 849 | MOO_WallTentacle_Tentacle_M |  |
-| 850 | CRE_GithInfirmary_Device_ChairCreak_Loop | 1068507139, 849557595, 163673784, 758512370 |
-| 851 | INT_EmperorRevealed_WokenUpAtNight_SCO_InfernalBoxB |  |
-| 852 | SHA_Orthon_TrespassLair_OrthonLands |  |
-| 853 | HAV_LastLightOx002_StabWhooshB |  |
-| 854 | CRE_RooftopEagles_SWA_Wings_10 |  |
-| 855 | SCL_Drider_HarperNarrator_AfterAmbush_Twitter_F |  |
-| 856 | SHA_Nightsong_CINE_NightsongsFlight_Thunder |  |
-| 857 | HAV_MolsDeal_Lanceboard_ThreeWay_ChessPiece_B |  |
-| 858 | CRE_GithInfirmary_Device_ClampHarder |  |
-| 859 | SHA_OrthonBed_Dead_Spell_Impact_A |  |
-| 860 | SCL_Drider_HarperRanger_001_AfterAmbush_LanternFlicker_1 |  |
-| 861 | SCL_Pixie_InsideLantern_LoopRND_Stop |  |
-| 862 | SCL_HarperScouts_SC_Creature_Low |  |
-| 863 | HAV_Siege_Outro_ChildFoley |  |
-| 864 | HAV_LastLightOx002_WALLA_OxVocals_K |  |
-| 865 | SCL_Drider_HarpersAndPlayersAmbush_DriderAttack |  |
-| 866 | HAV_Jaheira_WineCupDown_B |  |
-| 867 | SHA_SpiderMeatHunk_StomachGurgle_A |  |
+| 845 | CRE_Lance_Disarm_TowerCrystalRaiseMech | 746725828 |
+| 846 | SHA_LastJusticiar_RatsCalm_RatSqueak_J | 715300178 |
+| 847 | TWN_Tollhouse_TollhouseMaster_GreetingBroughtViolence_FLY | 24851324 |
+| 848 | SHA_LastJusticiar_JusticiarAppears_Foley_D | 548971287 |
+| 849 | MOO_WallTentacle_Tentacle_M | 462974689 |
+| 850 | CRE_GithInfirmary_Device_ChairCreak_Loop | 758512370, 1068507139, 163673784, 849557595 |
+| 851 | INT_EmperorRevealed_WokenUpAtNight_SCO_InfernalBoxB | 888425895 |
+| 852 | SHA_Orthon_TrespassLair_OrthonLands | 542236362 |
+| 853 | HAV_LastLightOx002_StabWhooshB | 667897822 |
+| 854 | CRE_RooftopEagles_SWA_Wings_10 | 227407103 |
+| 855 | SCL_Drider_HarperNarrator_AfterAmbush_Twitter_F | 5470691 |
+| 856 | SHA_Nightsong_CINE_NightsongsFlight_Thunder | 637848177 |
+| 857 | HAV_MolsDeal_Lanceboard_ThreeWay_ChessPiece_B | 862215212 |
+| 858 | CRE_GithInfirmary_Device_ClampHarder | 642187753 |
+| 859 | SHA_OrthonBed_Dead_Spell_Impact_A | 118580143 |
+| 860 | SCL_Drider_HarperRanger_001_AfterAmbush_LanternFlicker_1 | 563413225 |
+| 861 | SCL_Pixie_InsideLantern_LoopRND_Stop | 166283390 |
+| 862 | SCL_HarperScouts_SC_Creature_Low | 188830965 |
+| 863 | HAV_Siege_Outro_ChildFoley | 646369482 |
+| 864 | HAV_LastLightOx002_WALLA_OxVocals_K | 16108443 |
+| 865 | SCL_Drider_HarpersAndPlayersAmbush_DriderAttack | 490103350 |
+| 866 | HAV_Jaheira_WineCupDown_B | 714603677 |
+| 867 | SHA_SpiderMeatHunk_StomachGurgle_A | 563745470 |
 | 868 | TWN_Tollhouse_Face_Greed_Skull_Flame | 807591775 |
-| 869 | SCL_Drider_HarpersAndPlayersAmbush_DriderSteps_6B |  |
-| 870 | HAV_TakingIsobel_FollowUpSaved_SpellStart |  |
-| 871 | HAV_ProdigyLament_Rolan_Drink_C_New |  |
-| 872 | MOO_Jailbreak_Boat_JumpInBoat |  |
-| 873 | SCE_IsobelNightsongReunion_LeanIn |  |
-| 874 | INT_EmperorRevealed_WokenUpAtNight_SCO_InfernalBoxD |  |
-| 875 | MOO_Assault_TentaclelessJump_PulsatingLoop_Intro |  |
-| 876 | HAV_HalsinQuest_Portal_Stop |  |
-| 877 | SHA_Nightsong_CINE_NightsongsFlight_NS_Fly3 |  |
-| 878 | SCL_Hyena_K_Vox |  |
-| 879 | HAV_MolsDeal_Lanceboard_ThreeWay_ChessPiece_D |  |
-| 880 | SHA_Necromancer_Chosen_TakeBell |  |
+| 869 | SCL_Drider_HarpersAndPlayersAmbush_DriderSteps_6B | 327124674 |
+| 870 | HAV_TakingIsobel_FollowUpSaved_SpellStart | 218508821 |
+| 871 | HAV_ProdigyLament_Rolan_Drink_C_New | 982155071 |
+| 872 | MOO_Jailbreak_Boat_JumpInBoat | 3820607 |
+| 873 | SCE_IsobelNightsongReunion_LeanIn | 339467450 |
+| 874 | INT_EmperorRevealed_WokenUpAtNight_SCO_InfernalBoxD | 549988419, 657665074, 888425895 |
+| 875 | MOO_Assault_TentaclelessJump_PulsatingLoop_Intro | 290981558 |
+| 876 | HAV_HalsinQuest_Portal_Stop | 13150957, 803841834, 130657727, 261267010 |
+| 877 | SHA_Nightsong_CINE_NightsongsFlight_NS_Fly3 | 534829638 |
+| 878 | SCL_Hyena_K_Vox | 267919633 |
+| 879 | HAV_MolsDeal_Lanceboard_ThreeWay_ChessPiece_D | 196732265 |
+| 880 | SHA_Necromancer_Chosen_TakeBell | 1028303841 |
 | 881 | HAV_Siege_Intro_SV_UnMute |  |
-| 882 | HAV_LastLightOx001_Moo |  |
-| 883 | MOO_EntranceCheckpoint_Drider_Lantern1 |  |
-| 884 | SHA_LastJusticiar_RatsCalm_RatSqueak_F |  |
-| 885 | HAV_EnteringHaven_TadpoleCheckpoint_PocketBottle |  |
-| 886 | SHA_Necromancer_GolemInvitation_FleshGolemReaction_A |  |
-| 887 | CRE_ChainOfCommand_Captain_H |  |
-| 888 | HAV_Siege_Intro_DomeShattering |  |
-| 889 | MOO_Docks_Vat_D_Loop |  |
-| 890 | SCL_Drider_HarperNarrator_AfterAmbush_C |  |
-| 891 | SHA_ObjectOfDarknessTrial_Unsheath1 |  |
-| 892 | INT_MeanwhileInTheCity_ConcScuff |  |
-| 893 | SHA_AcademyAltar_J |  |
-| 894 | CRE_Lance_Disarm_PortalActive_Loop |  |
-| 895 | MOO_MintharaFate_Torture_Mind_Start |  |
-| 896 | SCL_Drider_CaravanStart_Drider2D_LeanFowardFX |  |
-| 897 | SCL_Hyena_L_Vox |  |
-| 898 | CRE_BloodOfLathander_BigCrystalLaser_Loop |  |
+| 882 | HAV_LastLightOx001_Moo | 736359718 |
+| 883 | MOO_EntranceCheckpoint_Drider_Lantern1 | 637367897 |
+| 884 | SHA_LastJusticiar_RatsCalm_RatSqueak_F | 184811201 |
+| 885 | HAV_EnteringHaven_TadpoleCheckpoint_PocketBottle | 722187336, 929352067 |
+| 886 | SHA_Necromancer_GolemInvitation_FleshGolemReaction_A | 749653964 |
+| 887 | CRE_ChainOfCommand_Captain_H | 574593547 |
+| 888 | HAV_Siege_Intro_DomeShattering | 596626302 |
+| 889 | MOO_Docks_Vat_D_Loop | 446946496, 710250921 |
+| 890 | SCL_Drider_HarperNarrator_AfterAmbush_C | 333584565 |
+| 891 | SHA_ObjectOfDarknessTrial_Unsheath1 | 644856263 |
+| 892 | INT_MeanwhileInTheCity_ConcScuff | 415627047 |
+| 893 | SHA_AcademyAltar_J | 968824846 |
+| 894 | CRE_Lance_Disarm_PortalActive_Loop | 376074551 |
+| 895 | MOO_MintharaFate_Torture_Mind_Start | 1038621061, 449138713, 667814033 |
+| 896 | SCL_Drider_CaravanStart_Drider2D_LeanFowardFX | 109799928 |
+| 897 | SCL_Hyena_L_Vox | 593623739 |
+| 898 | CRE_BloodOfLathander_BigCrystalLaser_Loop | 708373996 |
 | 899 | SHA_NightsongPrison_CINE_EnterWater_UnmuteAMB |  |
-| 900 | SHA_Nightsong_CINE_NightsongsFlight_NS_Wings1 |  |
-| 901 | SCL_Drider_CINE_CaravanIntro_6 |  |
-| 902 | MOO_Assault_BossFightIntro_KethericArmorBlasted |  |
-| 903 | HAV_Jaheira_SniffWine_B |  |
-| 904 | CRE_BloodOfLathander_BigCrystalLaser_Loop_Stop |  |
-| 905 | MOO_Execution_CombatInterruption_C |  |
-| 906 | HAV_LastLightOx002_FLY_SingleHoof_H |  |
-| 907 | CRE_YouthTraining_Teacher_Push_Over |  |
-| 908 | TWN_Tollhouse_Face_Obedience_Skull_Flame_Stop |  |
-| 909 | MOO_EntranceCheckpoint_FLY_E |  |
-| 910 | SHA_LastJusticiar_RatsUltimatum_RatSwarmRiser |  |
-| 911 | SHA_Orthon_TrespassLair_Feet_D |  |
-| 912 | SHA_NightsongsFate_OM_Shadowheart_AOM_OOM_COM_SpearDropFoley |  |
+| 900 | SHA_Nightsong_CINE_NightsongsFlight_NS_Wings1 | 498274063 |
+| 901 | SCL_Drider_CINE_CaravanIntro_6 | 36918801 |
+| 902 | MOO_Assault_BossFightIntro_KethericArmorBlasted | 725588854 |
+| 903 | HAV_Jaheira_SniffWine_B | 505307076 |
+| 904 | CRE_BloodOfLathander_BigCrystalLaser_Loop_Stop | 708373996 |
+| 905 | MOO_Execution_CombatInterruption_C | 291677894 |
+| 906 | HAV_LastLightOx002_FLY_SingleHoof_H | 614488709 |
+| 907 | CRE_YouthTraining_Teacher_Push_Over | 582451770 |
+| 908 | TWN_Tollhouse_Face_Obedience_Skull_Flame_Stop | 807591775 |
+| 909 | MOO_EntranceCheckpoint_FLY_E | 171563287 |
+| 910 | SHA_LastJusticiar_RatsUltimatum_RatSwarmRiser | 81360389 |
+| 911 | SHA_Orthon_TrespassLair_Feet_D | 890643202 |
+| 912 | SHA_NightsongsFate_OM_Shadowheart_AOM_OOM_COM_SpearDropFoley | 970374048 |
 | 913 | HAV_EnteringHaven_TadpoleCheckpoint_FS_Unmute |  |
-| 914 | SHA_Orthon_TrespassLair_MerregonFalls |  |
-| 915 | CRE_Lance_Disarm_MaceRelease |  |
-| 916 | SHA_Necromancer_Barricade_Fire3 |  |
-| 917 | HAV_LastLightOx002_ItemGrab |  |
-| 918 | HAV_LastLightOx002_FLY_SingleHoof_I |  |
-| 919 | SHA_Orthon_CrossbowMoves_B |  |
-| 920 | SCL_ServantOfTheRaven_Memories_RemoveDagger_3 |  |
-| 921 | SHA_LastJusticiar_JusticiarAppears_Foley_I |  |
-| 922 | SHA_Orthon_TrespassLair_AxeLands |  |
-| 923 | MOO_Docks_Vat_F |  |
-| 924 | SHA_Orthon_RaphaelFeet_F |  |
-| 925 | SHA_OrthonBed_Dead_Spell_Stop_Loop_B |  |
-| 926 | CRE_RooftopEagles_SWA_Wings_16 |  |
-| 927 | CRE_RooftopEagles_SWA_SecondaryEagle_Vox_2 |  |
-| 928 | SCL_DriderCaravan_GoblinMelee_001_Checkpoint_Hyena_Whine_2D |  |
-| 929 | COL_MizorasRescue_Mizora_Climbs_Out_A |  |
-| 930 | HAV_EnteringHaven_TadpoleCheckpoint_LoseConcentration |  |
-| 931 | SHA_AcademyAltar_H |  |
-| 932 | TWN_Tollhouse_Face_Greed_Mouth_12 |  |
-| 933 | MOO_KethericHound_Hound_SwA_GrowlWhimper |  |
-| 934 | MOO_WallTentacle_Tentacle_E |  |
-| 935 | CRE_BloodOfLathander_TowerCrystalLaserShoot |  |
-| 936 | SHA_Necromancer_Barricade_GodSkull |  |
-| 937 | SHA_Orthon_TrespassLair_SwordIntoChest |  |
-| 938 | TWN_ArabellasPowers_TownIntroduction_Part_1_New |  |
-| 939 | HAV_Tieflingsurvivors_Weaponsmith_Forging_Retrieve |  |
-| 940 | SHA_Nightsong_CINE_NightsongsFlight_NS_Fly7 |  |
-| 941 | TWN_ArabellasPowers_TownIntroduction_Part_5_BG_Shadows_New_B |  |
-| 942 | MOO_Assault_BossFightIntro_InfernalBox |  |
-| 943 | SHA_NightsongPrison_NecroAndNightsong_SpellPrepareA |  |
-| 944 | MOO_KitchenFight_GnollMaster_Vox_New1 |  |
-| 945 | HAV_MolsDeal_Lanceboard_ThreeWay_ChessPiece_E |  |
-| 946 | MOO_Assault_Jaheira_JaheiraDrawSword_3 |  |
-| 947 | SCL_Drider_HarpersAndPlayersAmbush_ThrowLantern |  |
-| 948 | HAV_EnteringHaven_TadpoleCheckpoint_RipRoot |  |
-| 949 | CRE_Lance_Disarm_Lance_PowerDown_Mech |  |
-| 950 | MOO_Assault_BossFightIntro_KethericArmorGetUp_D |  |
-| 951 | HAV_ProdigyLament_Rolan_Drink_K_New |  |
-| 952 | HAV_HarperScouts_Harper_001_CoinGive |  |
-| 953 | CRE_RooftopEagles_SWA_Wings_7 |  |
-| 954 | CRE_GithInfirmary_Device_MindProbe_Start |  |
-| 955 | CRE_Lance_Disarm_TowerCrystal_PowerDown |  |
-| 956 | TWN_ArabellasPowers_TownIntroduction_Vines1 |  |
-| 957 | CRE_ChainOfCommand_CultistsCapture_GnomeRunning |  |
-| 958 | COL_MizorasRescue_Mizora_Clapping_A |  |
-| 959 | SHA_NightsongsFate_OM_Shadowheart_AOM_OOM_COM__SoulCageHandsAppear_A |  |
-| 960 | MOO_Assault_TentaclelessJump_Land_C |  |
-| 961 | TWN_Tollhouse_Face_Greed_Mouth_18 |  |
-| 962 | SHA_SpiderMeatHunk_MeatDevour |  |
-| 963 | SCL_ServantOfTheRaven_Memories_RemoveDagger_1 |  |
-| 964 | SCL_EntryPoint_Underdark_DoorOpenClose_A |  |
-| 965 | SHA_LastJusticiar_JusticiarAppears_MiceNeckCrack_ |  |
-| 966 | TWN_Tollhouse_Face_Regret_Mouth_3 |  |
-| 967 | SHA_AcademyAltar_G |  |
-| 968 | MOO_Audience_Skeletons_A |  |
-| 969 | HAV_LastLightOx002_WALLA_OxVocals_B |  |
-| 970 | HAV_MolsDeal_Raphael_A |  |
-| 971 | MOO_WallTentacle_Tentacle_R |  |
-| 972 | MOO_KitchenFight_GnollMaster_Vox_New5 |  |
-| 973 | SHA_Nightsong_CINE_NightsongsFlight_Slugs |  |
-| 974 | HAV_Jaheira_WineSlosh_D |  |
-| 975 | COL_Vault_Puzzle_A |  |
-| 976 | SCL_Drider_HarpersAndPlayersAmbush_DriderSteps_13 |  |
-| 977 | HAV_HarperScouts_Harper_001_SwordRecieve |  |
-| 978 | TWN_Tollhouse_Face_Greed_Mouth_24 |  |
-| 979 | MOO_WallTentacle_Ogre_Tentacles_A |  |
-| 980 | SCL_Drider_CaravanStart_Goblin3D_StruggleFLY |  |
-| 981 | HAV_Siege_Outro_WindDrone |  |
-| 982 | INT_GithyankiAmbush_ArriveIntermezzo_CampsiteSetup_A |  |
-| 983 | MOO_Assault_Jaheira_GrabSwords |  |
-| 984 | SHA_Necromancer_Barricade_Chandelier_A |  |
-| 985 | SHA_Nightsong_CINE_NightsongsFlight_NsFlyBy_B |  |
-| 986 | MOO_Executioner_J |  |
-| 987 | MOO_KethericHound_Hound_SwA_GrowlA |  |
-| 988 | HAV_TakingIsobel_FollowUpSaved_LanternOut |  |
-| 989 | MOO_FlyingGhoul_A |  |
-| 990 | CRE_RooftopEagles_SWA_Wings_17b |  |
-| 991 | SHA_DoublesEncounterTrial_DaggerCut |  |
-| 992 | CRE_RooftopEagles_SWA_Feet_7 |  |
-| 993 | HAV_EnteringHaven_TadpoleCheckpoint_Fire_Loop |  |
-| 994 | SHA_PathOfDarknessTrial_BloodSpill_C |  |
-| 995 | MOO_WallTentacle_Tentacle_L |  |
-| 996 | HAV_Cat_GrowlHiss |  |
-| 997 | HAV_CursedFist_F |  |
-| 998 | INT_EmperorRevealed_WokenUpAtNight_SCO_InfernalBoxLoop |  |
-| 999 | CRE_Lance_Disarm_MaceAura_Loop_Stop |  |
-| 1000 | TWN_Tollhouse_Face_Regret_Mouth_1 |  |
-| 1001 | HAV_Tieflingsurvivors_Weaponsmith_Forging_Start |  |
-| 1002 | MOO_Assault_TentaclelessJump_Land_F |  |
-| 1003 | TWN_Distillery_ResearchNotes_BookOpen_B |  |
-| 1004 | TWN_CentralSquare_PlaqueOfCharisma_B |  |
-| 1005 | HAV_TieflingSurvivors_Mattis_PocketOut_A |  |
-| 1006 | SHA_NightsongPrison_NecroAndNightsong_SpellImpactB |  |
-| 1007 | CRE_BloodOfLathander_GyroDescend3D |  |
-| 1008 | MOO_BalthazarLab_Circle_TelepathyVFX_Start_01 | 929061917 |
-| 1009 | MOO_MintharaFate_Torture_Exit |  |
-| 1010 | SHA_NightsongsFate_OM_Shadowheart_AOM_OOM_COM_IncurableWound_B |  |
-| 1011 | MOO_KitchenFight_GnollMaster_Feet1 |  |
-| 1012 | MOO_WallTentacle_Tentacle_K_Tentacle |  |
-| 1013 | HAV_LastLightOx001_Bellow |  |
-| 1014 | CRE_Lance_Disarm_BigCrystalLaser_Loop_Stop |  |
-| 1015 | CRE_GithInfirmary_Doctor_PsionicSphrere |  |
-| 1016 | SCL_ServantOfTheRaven_ShadarKai_Wing1 |  |
-| 1017 | SHA_NightsongsFate_OM_Shadowheart_AOM_OOM_COM_Stab_B |  |
-| 1018 | HAV_LastLightOx002_FLY_SingleHoof_K |  |
-| 1019 | SHA_LastJusticiar_RatsCalm_RatSqueak_G |  |
-| 1020 | SHA_Orthon_DemonDisappear |  |
-| 1021 | SCL_ServantOfTheRaven_Memories_DropDagger_1 |  |
-| 1022 | SHA_LastJusticiar_JusticiarAppears_Foley_F |  |
-| 1023 | HAV_ProdigyLament_Hologram_HoloEnd |  |
-| 1024 | SHA_Orthon_TrespassLair_CrossbowMoves_N |  |
-| 1025 | TWN_CentralSquare_PlaqueOfIntelligence_B |  |
-| 1026 | CRE_GithInfirmary_Device_MindProbe_Loop |  |
-| 1027 | HAV_LastLightOx002_WALLA_OxVocals_J |  |
-| 1028 | SCL_HarperScouts_ShadowCreatures_YonasTran_Success |  |
-| 1029 | SHA_SharWrath_OM_Shadowheart_AOM_PortalLoopStop |  |
-| 1030 | HAV_ProdigyLament_Rolan_Drink_I_New |  |
-| 1031 | HAV_Cat_Sit |  |
-| 1032 | INT_GithyankiAmbush_ArriveIntermezzo_CityAtmos_B | 323706724, 119722933 |
-| 1033 | SHA_LastJusticiar_RatsCalm_RatSqueak_A |  |
-| 1034 | SHA_Necromancer_Chosen_FleshGolemReaction_A |  |
-| 1035 | HAV_TakingIsobel_BriefInRoom_IsobelOrbConjure |  |
-| 1036 | SCL_Drider_HarpersAndPlayersAmbush_DriderSteps_4 |  |
-| 1037 | SHA_Nightsong_CINE_NightsongsFlight_NsFlyBy_D |  |
-| 1038 | SHA_Displacer_DisplacerBeast_Growl_C |  |
-| 1039 | CRE_BloodOfLathander_CageForcefieldRise2D |  |
-| 1040 | MOO_KitchenFight_GnollAttack_Howl_B |  |
-| 1041 | SCL_Drider_HarperRanger_001_AfterAmbush_BowDraw_5 |  |
-| 1042 | HAV_TakingIsobel_BriefInRoom_CloudsDissolve |  |
-| 1043 | TWN_ArabellasPowers_TownIntroduction_ArabellaMagicEnd |  |
-| 1044 | SHA_Orthon_TrespassLair_NessaDisplacerBeast_C |  |
-| 1045 | SHA_NightsongsFate_OM_Shadowheart_AOM_OOM_COM_ShaDarkVisionFade |  |
-| 1046 | SCL_Drider_HarperRanger_001_AfterAmbush_BowLower_1 |  |
-| 1047 | CRE_YouthTraining_GithBoy_Book_Hand |  |
-| 1048 | HAV_Siege_Intro_JaheiraSheath |  |
-| 1049 | CRE_GithInfirmary_Device_MindProbe_Stronger_Loop |  |
-| 1050 | CRE_Lance_Disarm_CageForcefield_Loop |  |
-| 1051 | MOO_KitchenFight_GnollAttack_Whine_A |  |
-| 1052 | SHA_PathOfDarknessTrial_DaggerCut |  |
-| 1053 | SHA_NightsongsFate_OM_Shadowheart_AOM_OOM_COM_SpearThrow |  |
-| 1054 | CRE_RooftopEagles_SWA_Wings_14 |  |
-| 1055 | SHA_Necromancer_Barricade_EarthquakeBang |  |
-| 1056 | SHA_LastJusticiar_JusticiarAppears_AppearSweetener |  |
-| 1057 | SHA_SpiderMeatHunk_MeatDrop_A |  |
-| 1058 | SHA_Displacer_Feet_K |  |
-| 1059 | SCL_HarperScouts_SC_Creature_Grab_A |  |
-| 1060 | SCL_Drider_Caravan_HalfOrcCaster_MM_Lantern |  |
-| 1061 | MOO_Assault_TentaclelessJump_PulsatingVeins_A |  |
-| 1062 | HAV_EnteringHaven_TadpoleCheckpoint_RetriveBottle_C |  |
-| 1063 | TWN_MizorasCapture_OM_Wyll_AOM_OOM_PortalClose |  |
-| 1064 | CRE_BloodOfLathander_BigCrystalMech |  |
-| 1065 | MOO_KethericHound_Hound_SwA_Salute |  |
-| 1066 | SHA_Necromancer_Barricade_ArmourRiser |  |
-| 1067 | COL_EntranceDoor_DoorPulse | 401471221, 489427389, 838245862 |
-| 1068 | CRE_GithInfirmary_Doctor_HandOff_B |  |
-| 1069 | MOO_CatBusiness_CatFeet_O |  |
-| 1070 | MOO_Assault_TentaclelessJump_Whoosh_A |  |
-| 1071 | SHA_NightsongsFate_OM_Shadowheart_AOM_OOM_COM_RocksRattling |  |
-| 1072 | CRE_BloodOfLathander_PortalActive_Loop |  |
-| 1073 | SHA_NightsongPrison_ArriveAtShadowfell_NecromancerLeaves |  |
-| 1074 | SHA_SharWrath_OM_Shadowheart_AOM_HandStart |  |
-| 1075 | SHA_NightsongsFate_OM_Shadowheart_AOM_OOM_COM_SharranDarkMagicFade |  |
-| 1076 | SCL_Hyena_I_Fly |  |
-| 1077 | SHA_NightsongPrison_NecroAndNightsong_SpellPrepareB |  |
-| 1078 | SCL_Drider_HarperRanger_001_AfterAmbush_BowLower_5 |  |
-| 1079 | SCL_Hyena_I_Vox |  |
-| 1080 | HAV_LastLightOx002_WALLA_OxVocals_A |  |
-| 1081 | MOO_FlyingGhoul_B |  |
-| 1082 | SHA_Nightsong_CINE_NightsongsFlight_NS_Wings12 |  |
-| 1083 | TWN_CentralSquare_SharAltar_Grab_Dagger_B |  |
-| 1084 | HAV_Jaheira_PickupCup |  |
-| 1085 | HAV_LastLightOx002_FLY_SingleHoof_D |  |
-| 1086 | HAV_EnteringHaven_TadpoleCheckpoint_Magic_Hand_Stop |  |
-| 1087 | MOO_Docks_Vat_E |  |
-| 1088 | MOO_EntranceCheckpoint_Drider_DriderSteps_6 |  |
-| 1089 | SCL_ServantOfTheRaven_ShadarKai_Wing5 |  |
-| 1090 | HAV_LastLightOx002_FLY_SingleHoof_E |  |
-| 1091 | INT_MeanwhileInTheCity_LordGortashCough |  |
-| 1092 | SCL_Drider_HarpersAndPlayersAmbush_DriderSteps_8 |  |
-| 1093 | MOO_KitchenFight_GnollMaster_Vox_New4 |  |
+| 914 | SHA_Orthon_TrespassLair_MerregonFalls | 217738867 |
+| 915 | CRE_Lance_Disarm_MaceRelease | 592373712 |
+| 916 | SHA_Necromancer_Barricade_Fire3 | 774108218 |
+| 917 | HAV_LastLightOx002_ItemGrab | 847955217 |
+| 918 | HAV_LastLightOx002_FLY_SingleHoof_I | 604895469 |
+| 919 | SHA_Orthon_CrossbowMoves_B | 88205760 |
+| 920 | SCL_ServantOfTheRaven_Memories_RemoveDagger_3 | 764639712 |
+| 921 | SHA_LastJusticiar_JusticiarAppears_Foley_I | 502881326 |
+| 922 | SHA_Orthon_TrespassLair_AxeLands | 587027598 |
+| 923 | MOO_Docks_Vat_F | 557992046 |
+| 924 | SHA_Orthon_RaphaelFeet_F | 656679053 |
+| 925 | SHA_OrthonBed_Dead_Spell_Stop_Loop_B | 659875200 |
+| 926 | CRE_RooftopEagles_SWA_Wings_16 | 273177194 |
+| 927 | CRE_RooftopEagles_SWA_SecondaryEagle_Vox_2 | 726958071 |
+| 928 | SCL_DriderCaravan_GoblinMelee_001_Checkpoint_Hyena_Whine_2D | 472580287 |
+| 929 | COL_MizorasRescue_Mizora_Climbs_Out_A | 1056939790 |
+| 930 | HAV_EnteringHaven_TadpoleCheckpoint_LoseConcentration | 842198854 |
+| 931 | SHA_AcademyAltar_H | 320071749 |
+| 932 | TWN_Tollhouse_Face_Greed_Mouth_12 | 977088713 |
+| 933 | MOO_KethericHound_Hound_SwA_GrowlWhimper | 667411607 |
+| 934 | MOO_WallTentacle_Tentacle_E | 566102716 |
+| 935 | CRE_BloodOfLathander_TowerCrystalLaserShoot | 857489660 |
+| 936 | SHA_Necromancer_Barricade_GodSkull | 597853930 |
+| 937 | SHA_Orthon_TrespassLair_SwordIntoChest | 780718275 |
+| 938 | TWN_ArabellasPowers_TownIntroduction_Part_1_New | 365888728 |
+| 939 | HAV_Tieflingsurvivors_Weaponsmith_Forging_Retrieve | 214366428 |
+| 940 | SHA_Nightsong_CINE_NightsongsFlight_NS_Fly7 | 365201320 |
+| 941 | TWN_ArabellasPowers_TownIntroduction_Part_5_BG_Shadows_New_B | 532542633 |
+| 942 | MOO_Assault_BossFightIntro_InfernalBox | 894624486 |
+| 943 | SHA_NightsongPrison_NecroAndNightsong_SpellPrepareA | 879961333 |
+| 944 | MOO_KitchenFight_GnollMaster_Vox_New1 | 919500754 |
+| 945 | HAV_MolsDeal_Lanceboard_ThreeWay_ChessPiece_E | 750091509 |
+| 946 | MOO_Assault_Jaheira_JaheiraDrawSword_3 | 893190445 |
+| 947 | SCL_Drider_HarpersAndPlayersAmbush_ThrowLantern | 457421318 |
+| 948 | HAV_EnteringHaven_TadpoleCheckpoint_RipRoot | 670638504 |
+| 949 | CRE_Lance_Disarm_Lance_PowerDown_Mech | 709648702 |
+| 950 | MOO_Assault_BossFightIntro_KethericArmorGetUp_D | 650103695 |
+| 951 | HAV_ProdigyLament_Rolan_Drink_K_New | 381591110 |
+| 952 | HAV_HarperScouts_Harper_001_CoinGive | 603309977 |
+| 953 | CRE_RooftopEagles_SWA_Wings_7 | 11934173 |
+| 954 | CRE_GithInfirmary_Device_MindProbe_Start | 245732613, 534019090 |
+| 955 | CRE_Lance_Disarm_TowerCrystal_PowerDown | 219497012 |
+| 956 | TWN_ArabellasPowers_TownIntroduction_Vines1 | 566080607 |
+| 957 | CRE_ChainOfCommand_CultistsCapture_GnomeRunning | 306903541 |
+| 958 | COL_MizorasRescue_Mizora_Clapping_A | 725180725 |
+| 959 | SHA_NightsongsFate_OM_Shadowheart_AOM_OOM_COM__SoulCageHandsAppear_A | 245597170 |
+| 960 | MOO_Assault_TentaclelessJump_Land_C | 111447356 |
+| 961 | TWN_Tollhouse_Face_Greed_Mouth_18 | 372901687 |
+| 962 | SHA_SpiderMeatHunk_MeatDevour | 100677887 |
+| 963 | SCL_ServantOfTheRaven_Memories_RemoveDagger_1 | 853041961 |
+| 964 | SCL_EntryPoint_Underdark_DoorOpenClose_A | 203530019, 845301999 |
+| 965 | SHA_LastJusticiar_JusticiarAppears_MiceNeckCrack_ | 20310107 |
+| 966 | TWN_Tollhouse_Face_Regret_Mouth_3 | 543405361 |
+| 967 | SHA_AcademyAltar_G | 1016162508 |
+| 968 | MOO_Audience_Skeletons_A | 773173160 |
+| 969 | HAV_LastLightOx002_WALLA_OxVocals_B | 233888084 |
+| 970 | HAV_MolsDeal_Raphael_A | 605840187 |
+| 971 | MOO_WallTentacle_Tentacle_R | 791740285 |
+| 972 | MOO_KitchenFight_GnollMaster_Vox_New5 | 611092452 |
+| 973 | SHA_Nightsong_CINE_NightsongsFlight_Slugs | 161317939 |
+| 974 | HAV_Jaheira_WineSlosh_D | 168706215 |
+| 975 | COL_Vault_Puzzle_A | 22553887 |
+| 976 | SCL_Drider_HarpersAndPlayersAmbush_DriderSteps_13 | 447146973 |
+| 977 | HAV_HarperScouts_Harper_001_SwordRecieve | 438661589 |
+| 978 | TWN_Tollhouse_Face_Greed_Mouth_24 | 426325126 |
+| 979 | MOO_WallTentacle_Ogre_Tentacles_A | 3522517 |
+| 980 | SCL_Drider_CaravanStart_Goblin3D_StruggleFLY | 470775575, 230403150 |
+| 981 | HAV_Siege_Outro_WindDrone | 911882683 |
+| 982 | INT_GithyankiAmbush_ArriveIntermezzo_CampsiteSetup_A | 249053480 |
+| 983 | MOO_Assault_Jaheira_GrabSwords | 1057691397 |
+| 984 | SHA_Necromancer_Barricade_Chandelier_A | 982085226 |
+| 985 | SHA_Nightsong_CINE_NightsongsFlight_NsFlyBy_B | 617831890 |
+| 986 | MOO_Executioner_J | 788524651 |
+| 987 | MOO_KethericHound_Hound_SwA_GrowlA | 270319393 |
+| 988 | HAV_TakingIsobel_FollowUpSaved_LanternOut | 924953706 |
+| 989 | MOO_FlyingGhoul_A | 97439898 |
+| 990 | CRE_RooftopEagles_SWA_Wings_17b | 821482086 |
+| 991 | SHA_DoublesEncounterTrial_DaggerCut | 54076737 |
+| 992 | CRE_RooftopEagles_SWA_Feet_7 | 760216665 |
+| 993 | HAV_EnteringHaven_TadpoleCheckpoint_Fire_Loop | 658161730 |
+| 994 | SHA_PathOfDarknessTrial_BloodSpill_C | 400931179 |
+| 995 | MOO_WallTentacle_Tentacle_L | 97267003 |
+| 996 | HAV_Cat_GrowlHiss | 57975261 |
+| 997 | HAV_CursedFist_F | 710289792 |
+| 998 | INT_EmperorRevealed_WokenUpAtNight_SCO_InfernalBoxLoop | 657665074 |
+| 999 | CRE_Lance_Disarm_MaceAura_Loop_Stop | 1037010338 |
+| 1000 | TWN_Tollhouse_Face_Regret_Mouth_1 | 446645421 |
+| 1001 | HAV_Tieflingsurvivors_Weaponsmith_Forging_Start | 625068272 |
+| 1002 | MOO_Assault_TentaclelessJump_Land_F | 679363466 |
+| 1003 | TWN_Distillery_ResearchNotes_BookOpen_B | 379552161 |
+| 1004 | TWN_CentralSquare_PlaqueOfCharisma_B | 281666165 |
+| 1005 | HAV_TieflingSurvivors_Mattis_PocketOut_A | 649597167 |
+| 1006 | SHA_NightsongPrison_NecroAndNightsong_SpellImpactB | 845981169 |
+| 1007 | CRE_BloodOfLathander_GyroDescend3D | 568441120 |
+| 1008 | MOO_BalthazarLab_Circle_TelepathyVFX_Start_01 | 929061917, 185625470 |
+| 1009 | MOO_MintharaFate_Torture_Exit | 860056165, 575868485, 278432282, 449138713, 808819416, 501357262, 554948999, 345178143, 39795976, 221488565, 1038453937, 903859119, 766920692, 667814033 |
+| 1010 | SHA_NightsongsFate_OM_Shadowheart_AOM_OOM_COM_IncurableWound_B | 115863844 |
+| 1011 | MOO_KitchenFight_GnollMaster_Feet1 | 121053623 |
+| 1012 | MOO_WallTentacle_Tentacle_K_Tentacle | 866248812 |
+| 1013 | HAV_LastLightOx001_Bellow | 229017691 |
+| 1014 | CRE_Lance_Disarm_BigCrystalLaser_Loop_Stop | 956967217 |
+| 1015 | CRE_GithInfirmary_Doctor_PsionicSphrere | 8413174, 76083041 |
+| 1016 | SCL_ServantOfTheRaven_ShadarKai_Wing1 | 114105506 |
+| 1017 | SHA_NightsongsFate_OM_Shadowheart_AOM_OOM_COM_Stab_B | 312928676 |
+| 1018 | HAV_LastLightOx002_FLY_SingleHoof_K | 400690977 |
+| 1019 | SHA_LastJusticiar_RatsCalm_RatSqueak_G | 832379150 |
+| 1020 | SHA_Orthon_DemonDisappear | 989009708 |
+| 1021 | SCL_ServantOfTheRaven_Memories_DropDagger_1 | 214548502 |
+| 1022 | SHA_LastJusticiar_JusticiarAppears_Foley_F | 798040381 |
+| 1023 | HAV_ProdigyLament_Hologram_HoloEnd | 1037928472 |
+| 1024 | SHA_Orthon_TrespassLair_CrossbowMoves_N | 319810863 |
+| 1025 | TWN_CentralSquare_PlaqueOfIntelligence_B | 520787489 |
+| 1026 | CRE_GithInfirmary_Device_MindProbe_Loop | 929695210 |
+| 1027 | HAV_LastLightOx002_WALLA_OxVocals_J | 577118050 |
+| 1028 | SCL_HarperScouts_ShadowCreatures_YonasTran_Success | 97306861, 98398548, 874324874, 889797240, 225491537, 491768950, 1053036046, 110962136, 494080039, 934240257, 39710158, 127267417, 253935260, 719757455 |
+| 1029 | SHA_SharWrath_OM_Shadowheart_AOM_PortalLoopStop | 676253327 |
+| 1030 | HAV_ProdigyLament_Rolan_Drink_I_New | 1002243298 |
+| 1031 | HAV_Cat_Sit | 1040062482 |
+| 1032 | INT_GithyankiAmbush_ArriveIntermezzo_CityAtmos_B | 119722933, 323706724 |
+| 1033 | SHA_LastJusticiar_RatsCalm_RatSqueak_A | 306971693 |
+| 1034 | SHA_Necromancer_Chosen_FleshGolemReaction_A | 960417561 |
+| 1035 | HAV_TakingIsobel_BriefInRoom_IsobelOrbConjure | 657598745 |
+| 1036 | SCL_Drider_HarpersAndPlayersAmbush_DriderSteps_4 | 979449251 |
+| 1037 | SHA_Nightsong_CINE_NightsongsFlight_NsFlyBy_D | 304430910 |
+| 1038 | SHA_Displacer_DisplacerBeast_Growl_C | 7365757 |
+| 1039 | CRE_BloodOfLathander_CageForcefieldRise2D | 764614980 |
+| 1040 | MOO_KitchenFight_GnollAttack_Howl_B | 791261322 |
+| 1041 | SCL_Drider_HarperRanger_001_AfterAmbush_BowDraw_5 | 565424524 |
+| 1042 | HAV_TakingIsobel_BriefInRoom_CloudsDissolve | 118619224 |
+| 1043 | TWN_ArabellasPowers_TownIntroduction_ArabellaMagicEnd | 750741364 |
+| 1044 | SHA_Orthon_TrespassLair_NessaDisplacerBeast_C | 816612273 |
+| 1045 | SHA_NightsongsFate_OM_Shadowheart_AOM_OOM_COM_ShaDarkVisionFade | 443099619 |
+| 1046 | SCL_Drider_HarperRanger_001_AfterAmbush_BowLower_1 | 1063568704 |
+| 1047 | CRE_YouthTraining_GithBoy_Book_Hand | 33484414 |
+| 1048 | HAV_Siege_Intro_JaheiraSheath | 331394786 |
+| 1049 | CRE_GithInfirmary_Device_MindProbe_Stronger_Loop | 395208335 |
+| 1050 | CRE_Lance_Disarm_CageForcefield_Loop | 324642123 |
+| 1051 | MOO_KitchenFight_GnollAttack_Whine_A | 649859204 |
+| 1052 | SHA_PathOfDarknessTrial_DaggerCut | 912117636 |
+| 1053 | SHA_NightsongsFate_OM_Shadowheart_AOM_OOM_COM_SpearThrow | 956878532 |
+| 1054 | CRE_RooftopEagles_SWA_Wings_14 | 292934713 |
+| 1055 | SHA_Necromancer_Barricade_EarthquakeBang | 603370536 |
+| 1056 | SHA_LastJusticiar_JusticiarAppears_AppearSweetener | 726330570 |
+| 1057 | SHA_SpiderMeatHunk_MeatDrop_A | 52906783 |
+| 1058 | SHA_Displacer_Feet_K | 975209025 |
+| 1059 | SCL_HarperScouts_SC_Creature_Grab_A | 633484811 |
+| 1060 | SCL_Drider_Caravan_HalfOrcCaster_MM_Lantern | 49024037 |
+| 1061 | MOO_Assault_TentaclelessJump_PulsatingVeins_A | 508999861 |
+| 1062 | HAV_EnteringHaven_TadpoleCheckpoint_RetriveBottle_C | 722187336, 175403873 |
+| 1063 | TWN_MizorasCapture_OM_Wyll_AOM_OOM_PortalClose | 710101692 |
+| 1064 | CRE_BloodOfLathander_BigCrystalMech | 312803344 |
+| 1065 | MOO_KethericHound_Hound_SwA_Salute | 175699040 |
+| 1066 | SHA_Necromancer_Barricade_ArmourRiser | 212948546 |
+| 1067 | COL_EntranceDoor_DoorPulse | 838245862, 401471221, 489427389 |
+| 1068 | CRE_GithInfirmary_Doctor_HandOff_B | 208567916 |
+| 1069 | MOO_CatBusiness_CatFeet_O | 538906886 |
+| 1070 | MOO_Assault_TentaclelessJump_Whoosh_A | 787388555 |
+| 1071 | SHA_NightsongsFate_OM_Shadowheart_AOM_OOM_COM_RocksRattling | 766118156 |
+| 1072 | CRE_BloodOfLathander_PortalActive_Loop | 177280252 |
+| 1073 | SHA_NightsongPrison_ArriveAtShadowfell_NecromancerLeaves | 690643262, 474937805 |
+| 1074 | SHA_SharWrath_OM_Shadowheart_AOM_HandStart | 340300074, 518614333 |
+| 1075 | SHA_NightsongsFate_OM_Shadowheart_AOM_OOM_COM_SharranDarkMagicFade | 326872971 |
+| 1076 | SCL_Hyena_I_Fly | 646572244 |
+| 1077 | SHA_NightsongPrison_NecroAndNightsong_SpellPrepareB | 740716337 |
+| 1078 | SCL_Drider_HarperRanger_001_AfterAmbush_BowLower_5 | 1041999328 |
+| 1079 | SCL_Hyena_I_Vox | 791790707 |
+| 1080 | HAV_LastLightOx002_WALLA_OxVocals_A | 743466461 |
+| 1081 | MOO_FlyingGhoul_B | 39177762 |
+| 1082 | SHA_Nightsong_CINE_NightsongsFlight_NS_Wings12 | 673064920 |
+| 1083 | TWN_CentralSquare_SharAltar_Grab_Dagger_B | 519715924 |
+| 1084 | HAV_Jaheira_PickupCup | 950118201 |
+| 1085 | HAV_LastLightOx002_FLY_SingleHoof_D | 120082306 |
+| 1086 | HAV_EnteringHaven_TadpoleCheckpoint_Magic_Hand_Stop | 463104996 |
+| 1087 | MOO_Docks_Vat_E | 196736644, 272555460, 557992046, 928564372 |
+| 1088 | MOO_EntranceCheckpoint_Drider_DriderSteps_6 | 377757335 |
+| 1089 | SCL_ServantOfTheRaven_ShadarKai_Wing5 | 387140381 |
+| 1090 | HAV_LastLightOx002_FLY_SingleHoof_E | 376326282 |
+| 1091 | INT_MeanwhileInTheCity_LordGortashCough | 763283266 |
+| 1092 | SCL_Drider_HarpersAndPlayersAmbush_DriderSteps_8 | 84742194 |
+| 1093 | MOO_KitchenFight_GnollMaster_Vox_New4 | 945272498 |
 | 1094 | HAV_EnteringHaven_TadpoleCheckpoint_Intro |  |
-| 1095 | SHA_Orthon_TrespassLair_CrossbowMoves_E |  |
-| 1096 | INT_MeanwhileInTheCity_Riser |  |
-| 1097 | CRE_GithInfirmary_Doctor_PsionicSphrereLoop_B_Stop |  |
-| 1098 | CRE_General_VlaakithPortrait_Slip |  |
-| 1099 | INT_MeanwhileInTheCity_CanvasStab |  |
-| 1100 | SCL_Drider_CINE_CaravanIntro_3b |  |
-| 1101 | INT_MeanwhileInTheCity_BrushMove | 824956785, 404951171, 977926682, 14989235, 930306060 |
-| 1102 | HAV_EnteringHaven_TadpoleCheckpoint_TadpoleBottle_Die |  |
-| 1103 | INT_EmperorRevealed_EmperorDies_PortalOpens |  |
-| 1104 | MOO_Assault_BossFightIntro_KethericTurnAround |  |
-| 1105 | SHA_Necromancer_GolemInvitation_FleshGolemReaction_B |  |
-| 1106 | COL_MizorasRescue_Mizora_Lands_A |  |
-| 1107 | CRE_GithInfirmary_Device_OM_Laezel_COM_Tinker |  |
-| 1108 | TWN_Tollhouse_Face_Greed_Mouth_4 |  |
-| 1109 | SCL_Drider_HarperRanger_001_AfterAmbush_HandLantern_2 |  |
+| 1095 | SHA_Orthon_TrespassLair_CrossbowMoves_E | 145678648 |
+| 1096 | INT_MeanwhileInTheCity_Riser | 691481340 |
+| 1097 | CRE_GithInfirmary_Doctor_PsionicSphrereLoop_B_Stop | 8413174, 76083041 |
+| 1098 | CRE_General_VlaakithPortrait_Slip | 978132678 |
+| 1099 | INT_MeanwhileInTheCity_CanvasStab | 186602779 |
+| 1100 | SCL_Drider_CINE_CaravanIntro_3b | 328978112 |
+| 1101 | INT_MeanwhileInTheCity_BrushMove | 14989235, 824956785, 930306060, 404951171, 977926682 |
+| 1102 | HAV_EnteringHaven_TadpoleCheckpoint_TadpoleBottle_Die | 722187336, 214989633 |
+| 1103 | INT_EmperorRevealed_EmperorDies_PortalOpens | 166834399 |
+| 1104 | MOO_Assault_BossFightIntro_KethericTurnAround | 592116091 |
+| 1105 | SHA_Necromancer_GolemInvitation_FleshGolemReaction_B | 434845009 |
+| 1106 | COL_MizorasRescue_Mizora_Lands_A | 602962057 |
+| 1107 | CRE_GithInfirmary_Device_OM_Laezel_COM_Tinker | 615243746 |
+| 1108 | TWN_Tollhouse_Face_Greed_Mouth_4 | 204612190 |
+| 1109 | SCL_Drider_HarperRanger_001_AfterAmbush_HandLantern_2 | 919524499 |
 | 1110 | SCL_ServantOfTheRaven_Memories_Loop | 896306856 |
-| 1111 | MOO_Assault_BossFightIntro_NightSongPowerUp |  |
-| 1112 | SHA_Necromancer_GolemInvitation_FleshGolemReaction_C |  |
-| 1113 | SHA_LastJusticiar_RatsCalm_RatSqueak_H |  |
-| 1114 | COL_Vault_Puzzle_D |  |
-| 1115 | SCL_Drider_CaravanStart_Hyena2D_DeathFX |  |
-| 1116 | MOO_InfernalVendor_OM_Astarion_COM_BiteLetGo_A_01 |  |
-| 1117 | SHA_AcademyAltar_B |  |
-| 1118 | CRE_BloodOfLathander_TowerCrystalRaiseEnv |  |
-| 1119 | SCL_Drider_HarpersAndPlayersAmbush_DriderStowSword |  |
-| 1120 | SHA_Orthon_TrespassLair_Feet_B |  |
+| 1111 | MOO_Assault_BossFightIntro_NightSongPowerUp | 19198812 |
+| 1112 | SHA_Necromancer_GolemInvitation_FleshGolemReaction_C | 1062308065 |
+| 1113 | SHA_LastJusticiar_RatsCalm_RatSqueak_H | 480413910 |
+| 1114 | COL_Vault_Puzzle_D | 150545789 |
+| 1115 | SCL_Drider_CaravanStart_Hyena2D_DeathFX | 576040094 |
+| 1116 | MOO_InfernalVendor_OM_Astarion_COM_BiteLetGo_A_01 | 546610411 |
+| 1117 | SHA_AcademyAltar_B | 669656910 |
+| 1118 | CRE_BloodOfLathander_TowerCrystalRaiseEnv | 405252098 |
+| 1119 | SCL_Drider_HarpersAndPlayersAmbush_DriderStowSword | 643454815 |
+| 1120 | SHA_Orthon_TrespassLair_Feet_B | 372671037 |
 | 1121 | HAV_ProdigyLament_Hologram_Loop_Start | 168358092 |
-| 1122 | SHA_ObjectOfDarknessTrial_CutWrist2 |  |
-| 1123 | SHA_ObjectOfDarknessTrial_Unsheath3 |  |
-| 1124 | TWN_Tollhouse_TollhouseMaster_FirstConsume_FLY_A |  |
-| 1125 | SCL_Drider_CaravanStart_Goblin3D_StruggleVOX1 |  |
-| 1126 | SHA_LastJusticiar_JusticiarAppears_RatTransform |  |
-| 1127 | SHA_NightsongsFate_OM_Shadowheart_AOM_OOM_COM__SoulCageHandsAppear_B |  |
-| 1128 | MOO_Assault_Jaheira_JaheiraStowSword_2 |  |
-| 1129 | SHA_LastJusticiar_JusticiarAppears_Standup |  |
+| 1122 | SHA_ObjectOfDarknessTrial_CutWrist2 | 642734034 |
+| 1123 | SHA_ObjectOfDarknessTrial_Unsheath3 | 32427855 |
+| 1124 | TWN_Tollhouse_TollhouseMaster_FirstConsume_FLY_A | 78312547, 816066433 |
+| 1125 | SCL_Drider_CaravanStart_Goblin3D_StruggleVOX1 | 230403150 |
+| 1126 | SHA_LastJusticiar_JusticiarAppears_RatTransform | 985861725 |
+| 1127 | SHA_NightsongsFate_OM_Shadowheart_AOM_OOM_COM__SoulCageHandsAppear_B | 772694509 |
+| 1128 | MOO_Assault_Jaheira_JaheiraStowSword_2 | 976799561 |
+| 1129 | SHA_LastJusticiar_JusticiarAppears_Standup | 215584002 |
 | 1130 | SHA_Nightsong_CINE_NightsongsFlight_NsShine_Start | 311171742 |
-| 1131 | SCL_Drider_HarpersAndPlayersAmbush_ShadowsAttack |  |
-| 1132 | MOO_Docks_Vat_C |  |
-| 1133 | MOO_Assault_BossFightIntro_KethericArmorGetUp_C |  |
-| 1134 | CRE_AstralPrison_Entering_InfernalBox |  |
-| 1135 | SHA_NightsongsFate_OM_Shadowheart_AOM_OOM_COM_SFX_StingerBeforeStabA |  |
-| 1136 | SHA_Displacer_RubDisplacer_C |  |
-| 1137 | CRE_RooftopEagles_SWA_Feet_6 |  |
-| 1138 | SCL_Drider_CaravanStart_Goblin2D_ThrowBoneLandFLY |  |
-| 1139 | MOO_CatBusiness_CatFeet_J |  |
-| 1140 | SHA_OrthonBed_Dead_Spell_Loop_A |  |
-| 1141 | INT_GithyankiAmbush_ArriveIntermezzo_CampsiteSetup_B |  |
-| 1142 | SCL_Drider_CaravanStart_Goblin3D_FallBreathVOX |  |
-| 1143 | MOO_KitchenFight_GnollMaster_Feet2 |  |
-| 1144 | SHA_Displacer_Feet_H |  |
-| 1145 | TWN_ArabellasPowers_TownIntroduction_Vines4 |  |
-| 1146 | CRE_Lance_Disarm_MaceAura_Loop |  |
-| 1147 | MOO_CatBusiness_CatFeet_D |  |
-| 1148 | SHA_Nightsong_CINE_NightsongsFlight_MyconidRoots |  |
-| 1149 | SHA_Nightsong_CINE_NightsongsFlight_NS_Wings2 |  |
-| 1150 | HAV_Jaheira_DrinkWine_B |  |
-| 1151 | SCL_Hyena_A_Vox |  |
-| 1152 | SHA_OrthonBed_Dead_Spell_FadeIn_A |  |
-| 1153 | COL_WyllDeath_POD_GAS |  |
-| 1154 | MOO_MintharaFate_Torture_Mind_End |  |
+| 1131 | SCL_Drider_HarpersAndPlayersAmbush_ShadowsAttack | 810665204 |
+| 1132 | MOO_Docks_Vat_C | 928564372, 196736644, 272555460, 782254088, 557992046 |
+| 1133 | MOO_Assault_BossFightIntro_KethericArmorGetUp_C | 232353647 |
+| 1134 | CRE_AstralPrison_Entering_InfernalBox | 880253524 |
+| 1135 | SHA_NightsongsFate_OM_Shadowheart_AOM_OOM_COM_SFX_StingerBeforeStabA | 151576807 |
+| 1136 | SHA_Displacer_RubDisplacer_C | 701031955 |
+| 1137 | CRE_RooftopEagles_SWA_Feet_6 | 226815446 |
+| 1138 | SCL_Drider_CaravanStart_Goblin2D_ThrowBoneLandFLY | 752749859 |
+| 1139 | MOO_CatBusiness_CatFeet_J | 300543638 |
+| 1140 | SHA_OrthonBed_Dead_Spell_Loop_A | 1037179799 |
+| 1141 | INT_GithyankiAmbush_ArriveIntermezzo_CampsiteSetup_B | 147768473 |
+| 1142 | SCL_Drider_CaravanStart_Goblin3D_FallBreathVOX | 489707141 |
+| 1143 | MOO_KitchenFight_GnollMaster_Feet2 | 657237460 |
+| 1144 | SHA_Displacer_Feet_H | 345945277 |
+| 1145 | TWN_ArabellasPowers_TownIntroduction_Vines4 | 938359067 |
+| 1146 | CRE_Lance_Disarm_MaceAura_Loop | 1037010338 |
+| 1147 | MOO_CatBusiness_CatFeet_D | 632663032 |
+| 1148 | SHA_Nightsong_CINE_NightsongsFlight_MyconidRoots | 27472548 |
+| 1149 | SHA_Nightsong_CINE_NightsongsFlight_NS_Wings2 | 712016049 |
+| 1150 | HAV_Jaheira_DrinkWine_B | 27103072 |
+| 1151 | SCL_Hyena_A_Vox | 752286030 |
+| 1152 | SHA_OrthonBed_Dead_Spell_FadeIn_A | 555111106 |
+| 1153 | COL_WyllDeath_POD_GAS | 624756873 |
+| 1154 | MOO_MintharaFate_Torture_Mind_End | 720089837, 449138713, 667814033 |
 | 1155 | MOO_Executioner_I | 560171465 |
-| 1156 | SCL_HarperScouts_SC_YonasDeath_A |  |
-| 1157 | INT_EmperorRevealed_EmperorDies_Weakened_C |  |
-| 1158 | SHA_Displacer_DisplacerBeast_Purr_B |  |
-| 1159 | CRE_RooftopEagles_SWA_Feet_2 |  |
-| 1160 | HAV_WrootRequest_Reunion_PocketOut |  |
-| 1161 | TWN_ArabellasPowers_TownIntroduction_Part_5_BG_Shadows_New_A |  |
-| 1162 | SCL_DriderCaravan_GoblinMelee_001_Checkpoint_Hyena_ShadowKilled_2D |  |
-| 1163 | MOO_KitchenFight_GnollMaster_Vox1 |  |
-| 1164 | MOO_WallTentacle_Tentacle_B |  |
-| 1165 | MOO_KitchenFight_GnollMaster_Vox7 |  |
-| 1166 | COL_MizorasRescue_Contract_Paper_A |  |
-| 1167 | INT_GithyankiAmbush_ArriveIntermezzo_CampsiteSetup_C |  |
-| 1168 | HAV_ProdigyLament_Rolan_Drink_A_New |  |
-| 1169 | SHA_NightsongsFate_OM_Shadowheart_AOM_OOM_COM_BodyFall_A |  |
-| 1170 | SCL_Pixie_InsideLantern_PixiePOVPlayerApproach |  |
-| 1171 | SHA_Necromancer_Barricade_Earthquake1_C |  |
-| 1172 | MOO_Docks_GuardJumper_FoleyMoves_A |  |
+| 1156 | SCL_HarperScouts_SC_YonasDeath_A | 904139798 |
+| 1157 | INT_EmperorRevealed_EmperorDies_Weakened_C | 953817336 |
+| 1158 | SHA_Displacer_DisplacerBeast_Purr_B | 65151731 |
+| 1159 | CRE_RooftopEagles_SWA_Feet_2 | 251048583 |
+| 1160 | HAV_WrootRequest_Reunion_PocketOut | 110101385 |
+| 1161 | TWN_ArabellasPowers_TownIntroduction_Part_5_BG_Shadows_New_A | 845763041 |
+| 1162 | SCL_DriderCaravan_GoblinMelee_001_Checkpoint_Hyena_ShadowKilled_2D | 551719936 |
+| 1163 | MOO_KitchenFight_GnollMaster_Vox1 | 533598290 |
+| 1164 | MOO_WallTentacle_Tentacle_B | 440021728 |
+| 1165 | MOO_KitchenFight_GnollMaster_Vox7 | 667820581 |
+| 1166 | COL_MizorasRescue_Contract_Paper_A | 369211115 |
+| 1167 | INT_GithyankiAmbush_ArriveIntermezzo_CampsiteSetup_C | 665493692 |
+| 1168 | HAV_ProdigyLament_Rolan_Drink_A_New | 647935320 |
+| 1169 | SHA_NightsongsFate_OM_Shadowheart_AOM_OOM_COM_BodyFall_A | 50579796 |
+| 1170 | SCL_Pixie_InsideLantern_PixiePOVPlayerApproach | 17963961 |
+| 1171 | SHA_Necromancer_Barricade_Earthquake1_C | 37010795 |
+| 1172 | MOO_Docks_GuardJumper_FoleyMoves_A | 812410510 |
 | 1173 | HAV_MolsDeal_Lanceboard_ThreeWay_Mix_Intro_MuteFootsteps |  |
-| 1174 | MOO_EntranceCheckpoint_FLY_C |  |
-| 1175 | MOO_Assault_BossFightIntro_NightsongMurder |  |
-| 1176 | CRE_RooftopEagles_SWA_SecondaryEagle_Feet_4 |  |
+| 1174 | MOO_EntranceCheckpoint_FLY_C | 242264211 |
+| 1175 | MOO_Assault_BossFightIntro_NightsongMurder | 297733778 |
+| 1176 | CRE_RooftopEagles_SWA_SecondaryEagle_Feet_4 | 713684262 |
 | 1177 | SHA_NightsongPrison_ArriveAtShadowfell_Arrival_UnmuteMIX |  |
-| 1178 | CRE_YouthTraining_Teacher_TeacherHit |  |
-| 1179 | HAV_LastLightOx002_StabWhooshD |  |
-| 1180 | SHA_LastJusticiar_JusticiarAppears_Riser |  |
-| 1181 | INT_GithyankiAmbush_ArriveIntermezzo_CampsiteSetup_E |  |
-| 1182 | SHA_Mausoleum_CINE_DescendingIntoTemple_StatueFlash_A |  |
-| 1183 | SHA_Mausoleum_CINE_DescendingIntoTemple_Elevator_A |  |
-| 1184 | SCL_Drider_HarpersAndPlayersAmbush_DriderSteps_1 |  |
-| 1185 | HAV_Siege_Intro_DomeCollapseStart |  |
-| 1186 | SCL_EntryPoint_Mountain_Footsteps |  |
-| 1187 | MOO_EntranceCheckpoint_Drider_DriderSteps_3 |  |
-| 1188 | TWN_Tollhouse_Face_Greed_Mouth_9 |  |
-| 1189 | SHA_Necromancer_Barricade_Vision |  |
-| 1190 | HAV_Cat_Growl_A |  |
-| 1191 | SHA_SpiderMeatHunk_Sniff_B |  |
-| 1192 | SHA_Displacer_Feet_B |  |
-| 1193 | MOO_Assault_BossFightIntro_KethericArmorFall_A |  |
-| 1194 | SHA_NightsongsFate_OM_Shadowheart_AOM_OOM_COM_SharranDarkMagicAppear |  |
-| 1195 | HAV_WrootRequest_Reunion_WalkAway |  |
-| 1196 | CRE_RooftopEagles_SWA_Vox_5 |  |
-| 1197 | SHA_NightsongPrison_CINE_EnterWater_GentlePull_EnterWaterFly |  |
-| 1198 | MOO_CatBusiness_CatFeet_I |  |
-| 1199 | MOO_KitchenFight_GnollAttack_Whine_B |  |
-| 1200 | SHA_Nightsong_CINE_NightsongsFlight_LongWhoosh_C |  |
-| 1201 | SHA_Nightsong_CINE_NightsongsFlight_NS_Fly1 |  |
-| 1202 | CRE_GithInfirmary_Device_MindChair_Stop |  |
-| 1203 | SHA_Orthon_TrespassLair_Feet_F |  |
-| 1204 | MOO_Assault_TentaclelessJump_BodyPats_Group |  |
-| 1205 | MOO_FlyingGhoul_F |  |
-| 1206 | TWN_CentralSquare_SharAltar_Cut_Wrist_New |  |
-| 1207 | HAV_HalsinQuest_Portal_Summon_End |  |
-| 1208 | COL_Vault_Puzzle_B |  |
-| 1209 | SHA_Nightsong_CINE_NightsongsFlight_NS_Fly12 |  |
-| 1210 | CRE_GithInfirmary_Doctor_HandOff_A |  |
-| 1211 | SCL_Drider_HarpersAndPlayersAmbush_DriderSteps_5 |  |
-| 1212 | SHA_DoublesEncounterTrial_BloodSpill_B |  |
-| 1213 | SHA_Nightsong_CINE_NightsongsFlight_NS_Wings6 |  |
-| 1214 | SCL_Drider_CaravanStart_Goblin2D_AliveStandupFLY |  |
-| 1215 | MOO_WallTentacle_Tentacle_I |  |
-| 1216 | HAV_LastLightOx002_FLY_Hooves_D |  |
-| 1217 | CRE_BloodOfLathander_TowerCrystalLaserImpact |  |
-| 1218 | HAV_LastLightOx002_FLY_SingleHoof_B |  |
-| 1219 | CRE_ChainOfCommand_Captain_B |  |
-| 1220 | SCL_Pixie_InsideLantern_BellGive |  |
-| 1221 | COL_MizorasRescue_OM_Wyll_COM_AOM_OOM_FireRingGift |  |
-| 1222 | HAV_Cat_Growl_B |  |
-| 1223 | SCL_Drider_HarperRanger_001_AfterAmbush_LanternFlicker_2 |  |
-| 1224 | HAV_EnteringHaven_TadpoleCheckpoint_Marcus_C |  |
-| 1225 | HAV_EnteringHaven_TadpoleCheckpoint_Bottle_Loop |  |
+| 1178 | CRE_YouthTraining_Teacher_TeacherHit | 36732305 |
+| 1179 | HAV_LastLightOx002_StabWhooshD | 1061286130 |
+| 1180 | SHA_LastJusticiar_JusticiarAppears_Riser | 83102712 |
+| 1181 | INT_GithyankiAmbush_ArriveIntermezzo_CampsiteSetup_E | 688626492 |
+| 1182 | SHA_Mausoleum_CINE_DescendingIntoTemple_StatueFlash_A | 350139483 |
+| 1183 | SHA_Mausoleum_CINE_DescendingIntoTemple_Elevator_A | 467526634 |
+| 1184 | SCL_Drider_HarpersAndPlayersAmbush_DriderSteps_1 | 1063451977 |
+| 1185 | HAV_Siege_Intro_DomeCollapseStart | 524175502 |
+| 1186 | SCL_EntryPoint_Mountain_Footsteps | 831398025 |
+| 1187 | MOO_EntranceCheckpoint_Drider_DriderSteps_3 | 755953278 |
+| 1188 | TWN_Tollhouse_Face_Greed_Mouth_9 | 476825910 |
+| 1189 | SHA_Necromancer_Barricade_Vision | 604701982 |
+| 1190 | HAV_Cat_Growl_A | 135440017 |
+| 1191 | SHA_SpiderMeatHunk_Sniff_B | 354977005 |
+| 1192 | SHA_Displacer_Feet_B | 877832301 |
+| 1193 | MOO_Assault_BossFightIntro_KethericArmorFall_A | 112166784 |
+| 1194 | SHA_NightsongsFate_OM_Shadowheart_AOM_OOM_COM_SharranDarkMagicAppear | 325217319 |
+| 1195 | HAV_WrootRequest_Reunion_WalkAway | 631205124 |
+| 1196 | CRE_RooftopEagles_SWA_Vox_5 | 658842779 |
+| 1197 | SHA_NightsongPrison_CINE_EnterWater_GentlePull_EnterWaterFly | 923190802, 669225319 |
+| 1198 | MOO_CatBusiness_CatFeet_I | 195904720 |
+| 1199 | MOO_KitchenFight_GnollAttack_Whine_B | 687109154 |
+| 1200 | SHA_Nightsong_CINE_NightsongsFlight_LongWhoosh_C | 631926515 |
+| 1201 | SHA_Nightsong_CINE_NightsongsFlight_NS_Fly1 | 111157866 |
+| 1202 | CRE_GithInfirmary_Device_MindChair_Stop | 534019090 |
+| 1203 | SHA_Orthon_TrespassLair_Feet_F | 211715227 |
+| 1204 | MOO_Assault_TentaclelessJump_BodyPats_Group | 986773103 |
+| 1205 | MOO_FlyingGhoul_F | 566405226 |
+| 1206 | TWN_CentralSquare_SharAltar_Cut_Wrist_New | 169971974 |
+| 1207 | HAV_HalsinQuest_Portal_Summon_End | 803841834 |
+| 1208 | COL_Vault_Puzzle_B | 902266841 |
+| 1209 | SHA_Nightsong_CINE_NightsongsFlight_NS_Fly12 | 26152989 |
+| 1210 | CRE_GithInfirmary_Doctor_HandOff_A | 396509137 |
+| 1211 | SCL_Drider_HarpersAndPlayersAmbush_DriderSteps_5 | 548233794 |
+| 1212 | SHA_DoublesEncounterTrial_BloodSpill_B | 457271745 |
+| 1213 | SHA_Nightsong_CINE_NightsongsFlight_NS_Wings6 | 1018263949 |
+| 1214 | SCL_Drider_CaravanStart_Goblin2D_AliveStandupFLY | 552211412 |
+| 1215 | MOO_WallTentacle_Tentacle_I | 134991517 |
+| 1216 | HAV_LastLightOx002_FLY_Hooves_D | 1064688902 |
+| 1217 | CRE_BloodOfLathander_TowerCrystalLaserImpact | 349319350 |
+| 1218 | HAV_LastLightOx002_FLY_SingleHoof_B | 402886455 |
+| 1219 | CRE_ChainOfCommand_Captain_B | 845654048 |
+| 1220 | SCL_Pixie_InsideLantern_BellGive | 554772354 |
+| 1221 | COL_MizorasRescue_OM_Wyll_COM_AOM_OOM_FireRingGift | 160022847 |
+| 1222 | HAV_Cat_Growl_B | 775499942 |
+| 1223 | SCL_Drider_HarperRanger_001_AfterAmbush_LanternFlicker_2 | 300974056 |
+| 1224 | HAV_EnteringHaven_TadpoleCheckpoint_Marcus_C | 787256174 |
+| 1225 | HAV_EnteringHaven_TadpoleCheckpoint_Bottle_Loop | 722187336 |
 | 1226 | HAV_Siege_Intro_SV_Mute |  |
-| 1227 | SHA_Orthon_RaphaelFeet_B |  |
-| 1228 | SHA_PathOfDarknessTrial_BloodSpill_B |  |
+| 1227 | SHA_Orthon_RaphaelFeet_B | 897992740 |
+| 1228 | SHA_PathOfDarknessTrial_BloodSpill_B | 712054478 |
 | 1229 | SCL_HarperScouts_ShadowCreatures_ShadowUnMute |  |
-| 1230 | CRE_RooftopEagles_SWA_Feet_4 |  |
-| 1231 | SCL_ServantOfTheRaven_ShadarKai_Caws |  |
-| 1232 | SHA_Displacer_Feet_L |  |
-| 1233 | TWN_Tollhouse_TollhouseMaster_FirstConsume_FLY_B |  |
-| 1234 | HAV_ProdigyLament_Rolan_Drink_L_New |  |
-| 1235 | SCL_Hyena_G_Vox |  |
-| 1236 | CRE_General_VlaakithPortrait_Feet |  |
-| 1237 | HAV_Tieflingsurvivors_Weaponsmith_Loop_Stop |  |
-| 1238 | CRE_YouthTraining_Teacher_TeacherBat_B |  |
-| 1239 | INT_MeanwhileInTheCity_Stinger |  |
-| 1240 | HAV_Jaheira_WineSlosh_E |  |
-| 1241 | MOO_KitchenFight_GnollAttack_WalkAway |  |
-| 1242 | MOO_WallTentacle_Tentacle_P |  |
-| 1243 | TWN_MizorasCapture_Hologram_002_Appear |  |
-| 1244 | INT_MeanwhileInTheCity_KnifeDraw |  |
-| 1245 | SHA_NightsongsFate_OM_Shadowheart_AOM_OOM_COM_SharranGlow |  |
-| 1246 | MOO_Audience_Skeletons_B |  |
-| 1247 | MOO_WallTentacle_Ogre_Tentacles_B |  |
-| 1248 | COL_Morgue_Us_BrainLoop_Start |  |
-| 1249 | SHA_Nightsong_CINE_NightsongsFlight_NS_Fly8 |  |
-| 1250 | SHA_Nightsong_CINE_NightsongsFlight_NS_Wings13 |  |
-| 1251 | CRE_ChainOfCommand_CultistsCapture_GithShove |  |
-| 1252 | TWN_Tollhouse_Face_Greed_Mouth_6 |  |
-| 1253 | CRE_Lance_Disarm_CrestPress |  |
-| 1254 | SCL_ServantOfTheRaven_ShadarKai_WingsLoopStop |  |
-| 1255 | TWN_Tollhouse_Face_Regret_Mouth_5 |  |
-| 1256 | MOO_Executioner_F |  |
-| 1257 | SHA_Orthon_RaphaelFeet_A |  |
-| 1258 | MOO_CatBusiness_CatFeet_K |  |
-| 1259 | MOO_FlyingGhoul_H |  |
-| 1260 | SCL_Drider_Caravan_HalfOrcCaster_Fail_BodySteps_Drider |  |
-| 1261 | SCL_Pixie_InsideLantern_LOOP |  |
-| 1262 | SHA_Orthon_YurgirFeet_A |  |
-| 1263 | SHA_Nightsong_CINE_NightsongsFlight_NS_Fly9 |  |
-| 1264 | TWN_Tollhouse_TollhouseMaster_SecondConsume_FX |  |
-| 1265 | TWN_Tollhouse_Face_Greed_Mouth_22 |  |
-| 1266 | SHA_Orthon_FingerSnap |  |
-| 1267 | INT_EmperorRevealed_WokenUpAtNight_SCO_InfernalBoxA |  |
-| 1268 | SHA_Nightsong_CINE_NightsongsFlight_NS_Fly6 |  |
-| 1269 | HAV_Jaheira_SniffWine_A |  |
-| 1270 | CRE_BloodOfLathander_CageForcefield_Loop |  |
-| 1271 | TWN_Tollhouse_Face_Greed_Mouth_5 |  |
-| 1272 | INT_MeanwhileInTheCity_CameraSubDrop |  |
-| 1273 | SHA_NightsongsFate_OM_Shadowheart_AOM_OOM_COM_NightsongSpearGrabFoley |  |
-| 1274 | SHA_Displacer_Feet_I |  |
-| 1275 | MOO_Assault_Jaheira_Angel_3 |  |
-| 1276 | SHA_Nightsong_CINE_NightsongsFlight_NS_Fly2 |  |
-| 1277 | INT_MeanwhileInTheCity_PaintStroke_B |  |
-| 1278 | CRE_RooftopEagles_SWA_Wings_13 |  |
-| 1279 | HAV_TieflingSurvivors_Mattis_PocketOut_B |  |
-| 1280 | HAV_EnteringHaven_TadpoleCheckpoint_Marcus_A |  |
-| 1281 | HAV_LastLightOx002_StabWhooshA |  |
-| 1282 | MOO_Docks_Vat_B |  |
-| 1283 | SCL_EntryPoint_Mountain_TorchPass |  |
-| 1284 | TWN_MarchingArmy_Arrest_ArmyCampStop |  |
-| 1285 | TWN_Tollhouse_Face_Obedience_3 |  |
-| 1286 | HAV_EnteringHaven_TadpoleCheckpoint_Bottle_Loop_Stop |  |
-| 1287 | HAV_MolsDeal_Lanceboard_ThreeWay_ChessPiece_F |  |
-| 1288 | TWN_Tollhouse_Face_Greed_Mouth_23 |  |
-| 1289 | HAV_EnteringHaven_TadpoleCheckpoint_TadpoleBottle_B |  |
-| 1290 | SHA_ObjectOfDarknessTrial_CutWrist1 |  |
-| 1291 | SHA_PathOfDarknessTrial_DaggerPat |  |
-| 1292 | MOO_KitchenFight_GnollMaster_Vox6 |  |
-| 1293 | SCL_Drider_HarperNarrator_AfterAmbush_D |  |
+| 1230 | CRE_RooftopEagles_SWA_Feet_4 | 55888375 |
+| 1231 | SCL_ServantOfTheRaven_ShadarKai_Caws | 1046094055 |
+| 1232 | SHA_Displacer_Feet_L | 438370351 |
+| 1233 | TWN_Tollhouse_TollhouseMaster_FirstConsume_FLY_B | 628453354 |
+| 1234 | HAV_ProdigyLament_Rolan_Drink_L_New | 182887655 |
+| 1235 | SCL_Hyena_G_Vox | 57791233 |
+| 1236 | CRE_General_VlaakithPortrait_Feet | 362519996 |
+| 1237 | HAV_Tieflingsurvivors_Weaponsmith_Loop_Stop | 625068272, 6529186, 77921960, 214366428 |
+| 1238 | CRE_YouthTraining_Teacher_TeacherBat_B | 858737179 |
+| 1239 | INT_MeanwhileInTheCity_Stinger | 651772293 |
+| 1240 | HAV_Jaheira_WineSlosh_E | 643183666 |
+| 1241 | MOO_KitchenFight_GnollAttack_WalkAway | 682874246 |
+| 1242 | MOO_WallTentacle_Tentacle_P | 7621810 |
+| 1243 | TWN_MizorasCapture_Hologram_002_Appear | 38933371 |
+| 1244 | INT_MeanwhileInTheCity_KnifeDraw | 406357729 |
+| 1245 | SHA_NightsongsFate_OM_Shadowheart_AOM_OOM_COM_SharranGlow | 825716732 |
+| 1246 | MOO_Audience_Skeletons_B | 121273653 |
+| 1247 | MOO_WallTentacle_Ogre_Tentacles_B | 1069829917 |
+| 1248 | COL_Morgue_Us_BrainLoop_Start | 527599879 |
+| 1249 | SHA_Nightsong_CINE_NightsongsFlight_NS_Fly8 | 963507983 |
+| 1250 | SHA_Nightsong_CINE_NightsongsFlight_NS_Wings13 | 160202520 |
+| 1251 | CRE_ChainOfCommand_CultistsCapture_GithShove | 90013179 |
+| 1252 | TWN_Tollhouse_Face_Greed_Mouth_6 | 728158605 |
+| 1253 | CRE_Lance_Disarm_CrestPress | 700298447 |
+| 1254 | SCL_ServantOfTheRaven_ShadarKai_WingsLoopStop | 577348635 |
+| 1255 | TWN_Tollhouse_Face_Regret_Mouth_5 | 467458510 |
+| 1256 | MOO_Executioner_F | 683804814 |
+| 1257 | SHA_Orthon_RaphaelFeet_A | 727605949 |
+| 1258 | MOO_CatBusiness_CatFeet_K | 756869942 |
+| 1259 | MOO_FlyingGhoul_H | 18996923 |
+| 1260 | SCL_Drider_Caravan_HalfOrcCaster_Fail_BodySteps_Drider | 251027739 |
+| 1261 | SCL_Pixie_InsideLantern_LOOP | 215031584 |
+| 1262 | SHA_Orthon_YurgirFeet_A | 120225980 |
+| 1263 | SHA_Nightsong_CINE_NightsongsFlight_NS_Fly9 | 874071713 |
+| 1264 | TWN_Tollhouse_TollhouseMaster_SecondConsume_FX | 377258696, 819730469 |
+| 1265 | TWN_Tollhouse_Face_Greed_Mouth_22 | 584562656 |
+| 1266 | SHA_Orthon_FingerSnap | 819917820 |
+| 1267 | INT_EmperorRevealed_WokenUpAtNight_SCO_InfernalBoxA | 169522373 |
+| 1268 | SHA_Nightsong_CINE_NightsongsFlight_NS_Fly6 | 861404581 |
+| 1269 | HAV_Jaheira_SniffWine_A | 971918404 |
+| 1270 | CRE_BloodOfLathander_CageForcefield_Loop | 962812894 |
+| 1271 | TWN_Tollhouse_Face_Greed_Mouth_5 | 540395750 |
+| 1272 | INT_MeanwhileInTheCity_CameraSubDrop | 809916293 |
+| 1273 | SHA_NightsongsFate_OM_Shadowheart_AOM_OOM_COM_NightsongSpearGrabFoley | 480696706 |
+| 1274 | SHA_Displacer_Feet_I | 911010434 |
+| 1275 | MOO_Assault_Jaheira_Angel_3 | 968440411 |
+| 1276 | SHA_Nightsong_CINE_NightsongsFlight_NS_Fly2 | 180364952 |
+| 1277 | INT_MeanwhileInTheCity_PaintStroke_B | 859091756 |
+| 1278 | CRE_RooftopEagles_SWA_Wings_13 | 874475146 |
+| 1279 | HAV_TieflingSurvivors_Mattis_PocketOut_B | 331835755 |
+| 1280 | HAV_EnteringHaven_TadpoleCheckpoint_Marcus_A | 650883073 |
+| 1281 | HAV_LastLightOx002_StabWhooshA | 1013456714 |
+| 1282 | MOO_Docks_Vat_B | 312393043, 446946496, 710250921 |
+| 1283 | SCL_EntryPoint_Mountain_TorchPass | 534357283 |
+| 1284 | TWN_MarchingArmy_Arrest_ArmyCampStop | 320081565 |
+| 1285 | TWN_Tollhouse_Face_Obedience_3 | 121646184 |
+| 1286 | HAV_EnteringHaven_TadpoleCheckpoint_Bottle_Loop_Stop | 722187336 |
+| 1287 | HAV_MolsDeal_Lanceboard_ThreeWay_ChessPiece_F | 123703782 |
+| 1288 | TWN_Tollhouse_Face_Greed_Mouth_23 | 410267511 |
+| 1289 | HAV_EnteringHaven_TadpoleCheckpoint_TadpoleBottle_B | 686752652, 722187336 |
+| 1290 | SHA_ObjectOfDarknessTrial_CutWrist1 | 111668223 |
+| 1291 | SHA_PathOfDarknessTrial_DaggerPat | 236697786 |
+| 1292 | MOO_KitchenFight_GnollMaster_Vox6 | 156669101 |
+| 1293 | SCL_Drider_HarperNarrator_AfterAmbush_D | 520054661 |
 | 1294 | HAV_HalsinQuest_PortalEmerge_Intro |  |
-| 1295 | COL_WyllDeath_OM_Wyll_AOM_OOM_POD_GAS |  |
-| 1296 | CRE_RooftopEagles_SWA_Wings_17 |  |
-| 1297 | SCL_Drider_CaravanStart_Drider2D_LeapAttackFX |  |
-| 1298 | SHA_ObjectOfDarknessTrial_Unsheath2 |  |
-| 1299 | MOO_WallTentacle_Tentacle_P_End |  |
-| 1300 | HAV_Cat_Growl_C |  |
-| 1301 | SHA_Nightsong_CINE_NightsongsFlight_NS_Wings3 |  |
-| 1302 | SHA_Orthon_TrespassLair_NessaDisplacerBeast_Falls |  |
-| 1303 | SHA_Necromancer_Barricade_Armour |  |
-| 1304 | CRE_AstralPrison_Entering_InfernalBox_1 |  |
-| 1305 | INT_EmperorRevealed_EmperorDies_HelpStand |  |
-| 1306 | MOO_CatBusiness_CatFeet_B |  |
-| 1307 | SHA_Orthon_TrespassLair_MerregonsPrepareToBattle |  |
-| 1308 | MOO_FlyingGhoul_G |  |
-| 1309 | SHA_Orthon_TrespassLair_CrossbowMoves_C |  |
-| 1310 | INT_EmperorRevealed_WokenUpAtNight_SCO_GithFootstepsC |  |
-| 1311 | CRE_RooftopEagles_SWA_WingFold_1 |  |
-| 1312 | SHA_PathOfDarknessTrial_ShadowheartDx |  |
-| 1313 | HAV_HalsinQuest_PortalEmerge_Hand_Stop |  |
-| 1314 | SHA_LastJusticiar_JusticiarAppears_Foley_K |  |
-| 1315 | SHA_SharWrath_OM_Shadowheart_AOM_HandEnd |  |
-| 1316 | MOO_InfernalVendor_OM_Astarion_COM_TakesOutAndPassesPotion_A_01 |  |
-| 1317 | HAV_Jaheira_DrinkWine_A |  |
-| 1318 | COL_WyllDeath_POD_INIT |  |
-| 1319 | CRE_GithInfirmary_Device_LatchOn |  |
-| 1320 | MOO_CatBusiness_CatFeet_A |  |
-| 1321 | INT_MeanwhileInTheCity_KnifePullCanvas |  |
-| 1322 | SCL_Drider_HarperRanger_001_AfterAmbush_LoopStop |  |
-| 1323 | SHA_Orthon_TrespassLair_CrossbowMoves_K |  |
-| 1324 | SHA_NightsongPrison_CINE_EnterWater_GentlePull_FX |  |
-| 1325 | HAV_TakingIsobel_BriefInRoom_PlayerMoonlanternRecieve |  |
-| 1326 | HAV_TakingIsobel_BriefInRoom_OrbImpact |  |
-| 1327 | SHA_SharWrath_OM_Shadowheart_AOM_PortalLoop |  |
-| 1328 | MOO_Assault_Jaheira_JaheiraDrawSword_1 |  |
-| 1329 | SCL_Drider_HarperRanger_001_AfterAmbush_LanternStow_5 |  |
-| 1330 | SCL_Drider_CaravanStart_Drider2D_TurnFLY | 321744139, 634884409, 161343490 |
-| 1331 | HAV_Siege_Intro_HarperTransform |  |
-| 1332 | TWN_ArabellasPowers_TownIntroduction_Part_3_New |  |
-| 1333 | MOO_Assault_TentaclelessJump_PulsatingVeins_E |  |
-| 1334 | HAV_TakingIsobel_FollowUpSaved_ClothPats |  |
-| 1335 | SHA_Displacer_Feet_M |  |
-| 1336 | SHA_Nightsong_CINE_NightsongsFlight_NsFlyBy_A |  |
-| 1337 | MOO_WallTentacle_Tentacle_C |  |
-| 1338 | SHA_Orthon_TrespassLair_CrossbowMoves_O |  |
+| 1295 | COL_WyllDeath_OM_Wyll_AOM_OOM_POD_GAS | 898659690 |
+| 1296 | CRE_RooftopEagles_SWA_Wings_17 | 821482086 |
+| 1297 | SCL_Drider_CaravanStart_Drider2D_LeapAttackFX | 797243233, 887991283 |
+| 1298 | SHA_ObjectOfDarknessTrial_Unsheath2 | 443510945 |
+| 1299 | MOO_WallTentacle_Tentacle_P_End | 7621810 |
+| 1300 | HAV_Cat_Growl_C | 78198956 |
+| 1301 | SHA_Nightsong_CINE_NightsongsFlight_NS_Wings3 | 22187791 |
+| 1302 | SHA_Orthon_TrespassLair_NessaDisplacerBeast_Falls | 156975829 |
+| 1303 | SHA_Necromancer_Barricade_Armour | 873202580 |
+| 1304 | CRE_AstralPrison_Entering_InfernalBox_1 | 41193625 |
+| 1305 | INT_EmperorRevealed_EmperorDies_HelpStand | 952430906 |
+| 1306 | MOO_CatBusiness_CatFeet_B | 92634968 |
+| 1307 | SHA_Orthon_TrespassLair_MerregonsPrepareToBattle | 17980910 |
+| 1308 | MOO_FlyingGhoul_G | 441266521 |
+| 1309 | SHA_Orthon_TrespassLair_CrossbowMoves_C | 554051111 |
+| 1310 | INT_EmperorRevealed_WokenUpAtNight_SCO_GithFootstepsC | 901683252 |
+| 1311 | CRE_RooftopEagles_SWA_WingFold_1 | 344078567 |
+| 1312 | SHA_PathOfDarknessTrial_ShadowheartDx | 803529782 |
+| 1313 | HAV_HalsinQuest_PortalEmerge_Hand_Stop | 919133728 |
+| 1314 | SHA_LastJusticiar_JusticiarAppears_Foley_K | 574017016 |
+| 1315 | SHA_SharWrath_OM_Shadowheart_AOM_HandEnd | 340300074, 251671293 |
+| 1316 | MOO_InfernalVendor_OM_Astarion_COM_TakesOutAndPassesPotion_A_01 | 594596292 |
+| 1317 | HAV_Jaheira_DrinkWine_A | 411922869 |
+| 1318 | COL_WyllDeath_POD_INIT | 668645849 |
+| 1319 | CRE_GithInfirmary_Device_LatchOn | 497175267 |
+| 1320 | MOO_CatBusiness_CatFeet_A | 697081887 |
+| 1321 | INT_MeanwhileInTheCity_KnifePullCanvas | 1024142971 |
+| 1322 | SCL_Drider_HarperRanger_001_AfterAmbush_LoopStop | 1003934900 |
+| 1323 | SHA_Orthon_TrespassLair_CrossbowMoves_K | 332411625 |
+| 1324 | SHA_NightsongPrison_CINE_EnterWater_GentlePull_FX | 923190802, 967699746, 618818296, 669225319, 6921789, 701801884, 388478254, 424268733, 222408296, 560994337, 922554129, 106082802, 976593362, 88831996, 275006954 |
+| 1325 | HAV_TakingIsobel_BriefInRoom_PlayerMoonlanternRecieve | 889022761 |
+| 1326 | HAV_TakingIsobel_BriefInRoom_OrbImpact | 640454670 |
+| 1327 | SHA_SharWrath_OM_Shadowheart_AOM_PortalLoop | 676253327 |
+| 1328 | MOO_Assault_Jaheira_JaheiraDrawSword_1 | 29424898 |
+| 1329 | SCL_Drider_HarperRanger_001_AfterAmbush_LanternStow_5 | 648276127 |
+| 1330 | SCL_Drider_CaravanStart_Drider2D_TurnFLY | 634884409, 161343490, 321744139 |
+| 1331 | HAV_Siege_Intro_HarperTransform | 153512544 |
+| 1332 | TWN_ArabellasPowers_TownIntroduction_Part_3_New | 1061580351 |
+| 1333 | MOO_Assault_TentaclelessJump_PulsatingVeins_E | 929510474 |
+| 1334 | HAV_TakingIsobel_FollowUpSaved_ClothPats | 243345647 |
+| 1335 | SHA_Displacer_Feet_M | 836723356 |
+| 1336 | SHA_Nightsong_CINE_NightsongsFlight_NsFlyBy_A | 263029223 |
+| 1337 | MOO_WallTentacle_Tentacle_C | 583182166 |
+| 1338 | SHA_Orthon_TrespassLair_CrossbowMoves_O | 686040521 |
 | 1339 | SCL_EntryPoint_Mountain_TorchFlame_LoopStart | 861985578 |
-| 1340 | CRE_ChainOfCommand_CaptainSpeaksToTemplar_PortalLoopRND_Stop |  |
-| 1341 | INT_MeanwhileInTheCity_ExtUnSheath |  |
-| 1342 | MOO_CatBusiness_CatFeet_N |  |
-| 1343 | HAV_LastLightOx000_IdleFeet_A |  |
-| 1344 | HAV_MolsDeal_Lanceboard_ThreeWay_ChessPiece_C |  |
-| 1345 | HAV_Siege_Outro_Footsteps | 460199005, 548367494, 783090182, 1028475921, 325667351, 639481238, 864275837, 1050615953 |
-| 1346 | MOO_Executioner_B |  |
-| 1347 | HAV_TieflingSurvivors_Mattis_ClothPats_A |  |
-| 1348 | INT_EmperorRevealed_WokenUpAtNight_SCO_GithFootstepsA |  |
-| 1349 | CRE_GithInfirmary_Device_ChairCreak_Stop |  |
-| 1350 | SHA_LastJusticiar_JusticiarAppears_Foley_B |  |
-| 1351 | SCL_Drider_CaravanStart_Hyena3D_RunFLY |  |
-| 1352 | SCL_ServantOfTheRaven_Memories_SpeakWithDeadSpell_6 |  |
-| 1353 | SHA_Orthon_CrossbowMoves_E |  |
-| 1354 | INT_GithyankiAmbush_ArriveIntermezzo_CampsiteSetup_I |  |
-| 1355 | TWN_MizorasCapture_OM_Wyll_AOM_OOM_MizoraLeave |  |
+| 1340 | CRE_ChainOfCommand_CaptainSpeaksToTemplar_PortalLoopRND_Stop | 448534161 |
+| 1341 | INT_MeanwhileInTheCity_ExtUnSheath | 134137764 |
+| 1342 | MOO_CatBusiness_CatFeet_N | 33958435 |
+| 1343 | HAV_LastLightOx000_IdleFeet_A | 274434266 |
+| 1344 | HAV_MolsDeal_Lanceboard_ThreeWay_ChessPiece_C | 73096230 |
+| 1345 | HAV_Siege_Outro_Footsteps | 460199005, 1028475921, 639481238, 548367494, 325667351, 864275837, 1050615953, 783090182 |
+| 1346 | MOO_Executioner_B | 1005571941 |
+| 1347 | HAV_TieflingSurvivors_Mattis_ClothPats_A | 731577653 |
+| 1348 | INT_EmperorRevealed_WokenUpAtNight_SCO_GithFootstepsA | 136509561 |
+| 1349 | CRE_GithInfirmary_Device_ChairCreak_Stop | 758512370, 1068507139, 163673784, 849557595 |
+| 1350 | SHA_LastJusticiar_JusticiarAppears_Foley_B | 360632695 |
+| 1351 | SCL_Drider_CaravanStart_Hyena3D_RunFLY | 711630686 |
+| 1352 | SCL_ServantOfTheRaven_Memories_SpeakWithDeadSpell_6 | 1041451596 |
+| 1353 | SHA_Orthon_CrossbowMoves_E | 653935290 |
+| 1354 | INT_GithyankiAmbush_ArriveIntermezzo_CampsiteSetup_I | 361386300 |
+| 1355 | TWN_MizorasCapture_OM_Wyll_AOM_OOM_MizoraLeave | 351029340 |
 | 1356 | TWN_Tollhouse_Face_Cowardice_Skull_Flame | 807591775 |
-| 1357 | SCL_ServantOfTheRaven_Memories_Fire_Stop |  |
-| 1358 | CRE_YouthTraining_Teacher_DaggerStabStudent |  |
-| 1359 | SHA_Raphael_ClothesDisappear |  |
-| 1360 | SHA_Necromancer_Barricade_Earthquake1_B |  |
-| 1361 | TWN_CentralSquare_SharAltar_Grab_Dagger |  |
-| 1362 | CRE_ChainOfCommand_Captain_D |  |
-| 1363 | CRE_YouthTraining_Teacher_DaggerPullout |  |
-| 1364 | CRE_Hatchery_Egg_B |  |
-| 1365 | MOO_Assault_BossFightIntro_NightSongLiftSword |  |
-| 1366 | SHA_Necromancer_Barricade_Fire2 |  |
-| 1367 | SHA_Orthon_TrespassLair_MerregonMurder_A |  |
-| 1368 | CRE_RooftopEagles_SWA_Wings_18 |  |
-| 1369 | COL_Necromancer_EnterRoom_SpellInterrupt |  |
-| 1370 | SCL_ServantOfTheRaven_Memories_BookHand |  |
-| 1371 | SCE_IsobelNightsongReunion_WingsVFX |  |
-| 1372 | MOO_InfernalVendor_BiteLetGo_A |  |
-| 1373 | COL_MizorasRescue_OM_Wyll_COM_AOM_OOM_WyllNewPower |  |
-| 1374 | MOO_Docks_GuardJumper_FoleyMoves_B |  |
-| 1375 | SCL_Drider_HarpersAndPlayersAmbush_GoblinSwordUnsheath |  |
-| 1376 | CRE_BloodOfLathander_TakeMaceMechEnv |  |
-| 1377 | INT_EmperorRevealed_WokenUpAtNight_SCO_PortalStart |  |
-| 1378 | CRE_RooftopEagles_SWA_SecondaryEagle_Wings_1 |  |
-| 1379 | HAV_LastLightOx002_StabWhooshC |  |
-| 1380 | COL_WyllDeath_OM_Wyll_COM_Pod_Kill |  |
-| 1381 | CRE_YouthTraining_Teacher_SliceThroat |  |
-| 1382 | CRE_GithInfirmary_Device_Tadpole_Reactions | 258275041, 455004745, 1013488662, 815189716, 258010789, 1038900854, 178369580, 599873266 |
-| 1383 | SHA_Orthon_TrespassLair_CrossbowMoves_A |  |
-| 1384 | SHA_PathOfDarknessTrial_DaggerCut_B |  |
-| 1385 | INT_EmperorRevealed_EmperorDies_Dying |  |
-| 1386 | SCL_ServantOfTheRaven_Memories_SpeakWithDeadSpell_2 |  |
-| 1387 | MOO_KethericHound_Hound_SwA_SniffA |  |
-| 1388 | HAV_LastLightOx002_SFX_Horror_B |  |
-| 1389 | MOO_WallTentacle_Tentacle_H |  |
-| 1390 | HAV_EnteringHaven_TadpoleCheckpoint_MarcusPushAway |  |
-| 1391 | SCE_IsobelNightsongReunion_JumpLand |  |
-| 1392 | HAV_LastLightOx002_FLY_Hooves_C |  |
-| 1393 | HAV_TakingIsobel_FollowUpSaved_SpellImpact |  |
-| 1394 | SHA_SpiderMeatHunk_Stinger |  |
-| 1395 | SHA_NightsongsFate_OM_Shadowheart_AOM_OOM_COM_ShoulderPatFoley |  |
+| 1357 | SCL_ServantOfTheRaven_Memories_Fire_Stop | 11675680 |
+| 1358 | CRE_YouthTraining_Teacher_DaggerStabStudent | 708543126 |
+| 1359 | SHA_Raphael_ClothesDisappear | 496888692 |
+| 1360 | SHA_Necromancer_Barricade_Earthquake1_B | 280377650 |
+| 1361 | TWN_CentralSquare_SharAltar_Grab_Dagger | 788419711 |
+| 1362 | CRE_ChainOfCommand_Captain_D | 100387340 |
+| 1363 | CRE_YouthTraining_Teacher_DaggerPullout | 885763698 |
+| 1364 | CRE_Hatchery_Egg_B | 108963916 |
+| 1365 | MOO_Assault_BossFightIntro_NightSongLiftSword | 842737430 |
+| 1366 | SHA_Necromancer_Barricade_Fire2 | 128250783 |
+| 1367 | SHA_Orthon_TrespassLair_MerregonMurder_A | 89521412 |
+| 1368 | CRE_RooftopEagles_SWA_Wings_18 | 222749520 |
+| 1369 | COL_Necromancer_EnterRoom_SpellInterrupt | 983015650 |
+| 1370 | SCL_ServantOfTheRaven_Memories_BookHand | 12546151 |
+| 1371 | SCE_IsobelNightsongReunion_WingsVFX | 653041419 |
+| 1372 | MOO_InfernalVendor_BiteLetGo_A | 546610411 |
+| 1373 | COL_MizorasRescue_OM_Wyll_COM_AOM_OOM_WyllNewPower | 63348314 |
+| 1374 | MOO_Docks_GuardJumper_FoleyMoves_B | 246504255 |
+| 1375 | SCL_Drider_HarpersAndPlayersAmbush_GoblinSwordUnsheath | 477241029 |
+| 1376 | CRE_BloodOfLathander_TakeMaceMechEnv | 628984289 |
+| 1377 | INT_EmperorRevealed_WokenUpAtNight_SCO_PortalStart | 743055060 |
+| 1378 | CRE_RooftopEagles_SWA_SecondaryEagle_Wings_1 | 877109592 |
+| 1379 | HAV_LastLightOx002_StabWhooshC | 297311568 |
+| 1380 | COL_WyllDeath_OM_Wyll_COM_Pod_Kill | 538270445 |
+| 1381 | CRE_YouthTraining_Teacher_SliceThroat | 566132024 |
+| 1382 | CRE_GithInfirmary_Device_Tadpole_Reactions | 258275041, 258010789, 178369580, 455004745, 1013488662, 815189716, 599873266, 1038900854 |
+| 1383 | SHA_Orthon_TrespassLair_CrossbowMoves_A | 860346871 |
+| 1384 | SHA_PathOfDarknessTrial_DaggerCut_B | 496829750 |
+| 1385 | INT_EmperorRevealed_EmperorDies_Dying | 154371501 |
+| 1386 | SCL_ServantOfTheRaven_Memories_SpeakWithDeadSpell_2 | 863254728 |
+| 1387 | MOO_KethericHound_Hound_SwA_SniffA | 651463595 |
+| 1388 | HAV_LastLightOx002_SFX_Horror_B | 336037032 |
+| 1389 | MOO_WallTentacle_Tentacle_H | 901260467 |
+| 1390 | HAV_EnteringHaven_TadpoleCheckpoint_MarcusPushAway | 281805623 |
+| 1391 | SCE_IsobelNightsongReunion_JumpLand | 519762775 |
+| 1392 | HAV_LastLightOx002_FLY_Hooves_C | 1010633409 |
+| 1393 | HAV_TakingIsobel_FollowUpSaved_SpellImpact | 661897783 |
+| 1394 | SHA_SpiderMeatHunk_Stinger | 265984225 |
+| 1395 | SHA_NightsongsFate_OM_Shadowheart_AOM_OOM_COM_ShoulderPatFoley | 435043743 |
 | 1396 | HAV_ProdigyLament_Hologram_HoloLoop | 168358092 |
-| 1397 | MOO_Assault_Jaheira_JaheiraStowSword_1 |  |
-| 1398 | SCL_Drider_CINE_CaravanIntro_3 |  |
-| 1399 | SCE_IsobelNightsongReunion_Embrace |  |
-| 1400 | SHA_NightsongPrison_NecroAndNightsong_HandsLeaveB |  |
-| 1401 | HAV_Siege_Intro_DevaStep |  |
-| 1402 | SCL_Drider_HarperRanger_001_AfterAmbush_LanternStow_4 |  |
-| 1403 | INT_MeanwhileInTheCity_HeadTwist |  |
-| 1404 | COL_WyllDeath_OM_Wyll_AOM_OOM_PSIONIC |  |
-| 1405 | CRE_Lance_Disarm_BigCrystalLaser_Loop |  |
-| 1406 | SCE_IsobelNightsongReunion_StandUp |  |
-| 1407 | HAV_LastLightOx002_FLY_Hooves_B |  |
-| 1408 | MOO_Assault_Jaheira_Gen_Victory_EN_4_P |  |
-| 1409 | MOO_CatBusiness_CatFeet_M |  |
-| 1410 | SHA_LastJusticiar_RatsCalm_RatSqueak_E |  |
-| 1411 | SCL_Drider_CaravanStart_Goblin3D_FallFLY |  |
-| 1412 | MOO_Assault_TentaclelessJump_PulsatingLoop_C | 744265368, 510110927, 297323574 |
-| 1413 | TWN_Tollhouse_Face_Greed_Mouth_3 |  |
-| 1414 | INT_MeanwhileInTheCity_PaintStroke_A |  |
-| 1415 | MOO_Jailbreak_Boat_FloatInWater |  |
-| 1416 | MOO_KitchenFight_GnollMaster_Vox9 |  |
-| 1417 | SCL_ServantOfTheRaven_Memories_SpeakWithDeadSpell_1 |  |
-| 1418 | COL_MizorasRescue_Mizora_Leaves_A |  |
-| 1419 | CRE_ChainOfCommand_CaptainSpeaksToTemplar_PortalActivate |  |
-| 1420 | INT_EmperorRevealed_WokenUpAtNight_SCO_StandUp |  |
-| 1421 | COL_Vault_Puzzle_E |  |
-| 1422 | INT_EmperorRevealed_EmperorDies_PortalRamp |  |
-| 1423 | SHA_Displacer_Feet_J |  |
-| 1424 | SHA_Displacer_Feet_N |  |
-| 1425 | SCL_Hyena_D_Vox |  |
+| 1397 | MOO_Assault_Jaheira_JaheiraStowSword_1 | 439632174 |
+| 1398 | SCL_Drider_CINE_CaravanIntro_3 | 427081410 |
+| 1399 | SCE_IsobelNightsongReunion_Embrace | 360647393 |
+| 1400 | SHA_NightsongPrison_NecroAndNightsong_HandsLeaveB | 246162106 |
+| 1401 | HAV_Siege_Intro_DevaStep | 687145094 |
+| 1402 | SCL_Drider_HarperRanger_001_AfterAmbush_LanternStow_4 | 421650102 |
+| 1403 | INT_MeanwhileInTheCity_HeadTwist | 503909242 |
+| 1404 | COL_WyllDeath_OM_Wyll_AOM_OOM_PSIONIC | 297622365 |
+| 1405 | CRE_Lance_Disarm_BigCrystalLaser_Loop | 956967217 |
+| 1406 | SCE_IsobelNightsongReunion_StandUp | 980441010 |
+| 1407 | HAV_LastLightOx002_FLY_Hooves_B | 1021471635 |
+| 1408 | MOO_Assault_Jaheira_Gen_Victory_EN_4_P | 579347409 |
+| 1409 | MOO_CatBusiness_CatFeet_M | 944347267 |
+| 1410 | SHA_LastJusticiar_RatsCalm_RatSqueak_E | 1035897261 |
+| 1411 | SCL_Drider_CaravanStart_Goblin3D_FallFLY | 203026708 |
+| 1412 | MOO_Assault_TentaclelessJump_PulsatingLoop_C | 297323574, 510110927, 744265368 |
+| 1413 | TWN_Tollhouse_Face_Greed_Mouth_3 | 441090955 |
+| 1414 | INT_MeanwhileInTheCity_PaintStroke_A | 979898482 |
+| 1415 | MOO_Jailbreak_Boat_FloatInWater | 487547058 |
+| 1416 | MOO_KitchenFight_GnollMaster_Vox9 | 74223685 |
+| 1417 | SCL_ServantOfTheRaven_Memories_SpeakWithDeadSpell_1 | 1071511379 |
+| 1418 | COL_MizorasRescue_Mizora_Leaves_A | 1049116053 |
+| 1419 | CRE_ChainOfCommand_CaptainSpeaksToTemplar_PortalActivate | 753508702 |
+| 1420 | INT_EmperorRevealed_WokenUpAtNight_SCO_StandUp | 701955953 |
+| 1421 | COL_Vault_Puzzle_E | 340889424 |
+| 1422 | INT_EmperorRevealed_EmperorDies_PortalRamp | 78098283 |
+| 1423 | SHA_Displacer_Feet_J | 734345854 |
+| 1424 | SHA_Displacer_Feet_N | 113691351 |
+| 1425 | SCL_Hyena_D_Vox | 980976813 |
 | 1426 | SCL_Pixie_InsideLantern_NodeOutro |  |
-| 1427 | HAV_Jaheira_WineSlosh_F |  |
-| 1428 | MOO_Assault_BossFightIntro_NightSongReveal |  |
-| 1429 | SHA_NightsongsFate_OM_Shadowheart_AOM_OOM_COM_SharranDarkMagicEnvelope |  |
-| 1430 | SCL_Drider_HarperRanger_001_AfterAmbush_LanternStow_6 |  |
-| 1431 | HAV_LastLightOx002_FLY_Hooves_E |  |
-| 1432 | HAV_WrootRequest_UnfortunateGnome_ItemPass |  |
+| 1427 | HAV_Jaheira_WineSlosh_F | 689440080 |
+| 1428 | MOO_Assault_BossFightIntro_NightSongReveal | 846011512 |
+| 1429 | SHA_NightsongsFate_OM_Shadowheart_AOM_OOM_COM_SharranDarkMagicEnvelope | 99493945 |
+| 1430 | SCL_Drider_HarperRanger_001_AfterAmbush_LanternStow_6 | 375838077 |
+| 1431 | HAV_LastLightOx002_FLY_Hooves_E | 541064841 |
+| 1432 | HAV_WrootRequest_UnfortunateGnome_ItemPass | 822161881 |
 | 1433 | HAV_LastLightOx002_UnMuteMX_Fade |  |
-| 1434 | CRE_RooftopEagles_SWA_Wings_11 |  |
-| 1435 | SHA_AcademyAltar_F |  |
-| 1436 | SCL_Drider_CINE_CaravanIntro_1 |  |
-| 1437 | SCL_HarperScouts_ShadowCreatures_GreetingNode_01 |  |
-| 1438 | SCL_EntryPoint_Underdark_DoorOpenClose_B |  |
-| 1439 | SCL_OliversDiary_OliverShadow_PocketMove_B |  |
-| 1440 | CRE_RooftopEagles_SWA_SecondaryEagle_Feet_2 |  |
-| 1441 | MOO_KitchenFight_GnollMaster_Vox5 |  |
+| 1434 | CRE_RooftopEagles_SWA_Wings_11 | 377887478 |
+| 1435 | SHA_AcademyAltar_F | 473935263 |
+| 1436 | SCL_Drider_CINE_CaravanIntro_1 | 663948671 |
+| 1437 | SCL_HarperScouts_ShadowCreatures_GreetingNode_01 | 949265543, 499593653, 978227108, 672256191, 902864156, 1034401178, 452013541, 1049153202, 842032439, 120303290 |
+| 1438 | SCL_EntryPoint_Underdark_DoorOpenClose_B | 512873989, 779793697 |
+| 1439 | SCL_OliversDiary_OliverShadow_PocketMove_B | 764243030 |
+| 1440 | CRE_RooftopEagles_SWA_SecondaryEagle_Feet_2 | 668304837 |
+| 1441 | MOO_KitchenFight_GnollMaster_Vox5 | 151796386 |
 | 1442 | CRE_GithInfirmary_Doctor_PsionicSphrereLoop_B | 8413174, 76083041 |
-| 1443 | MOO_MintharaFate_Torture_MindBreakSpell |  |
-| 1444 | MOO_CatBusiness_CatFeet_E |  |
-| 1445 | HAV_ProdigyLament_Rolan_Drink_D_New |  |
-| 1446 | CRE_BloodOfLathander_TakeMaceFinalImpact2D |  |
-| 1447 | CRE_GithInfirmary_Doctor_MicroscopeAdjust_B |  |
-| 1448 | SHA_Mausoleum_CINE_DescendingIntoTemple_Elevator_B |  |
-| 1449 | CRE_BloodOfLathander_PortalOpen |  |
-| 1450 | HAV_Cat_Feet_G |  |
-| 1451 | COL_WyllDeath_OM_Wyll_COM_Fire_Embelish |  |
-| 1452 | SHA_Orthon_TrespassLair_CrossbowImpact |  |
-| 1453 | HAV_TakingIsobel_FollowUpSaved_PocketOut_Photo |  |
-| 1454 | MOO_KethericHound_Hound_SwA_GrowlB |  |
-| 1455 | TWN_CentralSquare_PlaqueOfWisdom_B |  |
-| 1456 | SHA_LastJusticiar_JusticiarAppears_Foley_J |  |
-| 1457 | CRE_YouthTraining_Teacher_TeacherBat_A |  |
-| 1458 | SHA_Orthon_YurgirFeet_B |  |
-| 1459 | SHA_LastJusticiar_RatsPanicked_Rat_Squeak_Long |  |
-| 1460 | SCL_Drider_HarperRanger_001_AfterAmbush_LanternStow_2 |  |
-| 1461 | SCL_DriderCaravan_GoblinMelee_001_Checkpoint_Goblin_Armed_3D |  |
-| 1462 | SCL_Drider_HarperNarrator_AfterAmbush_A |  |
-| 1463 | TWN_Tollhouse_TollhouseMaster_ThirdConsume_FX |  |
-| 1464 | CRE_MonasteryApproach_Bird_SWA_Voice_Chirp | 441999363, 722295341, 932844947, 36845431, 571412018 |
+| 1443 | MOO_MintharaFate_Torture_MindBreakSpell | 29461307 |
+| 1444 | MOO_CatBusiness_CatFeet_E | 834063581 |
+| 1445 | HAV_ProdigyLament_Rolan_Drink_D_New | 773460835 |
+| 1446 | CRE_BloodOfLathander_TakeMaceFinalImpact2D | 831976433 |
+| 1447 | CRE_GithInfirmary_Doctor_MicroscopeAdjust_B | 512416374 |
+| 1448 | SHA_Mausoleum_CINE_DescendingIntoTemple_Elevator_B | 550687613 |
+| 1449 | CRE_BloodOfLathander_PortalOpen | 529702227 |
+| 1450 | HAV_Cat_Feet_G | 993579640 |
+| 1451 | COL_WyllDeath_OM_Wyll_COM_Fire_Embelish | 1016453189 |
+| 1452 | SHA_Orthon_TrespassLair_CrossbowImpact | 706528095 |
+| 1453 | HAV_TakingIsobel_FollowUpSaved_PocketOut_Photo | 688013987 |
+| 1454 | MOO_KethericHound_Hound_SwA_GrowlB | 680397989 |
+| 1455 | TWN_CentralSquare_PlaqueOfWisdom_B | 207738125 |
+| 1456 | SHA_LastJusticiar_JusticiarAppears_Foley_J | 131033164 |
+| 1457 | CRE_YouthTraining_Teacher_TeacherBat_A | 784677040 |
+| 1458 | SHA_Orthon_YurgirFeet_B | 70223626 |
+| 1459 | SHA_LastJusticiar_RatsPanicked_Rat_Squeak_Long | 861452231 |
+| 1460 | SCL_Drider_HarperRanger_001_AfterAmbush_LanternStow_2 | 655499292 |
+| 1461 | SCL_DriderCaravan_GoblinMelee_001_Checkpoint_Goblin_Armed_3D | 39829745 |
+| 1462 | SCL_Drider_HarperNarrator_AfterAmbush_A | 156162904 |
+| 1463 | TWN_Tollhouse_TollhouseMaster_ThirdConsume_FX | 627030240, 377258696 |
+| 1464 | CRE_MonasteryApproach_Bird_SWA_Voice_Chirp | 441999363, 722295341, 36845431, 932844947, 571412018 |
 | 1465 | SHA_NightsongPrison_CINE_EnterWater_MuteAMB |  |
-| 1466 | CRE_UpperGuards_MainCheckpointTrespassing_PocketIn |  |
-| 1467 | CRE_ChainOfCommand_CultistsCapture_GnomeShove |  |
-| 1468 | SHA_NightsongsFate_OM_Shadowheart_AOM_OOM_COM_IncurableWound_A |  |
-| 1469 | SCL_OliversDiary_OliverShadow_KidDisappear |  |
-| 1470 | HAV_Jaheira_WineSlosh_C |  |
-| 1471 | COL_Vault_Puzzle_C |  |
+| 1466 | CRE_UpperGuards_MainCheckpointTrespassing_PocketIn | 2273692 |
+| 1467 | CRE_ChainOfCommand_CultistsCapture_GnomeShove | 905669593 |
+| 1468 | SHA_NightsongsFate_OM_Shadowheart_AOM_OOM_COM_IncurableWound_A | 174283855 |
+| 1469 | SCL_OliversDiary_OliverShadow_KidDisappear | 487581479 |
+| 1470 | HAV_Jaheira_WineSlosh_C | 684842671 |
+| 1471 | COL_Vault_Puzzle_C | 420260330 |
 | 1472 | CRE_GithInfirmary_Doctor_PsionicSphrereLoop | 8413174, 76083041 |
-| 1473 | MOO_WallTentacle_Tentacle_D |  |
-| 1474 | COL_MizorasRescue_Pod_Kill_A |  |
-| 1475 | TWN_ArabellasPowers_TownIntroduction_Vines5 |  |
+| 1473 | MOO_WallTentacle_Tentacle_D | 185210630 |
+| 1474 | COL_MizorasRescue_Pod_Kill_A | 465427420 |
+| 1475 | TWN_ArabellasPowers_TownIntroduction_Vines5 | 900594581 |
 | 1476 | HAV_HalsinQuest_PortalEmerge_Outro |  |
-| 1477 | SHA_DoublesEncounterTrial_DaggerIn |  |
-| 1478 | SHA_SpiderMeatHunk_MeatDrop_B |  |
-| 1479 | SHA_LastJusticiar_RatsPanicked_Rat_Squeak_Short2 |  |
+| 1477 | SHA_DoublesEncounterTrial_DaggerIn | 959994963 |
+| 1478 | SHA_SpiderMeatHunk_MeatDrop_B | 93512588 |
+| 1479 | SHA_LastJusticiar_RatsPanicked_Rat_Squeak_Short2 | 479725582 |
 | 1480 | SCL_ServantOfTheRaven_Memories_Fire | 11675680 |
-| 1481 | MOO_CatBusiness_CatFeet_F |  |
-| 1482 | MOO_Assault_Jaheira_Gen_Victory_EN_2_P |  |
-| 1483 | SCL_Drider_HarperRanger_001_AfterAmbush_LanternStow_3 |  |
-| 1484 | SHA_NightsongsFate_OM_Shadowheart_AOM_OOM_COM_SFX_RiserSpearThrow |  |
-| 1485 | SCL_Drider_CaravanStart_Goblin2D_ThrowBoneFLY |  |
-| 1486 | SHA_SpiderMeatHunk_Lick |  |
-| 1487 | HAV_Siege_Intro_GhoulStep |  |
-| 1488 | COL_WyllDeath_OM_Wyll_COM_Hellish_Impact_C |  |
-| 1489 | MOO_WallTentacle_Tentacle_J_Loop |  |
-| 1490 | CRE_Lance_Disarm_TowerCrystalRaiseEnv |  |
-| 1491 | SCL_ServantOfTheRaven_ShadarKai_AggresiveWings |  |
+| 1481 | MOO_CatBusiness_CatFeet_F | 55842090 |
+| 1482 | MOO_Assault_Jaheira_Gen_Victory_EN_2_P | 549301509 |
+| 1483 | SCL_Drider_HarperRanger_001_AfterAmbush_LanternStow_3 | 1026834846 |
+| 1484 | SHA_NightsongsFate_OM_Shadowheart_AOM_OOM_COM_SFX_RiserSpearThrow | 1025618832 |
+| 1485 | SCL_Drider_CaravanStart_Goblin2D_ThrowBoneFLY | 608009933 |
+| 1486 | SHA_SpiderMeatHunk_Lick | 447208016 |
+| 1487 | HAV_Siege_Intro_GhoulStep | 468355654 |
+| 1488 | COL_WyllDeath_OM_Wyll_COM_Hellish_Impact_C | 264554280 |
+| 1489 | MOO_WallTentacle_Tentacle_J_Loop | 449609764 |
+| 1490 | CRE_Lance_Disarm_TowerCrystalRaiseEnv | 685879375 |
+| 1491 | SCL_ServantOfTheRaven_ShadarKai_AggresiveWings | 942322596 |
 | 1492 | HAV_LastLightOx002_MuteMX_Fade |  |
-| 1493 | CRE_RooftopEagles_SWA_Vox_2 |  |
-| 1494 | CRE_General_VlaakithPortrait_Paint2 |  |
-| 1495 | CRE_MonasteryApproach_Bird_SWA_Voice_ChirpLong | 210877966, 925727333 |
-| 1496 | CRE_RooftopEagles_SWA_Wings_9 |  |
-| 1497 | HAV_Cat_Feet_E |  |
-| 1498 | TWN_ArabellasPowers_TownIntroduction_Vines3 |  |
-| 1499 | SCL_PixieBell_FlutteringMOStop |  |
-| 1500 | SHA_NightsongsFate_OM_Shadowheart_AOM_OOM_COM__SpearAppear |  |
-| 1501 | SCL_Drider_HarpersAndPlayersAmbush_DriderSteps_15 |  |
-| 1502 | SHA_Orthon_CrossbowMoves_D |  |
-| 1503 | TWN_Tollhouse_Face_Greed_Mouth_10 |  |
-| 1504 | SHA_NightsongPrison_NecroAndNightsong_SpellImpactA |  |
-| 1505 | CRE_Lance_Disarm_HolyAura_Whoosh |  |
-| 1506 | SCL_ServantOfTheRaven_Raven_Caw_B |  |
-| 1507 | SHA_Orthon_TrespassLair_CrossbowMoves_H |  |
-| 1508 | MOO_KitchenFight_GnollMaster_Vox_New3 |  |
+| 1493 | CRE_RooftopEagles_SWA_Vox_2 | 150527307 |
+| 1494 | CRE_General_VlaakithPortrait_Paint2 | 418012259 |
+| 1495 | CRE_MonasteryApproach_Bird_SWA_Voice_ChirpLong | 925727333, 210877966 |
+| 1496 | CRE_RooftopEagles_SWA_Wings_9 | 121236804 |
+| 1497 | HAV_Cat_Feet_E | 337497933 |
+| 1498 | TWN_ArabellasPowers_TownIntroduction_Vines3 | 343953985 |
+| 1499 | SCL_PixieBell_FlutteringMOStop | 221167332 |
+| 1500 | SHA_NightsongsFate_OM_Shadowheart_AOM_OOM_COM__SpearAppear | 162140094 |
+| 1501 | SCL_Drider_HarpersAndPlayersAmbush_DriderSteps_15 | 121029497 |
+| 1502 | SHA_Orthon_CrossbowMoves_D | 860490881 |
+| 1503 | TWN_Tollhouse_Face_Greed_Mouth_10 | 39526370 |
+| 1504 | SHA_NightsongPrison_NecroAndNightsong_SpellImpactA | 1032006052 |
+| 1505 | CRE_Lance_Disarm_HolyAura_Whoosh | 63938775 |
+| 1506 | SCL_ServantOfTheRaven_Raven_Caw_B | 678225648 |
+| 1507 | SHA_Orthon_TrespassLair_CrossbowMoves_H | 487256078 |
+| 1508 | MOO_KitchenFight_GnollMaster_Vox_New3 | 137168853 |
 | 1509 | HAV_Siege_Outro_Mix_Intro_MuteFootsteps_01 |  |
-| 1510 | TWN_ArabellasPowers_TownIntroduction_Part_4_New |  |
-| 1511 | MOO_Assault_Jaheira_DrawWeapons_2 |  |
-| 1512 | MOO_Assault_CrestfallenHound_SwA_SniffA |  |
-| 1513 | SCL_HarperScouts_PostCombat_HarperScout_000_Writing |  |
-| 1514 | SHA_Orthon_TrespassLair_NessaDisplacerBeast_B |  |
-| 1515 | SCL_Drider_HarperNarrator_AfterAmbush_Writing_E |  |
-| 1516 | SHA_Necromancer_Barricade_Earthquake1_A |  |
-| 1517 | HAV_LoneLover_Reunited_Embrace |  |
-| 1518 | CRE_GithInfirmary_Doctor_HandGrab |  |
-| 1519 | SHA_NightsongPrison_CINE_EnterWater_DragPull_FX |  |
-| 1520 | TWN_Tollhouse_Face_Greed_Mouth_13 |  |
-| 1521 | SHA_LastJusticiar_JusticiarAppears_SFX_Whoosh |  |
-| 1522 | SHA_TadpoledSkeletons_Scouts_A |  |
-| 1523 | TWN_MizorasCapture_OM_Wyll_COM_AOM_OOM_MizoraLeave |  |
+| 1510 | TWN_ArabellasPowers_TownIntroduction_Part_4_New | 289902467 |
+| 1511 | MOO_Assault_Jaheira_DrawWeapons_2 | 1042581624 |
+| 1512 | MOO_Assault_CrestfallenHound_SwA_SniffA | 651463595 |
+| 1513 | SCL_HarperScouts_PostCombat_HarperScout_000_Writing | 318222992 |
+| 1514 | SHA_Orthon_TrespassLair_NessaDisplacerBeast_B | 955867941 |
+| 1515 | SCL_Drider_HarperNarrator_AfterAmbush_Writing_E | 358397688 |
+| 1516 | SHA_Necromancer_Barricade_Earthquake1_A | 1050640707 |
+| 1517 | HAV_LoneLover_Reunited_Embrace | 19596625 |
+| 1518 | CRE_GithInfirmary_Doctor_HandGrab | 598337930 |
+| 1519 | SHA_NightsongPrison_CINE_EnterWater_DragPull_FX | 923190802, 967699746, 388478254, 560994337, 922554129, 424268733 |
+| 1520 | TWN_Tollhouse_Face_Greed_Mouth_13 | 942850470 |
+| 1521 | SHA_LastJusticiar_JusticiarAppears_SFX_Whoosh | 974825334 |
+| 1522 | SHA_TadpoledSkeletons_Scouts_A | 138849054 |
+| 1523 | TWN_MizorasCapture_OM_Wyll_COM_AOM_OOM_MizoraLeave | 351029340 |
+| Index | Name |  WEM ID |
+| :---: | --- | --- |
+| 1 | SHA_Nightsong_CINE_NightsongsFlight_NS_Wings10 | 725003567 |
+| 2 | CRE_Lance_Disarm_CageForcefield_Loop_Stop | 324642123 |
+| 3 | CRE_Lance_Disarm_GyroCrystalLaser_Loop | 651360082 |
+| 4 | MOO_MintharaFate_Torture_Mind_Loop | 667814033 |
+| 5 | SHA_NightsongPrison_CINE_EnterWater_Vox | 618818296, 976593362, 222408296 |
+| 6 | CRE_BloodOfLathander_BigCrystalCharge | 873822833 |
+| 7 | SHA_Nightsong_CINE_NightsongsFlight_NsFlyBy_C | 383910865 |
+| 8 | HAV_WrootRequest_UnfortunateGnome_BodyFall_D | 286999053 |
+| 9 | HAV_Cat_Feet_D | 684299600 |
+| 10 | COL_Kitchen_Butcher_ChoppingVision | 840710030 |
+| 11 | MOO_KitchenFight_GnollMaster_Vox6_new | 229882346 |
+| 12 | SHA_NightsongPrison_ArriveAtShadowfell_ArrivalVOX | 850737394, 717087171, 151372313 |
+| 13 | HAV_HalsinQuest_PortalEmerge_Emerge | 438787752 |
+| 14 | SHA_NightsongPrison_NecroAndNightsong_SpellRiserA | 376733465 |
+| 15 | CRE_YouthTraining_Teacher_TeacherBat | 624498116 |
+| 16 | SCL_HarperScouts_SC_Creature_Gore_A | 212358108 |
+| 17 | SHA_NightsongsFate_OM_Shadowheart_AOM_OOM_COM_SpearGripFoley | 658193246 |
+| 18 | SHA_Necromancer_Barricade_Skull | 463703843 |
+| 19 | SCL_Drider_CaravanStart_Drider2D_DetractLegFX | 874891733 |
+| 20 | SCL_HarperScouts_ShadowCreatures_Torches_On |  |
+| 21 | SHA_NightsongsFate_OM_Shadowheart_AOM_OOM_COM_SFX_ShaDarkVisionBegin | 633586494 |
+| 22 | COL_MizorasRescue_Break_Success_A | 915221058 |
+| 23 | MOO_Docks_Vat_A | 512943992, 446946496, 710250921 |
+| 24 | CRE_ChainOfCommand_Templar_InfernalBoxPullOut | 322639544 |
+| 25 | MOO_BalthazarLab_Circle_TelepathyVFX_LoopRND_01 | 929061917 |
+| 26 | SHA_NightsongsFate_OM_Shadowheart_AOM_OOM_COM_SFX_StingerStabB | 262650417 |
+| 27 | TWN_Tollhouse_Face_Regret_Loop | 258027306 |
+| 28 | CRE_RooftopEagles_SWA_Vox_6 | 293799138 |
+| 29 | SHA_NightsongPrison_NecroAndNightsong_HandsLoop | 31932757 |
+| 30 | SCL_Drider_Caravan_HalfOrcCaster_Lyre_Equip | 1040175715 |
+| 31 | COL_BrainReader_Memory_Raptured_StartMachine | 892700380 |
+| 32 | HAV_Tieflingsurvivors_Weaponsmith_Forging_Loop | 77921960 |
+| 33 | SCL_EntryPoint_Mountain_TorchFlame_LoopEnd | 861985578 |
+| 34 | MOO_Executioner_L | 538420684 |
+| 35 | HAV_CursedFist_D | 1009629588 |
+| 36 | SCL_Pixie_InsideLantern_LanternTurn_A | 392788594 |
+| 37 | CRE_ChainOfCommand_CultistsCapture_DoorOpen | 418396369 |
+| 38 | SHA_SpiderMeatHunk_CarcassLeak | 953887348 |
+| 39 | SHA_NightsongPrison_ArriveAtShadowfell_Tornado_Amb_Stereo | 707556907 |
+| 40 | SHA_LastJusticiar_RatsCalm_RatSqueak_C | 91162474 |
+| 41 | SHA_NightsongPrison_NecroAndNightsong_HandsRelease | 129258521 |
+| 42 | SHA_NightsongPrison_ArriveAtShadowfell_Arrival_MuteAMB |  |
+| 43 | MOO_CatBusiness_CatPurr_B | 487023422 |
+| 44 | SHA_SpiderMeatHunk_StomachGurgle_B | 737760500 |
+| 45 | INT_MeanwhileInTheCity_ConcRevFoot | 253185921, 393560917, 994321563, 941052419, 692493696, 989789821 |
+| 46 | HAV_LastLightOx002_SFX_Horror | 532681921 |
+| 47 | SCL_HarperScouts_ShadowCreatures_YonasTran_Fail | 97306861, 1053036046, 225491537, 766071822, 916751488, 253935260, 491768950, 699237152, 494080039, 39710158, 86766106, 815406536, 782087163, 316958714, 626194150, 110962136, 629314685, 934240257, 903260625, 336619513, 98398548, 874324874, 889797240, 127267417, 719757455 |
+| 48 | TWN_Tollhouse_TollhouseMaster_FirstConsume_FLY_B_01 | 456996861 |
+| 49 | HAV_LastLightOx002_FLY_SingleHoof_L | 878159234 |
+| 50 | CRE_Hatchery_Egg_A | 57487241 |
+| 51 | HAV_EnteringHaven_TadpoleCheckpoint_RootRemoved | 420154477 |
+| 52 | TWN_ArabellasPowers_TownIntroduction_VinesStab2 | 829672749 |
+| 53 | MOO_KitchenFight_GnollMaster_Vox2 | 623031549 |
+| 54 | SCL_HarperScouts_ShadowCreatures_EndNode | 66356830 |
+| 55 | CRE_RooftopEagles_SWA_Feet_3 | 793407519 |
+| 56 | HAV_LastLightOx002_WALLA_OxVocals_D | 231669736 |
+| 57 | TWN_Tollhouse_Face_Greed_Mouth_16 | 273590279 |
+| 58 | MOO_EntranceCheckpoint_Drider_DriderSteps_4 | 381124668 |
+| 59 | MOO_MintharaFate_Torture_MintharaPain_Mute | 860056165, 575868485, 278432282, 808819416, 501357262, 554948999, 345178143, 39795976, 221488565, 1038453937, 903859119, 766920692 |
+| 60 | MOO_InfernalVendor_OM_Astarion_COM_Bite_A_01 | 58193737 |
+| 61 | HAV_EnteringHaven_TadpoleCheckpoint_RetriveBottle_A | 972624874, 722187336 |
+| 62 | CRE_BloodOfLathander_GyroCrystalLaser_Loop_Stop | 347438300 |
+| 63 | SCL_Pixie_InsideLantern_Agony_A | 822990296 |
+| 64 | CRE_YouthTraining_GithBoy_Book_Player_Hand | 484426545 |
+| 65 | MOO_Jailbreak_Boat_RiverCave | 141395698 |
+| 66 | MOO_EntranceCheckpoint_Drider_DriderSteps_5 | 231939403 |
+| 67 | SHA_Necromancer_Barricade_EarthquakeBang_A | 517339587 |
+| 68 | HAV_TakingIsobel_BriefInRoom_OrbImpactSweetener | 1071924366 |
+| 69 | SCL_Drider_HarperRanger_001_AfterAmbush_LanternStow_1 | 234368334 |
+| 70 | TWN_ArabellasPowers_TownIntroduction_ShadowRise1 | 201028831 |
+| 71 | SHA_SharWrath_OM_Shadowheart_AOM_HandLoop | 340300074 |
+| 72 | SCL_Drider_CINE_CaravanIntro_5 | 193828489 |
+| 73 | CRE_Lance_Disarm_GyroDescendAndSpin | 676022364 |
+| 74 | CRE_Lance_Disarm_Lance_PowerDown_Crystal | 860061163 |
+| 75 | SHA_Orthon_TrespassLair_SwordOut | 523253186 |
+| 76 | TWN_CentralSquare_SharAltar_Cut_Wrist | 269360097 |
+| 77 | SHA_LastJusticiar_RatsUltimatum | 258691200, 184253253, 914533421, 938621686, 782452595 |
+| 78 | SHA_NightsongsFate_OM_Shadowheart_AOM_OOM_COM_SoulCageHandGrab | 1037056467, 570381712, 769657972 |
+| 79 | MOO_FlyingGhoul_E | 219137420 |
+| 80 | SHA_LastJusticiar_JusticiarAppears_Foley_H | 556006373 |
+| 81 | SCL_ServantOfTheRaven_ShadarKai_Wing2 | 249271317 |
+| 82 | SCL_Pixie_InsideLantern_LoopRND | 166283390 |
+| 83 | CRE_Lance_Disarm_ForcefieldDisarm | 240100289 |
+| 84 | CRE_RooftopEagles_SWA_WingFold_2 | 570669771 |
+| 85 | SHA_Necromancer_Barricade_Earthquake1 | 143370086 |
+| 86 | INT_GithyankiAmbush_ArriveIntermezzo_CityAtmos_A | 201159954, 119722933, 323706724 |
+| 87 | HAV_CursedFist_L | 716144698 |
+| 88 | SHA_Necromancer_Barricade_EyeStinger | 986508469 |
+| 89 | MOO_Assault_BossFightIntro_PlayerGetUp | 551219886 |
+| 90 | SHA_Nightsong_CINE_NightsongsFlight_LongWhoosh_B | 352736916 |
+| 91 | SHA_Necromancer_Barricade_Earthquake2 | 395309921 |
+| 92 | SCL_OliversDiary_OliverShadow_GravelScuff | 480780517 |
+| 93 | SHA_SpiderMeatHunk_MeatLick_B | 610915498 |
+| 94 | SHA_Orthon_TrespassLair_CrossbowMoves_L | 183761042 |
+| 95 | MOO_Executioner_G | 509990618 |
+| 96 | CRE_GithInfirmary_Device_MindProbe_Stronger | 683317040, 395208335 |
+| 97 | SCE_IsobelNightsongReunion_IsobelHandGraze | 1028332077 |
+| 98 | CRE_BloodOfLathander_BigCrystalLaserShoot | 858958515 |
+| 99 | SHA_Necromancer_Chosen_FleshGolemReaction_C | 54257213 |
+| 100 | SCL_Drider_Caravan_HalfOrcCaster_Success_Lantern | 39533873 |
+| 101 | CRE_YouthTraining_Teacher_GargleBodyFall | 457194383 |
+| 102 | SHA_NightsongsFate_OM_Shadowheart_AOM_OOM_COM_SFX_SharranDarkMagicEnvelope | 403981818 |
+| 103 | MOO_KitchenFight_GnollMaster_ArmorFoley_Movement_Stop | 774958687 |
+| 104 | HAV_LastLightOx002_WALLA_OxVocals_I | 261300970 |
+| 105 | HAV_CursedFist_E | 43349348 |
+| 106 | SHA_SpiderMeatHunk_CarcassDecay | 462015282 |
+| 107 | MOO_WallTentacle_Tentacle_F_Tentacle | 1012125604 |
+| 108 | HAV_Jaheira_WineCupDown_C | 135935289 |
+| 109 | TWN_Tollhouse_Face_Greed_Mouth_14 | 937382278 |
+| 110 | SHA_Orthon_TrespassLair_CrossbowMoves_G | 4500399 |
+| 111 | SHA_Nightsong_CINE_NightsongsFlight_NS_Passby3 | 199404334 |
+| 112 | CRE_GithInfirmary_Device_MindChair_Loop | 534019090 |
+| 113 | CRE_RooftopEagles_SWA_SecondaryEagle_Wings_2 | 68748412 |
+| 114 | SHA_Orthon_RaphaelFeet_D | 865567818 |
+| 115 | SCL_HarperScouts_ShadowCreatures_ShadowMute |  |
+| 116 | CRE_Lance_Disarm_MaceAuraSparks_Loop | 570728514 |
+| 117 | TWN_MizorasCapture_Hologram_002_Disappear | 502401732 |
+| 118 | SHA_LastJusticiar_JusticiarAppears_Foley_C | 412197419 |
+| 119 | SCL_Drider_Caravan_HalfOrcCaster_DriderGaze | 340075829, 377258696 |
+| 120 | SHA_NightsongPrison_ArriveAtShadowfell_Arrival_UnmuteMX |  |
+| 121 | SCL_Drider_CaravanStart_Goblin3D_BreakBoneFLY | 607052340 |
+| 122 | SCL_ServantOfTheRaven_Memories_LoopStop | 896306856 |
+| 123 | SCL_Hyena_J_Fly | 867052064 |
+| 124 | CRE_YouthTraining_Teacher_DaggerStab | 85032095 |
+| 125 | INT_EmperorRevealed_WokenUpAtNight_SCO_GithVoiceA | 890953324 |
+| 126 | TWN_Tollhouse_Face_Regret_Skull_Flame | 807591775 |
+| 127 | HAV_MolsDeal_Lanceboard_ThreeWay_RaphaelPoofout | 925070091 |
+| 128 | COL_MizorasRescue_Mizora_Stretch_A | 778179419 |
+| 129 | MOO_Docks_Vat_D_Tadpole_Stop | 446946496 |
+| 130 | SCL_OliversDiary_OliverShadow_PocketMove_A | 334472641 |
+| 131 | HAV_LastLightOx002_FLY_SingleHoof_N | 981759676 |
+| 132 | SCL_ServantOfTheRaven_ShadarKai_WingsLoop | 577348635 |
+| 133 | CRE_ChainOfCommand_CultistsCapture_Bodyfall | 365170164 |
+| 134 | SCL_Drider_HarpersAndPlayersAmbush_OrcUnsheath | 1037302894 |
+| 135 | SCL_Drider_HarperRanger_001_AfterAmbush_Loop | 1003934900 |
+| 136 | SCL_Pixie_InsideLantern_FlyOut | 897314555 |
+| 137 | CRE_BloodOfLathander_TakeMaceFoley | 945540504 |
+| 138 | TWN_Tollhouse_TollhouseMaster_SecondConsume_FLY_02 | 870932135 |
+| 139 | SHA_Nightsong_CINE_NightsongsFlight_NS_Fly13 | 337708275 |
+| 140 | CRE_BloodOfLathander_TakeMaceMagic | 702354228 |
+| 141 | MOO_BalthazarLab_Circle_TelepathyVFX_LoopRND_Stop_01 | 929061917 |
+| 142 | MOO_WallTentacle_Tentacle_J_End | 449609764 |
+| 143 | COL_TadpolingCentre_DarkUrgePod_Laugh | 320215919 |
+| 144 | MOO_Assault_Jaheira_DrawWeapons_1 | 276565792 |
+| 145 | SHA_Nightsong_CINE_NightsongsFlight_TreeShake | 768143825 |
+| 146 | HAV_TakingIsobel_BriefInRoom_IsobelBuffPlayerCast | 451860774 |
+| 147 | HAV_EnteringHaven_TadpoleCheckpoint_FS_Mute |  |
+| 148 | HAV_CursedFist_K | 288432243 |
+| 149 | SHA_Necromancer_Chosen_TakeBellOut_A | 138278778 |
+| 150 | HAV_HalsinQuest_Portal_Summon_Start | 261267010 |
+| 151 | MOO_Docks_Vat_D_Stop | 446946496, 710250921 |
+| 152 | INT_GithyankiAmbush_ArriveIntermezzo_CampsiteSetup_F | 353774338 |
+| 153 | CRE_RooftopEagles_SWA_Wings_8 | 230796697 |
+| 154 | CRE_GithInfirmary_Doctor_PsionicSphrereLeave | 194239068 |
+| 155 | SHA_PathOfDarknessTrial_StoneSlide | 363351383 |
+| 156 | HAV_CursedFist_B | 783346949 |
+| 157 | MOO_Assault_Jaheira_Gen_Victory_EN_2_P2 | 518966211 |
+| 158 | TWN_CentralSquare_PlaqueOfCharisma_A | 624670994 |
+| 159 | MOO_Assault_TentaclelessJump_DarkWhoosh | 531495794 |
+| 160 | CRE_UpperGuards_MainCheckpointTrespassing_PocketOut | 602505838 |
+| 161 | HAV_TakingIsobel_BriefInRoom_AmbSweetenIntro | 992594897 |
+| 162 | CRE_BloodOfLathander_GyroSpin_Loop_Stop | 1060845448 |
+| 163 | TWN_Tollhouse_Face_Greed_Mouth_2 | 538969251 |
+| 164 | CRE_ChainOfCommand_Captain_C | 981000609 |
+| 165 | CRE_GithInfirmary_Device_Chair | 749722957 |
+| 166 | SCL_Pixie_InsideLantern_LanternOpen | 690276585 |
+| 167 | COL_KethericShowdown_KethericIntro_Footsteps | 229157433 |
+| 168 | HAV_Cat_Feet_WalkAway | 562338208 |
+| 169 | CRE_GithInfirmary_Doctor_PsionicSphrereEnter | 361586167 |
+| 170 | CRE_RooftopEagles_SWA_Wings_2 | 476468981 |
+| 171 | SHA_Orthon_RaphaelFeet_E | 705666764 |
+| 172 | MOO_WallTentacle_Tentacle_N | 561817320 |
+| 173 | HAV_ProdigyLament_Rolan_Drink_H_New | 76925112 |
+| 174 | SCL_DriderCaravan_GoblinMelee_001_Checkpoint_Hyena_Run_3D | 923707649 |
+| 175 | COL_MizorasRescue_OM_Wyll_COM_AOM_OOM_FireRingCurse | 194448115 |
+| 176 | HAV_ProdigyLament_Hologram_HoloStart_B | 939310981 |
+| 177 | HAV_CursedFist_J | 104579041 |
+| 178 | MOO_WallTentacle_Tentacle_Close_A | 218288493 |
+| 179 | CRE_BloodOfLathander_MaceAura_Loop | 848119150 |
+| 180 | HAV_LastLightOx002_FLY_Hooves_A | 759834685 |
+| 181 | HAV_ProdigyLament_Rolan_Drink_M_New | 1066867335 |
+| 182 | HAV_LastLightOx002_WALLA_OxVocals_C | 379080944 |
+| 183 | SHA_NightsongPrison_ArriveAtShadowfell_NecromancerArrive | 347653507 |
+| 184 | HAV_TakingIsobel_BriefInRoom_IsobelMoonlanternHandover | 822041415 |
+| 185 | SCL_Drider_HarpersAndPlayersAmbush_DriderSteps_12 | 550460591 |
+| 186 | TWN_Tollhouse_Face_Cowardice_4 | 305736331 |
+| 187 | MOO_Executioner_C | 160383224 |
+| 188 | MOO_EntranceCheckpoint_FLY_A | 478294587 |
+| 189 | SHA_Necromancer_Barricade_Chandelier | 1012769275 |
+| 190 | SHA_SpiderMeatHunk_MeatLick | 470626482 |
+| 191 | CRE_ChainOfCommand_Captain_F | 535931647 |
+| 192 | SHA_LastJusticiar_JusticiarAppears_RatSqueaks | 801729995 |
+| 193 | CRE_RooftopEagles_SWA_Eating | 456858641 |
+| 194 | CRE_GithInfirmary_Doctor_TelekineticTouch | 532950883 |
+| 195 | SCL_Drider_CaravanStart_Goblin3D_PainVOX | 686722352 |
+| 196 | CRE_BloodOfLathander_BigCrystalLaserRedirect | 982668095 |
+| 197 | SCL_Drider_CINE_CaravanIntro_2 | 869590113 |
+| 198 | SCL_OliversDiary_OliverShadow_SceneExit_B | 63353521 |
+| 199 | SHA_Displacer_TailWhoosh_A | 379948862 |
+| 200 | SHA_LastJusticiar_RatsPanicked_Rat_Squeak_Short1 | 151909952 |
+| 201 | SHA_Necromancer_Barricade_Earthquake2_A | 194355260 |
+| 202 | SCL_EntryPoint_Underdark_DoorOpenClose_D | 278153456, 249355792 |
+| 203 | INT_MeanwhileInTheCity_IntroSounds | 747582831 |
+| 204 | COL_WyllDeath_PSIONIC | 865169034 |
+| 205 | MOO_Executioner_K | 243504747 |
+| 206 | SCL_ServantOfTheRaven_Memories_Stab_3 | 151734472 |
+| 207 | TWN_MizorasCapture_OM_Wyll_COM_AOM_OOM_Mizora_Loop_Stop | 24469943 |
+| 208 | SHA_LastJusticiar_RatsNegotiate_2 | 442764373 |
+| 209 | SHA_Nightsong_CINE_NightsongsFlight_NsOneShot | 933061665 |
+| 210 | MOO_Jailbreak_Warden_1 | 935693663 |
+| 211 | SCL_ServantOfTheRaven_Memories_SpeakWithDeadSpell_5 | 6566009 |
+| 212 | SHA_Nightsong_CINE_NightsongsFlight_LongWhoosh_A | 52680452 |
+| 213 | SCL_Drider_HarpersAndPlayersAmbush_DriderSteps_11 | 191898783 |
+| 214 | SHA_AcademyAltar_E | 314634506 |
+| 215 | SCL_Drider_CaravanStart_Hyena2D_DeathFLY | 306598497 |
+| 216 | SHA_NightsongsFate_OM_Shadowheart_AOM_OOM_COM_SFX_RiserStabA | 878667682 |
+| 217 | HAV_MolsDeal_Lanceboard_ThreeWay_ChessboardPoofout | 925070091 |
+| 218 | COL_WyllDeath_OM_Wyll_COM_Demon_Screams | 149671194 |
+| 219 | SCL_ServantOfTheRaven_Memories_DropDagger_2 | 663440681 |
+| 220 | SCL_HarperScouts_ShadowCreatures_AMB_Off |  |
+| 221 | MOO_InfernalVendor_OM_Astarion_COM_FingerPrick_A_01 | 771519314 |
+| 222 | HAV_LastLightOx002_HeadStabD | 672956932 |
+| 223 | SCL_OliversDiary_OliverShadow_KidAppear | 580904157 |
+| 224 | SHA_Orthon_CrossbowMoves_A | 254391735 |
+| 225 | SHA_Orthon_TrespassLair_NessaDisplacerBeast_A | 646817973 |
+| 226 | SHA_NightsongPrison_ArriveAtShadowfell_Thunder_Stereo | 108163881 |
+| 227 | SCL_HarperScouts_ShadowCreatures_FLY_On |  |
+| 228 | SHA_Orthon_RaphaelFeet_C | 880620649 |
+| 229 | HAV_ProdigyLament_Rolan_Drink_B_New | 475666673 |
+| 230 | CRE_BloodOfLathander_CageForcefield_Loop_Stop | 962812894 |
+| 231 | MOO_InfernalVendor_A | 587602963 |
+| 232 | HAV_MolsDeal_Lanceboard_ThreeWay_ChessPiece_A | 246326214 |
+| 233 | MOO_FlyingGhoul_C | 458804411 |
+| 234 | TWN_CentralSquare_SharAltar_Stash_Dagger | 404290183 |
+| 235 | TWN_MizorasCapture_OM_Wyll_AOM_OOM_PortalOpen | 1022243197 |
+| 236 | SCL_Drider_HarpersAndPlayersAmbush_DriderSteps_9 | 527856545 |
+| 237 | SHA_NightsongsFate_OM_Shadowheart_AOM_OOM_COM_SpearGrabFoley | 444308599 |
+| 238 | MOO_InfernalVendor_TakesOutAndPassesPotion_A | 594596292 |
+| 239 | TWN_Tollhouse_Face_Regret_Skull_Flame_Stop | 807591775 |
+| 240 | COL_WyllDeath_OM_Wyll_AOM_OOM_POD_INIT | 97424296 |
+| 241 | SHA_LastJusticiar_RatsCalm_RatSqueak_D | 394308611 |
+| 242 | HAV_ProdigyLament_Hologram_Loop_End | 168358092 |
+| 243 | TWN_Tollhouse_Face_Regret_Mouth_2 | 766060754 |
+| 244 | CRE_RooftopEagles_SWA_Feet_8 | 15350020 |
+| 245 | HAV_Siege_Outro_Mix_Outro_MuteFootsteps_01 |  |
+| 246 | MOO_Executioner_E | 842003931 |
+| 247 | HAV_EnteringHaven_TadpoleCheckpoint_RootCast | 262535805 |
+| 248 | SHA_NightsongsFate_OM_Shadowheart_AOM_OOM_COM_BodyFall_B | 670179555 |
+| 249 | HAV_TieflingSurvivors_Mattis_ClothPats_B | 375320801 |
+| 250 | INT_MeanwhileInTheCity_Transformation | 831103702 |
+| 251 | HAV_TakingIsobel_FollowUpSaved_SpellUse | 708550328 |
+| 252 | MOO_EntranceCheckpoint_FLY_H | 251114463 |
+| 253 | SHA_NightsongsFate_OM_Shadowheart_AOM_OOM_COM__SpearRaiseSweet | 644393119 |
+| 254 | SHA_Displacer_Feet_C | 117911228 |
+| 255 | HAV_Jaheira_GrabCup1 | 561479552 |
+| 256 | SHA_NightsongPrison_ArriveAtShadowfell_Tornado_Mono | 32393554 |
+| 257 | SHA_LastJusticiar_RatsCalm_RatSqueak_B | 413586276 |
+| 258 | MOO_Assault_BossFightIntro_KethericArmorRun | 1063790066 |
+| 259 | MOO_KitchenFight_GnollAttack_StepBack | 819317469 |
+| 260 | CRE_RooftopEagles_SWA_Vox_4 | 329127648 |
+| 261 | SCL_Drider_HarpersAndPlayersAmbush_DriderSteps_6 | 631118608 |
+| 262 | HAV_ProdigyLament_Rolan_Drink_E_New | 678106707 |
+| 263 | CRE_GithInfirmary_Device_MindProbe_Stronger_Stop | 534019090, 395208335 |
+| 264 | HAV_EnteringHaven_TadpoleCheckpoint_Outro | 722187336, 463104996, 658161730 |
+| 265 | SHA_Necromancer_Barricade_SwordShing | 932356446 |
+| 266 | CRE_RooftopEagles_SWA_SecondaryEagle_Wings_4 | 445512822 |
+| 267 | HAV_EnteringHaven_TadpoleCheckpoint_FailedRootFree | 496875490 |
+| 268 | MOO_Jailbreak_Warden_2 | 146577297 |
+| 269 | SHA_DoublesEncounterTrial_DaggerOut | 813930531 |
+| 270 | TWN_Tollhouse_TollhouseMaster_GreetingWhatdidyouBringViolence_FLY | 838885502 |
+| 271 | MOO_FlyingGhoul_D | 690187013 |
+| 272 | SHA_NightsongPrison_ArriveAtShadowfell_Arrival_UnmuteAMB |  |
+| 273 | SCL_Drider_CaravanStart_Goblin3D_DeathVOX | 78160444 |
+| 274 | SHA_NightsongPrison_ArriveAtShadowfell_Arrival_MuteFLY |  |
+| 275 | MOO_Assault_Jaheira_Angel_1b | 235455777 |
+| 276 | SCL_Drider_HarperRanger_001_AfterAmbush_BowDraw_4 | 741406352 |
+| 277 | SCL_Hyena_C_Vox | 120163982 |
+| 278 | SHA_Orthon_TrespassLair_FallToKnees_C | 748691850 |
+| 279 | SCL_HarperScouts_SC_MagicLoad_ | 91796381 |
+| 280 | HAV_MolsDeal_Lanceboard_ThreeWay_SeatScuff | 69932404 |
+| 281 | HAV_Jaheira_WineCupDown_A | 385385865 |
+| 282 | SCL_HarperScouts_SC_Rumble_B | 324460006 |
+| 283 | HAV_EnteringHaven_TadpoleCheckpoint_Marcus_B | 284419077 |
+| 284 | SHA_Raphael_LeanStand | 784950484 |
+| 285 | CRE_RooftopEagles_SWA_Vox_3 | 513388901 |
+| 286 | CRE_Lance_Disarm_HolyAura_Loop | 619083890 |
+| 287 | MOO_MintharaFate_Torture_Torture_Loop | 449138713 |
+| 288 | HAV_LoneLover_Reunited_TakePaper | 812294954 |
+| 289 | HAV_LastLightOx002_HeadStabB | 537782241 |
+| 290 | INT_EmperorRevealed_WokenUpAtNight_SCO_GithVoiceC | 245761816 |
+| 291 | SHA_NightsongPrison_NecroAndNightsong_HandsLeaveA | 330691268 |
+| 292 | MOO_Assault_BossFightIntro_PlayerPain | 852751629 |
+| 293 | TWN_CentralSquare_PlaqueOfCharisma_A_1 | 969311988 |
+| 294 | HAV_LastLightOx002_WALLA_OxVocals_E | 464939502 |
+| 295 | SCL_Drider_HarperRanger_001_AfterAmbush_BowLower_2 | 928694223 |
+| 296 | SHA_DoublesEncounterTrial_StatueConfirm | 723177897 |
+| 297 | MOO_Assault_Jaheira_Angel_2 | 662203509 |
+| 298 | SCL_Drider_HarperNarrator_AfterAmbush_B | 894292596 |
+| 299 | HAV_CursedFist_G | 868570450 |
+| 300 | SCL_Drider_HarpersAndPlayersAmbush_DriderSteps_3 | 1027932928 |
+| 301 | SCL_Drider_HarperRanger_001_AfterAmbush_HandLantern_4 | 269884678 |
+| 302 | MOO_KethericHound_Hound_SwA_SniffB | 198458747 |
+| 303 | HAV_Jaheira_JaheiraHandMagic_A | 329882395 |
+| 304 | MOO_Assault_CrestfallenHound_SwA_SniffB | 198458747 |
+| 305 | SHA_NightsongPrison_NecroAndNightsong_SpellRiserB | 449644501 |
+| 306 | TWN_Tollhouse_TollhouseMaster_GreetingWhatdidyouBringViolence_FX | 306423883 |
+| 307 | MOO_Assault_BossFightIntro_KethericArmorGetUp_B | 399307782 |
+| 308 | SHA_DoublesEncounterTrial_ShadowheartVox | 21635594 |
+| 309 | SHA_Necromancer_GolemInvitation_FleshGolemReaction_E | 692642418 |
+| 310 | SHA_Orthon_TrespassLair_CrossbowMoves_B | 70544194 |
+| 311 | SCL_HarperScouts_SC_Creature_Rumbles_A | 264034130 |
+| 312 | SCL_Drider_HarpersAndPlayersAmbush_DriderSteps_18 | 99482153 |
+| 313 | TWN_Tollhouse_TollhouseMaster_ThirdConsume_FLY | 338476754 |
+| 314 | MOO_CatBusiness_CatFeet_G | 579638400 |
+| 315 | SCL_Drider_HarpersAndPlayersAmbush_DriderSteps_14 | 626912478 |
+| 316 | SHA_NightsongsFate_OM_Shadowheart_AOM_OOM_COM__SoulCageHandsAppear_C | 296424289 |
+| 317 | SHA_Orthon_TrespassLair_CrossbowFire | 277011272 |
+| 318 | MOO_WallTentacle_Tentacle_F_Pull | 5837658 |
+| 319 | TWN_ArabellasPowers_TownIntroduction_VinesStab1 | 21960299 |
+| 320 | SCE_IsobelNightsongReunion_Lift | 506746705 |
+| 321 | TWN_CentralSquare_SharAltar_Rockfall | 242433970 |
+| 322 | SHA_NightsongsFate_OM_Shadowheart_AOM_OOM_COM_Nightsong_Combat_Pain_EN_2_P | 414132674 |
+| 323 | SHA_NightsongPrison_ArriveAtShadowfell_Arrival | 648816037, 737298455, 969942119, 396871196, 856178582, 820333046, 911082869, 387269876 |
+| 324 | SHA_Orthon_TrespassLair_CrossbowMoves_D | 382758091 |
+| 325 | HAV_CursedFist_M | 102993904 |
+| 326 | CRE_RooftopEagles_SWA_Feet_5 | 1060764492 |
+| 327 | CRE_YouthTraining_Teacher_BodyFall | 284780533 |
+| 328 | MOO_WallTentacle_Tentacle_K_Box | 1053103628 |
+| 329 | CRE_General_VlaakithPortrait_Bodyfall | 35599399 |
+| 330 | HAV_EnteringHaven_TadpoleCheckpoint_TadpoleBottle_A | 83677135 |
+| 331 | INT_MeanwhileInTheCity_ManGaspPanic | 348037909 |
+| 332 | CRE_Lance_Disarm_GyroCrystalLaser_Loop_Stop | 651360082 |
+| 333 | HAV_LastLightOx000_IdleFeet_Vox | 1071168952 |
+| 334 | CRE_RooftopEagles_SWA_SecondaryEagle_Feet_3 | 15279067 |
+| 335 | SHA_Necromancer_GolemInvitation_FleshGolemReaction_D | 520264340 |
+| 336 | HAV_LastLightOx002_StabStinger | 117980896 |
+| 337 | SHA_NightsongPrison_ArriveAtShadowfell_Thunder_Amb_Stereo | 913971800 |
+| 338 | MOO_Docks_GuardJumper_EerieWorms_A | 1007871093 |
+| 339 | TWN_Distillery_ResearchNotes_BookUp | 975581362 |
+| 340 | CRE_BloodOfLathander_GyroSpinStart | 547983640 |
+| 341 | CRE_GithInfirmary_Device_Paralizer | 296087261 |
+| 342 | TWN_Tollhouse_Face_Cowardice_3 | 936797646 |
+| 343 | SHA_LastJusticiar_JusticiarAppears_Foley_A | 13515810 |
+| 344 | CRE_BloodOfLathander_GyroSpin_Loop | 1060845448 |
+| 345 | SCL_Drider_CaravanStart_Goblin3D_DeathWithStopVOX | 78160444, 470775575 |
+| 346 | SHA_Nightsong_CINE_NightsongsFlight_NS_Wings14 | 534993818 |
+| 347 | SCL_Drider_HarperRanger_001_AfterAmbush_BowDraw_2 | 942170099 |
+| 348 | SCL_Drider_HarpersAndPlayersAmbush_DriderSteps_16 | 1053140191 |
+| 349 | MOO_Assault_TentaclelessJump_PulsatingLoop_A | 297323574, 510110927, 744265368 |
+| 350 | SHA_LastJusticiar_RatsUltimatum_RatSwarm | 139305517 |
+| 351 | MOO_InfernalVendor_OM_Astarion_COM_ThrowingUp_A | 966587438 |
+| 352 | HAV_ProdigyLament_Rolan_Drink_N_New | 603091925 |
+| 353 | SHA_AcademyAltar_C | 525021618 |
+| 354 | CRE_YouthTraining_Teacher_DaggerDrop | 847734314 |
+| 355 | SHA_Nightsong_CINE_NightsongsFlight_NS_Passby2 | 290303750 |
+| 356 | HAV_CursedFist_I | 890023378 |
+| 357 | SHA_NightsongPrison_ArriveAtShadowfell_Arrival_MuteMX |  |
+| 358 | SHA_Displacer_Feet_G | 574658031 |
+| 359 | TWN_MizorasCapture_OM_Wyll_COM_AOM_OOM_Mizora_Loop_Start | 24469943 |
+| 360 | COL_MizorasRescue_OM_Wyll_COM_AOM_OOM_WyllCurse | 1071142683 |
+| 361 | SHA_NightsongPrison_CINE_EnterWater_MuteMIX |  |
+| 362 | SHA_PathOfDarknessTrial_DaggerIn | 536944818 |
+| 363 | SHA_NightsongsFate_OM_Shadowheart_AOM_OOM_COM_ShaDarkVisionBegin | 796905783 |
+| 364 | SHA_ObjectOfDarknessTrial_VoiceOfSharGlow | 117253891 |
+| 365 | SHA_NightsongsFate_OM_Shadowheart_AOM_OOM_COM_Stab_A | 116482916 |
+| 366 | CRE_RooftopEagles_SWA_Wings_6 | 142039330 |
+| 367 | HAV_LastLightOx002_FLY_SingleHoof_A | 761281986 |
+| 368 | SCL_ServantOfTheRaven_Memories_RemoveDagger_4 | 185249532 |
+| 369 | MOO_EntranceCheckpoint_Drider_DriderSteps_1 | 471211517 |
+| 370 | SHA_Orthon_TrespassLair_CrossbowMoves_F | 554785717 |
+| 371 | MOO_MintharaFate_Torture_Torture_End | 860056165, 575868485, 278432282, 449138713, 808819416, 501357262, 554948999, 345178143, 39795976, 221488565, 1038453937, 903859119, 545353811, 766920692 |
+| 372 | SCL_Pixie_InsideLantern_FlyUp | 178246458 |
+| 373 | MOO_KitchenFight_GnollMaster_Feet3 | 122503460 |
+| 374 | CRE_ChainOfCommand_CultistsCapture_CrossBowFire | 797084883 |
+| 375 | TWN_Tollhouse_Face_Cowardice_1 | 526893756 |
+| 376 | HAV_LastLightOx002_UnMuteMX_Global |  |
+| 377 | TWN_MarchingArmy_Arrest_ArmyCamp | 320081565 |
+| 378 | INT_EmperorRevealed_WokenUpAtNight_SCO_GithFootstepsB | 967498874 |
+| 379 | HAV_Cat_Feet_C | 710440396 |
+| 380 | CRE_ChainOfCommand_CaptainSpeaksToTemplar_JewelGrab | 261052813 |
+| 381 | TWN_ArabellasPowers_TownIntroduction_ShadowRise2 | 713265362 |
+| 382 | HAV_Siege_Outro_ChildrenWeeps | 777515270 |
+| 383 | SHA_PathOfDarknessTrial_BloodSpill | 444665401 |
+| 384 | SHA_NightsongsFate_OM_Shadowheart_AOM_OOM_COM_SFX_SpearAppear | 127397001 |
+| 385 | SCL_Drider_HarpersAndPlayersAmbush_DriderUnsheath | 815932651 |
+| 386 | TWN_Distillery_ResearchNotes_BookOpen_A | 712579583 |
+| 387 | MOO_MintharaFate_Torture_Torture_Start | 449138713, 858419096 |
+| 388 | SHA_Displacer_Feet_F | 608686009 |
+| 389 | SCL_HarperScouts_SC_Creature_Grab_B_002 | 857348321 |
+| 390 | MOO_Assault_TentaclelessJump_Land_B | 236064321 |
+| 391 | HAV_TakingIsobel_FollowUpSaved_PhotoMove_A | 925909763 |
+| 392 | MOO_MintharaFate_Torture_MintharaPain | 860056165, 575868485, 278432282, 808819416, 501357262, 554948999, 345178143, 39795976, 221488565, 1038453937, 903859119, 766920692 |
+| 393 | MOO_KethericHound_Hound_SwA_BallGrab | 10332578 |
+| 394 | HAV_HalsinQuest_Portal_Start | 13150957, 130657727 |
+| 395 | SHA_Nightsong_CINE_NightsongsFlight_NS_Wings4 | 358940712 |
+| 396 | HAV_LastLightOx002_FLY_SingleHoof_J | 875387567 |
+| 397 | SCL_HarperScouts_PostCombat_HarperScout_000_MapGive | 1056005956 |
+| 398 | SCL_EntryPoint_Underdark_DoorOpenClose_C | 169421380, 111683977 |
+| 399 | HAV_TakingIsobel_FollowUpSaved_Lantern_A | 232975836 |
+| 400 | MOO_Assault_BossFightIntro_KethericSFX_Full | 141765053 |
+| 401 | TWN_Tollhouse_Face_Obedience_4 | 340922731 |
+| 402 | SHA_PathOfDarknessTrial_StatueConfirm | 1005392429 |
+| 403 | SHA_Necromancer_Barricade_Fire1 | 425203420 |
+| 404 | SCL_HarperScouts_SC_Rumble_A | 1067666471 |
+| 405 | HAV_LastLightOx002_Mix_Intro |  |
+| 406 | SHA_Necromancer_Barricade_Fire4 | 286781485 |
+| 407 | MOO_Executioner_D | 866551358 |
+| 408 | HAV_LastLightOx000_Vox_B | 312761688 |
+| 409 | SCL_Drider_Caravan_HalfOrcCaster_DriderLantern_Chat | 1049749736 |
+| 410 | MOO_KethericHound_Hound_SwA_FoodGrab | 1011615914 |
+| 411 | CRE_General_VlaakithPortrait_Paint1 | 64904979 |
+| 412 | SHA_NightsongPrison_NecroAndNightsong_HandsLoopStop | 31932757 |
+| 413 | SCL_Drider_HarpersAndPlayersAmbush_DriderSteps_7 | 71813548 |
+| 414 | TWN_CentralSquare_SharAltar_Grab_Dagger_New_B | 450085340 |
+| 415 | COL_EntranceDoor_Stinger | 157658351 |
+| 416 | SHA_Nightsong_CINE_NightsongsFlight_NS_Wings7 | 833162892 |
+| 417 | MOO_Assault_TentaclelessJump_Land_A | 639384478 |
+| 418 | TWN_ArabellasPowers_TownIntroduction_ShadowStab2 | 576949958 |
+| 419 | MOO_Executioner_H | 838964986 |
+| 420 | CRE_RooftopEagles_SWA_Feet_1 | 722291396 |
+| 421 | INT_GithyankiAmbush_ArriveIntermezzo_NightsongIsobelHug | 731692633 |
+| 422 | SHA_Orthon_TrespassLair_CrossbowMoves_J | 140294278 |
+| 423 | HAV_Siege_Outro_ConcScuffs | 643846131 |
+| 424 | INT_MeanwhileInTheCity_ConcDryRun | 446935253, 1067930164, 432696097, 586125582, 632239951 |
+| 425 | INT_EmperorRevealed_EmperorDies_Weakened_A | 22051818 |
+| 426 | HAV_LastLightOx002_FLY_SingleHoof_F | 295924809 |
+| 427 | HAV_Jaheira_WineCupDown_D | 713215383 |
+| 428 | SHA_Necromancer_Chosen_FleshGolemReaction_E | 862441618 |
+| 429 | SCL_Drider_HarperRanger_001_AfterAmbush_HandLantern_1 | 236823177 |
+| 430 | HAV_LastLightOx002_ItemIntoPocket | 296182219 |
+| 431 | INT_GithyankiAmbush_ArriveIntermezzo_CityAtmos_Stop | 119722933, 323706724 |
+| 432 | SHA_OrthonBed_Dead_Spell_Stop_Loop_A | 1037179799 |
+| 433 | HAV_LastLightOx000_IdleFeet_B | 623271654 |
+| 434 | MOO_KitchenFight_GnollMaster_Hand_gift | 917172787 |
+| 435 | CRE_RooftopEagles_SWA_SecondaryEagle_Wings_3 | 358401657 |
+| 436 | SHA_NightsongsFate_OM_Shadowheart_AOM_OOM_COM_Amb_Dom_Stop | 1055305590, 236441274, 154157506 |
+| 437 | SCL_Drider_HarperRanger_001_AfterAmbush_BowDraw_1B | 333937313 |
+| 438 | SHA_Orthon_TrespassLair_NessaDisplacerBeast_D | 687065423 |
+| 439 | INT_EmperorRevealed_EmperorDies_StepForward | 44598215 |
+| 440 | CRE_WeaponsPuzzle_GlassWindow_A | 916284537 |
+| 441 | SCL_ServantOfTheRaven_Memories_Book_Drop | 382394882 |
+| 442 | SCL_OliversDiary_OliverShadow_SceneExit_A | 557595014 |
+| 443 | SCL_Hyena_H_Fly | 885200458 |
+| 444 | HAV_Siege_Intro_GhoulWings | 325555683 |
+| 445 | SCL_Drider_HarpersAndPlayersAmbush_WeaponsUnsheath | 294719552 |
+| 446 | SHA_Nightsong_CINE_NightsongsFlight_NS_Fly5 | 995631527 |
+| 447 | MOO_Assault_Jaheira_DrawSword_New | 713559142 |
+| 448 | HAV_LastLightOx002_FLY_Hooves_F_B | 341768309 |
+| 449 | SHA_NightsongsFate_OM_Shadowheart_AOM_OOM_COM_LodgedSpearHitGround | 408741091 |
+| 450 | TWN_Tollhouse_Face_Obedience_1 | 599547543 |
+| 451 | SCL_ServantOfTheRaven_ShadarKai_Wing3 | 936253871 |
+| 452 | SHA_Nightsong_CINE_NightsongsFlight_NS_Passby1 | 523923121 |
+| 453 | SHA_NightsongPrison_OM_Shadowheart_COM_SharIntro | 508795295 |
+| 454 | MOO_CatBusiness_CatFeet_L | 360183287 |
+| 455 | SHA_ObjectOfDarknessTrial_CutWrist3 | 343742709 |
+| 456 | CRE_RooftopEagles_SWA_SecondaryEagle_Feet_5 | 102483958 |
+| 457 | HAV_Tieflingsurvivors_Weaponsmith_Forging_Loop_Meregon | 77921960 |
+| 458 | SCL_HarperScouts_PostCombat_HarperScout_000_MapTake | 804761215 |
+| 459 | TWN_ArabellasPowers_TownIntroduction_Vines2 | 318315220 |
+| 460 | TWN_Tollhouse_Face_Greed_Mouth_11 | 776707330 |
+| 461 | SHA_NightsongsFate_OM_Shadowheart_AOM_OOM_COM_ShaDarkVisionEnvelope | 748323982 |
+| 462 | SCL_Pixie_InsideLantern_Intro |  |
+| 463 | SHA_Necromancer_Chosen_FleshGolemReaction_D | 606979018 |
+| 464 | MOO_WallTentacle_Tentacle_Q | 787447021 |
+| 465 | MOO_KitchenFight_GnollMaster_ArmorFoley_Movement | 595910333, 809590096, 489424889, 322669646, 695811363, 643791564, 1072105395, 949156946, 1002488886, 350855202, 99073319, 621043379, 790036300, 393554476, 381432852, 71508035, 308170329, 21072033, 418974327, 292928961, 750655146, 162610218, 145500969, 10504568, 146403445, 903848848, 857576469, 73260670, 507505827, 639426847, 917526395, 900693544, 403942146, 857362169, 147656598, 675766178, 599395948, 364694971, 1067413387, 519738939, 50798309, 771339418, 403725214, 403814313, 987273329, 204213246, 905667003, 640897466, 48374739, 370612147, 959331646, 351426400, 885976643, 456489039, 962257472, 293002302, 1002810201, 344995907, 339564227, 161353299, 809167809, 125428981, 1072739233, 51131789, 969384609, 494031858, 505637281, 340408092, 478647582, 302766619, 774877454, 256616101, 246246109, 828469600, 975879627, 634959939, 1034104503, 189843071, 886505457, 777276647, 613980160, 402791891, 508586753, 390725988, 802451419, 174755964, 60974807, 279249238, 759170107, 59471658, 436968096, 527944735, 1065695515, 457558034, 1072020455, 397880195, 476969624, 522216880, 757422211, 312105807, 819208178, 1013769267, 1000667439, 643992269, 1050210356, 847953518, 67737244, 621362047, 688283974, 638014676, 921880300, 365418255, 1050004665, 108456892, 521745760, 669722827, 256096385, 632675506, 753640489, 308233533, 959001886, 874260198, 599965387, 493344364, 611501527, 558313508, 1041880253, 970074302, 957947733, 804089253, 5438456, 857605562, 1043364303, 1030407004, 497072700, 16303902, 445754117, 233329611, 139192750, 393888480, 303007122, 696179853, 891225398, 878345563, 135775211, 977548700, 859574056, 966005150, 73284746, 416208796, 300907399, 500045232, 147850812, 132643324, 266287490, 893652778, 579173444, 670425772, 673218552, 583640767, 1047648541, 335036759, 998983211, 707833702, 52780594, 143575061, 793747621, 1059381439, 461685989, 913243326, 272649637, 504626553, 141021538, 1066406713, 552680517, 531131180, 444949572, 960658689, 601307042, 66487786, 180520595, 29181578, 137298178, 230758377, 765157404, 570909320, 995356713, 81969382, 466963441, 340077578, 886570459, 415223309, 167236588 |
+| 466 | SHA_LastJusticiar_JusticiarAppears_Foley_G | 21637410 |
+| 467 | HAV_LastLightOx002_FLY_SingleHoof_M | 477044764 |
+| 468 | SCL_DriderCaravan_GoblinMelee_001_Checkpoint_Goblin_Footsteps_2D | 531036509 |
+| 469 | CRE_RooftopEagles_SWA_SecondaryEagle_Vox_1 | 1009666036 |
+| 470 | MOO_Assault_TentaclelessJump_PulsatingVeins_C | 948608439 |
+| 471 | HAV_LoneLover_Reunited_GivePaper | 177825752 |
+| 472 | HAV_LastLightOx002_FLY_SingleHoof_C | 833002506 |
+| 473 | HAV_ProdigyLament_Reunion_CoinStash | 566689778 |
+| 474 | COL_WyllDeath_OM_Wyll_COM_WyllVox | 557328726 |
+| 475 | SHA_Displacer_TailWhoosh_B | 613845965 |
+| 476 | HAV_LastLightOx002_WALLA_OxVocals_G | 155502723 |
+| 477 | MOO_Execution_CombatInterruption_A | 411898002 |
+| 478 | TWN_ArabellasPowers_TownIntroduction_ShadowStab1 | 807900845 |
+| 479 | MOO_KethericHound_Hound_SwA_StrokeDog | 360945468 |
+| 480 | SCL_HarperScouts_SC_Creature_Grab_B_001 | 51459246 |
+| 481 | MOO_Executioner_I_1 | 196537347 |
+| 482 | SCE_IsobelNightsongReunion_Swing | 714345241 |
+| 483 | SHA_Displacer_Feet_D | 546226210 |
+| 484 | SCL_OliverShadow_Acceptance_A | 823337000 |
+| 485 | MOO_EntranceCheckpoint_FLY_G | 999172780 |
+| 486 | SCL_ServantOfTheRaven_Memories_Stab_1 | 217567321 |
+| 487 | HAV_LastLightOx002_FLY_Hooves_F | 575406315 |
+| 488 | CRE_RooftopEagles_SWA_Vox_1 | 433676395 |
+| 489 | HAV_EnteringHaven_TadpoleCheckpoint_Fire_Stop | 658161730 |
+| 490 | SCL_Drider_CaravanStart_Drider2D_BodyFLY | 711593621, 828389089, 371011579 |
+| 491 | TWN_ArabellasPowers_TownIntroduction_Part_5_BG_Shadows_New_C | 688437567 |
+| 492 | SHA_Nightsong_CINE_NightsongsFlight_NS_Fly11 | 289925010 |
+| 493 | SCL_Drider_HarperRanger_001_AfterAmbush_HandLantern_3 | 665210841 |
+| 494 | SCL_Pixie_InsideLantern_LanternSmash | 750531204 |
+| 495 | SCL_Drider_Caravan_HalfOrcCaster_Success_DriderBodyStep | 117133035 |
+| 496 | MOO_Assault_TentaclelessJump_PulsatingLoop_Stop | 297323574, 510110927, 744265368 |
+| 497 | SHA_Nightsong_CINE_NightsongsFlight_NS_Wings8 | 1036192748 |
+| 498 | CRE_WeaponsPuzzle_GlassWindow_Torch | 77889601, 927185032, 291814014, 853812252 |
+| 499 | SHA_Orthon_TrespassLair_Feet_G | 466032612 |
+| 500 | MOO_Assault_BossFightIntro_InfernalBoxReturn | 653972357 |
+| 501 | HAV_LastLightOx002_WALLA_OxVocals_H | 879430903 |
+| 502 | TWN_Tollhouse_Face_Greed_Mouth_17 | 74709628 |
+| 503 | SCL_PixieBell_FlutteringMO | 221167332 |
+| 504 | SHA_NightsongsFate_OM_Shadowheart_AOM_OOM_COM_SFX_SpearInspect | 476057063 |
+| 505 | SCL_Drider_CINE_CaravanIntro_4 | 156954579 |
+| 506 | SHA_Nightsong_CINE_NightsongsFlight_NsShine_Stop | 311171742 |
+| 507 | TWN_Tollhouse_Face_Obedience_2 | 266509327 |
+| 508 | SHA_Orthon_TrespassLair_CrossbowMoves_I | 49708214 |
+| 509 | HAV_MolsDeal_Lanceboard_ThreeWay_Mix_Outro_MuteFootsteps |  |
+| 510 | SHA_AcademyAltar_I | 393019775 |
+| 511 | MOO_KitchenFight_GnollMaster_Vox8 | 826361916 |
+| 512 | SHA_LastJusticiar_RatsNegotiate_3 | 790043739 |
+| 513 | SCL_ServantOfTheRaven_Memories_RemoveDagger_2 | 877213563 |
+| 514 | CRE_ChainOfCommand_CultistsCapture_GnomeStumble | 931266626 |
+| 515 | SHA_Nightsong_CINE_NightsongsFlight_NS_Wings11 | 716886307 |
+| 516 | SCL_Drider_HarperRanger_001_AfterAmbush_BowLower_3 | 452737573 |
+| 517 | TWN_Tollhouse_TollhouseMaster_FirstConsume_FX | 956634151, 377258696 |
+| 518 | MOO_WallTentacle_Tentacle_O | 419632056 |
+| 519 | HAV_Jaheira_WineSlosh_A | 284054516 |
+| 520 | SCL_Drider_HarpersAndPlayersAmbush_DriderSteps_17 | 170237205 |
+| 521 | HAV_WrootRequest_UnfortunateGnome_BodyFall_A | 667681453 |
+| 522 | SHA_NightsongsFate_OM_Shadowheart_AOM_OOM_COM_SFX_ShaDarkVisionFade | 813949912 |
+| 523 | TWN_CentralSquare_SharAltar_Grab_Dagger_New | 450085340 |
+| 524 | SHA_Nightsong_CINE_NightsongsFlight_NS_Fly4 | 299341017 |
+| 525 | SHA_NightsongsFate_OM_Shadowheart_AOM_OOM_COM_Dome_Ambience | 1055305590, 236441274, 154157506 |
+| 526 | MOO_InfernalVendor_Bite_A | 58193737 |
+| 527 | CRE_Lance_Disarm_HolyAura_Loop_Stop | 619083890 |
+| 528 | SHA_Orthon_TrespassLair_AxeOutOfHead | 690586052 |
+| 529 | HAV_TakingIsobel_FollowUpSaved_SpellWhole | 858191063 |
+| 530 | HAV_MolsDeal_Lanceboard_ThreeWay_TableBump | 628638022 |
+| 531 | CRE_BloodOfLathander_MaceAuraSparks_Loop_Stop | 943618855 |
+| 532 | CRE_RooftopEagles_SWA_Eating_1 | 470370142 |
+| 533 | SHA_LastJusticiar_JusticiarAppears_Foley_E | 380483805 |
+| 534 | SCL_Drider_HarperRanger_001_AfterAmbush_LanternFlicker_3 | 410781320 |
+| 535 | SCL_HarperScouts_ShadowCreatures_AMB_On |  |
+| 536 | CRE_Lance_Disarm_MaceAuraSparks_Loop_Stop | 570728514 |
+| 537 | TWN_MizorasCapture_OM_Wyll_AOM_OOM_MizoraAppear | 851047984 |
+| 538 | SCL_ServantOfTheRaven_ShadarKai_WingFlaps | 387140381, 100456483, 249271317, 730191453, 487615136, 936253871, 319420086, 114105506, 448986676, 273891785 |
+| 539 | MOO_WallTentacle_Tentacle_A_End | 218288493 |
+| 540 | HAV_ProdigyLament_Reunion_CoinGive | 603309977 |
+| 541 | CRE_YouthTraining_GithBoy_Book_Player_Body | 936397220 |
+| 542 | CRE_AstralPrison_DaisyCaveEntrance_ShimmeringBarrierLoop_Stop | 58476400 |
+| 543 | CRE_YouthTraining_Teacher_DaggerDraw | 437561324 |
+| 544 | SHA_SpiderMeatHunk_MeatTearOff_B | 588589391 |
+| 545 | HAV_Siege_Intro_WideShotStart | 829575630 |
+| 546 | COL_WyllDeath_OM_Wyll_COM_Hellish_Impact_A | 1033765660 |
+| 547 | MOO_KitchenFight_GnollMaster_Vox4 | 514316887 |
+| 548 | SHA_Orthon_TrespassLair_Feet_E | 726736251 |
+| 549 | COL_WyllDeath_OM_Wyll_COM_BurningTransform | 1034731285 |
+| 550 | HAV_Cat_Feet_A | 785512960 |
+| 551 | CRE_RooftopEagles_SWA_Eating_2 | 509115353 |
+| 552 | COL_WyllDeath_OM_Wyll_COM_Hellish_Impact_B | 275803675 |
+| 553 | INT_EmperorRevealed_WokenUpAtNight_SCO_InfernalBoxC | 162510119 |
+| 554 | SCL_EntryPoint_Underdark_Music_Start |  |
+| 555 | TWN_CentralSquare_PlaqueOfIntelligence_A | 922566058 |
+| 556 | TWN_MizorasCapture_Hologram_002_LoopStop | 281566992 |
+| 557 | CRE_MonasteryApproach_Bird_SWA_Voice_Screech | 916691688, 520563813, 355087328, 631985655 |
+| 558 | TWN_Tollhouse_Face_Regret_Mouth_4 | 756246643 |
+| 559 | HAV_ProdigyLament_Rolan_Drink_G_New | 911944957 |
+| 560 | HAV_TakingIsobel_FollowUpSaved_FingerSnap | 599876436 |
+| 561 | SCL_Pixie_InsideLantern_LanternTurn_B | 634715201 |
+| 562 | TWN_Tollhouse_Face_Greed_Skull_Flame_Stop | 807591775 |
+| 563 | HAV_EnteringHaven_TadpoleCheckpoint_Magic_Hand_Loop | 463104996 |
+| 564 | MOO_Assault_BossFightIntro_KethericSpell | 105558339 |
+| 565 | HAV_WrootRequest_UnfortunateGnome_BodyFall_B | 706096829 |
+| 566 | CRE_Lance_Disarm_GyroSpin_Loop | 221935986 |
+| 567 | SCL_Drider_Caravan_HalfOrcCaster_Fail | 1057681510 |
+| 568 | SHA_OrthonBed_Dead_Spell_Loop_B | 659875200 |
+| 569 | SHA_PathOfDarknessTrial_DaggerCut_C | 868103597 |
+| 570 | COL_BrainReader_Memory_Raptured_StopMachine | 635728750 |
+| 571 | INT_GithyankiAmbush_ArriveIntermezzo_CampsiteSetup_D | 187193621 |
+| 572 | MOO_Assault_BossFightIntro_NightSongReveal_Impact | 212627474 |
+| 573 | MOO_Assault_BossFightIntro_KethericArmorGetUp_A | 346890029 |
+| 574 | MOO_EntranceCheckpoint_Drider_Lantern | 175911488 |
+| 575 | CRE_BloodOfLathander_TowerCrystalRaiseMech | 1023299527 |
+| 576 | HAV_Cat_Feet_B | 804115049 |
+| 577 | CRE_AstralPrison_Entering_InfernalBox_New | 568878167 |
+| 578 | CRE_YouthTraining_Teacher_DaggerSpin | 799697628 |
+| 579 | TWN_CentralSquare_PlaqueOfWisdom_A | 470894810 |
+| 580 | SHA_NightsongPrison_ArriveAtShadowfell_Arrival_UnmuteFLY |  |
+| 581 | SHA_OrthonBed_Dead_CorpseGape | 565281123 |
+| 582 | SHA_Mausoleum_CINE_DescendingIntoTemple_StatueFlash_B | 353263210 |
+| 583 | INT_GithyankiAmbush_ArriveIntermezzo_CampsiteSetup_G | 552871857 |
+| 584 | SCL_HarperScouts_PostCombat_HarperScout_000_MapTakeBack | 346258648 |
+| 585 | SHA_AcademyAltar_A | 339360528 |
+| 586 | CRE_GithInfirmary_Device_Explode | 163673784, 849557595, 508922310, 758512370, 534019090, 1068507139 |
+| 587 | SCL_Drider_CaravanStart_Drider2D_BackAwayFLY | 696071219 |
+| 588 | HAV_CursedFist_H | 40295579 |
+| 589 | TWN_Tollhouse_Face_Obedience_Skull_Flame_new | 807591775 |
+| 590 | SHA_LastJusticiar_RatsCalm_RatSqueak_I | 544187836 |
+| 591 | HAV_LastLightOx002_HeadStabA | 816226476 |
+| 592 | SCL_ServantOfTheRaven_Memories_Stab_2 | 428004078 |
+| 593 | SCL_Pixie_InsideLantern_Agony_B | 202069132 |
+| 594 | INT_GithyankiAmbush_ArriveIntermezzo_CampsiteSetup_H | 11846652 |
+| 595 | SHA_Nightsong_CINE_NightsongsFlight_NS_Fly10 | 823207833 |
+| 596 | SHA_Orthon_TrespassLair_MerregonMurder_B | 421748135 |
+| 597 | MOO_Assault_TentaclelessJump_PulsatingVeins_B | 902192409 |
+| 598 | SCL_Pixie_InsideLantern_BellRecieve | 945820386 |
+| 599 | CRE_GithInfirmary_Device_Tadpole_Vox_Stop |  |
+| 600 | SHA_PathOfDarknessTrial_ShadowheartArmour | 867261606 |
+| 601 | HAV_TakingIsobel_FollowUpSaved_Lantern_B | 743473077 |
+| 602 | SHA_PathOfDarknessTrial_StatueDeny | 846173766 |
+| 603 | SHA_Necromancer_GolemInvitation_FleshGolemReaction_F | 219854558 |
+| 604 | MOO_Assault_Jaheira_JaheiraDrawSword_2 | 34380259 |
+| 605 | COL_WyllDeath_OM_Wyll_AOM_OOM_WYLL_HELL | 454144665 |
+| 606 | SHA_Necromancer_Chosen_FleshGolemReaction_F | 1055433426 |
+| 607 | CRE_RooftopEagles_SWA_Wings_12 | 402529910 |
+| 608 | CRE_ChainOfCommand_Captain_I | 22134506 |
+| 609 | SCL_Drider_HarperRanger_001_AfterAmbush_BowDraw_1 | 244990422 |
+| 610 | SHA_Necromancer_Chosen_FleshGolemReaction_B | 564527479 |
+| 611 | TWN_Tollhouse_Face_Cowardice_2 | 871407137 |
+| 612 | SHA_Orthon_TrespassLair_Feet_A | 524622399 |
+| 613 | TWN_Tollhouse_Face_Greed_Mouth_20 | 961800290 |
+| 614 | SHA_Necromancer_Chosen_BellRing | 1001748983 |
+| 615 | CRE_AstralPrison_Entering_InfernalBox_BoxOpen | 749394935 |
+| 616 | SCL_HarperScouts_ShadowCreatures_Torches_Off |  |
+| 617 | MOO_Assault_TentaclelessJump_Land_H | 109289102 |
+| 618 | SHA_NightsongsFate_OM_Shadowheart_AOM_OOM_COM_SFXStingerBeforeSpearThrow | 205540520 |
+| 619 | SCL_Drider_CaravanAmbushed_B | 396651603 |
+| 620 | SCL_Hyena_F_Vox | 683703867 |
+| 621 | MOO_FlyingGhoul_J | 518101095 |
+| 622 | SHA_NightsongsFate_OM_Shadowheart_AOM_OOM_COM__SoulCageHandsDisappear | 159105527 |
+| 623 | SCL_ServantOfTheRaven_Raven_Caw_A | 589218248 |
+| 624 | HAV_LastLightOx002_HeadStabC | 1003725420 |
+| 625 | MOO_Executioner_A | 425017533 |
+| 626 | HAV_LastLightOx000_Vox_A | 884308978 |
+| 627 | HAV_MolsDeal_Lanceboard_ThreeWay_ChessPieceFall | 186582166 |
+| 628 | HAV_LastLightOx002_FLY_Hooves_H | 149307427 |
+| 629 | HAV_LastLightOx002_FLY_SingleHoof_G | 813196768 |
+| 630 | SHA_Displacer_DisplacerBeast_Purr | 1006055982 |
+| 631 | SHA_NightsongPrison_ArriveAtShadowfell_Arrival_MuteMIX |  |
+| 632 | HAV_Jaheira_WineSlosh_B | 463795768 |
+| 633 | SCL_Drider_HarperRanger_001_AfterAmbush_BowDraw_3 | 843851713 |
+| 634 | SHA_DoublesEncounterTrial_BloodSpill_C | 288380656 |
+| 635 | CRE_RooftopEagles_SWA_Wings_5 | 807936051 |
+| 636 | MOO_CatBusiness_CatFeet_H | 537095808 |
+| 637 | HAV_CursedFist_C | 479957249 |
+| 638 | SHA_Displacer_Hiss | 423408565 |
+| 639 | HAV_Cat_PawLicks_A | 70590527 |
+| 640 | TWN_Tollhouse_TollhouseMaster_ThirdConsume_FLY_01 | 300726421 |
+| 641 | CRE_YouthTraining_Teacher_DaggerPrepare | 1003079062 |
+| 642 | MOO_Assault_BossFightIntro_PlayerBlasted_A | 359184058 |
+| 643 | SHA_Displacer_Feet_A | 27882968 |
+| 644 | HAV_Siege_Intro_CurseGust | 1029841468 |
+| 645 | CRE_MonasteryApproach_Bird_SWA_Voice_CooChirp | 1011989729 |
+| 646 | SCL_ServantOfTheRaven_Memories_HandReward | 432033433 |
+| 647 | SCE_IsobelNightsongReunion_HelmetGrab | 148392833 |
+| 648 | SHA_NightsongPrison_CINE_EnterWater_UnmuteMIX |  |
+| 649 | HAV_HarperScouts_Harper_001_SwordStow | 318956259 |
+| 650 | CRE_RooftopEagles_SWA_Wings_1 | 868140023 |
+| 651 | CRE_Lance_Disarm_PortalActive_Loop_Stop | 376074551 |
+| 652 | SHA_ObjectOfDarknessTrial_Stow1 | 154271535 |
+| 653 | MOO_CatBusiness_CatFeet_C | 518175964 |
+| 654 | MOO_CatBusiness_CatHiss_A | 601270016 |
+| 655 | HAV_TakingIsobel_FollowUpSaved_SpellRise | 156192356 |
+| 656 | SHA_AcademyAltar_D | 192277632 |
+| 657 | HAV_Siege_Outro_Breathing | 206497583 |
+| 658 | CRE_GithInfirmary_Device_MindProbe_Loop_Stop | 929695210 |
+| 659 | SHA_NightsongPrison_NecroAndNightsong_SpellHandsA | 1055737068 |
+| 660 | SCL_Drider_Caravan_HalfOrcCaster_MM_DriderBodySteps | 88795272 |
+| 661 | HAV_Siege_Intro_ShadowCurse | 443365209, 581839468, 204464236, 192068570 |
+| 662 | HAV_EnteringHaven_TadpoleCheckpoint_InfernalBox_Retrive | 198445719 |
+| 663 | SHA_NightsongPrison_NecroAndNightsong_SpellHandsB | 993693480 |
+| 664 | MOO_KitchenFight_GnollMaster_Bodyfall | 819343526 |
+| 665 | SHA_Displacer_RubDisplacer_A | 453801609 |
+| 666 | CRE_BloodOfLathander_GyroCrystalLaser_Loop | 347438300 |
+| 667 | MOO_Docks_GuardJumper_EerieWorms_B | 875962364 |
+| 668 | HAV_EnteringHaven_TadpoleCheckpoint_RetriveBottle_B | 722187336, 1051799030 |
+| 669 | SCL_OliversDiary_OliverShadow_WhooshMiss | 831464841 |
+| 670 | SHA_NightsongPrison_CINE_EnterWater_Feet | 88831996 |
+| 671 | COL_KethericShowdown_KethericIntro_Armor | 984656911 |
+| 672 | CRE_AstralPrison_DaisyCaveEntrance_ShimmeringBarrierLoop | 58476400 |
+| 673 | MOO_Assault_BossFightIntro_PlayerBlasted_B | 396721969 |
+| 674 | MOO_InfernalVendor_OM_Astarion_COM_PutsPotionAway_A_01 | 516365494 |
+| 675 | MOO_Executioner_I_2 | 560171465 |
+| 676 | HAV_Tieflingsurvivors_Weaponsmith_Forging_Stop | 77921960 |
+| 677 | SCL_ServantOfTheRaven_Memories_GrabDagger | 681224605 |
+| 678 | SHA_Necromancer_Chosen_BellDown | 631569165 |
+| 679 | HAV_LastLightOx002_SFX_Horror_A | 762906276 |
+| 680 | CRE_AstralPrison_Entering_InfernalBox_Blast | 62893410 |
+| 681 | SCL_Drider_CaravanStart_Goblin2D_AliveDragFLY | 405469664 |
+| 682 | MOO_Assault_Jaheira_Gen_Victory_EN_1_P | 692977273 |
+| 683 | COL_Morgue_Us_BrainLoop_Stop | 527599879 |
+| 684 | MOO_Assault_Jaheira_Gen_Victory_EN_3_P | 520588571 |
+| 685 | SCL_ServantOfTheRaven_ShadarKai_AggresiveWingsLoop | 31984375 |
+| 686 | SCL_Drider_CaravanStart_Drider2D_SwordDrawFLY | 979547250, 153492957 |
+| 687 | HAV_ProdigyLament_Hologram_HoloStart_A | 167031570 |
+| 688 | SCL_Drider_CaravanStart_Drider2D_FaceFLY | 124176821, 1030696939 |
+| 689 | SCL_ServantOfTheRaven_ShadarKai_Wing4 | 100456483 |
+| 690 | CRE_Lance_Disarm_TakeMaceFoley | 943473773 |
+| 691 | SHA_NightsongPrison_NecroAndNightsong_Scream | 436505571 |
+| 692 | SCL_Drider_CaravanStart_Drider3D_FeetFLY | 886408461, 415094892, 929989136, 118426039 |
+| 693 | TWN_Tollhouse_TollhouseMaster_SecondConsume_FLY_03 | 454071588 |
+| 694 | SHA_Orthon_CrossbowMoves_C | 412541370 |
+| 695 | SHA_LastJusticiar_JusticiarAppears_MiceBodyMorph | 1014443725 |
+| 696 | HAV_WrootRequest_UnfortunateGnome_BodyFall_C | 75355913 |
+| 697 | CRE_YouthTraining_Teacher_DaggerPickup | 376939181 |
+| 698 | SHA_Displacer_RubDisplacer_B | 253420992 |
+| 699 | COL_MizorasRescue_Contract_Burns_A | 306794243 |
+| 700 | MOO_CatBusiness_CatPurr_A | 551519666 |
+| 701 | SCL_Pixie_InsideLantern_Outro |  |
+| 702 | MOO_Docks_GuardJumper_GuardRunAway | 753073529 |
+| 703 | MOO_WallTentacle_Tentacle_A | 218288493 |
+| 704 | SCL_ServantOfTheRaven_Memories_SpeakWithDeadSpell_3 | 987692145 |
+| 705 | CRE_BloodOfLathander_MaceAuraSparks_Loop | 943618855 |
+| 706 | SCL_HarperScouts_SC_Hit_A | 594647506 |
+| 707 | HAV_LastLightOx002_WALLA_OxVocals_F | 844392669 |
+| 708 | MOO_Assault_TentaclelessJump_Land_E | 387667553 |
+| 709 | SHA_Displacer_Feet_E | 720220283 |
+| 710 | SCL_Pixie_InsideLantern_PixieCrushed | 761355495 |
+| 711 | SCL_Drider_CaravanStart_Goblin3D_StruggleVOX2 | 321726276 |
+| 712 | SCL_Drider_HarperRanger_001_AfterAmbush_BowLower_4 | 807392544 |
+| 713 | HAV_TakingIsobel_FollowUpSaved_PocketIn_Photo | 398032551 |
+| 714 | CRE_BloodOfLathander_FinalEnvRiser | 1045949664 |
+| 715 | SCE_Minthara_StandUp | 478932852 |
+| 716 | SCL_DriderCaravan_GoblinMelee_001_Checkpoint_Bone_Throw_2D | 601412425 |
+| 717 | SHA_NightsongsFate_OM_Shadowheart_AOM_OOM_COM_SFX_StingerShaDarkVisionEnvelope | 284552281 |
+| 718 | CRE_YouthTraining_GithBoy_Book_Body | 518978407 |
+| 719 | TWN_ArabellasPowers_TownIntroduction_Part_2_New | 216919552 |
+| 720 | CRE_RooftopEagles_SWA_Wings_15 | 635600797 |
+| 721 | CRE_ChainOfCommand_Captain_A | 958413400 |
+| 722 | CRE_MonasteryApproach_Bird_SWA_Voice_ChirpScreech | 117106197, 575246750, 745784211, 30250439 |
+| 723 | MOO_FlyingGhoul_I | 19119284 |
+| 724 | TWN_Tollhouse_Face_Greed_Mouth_15 | 843803698 |
+| 725 | SHA_SpiderMeatHunk_CarcassDetachSweetener | 849236951 |
+| 726 | CRE_RooftopEagles_SWA_Wings_4 | 1026004478 |
+| 727 | HAV_MolsDeal_Mol_StashPiece | 872380404 |
+| 728 | SHA_PathOfDarknessTrial_DaggerOut | 396791606 |
+| 729 | SCL_ServantOfTheRaven_Memories_SpeakWithDeadSpell_4 | 1029417297 |
+| 730 | HAV_Siege_Intro_DevaWings | 687851067 |
+| 731 | MOO_BalthazarLab_Circle_TelepathyVFX_Stop_01 | 929061917, 245524682 |
+| 732 | HAV_EnteringHaven_TadpoleCheckpoint_FireCast | 612888073 |
+| 733 | MOO_KitchenFight_GnollMaster_Vox3 | 865930346 |
+| 734 | SCL_DriderCaravan_GoblinMelee_001_Checkpoint_Hyena_Start_3D | 219562387 |
+| 735 | COL_MizorasRescue_Break_Fail_A | 184442156 |
+| 736 | SHA_LastJusticiar_RatsNegotiate_1 | 678442431 |
+| 737 | TWN_Tollhouse_Face_Cowardice_Skull_Flame_Stop | 807591775 |
+| 738 | COL_TadpolingCentre_DarkUrgePod_Knocking | 533587620 |
+| 739 | HAV_CursedFist_A | 913787999 |
+| 740 | SCL_Hyena_J_Vox | 777938538 |
+| 741 | MOO_Assault_TentaclelessJump_PulsatingVeins_BlackScreen | 290981558 |
+| 742 | SCL_Drider_HarperRanger_001_AfterAmbush_LanternStow_7 | 17898330 |
+| 743 | MOO_EntranceCheckpoint_FLY_D | 665660716 |
+| 744 | HAV_Cat_Feet_F | 769277173 |
+| 745 | MOO_EntranceCheckpoint_FLY_F | 355023336 |
+| 746 | MOO_EntranceCheckpoint_Drider_DriderSteps_7 | 665715178 |
+| 747 | MOO_MintharaFate_Torture_MintharaPain_UnMute | 860056165, 575868485, 278432282, 808819416, 501357262, 554948999, 345178143, 39795976, 221488565, 1038453937, 903859119, 766920692 |
+| 748 | SHA_Orthon_TrespassLair_FallsOffLedge | 111966873 |
+| 749 | SHA_Orthon_TrespassLair_FallToKnees | 983755812 |
+| 750 | HAV_LastLightOx002_FLY_Hooves_G | 377011979 |
+| 751 | MOO_Assault_TentaclelessJump_Land_G | 383173566 |
+| 752 | CRE_Lance_Disarm_GyroSpin_Loop_Stop | 221935986 |
+| 753 | HAV_Cat_Feet_H | 540170604 |
+| 754 | SHA_Orthon_TrespassLair_CrossbowMoves_M | 430138614 |
+| 755 | SHA_SpiderMeatHunk_Sniff_A | 1037039954 |
+| 756 | CRE_ChainOfCommand_Captain_G | 347213502 |
+| 757 | MOO_Assault_TentaclelessJump_PulsatingLoop_B | 297323574, 510110927, 744265368 |
+| 758 | TWN_Tollhouse_Face_Greed_Mouth_8 | 573091232 |
+| 759 | MOO_Execution_CombatInterruption_B | 867149805 |
+| 760 | CRE_AstralPrison_Entering_InfernalBox_EnergyBlast | 752554099 |
+| 761 | HAV_ProdigyLament_Rolan_Drink_J_New | 539763120 |
+| 762 | CRE_BloodOfLathander_PortalActive_Loop_Stop | 177280252 |
+| 763 | CRE_GithInfirmary_Doctor_MicroscopeAdjust_A | 915336519 |
+| 764 | MOO_Assault_BossFightIntro_KethericArmorArm | 345257521 |
+| 765 | HAV_LastLightOx002_FLY_Hooves_I | 824989599 |
+| 766 | TWN_Tollhouse_Face_Greed_Mouth_19 | 606157721 |
+| 767 | MOO_WallTentacle_Tentacle_Close_A_End | 218288493 |
+| 768 | SHA_NightsongsFate_OM_Shadowheart_AOM_OOM_COM_BloodSplatter | 73172793 |
+| 769 | INT_EmperorRevealed_WokenUpAtNight_SCO_GithVoiceB | 5413280 |
+| 770 | SHA_Orthon_TrespassLair_Feet_C | 138301364 |
+| 771 | MOO_KitchenFight_GnollMaster_Vox_New2 | 797716478 |
+| 772 | SHA_Orthon_TrespassLair_Feet_H | 280482724 |
+| 773 | COL_MizorasRescue_Machine_Open_A | 125105349 |
+| 774 | HAV_LastLightOx002_FLY_SingleHoof_O | 27881510 |
+| 775 | CRE_RooftopEagles_SWA_SecondaryEagle_Vox_3 | 350028739 |
+| 776 | SCL_Drider_Caravan_HalfOrcCaster_Fail_AppearStinger | 377258696, 161895854 |
+| 777 | TWN_Tollhouse_Face_Greed_Mouth_1 | 1036837412 |
+| 778 | MOO_Assault_TentaclelessJump_Land_D | 736405139 |
+| 779 | CRE_RooftopEagles_SWA_Feet_9 | 647864754 |
+| 780 | HAV_TieflingSurvivors_Mattis_ClothMove | 163810764 |
+| 781 | SHA_PathOfDarknessTrial_DaggerCut_A | 900040832 |
+| 782 | SHA_DoublesEncounterTrial_BloodSpill_A | 1009406772 |
+| 783 | SHA_SpiderMeatHunk_MunchSweetener | 871426455 |
+| 784 | HAV_LoneLover_Reunited_StepBack | 763656738 |
+| 785 | CRE_ChainOfCommand_CultistsCapture_GithSteps | 578020871 |
+| 786 | MOO_InfernalVendor_PutsPotionAway_A | 516365494 |
+| 787 | SCL_Hyena_E_Vox | 352279907 |
+| 788 | MOO_WallTentacle_Tentacle_G | 1032314091 |
+| 789 | SCL_DriderCaravan_GoblinMelee_001_Checkpoint_Goblin_Killed_4D | 1041006244, 299469793 |
+| 790 | CRE_RooftopEagles_SWA_SecondaryEagle_Feet_1 | 506653653 |
+| 791 | CRE_MonasteryApproach_Bird_SWA_Voice_Combo | 330408398, 189138886 |
+| 792 | TWN_ArabellasPowers_TownIntroduction_ShadowScreams2 | 12719864 |
+| 793 | CRE_BloodOfLathander_GyroDescend2D | 830568836 |
+| 794 | CRE_ChainOfCommand_CaptainSpeaksToTemplar_PortalLoopRND | 448534161 |
+| 795 | HAV_TakingIsobel_FollowUpSaved_PhotoMove_B | 263425835 |
+| 796 | SCL_HarperScouts_ShadowCreatures_Stop | 97306861, 1053036046, 766071822, 225491537, 1034401178, 916751488, 1049153202, 253935260, 491768950, 978227108, 66356830, 902864156, 699237152, 494080039, 39710158, 120303290, 86766106, 815406536, 782087163, 949265543, 316958714, 626194150, 110962136, 452013541, 629314685, 934240257, 903260625, 336619513, 98398548, 874324874, 889797240, 499593653, 672256191, 842032439, 127267417, 719757455 |
+| 797 | SHA_Displacer_DisplacerBeast_Growl_B | 73278988 |
+| 798 | CRE_ChainOfCommand_Captain_E | 562165760 |
+| 799 | SHA_NightsongsFate_OM_Shadowheart_AOM_OOM_COM_Amb_Dome | 1055305590, 236441274, 154157506 |
+| 800 | HAV_Cat_PawLicks_B | 260852052 |
+| 801 | SCL_Drider_CaravanAmbushed_A | 743856978 |
+| 802 | SCL_HarperScouts_SC_Impact_A | 73806276 |
+| 803 | MOO_Assault_BossFightIntro_KethericArmorFall_B | 786813174 |
+| 804 | SCL_Drider_CaravanStart_Goblin2D_AlivePainVOX | 667630884, 635228045 |
+| 805 | INT_MeanwhileInTheCity_CameraTransition | 533325587 |
+| 806 | SHA_PathOfDarknessTrial_DaggerIn_B | 816270927 |
+| 807 | SCL_Drider_Caravan_HalfOrcCaster_Fail_Lantern_Drider | 19717159 |
+| 808 | HAV_Cat_Feet_I | 720311959 |
+| 809 | TWN_ArabellasPowers_TownIntroduction_ArabellaMagicStart | 449793832 |
+| 810 | SHA_Nightsong_CINE_NightsongsFlight_NS_Wings9 | 178217126 |
+| 811 | SCL_Hyena_B_Vox | 256310836 |
+| 812 | TWN_Tollhouse_Face_Greed_Mouth_21 | 15794429 |
+| 813 | HAV_TakingIsobel_BriefInRoom_IsobelBuffPlayerStart | 559744232 |
+| 814 | SHA_Nightsong_CINE_NightsongsFlight_NS_Wings5 | 289992615 |
+| 815 | HAV_HalsinQuest_PortalEmerge_Hand_Loop | 919133728 |
+| 816 | TWN_Tollhouse_Face_Greed_Mouth_7 | 731858158 |
+| 817 | MOO_Assault_Jaheira_Gen_Victory_EN_1_P2 | 510905401 |
+| 818 | SHA_Orthon_TrespassLair_Merregon_AxePats | 552441516 |
+| 819 | MOO_KitchenFight_GnollAttack_Howl_A | 142894481 |
+| 820 | SHA_SpiderMeatHunk_MeatTearOff_A | 84757772 |
+| 821 | SCL_Hyena_H_Vox | 240149005 |
+| 822 | TWN_ArabellasPowers_TownIntroduction_ShadowScreams1 | 176396225 |
+| 823 | SCL_Drider_HarpersAndPlayersAmbush_DriderSteps_10 | 50458221 |
+| 824 | MOO_InfernalVendor_FingerPrick_A | 771519314 |
+| 825 | CRE_BloodOfLathander_MaceAura_Loop_Stop | 848119150 |
+| 826 | MOO_EntranceCheckpoint_Drider_DriderSteps_2 | 530533582 |
+| 827 | HAV_MolsDeal_Lanceboard_ThreeWay_ChessPiece_G | 107070198 |
+| 828 | SHA_Displacer_Growl | 965750450 |
+| 829 | SCL_HarperScouts_ShadowCreatures_FLY_Off |  |
+| 830 | CRE_YouthTraining_Teacher_DaggerPrepareStudent | 132634354 |
+| 831 | SCL_Drider_Caravan_HalfOrcCaster_Lyre_Unequip | 405085894 |
+| 832 | CRE_RooftopEagles_SWA_Wings_3 | 367378339 |
+| 833 | INT_EmperorRevealed_EmperorDies_Weakened_B | 91371196 |
+| 834 | SCL_Drider_HarpersAndPlayersAmbush_DriderSteps_2 | 922779932 |
+| 835 | MOO_Assault_Jaheira_Angel_1 | 262709368 |
+| 836 | SHA_NightsongsFate_OM_Shadowheart_AOM_OOM_COM_StabABloodDrip | 912976926 |
+| 837 | MOO_EntranceCheckpoint_FLY_B | 668904976 |
+| 838 | HAV_Tieflingsurvivors_Weaponsmith_Loop | 6529186 |
+| 839 | COL_WyllDeath_OM_Wyll_COM_Final_Whoosh | 197502178 |
+| 840 | TWN_MizorasCapture_Hologram_002_LoopStart | 281566992 |
+| 841 | TWN_Tollhouse_TollhouseMaster_SecondConsume_FLY_01 | 802502390 |
+| 842 | HAV_ProdigyLament_Rolan_Drink_F_New | 9675508 |
+| 843 | SHA_NightsongPrison_NecroAndNightsong_HandsGrab | 983865070 |
+| 844 | HAV_LastLightOx002_Mix_Outro |  |
+| 845 | CRE_Lance_Disarm_TowerCrystalRaiseMech | 746725828 |
+| 846 | SHA_LastJusticiar_RatsCalm_RatSqueak_J | 715300178 |
+| 847 | TWN_Tollhouse_TollhouseMaster_GreetingBroughtViolence_FLY | 24851324 |
+| 848 | SHA_LastJusticiar_JusticiarAppears_Foley_D | 548971287 |
+| 849 | MOO_WallTentacle_Tentacle_M | 462974689 |
+| 850 | CRE_GithInfirmary_Device_ChairCreak_Loop | 758512370, 1068507139, 163673784, 849557595 |
+| 851 | INT_EmperorRevealed_WokenUpAtNight_SCO_InfernalBoxB | 888425895 |
+| 852 | SHA_Orthon_TrespassLair_OrthonLands | 542236362 |
+| 853 | HAV_LastLightOx002_StabWhooshB | 667897822 |
+| 854 | CRE_RooftopEagles_SWA_Wings_10 | 227407103 |
+| 855 | SCL_Drider_HarperNarrator_AfterAmbush_Twitter_F | 5470691 |
+| 856 | SHA_Nightsong_CINE_NightsongsFlight_Thunder | 637848177 |
+| 857 | HAV_MolsDeal_Lanceboard_ThreeWay_ChessPiece_B | 862215212 |
+| 858 | CRE_GithInfirmary_Device_ClampHarder | 642187753 |
+| 859 | SHA_OrthonBed_Dead_Spell_Impact_A | 118580143 |
+| 860 | SCL_Drider_HarperRanger_001_AfterAmbush_LanternFlicker_1 | 563413225 |
+| 861 | SCL_Pixie_InsideLantern_LoopRND_Stop | 166283390 |
+| 862 | SCL_HarperScouts_SC_Creature_Low | 188830965 |
+| 863 | HAV_Siege_Outro_ChildFoley | 646369482 |
+| 864 | HAV_LastLightOx002_WALLA_OxVocals_K | 16108443 |
+| 865 | SCL_Drider_HarpersAndPlayersAmbush_DriderAttack | 490103350 |
+| 866 | HAV_Jaheira_WineCupDown_B | 714603677 |
+| 867 | SHA_SpiderMeatHunk_StomachGurgle_A | 563745470 |
+| 868 | TWN_Tollhouse_Face_Greed_Skull_Flame | 807591775 |
+| 869 | SCL_Drider_HarpersAndPlayersAmbush_DriderSteps_6B | 327124674 |
+| 870 | HAV_TakingIsobel_FollowUpSaved_SpellStart | 218508821 |
+| 871 | HAV_ProdigyLament_Rolan_Drink_C_New | 982155071 |
+| 872 | MOO_Jailbreak_Boat_JumpInBoat | 3820607 |
+| 873 | SCE_IsobelNightsongReunion_LeanIn | 339467450 |
+| 874 | INT_EmperorRevealed_WokenUpAtNight_SCO_InfernalBoxD | 549988419, 657665074, 888425895 |
+| 875 | MOO_Assault_TentaclelessJump_PulsatingLoop_Intro | 290981558 |
+| 876 | HAV_HalsinQuest_Portal_Stop | 13150957, 803841834, 130657727, 261267010 |
+| 877 | SHA_Nightsong_CINE_NightsongsFlight_NS_Fly3 | 534829638 |
+| 878 | SCL_Hyena_K_Vox | 267919633 |
+| 879 | HAV_MolsDeal_Lanceboard_ThreeWay_ChessPiece_D | 196732265 |
+| 880 | SHA_Necromancer_Chosen_TakeBell | 1028303841 |
+| 881 | HAV_Siege_Intro_SV_UnMute |  |
+| 882 | HAV_LastLightOx001_Moo | 736359718 |
+| 883 | MOO_EntranceCheckpoint_Drider_Lantern1 | 637367897 |
+| 884 | SHA_LastJusticiar_RatsCalm_RatSqueak_F | 184811201 |
+| 885 | HAV_EnteringHaven_TadpoleCheckpoint_PocketBottle | 722187336, 929352067 |
+| 886 | SHA_Necromancer_GolemInvitation_FleshGolemReaction_A | 749653964 |
+| 887 | CRE_ChainOfCommand_Captain_H | 574593547 |
+| 888 | HAV_Siege_Intro_DomeShattering | 596626302 |
+| 889 | MOO_Docks_Vat_D_Loop | 446946496, 710250921 |
+| 890 | SCL_Drider_HarperNarrator_AfterAmbush_C | 333584565 |
+| 891 | SHA_ObjectOfDarknessTrial_Unsheath1 | 644856263 |
+| 892 | INT_MeanwhileInTheCity_ConcScuff | 415627047 |
+| 893 | SHA_AcademyAltar_J | 968824846 |
+| 894 | CRE_Lance_Disarm_PortalActive_Loop | 376074551 |
+| 895 | MOO_MintharaFate_Torture_Mind_Start | 1038621061, 449138713, 667814033 |
+| 896 | SCL_Drider_CaravanStart_Drider2D_LeanFowardFX | 109799928 |
+| 897 | SCL_Hyena_L_Vox | 593623739 |
+| 898 | CRE_BloodOfLathander_BigCrystalLaser_Loop | 708373996 |
+| 899 | SHA_NightsongPrison_CINE_EnterWater_UnmuteAMB |  |
+| 900 | SHA_Nightsong_CINE_NightsongsFlight_NS_Wings1 | 498274063 |
+| 901 | SCL_Drider_CINE_CaravanIntro_6 | 36918801 |
+| 902 | MOO_Assault_BossFightIntro_KethericArmorBlasted | 725588854 |
+| 903 | HAV_Jaheira_SniffWine_B | 505307076 |
+| 904 | CRE_BloodOfLathander_BigCrystalLaser_Loop_Stop | 708373996 |
+| 905 | MOO_Execution_CombatInterruption_C | 291677894 |
+| 906 | HAV_LastLightOx002_FLY_SingleHoof_H | 614488709 |
+| 907 | CRE_YouthTraining_Teacher_Push_Over | 582451770 |
+| 908 | TWN_Tollhouse_Face_Obedience_Skull_Flame_Stop | 807591775 |
+| 909 | MOO_EntranceCheckpoint_FLY_E | 171563287 |
+| 910 | SHA_LastJusticiar_RatsUltimatum_RatSwarmRiser | 81360389 |
+| 911 | SHA_Orthon_TrespassLair_Feet_D | 890643202 |
+| 912 | SHA_NightsongsFate_OM_Shadowheart_AOM_OOM_COM_SpearDropFoley | 970374048 |
+| 913 | HAV_EnteringHaven_TadpoleCheckpoint_FS_Unmute |  |
+| 914 | SHA_Orthon_TrespassLair_MerregonFalls | 217738867 |
+| 915 | CRE_Lance_Disarm_MaceRelease | 592373712 |
+| 916 | SHA_Necromancer_Barricade_Fire3 | 774108218 |
+| 917 | HAV_LastLightOx002_ItemGrab | 847955217 |
+| 918 | HAV_LastLightOx002_FLY_SingleHoof_I | 604895469 |
+| 919 | SHA_Orthon_CrossbowMoves_B | 88205760 |
+| 920 | SCL_ServantOfTheRaven_Memories_RemoveDagger_3 | 764639712 |
+| 921 | SHA_LastJusticiar_JusticiarAppears_Foley_I | 502881326 |
+| 922 | SHA_Orthon_TrespassLair_AxeLands | 587027598 |
+| 923 | MOO_Docks_Vat_F | 557992046 |
+| 924 | SHA_Orthon_RaphaelFeet_F | 656679053 |
+| 925 | SHA_OrthonBed_Dead_Spell_Stop_Loop_B | 659875200 |
+| 926 | CRE_RooftopEagles_SWA_Wings_16 | 273177194 |
+| 927 | CRE_RooftopEagles_SWA_SecondaryEagle_Vox_2 | 726958071 |
+| 928 | SCL_DriderCaravan_GoblinMelee_001_Checkpoint_Hyena_Whine_2D | 472580287 |
+| 929 | COL_MizorasRescue_Mizora_Climbs_Out_A | 1056939790 |
+| 930 | HAV_EnteringHaven_TadpoleCheckpoint_LoseConcentration | 842198854 |
+| 931 | SHA_AcademyAltar_H | 320071749 |
+| 932 | TWN_Tollhouse_Face_Greed_Mouth_12 | 977088713 |
+| 933 | MOO_KethericHound_Hound_SwA_GrowlWhimper | 667411607 |
+| 934 | MOO_WallTentacle_Tentacle_E | 566102716 |
+| 935 | CRE_BloodOfLathander_TowerCrystalLaserShoot | 857489660 |
+| 936 | SHA_Necromancer_Barricade_GodSkull | 597853930 |
+| 937 | SHA_Orthon_TrespassLair_SwordIntoChest | 780718275 |
+| 938 | TWN_ArabellasPowers_TownIntroduction_Part_1_New | 365888728 |
+| 939 | HAV_Tieflingsurvivors_Weaponsmith_Forging_Retrieve | 214366428 |
+| 940 | SHA_Nightsong_CINE_NightsongsFlight_NS_Fly7 | 365201320 |
+| 941 | TWN_ArabellasPowers_TownIntroduction_Part_5_BG_Shadows_New_B | 532542633 |
+| 942 | MOO_Assault_BossFightIntro_InfernalBox | 894624486 |
+| 943 | SHA_NightsongPrison_NecroAndNightsong_SpellPrepareA | 879961333 |
+| 944 | MOO_KitchenFight_GnollMaster_Vox_New1 | 919500754 |
+| 945 | HAV_MolsDeal_Lanceboard_ThreeWay_ChessPiece_E | 750091509 |
+| 946 | MOO_Assault_Jaheira_JaheiraDrawSword_3 | 893190445 |
+| 947 | SCL_Drider_HarpersAndPlayersAmbush_ThrowLantern | 457421318 |
+| 948 | HAV_EnteringHaven_TadpoleCheckpoint_RipRoot | 670638504 |
+| 949 | CRE_Lance_Disarm_Lance_PowerDown_Mech | 709648702 |
+| 950 | MOO_Assault_BossFightIntro_KethericArmorGetUp_D | 650103695 |
+| 951 | HAV_ProdigyLament_Rolan_Drink_K_New | 381591110 |
+| 952 | HAV_HarperScouts_Harper_001_CoinGive | 603309977 |
+| 953 | CRE_RooftopEagles_SWA_Wings_7 | 11934173 |
+| 954 | CRE_GithInfirmary_Device_MindProbe_Start | 245732613, 534019090 |
+| 955 | CRE_Lance_Disarm_TowerCrystal_PowerDown | 219497012 |
+| 956 | TWN_ArabellasPowers_TownIntroduction_Vines1 | 566080607 |
+| 957 | CRE_ChainOfCommand_CultistsCapture_GnomeRunning | 306903541 |
+| 958 | COL_MizorasRescue_Mizora_Clapping_A | 725180725 |
+| 959 | SHA_NightsongsFate_OM_Shadowheart_AOM_OOM_COM__SoulCageHandsAppear_A | 245597170 |
+| 960 | MOO_Assault_TentaclelessJump_Land_C | 111447356 |
+| 961 | TWN_Tollhouse_Face_Greed_Mouth_18 | 372901687 |
+| 962 | SHA_SpiderMeatHunk_MeatDevour | 100677887 |
+| 963 | SCL_ServantOfTheRaven_Memories_RemoveDagger_1 | 853041961 |
+| 964 | SCL_EntryPoint_Underdark_DoorOpenClose_A | 203530019, 845301999 |
+| 965 | SHA_LastJusticiar_JusticiarAppears_MiceNeckCrack_ | 20310107 |
+| 966 | TWN_Tollhouse_Face_Regret_Mouth_3 | 543405361 |
+| 967 | SHA_AcademyAltar_G | 1016162508 |
+| 968 | MOO_Audience_Skeletons_A | 773173160 |
+| 969 | HAV_LastLightOx002_WALLA_OxVocals_B | 233888084 |
+| 970 | HAV_MolsDeal_Raphael_A | 605840187 |
+| 971 | MOO_WallTentacle_Tentacle_R | 791740285 |
+| 972 | MOO_KitchenFight_GnollMaster_Vox_New5 | 611092452 |
+| 973 | SHA_Nightsong_CINE_NightsongsFlight_Slugs | 161317939 |
+| 974 | HAV_Jaheira_WineSlosh_D | 168706215 |
+| 975 | COL_Vault_Puzzle_A | 22553887 |
+| 976 | SCL_Drider_HarpersAndPlayersAmbush_DriderSteps_13 | 447146973 |
+| 977 | HAV_HarperScouts_Harper_001_SwordRecieve | 438661589 |
+| 978 | TWN_Tollhouse_Face_Greed_Mouth_24 | 426325126 |
+| 979 | MOO_WallTentacle_Ogre_Tentacles_A | 3522517 |
+| 980 | SCL_Drider_CaravanStart_Goblin3D_StruggleFLY | 470775575, 230403150 |
+| 981 | HAV_Siege_Outro_WindDrone | 911882683 |
+| 982 | INT_GithyankiAmbush_ArriveIntermezzo_CampsiteSetup_A | 249053480 |
+| 983 | MOO_Assault_Jaheira_GrabSwords | 1057691397 |
+| 984 | SHA_Necromancer_Barricade_Chandelier_A | 982085226 |
+| 985 | SHA_Nightsong_CINE_NightsongsFlight_NsFlyBy_B | 617831890 |
+| 986 | MOO_Executioner_J | 788524651 |
+| 987 | MOO_KethericHound_Hound_SwA_GrowlA | 270319393 |
+| 988 | HAV_TakingIsobel_FollowUpSaved_LanternOut | 924953706 |
+| 989 | MOO_FlyingGhoul_A | 97439898 |
+| 990 | CRE_RooftopEagles_SWA_Wings_17b | 821482086 |
+| 991 | SHA_DoublesEncounterTrial_DaggerCut | 54076737 |
+| 992 | CRE_RooftopEagles_SWA_Feet_7 | 760216665 |
+| 993 | HAV_EnteringHaven_TadpoleCheckpoint_Fire_Loop | 658161730 |
+| 994 | SHA_PathOfDarknessTrial_BloodSpill_C | 400931179 |
+| 995 | MOO_WallTentacle_Tentacle_L | 97267003 |
+| 996 | HAV_Cat_GrowlHiss | 57975261 |
+| 997 | HAV_CursedFist_F | 710289792 |
+| 998 | INT_EmperorRevealed_WokenUpAtNight_SCO_InfernalBoxLoop | 657665074 |
+| 999 | CRE_Lance_Disarm_MaceAura_Loop_Stop | 1037010338 |
+| 1000 | TWN_Tollhouse_Face_Regret_Mouth_1 | 446645421 |
+| 1001 | HAV_Tieflingsurvivors_Weaponsmith_Forging_Start | 625068272 |
+| 1002 | MOO_Assault_TentaclelessJump_Land_F | 679363466 |
+| 1003 | TWN_Distillery_ResearchNotes_BookOpen_B | 379552161 |
+| 1004 | TWN_CentralSquare_PlaqueOfCharisma_B | 281666165 |
+| 1005 | HAV_TieflingSurvivors_Mattis_PocketOut_A | 649597167 |
+| 1006 | SHA_NightsongPrison_NecroAndNightsong_SpellImpactB | 845981169 |
+| 1007 | CRE_BloodOfLathander_GyroDescend3D | 568441120 |
+| 1008 | MOO_BalthazarLab_Circle_TelepathyVFX_Start_01 | 929061917, 185625470 |
+| 1009 | MOO_MintharaFate_Torture_Exit | 860056165, 575868485, 278432282, 449138713, 808819416, 501357262, 554948999, 345178143, 39795976, 221488565, 1038453937, 903859119, 766920692, 667814033 |
+| 1010 | SHA_NightsongsFate_OM_Shadowheart_AOM_OOM_COM_IncurableWound_B | 115863844 |
+| 1011 | MOO_KitchenFight_GnollMaster_Feet1 | 121053623 |
+| 1012 | MOO_WallTentacle_Tentacle_K_Tentacle | 866248812 |
+| 1013 | HAV_LastLightOx001_Bellow | 229017691 |
+| 1014 | CRE_Lance_Disarm_BigCrystalLaser_Loop_Stop | 956967217 |
+| 1015 | CRE_GithInfirmary_Doctor_PsionicSphrere | 8413174, 76083041 |
+| 1016 | SCL_ServantOfTheRaven_ShadarKai_Wing1 | 114105506 |
+| 1017 | SHA_NightsongsFate_OM_Shadowheart_AOM_OOM_COM_Stab_B | 312928676 |
+| 1018 | HAV_LastLightOx002_FLY_SingleHoof_K | 400690977 |
+| 1019 | SHA_LastJusticiar_RatsCalm_RatSqueak_G | 832379150 |
+| 1020 | SHA_Orthon_DemonDisappear | 989009708 |
+| 1021 | SCL_ServantOfTheRaven_Memories_DropDagger_1 | 214548502 |
+| 1022 | SHA_LastJusticiar_JusticiarAppears_Foley_F | 798040381 |
+| 1023 | HAV_ProdigyLament_Hologram_HoloEnd | 1037928472 |
+| 1024 | SHA_Orthon_TrespassLair_CrossbowMoves_N | 319810863 |
+| 1025 | TWN_CentralSquare_PlaqueOfIntelligence_B | 520787489 |
+| 1026 | CRE_GithInfirmary_Device_MindProbe_Loop | 929695210 |
+| 1027 | HAV_LastLightOx002_WALLA_OxVocals_J | 577118050 |
+| 1028 | SCL_HarperScouts_ShadowCreatures_YonasTran_Success | 97306861, 98398548, 874324874, 889797240, 225491537, 491768950, 1053036046, 110962136, 494080039, 934240257, 39710158, 127267417, 253935260, 719757455 |
+| 1029 | SHA_SharWrath_OM_Shadowheart_AOM_PortalLoopStop | 676253327 |
+| 1030 | HAV_ProdigyLament_Rolan_Drink_I_New | 1002243298 |
+| 1031 | HAV_Cat_Sit | 1040062482 |
+| 1032 | INT_GithyankiAmbush_ArriveIntermezzo_CityAtmos_B | 119722933, 323706724 |
+| 1033 | SHA_LastJusticiar_RatsCalm_RatSqueak_A | 306971693 |
+| 1034 | SHA_Necromancer_Chosen_FleshGolemReaction_A | 960417561 |
+| 1035 | HAV_TakingIsobel_BriefInRoom_IsobelOrbConjure | 657598745 |
+| 1036 | SCL_Drider_HarpersAndPlayersAmbush_DriderSteps_4 | 979449251 |
+| 1037 | SHA_Nightsong_CINE_NightsongsFlight_NsFlyBy_D | 304430910 |
+| 1038 | SHA_Displacer_DisplacerBeast_Growl_C | 7365757 |
+| 1039 | CRE_BloodOfLathander_CageForcefieldRise2D | 764614980 |
+| 1040 | MOO_KitchenFight_GnollAttack_Howl_B | 791261322 |
+| 1041 | SCL_Drider_HarperRanger_001_AfterAmbush_BowDraw_5 | 565424524 |
+| 1042 | HAV_TakingIsobel_BriefInRoom_CloudsDissolve | 118619224 |
+| 1043 | TWN_ArabellasPowers_TownIntroduction_ArabellaMagicEnd | 750741364 |
+| 1044 | SHA_Orthon_TrespassLair_NessaDisplacerBeast_C | 816612273 |
+| 1045 | SHA_NightsongsFate_OM_Shadowheart_AOM_OOM_COM_ShaDarkVisionFade | 443099619 |
+| 1046 | SCL_Drider_HarperRanger_001_AfterAmbush_BowLower_1 | 1063568704 |
+| 1047 | CRE_YouthTraining_GithBoy_Book_Hand | 33484414 |
+| 1048 | HAV_Siege_Intro_JaheiraSheath | 331394786 |
+| 1049 | CRE_GithInfirmary_Device_MindProbe_Stronger_Loop | 395208335 |
+| 1050 | CRE_Lance_Disarm_CageForcefield_Loop | 324642123 |
+| 1051 | MOO_KitchenFight_GnollAttack_Whine_A | 649859204 |
+| 1052 | SHA_PathOfDarknessTrial_DaggerCut | 912117636 |
+| 1053 | SHA_NightsongsFate_OM_Shadowheart_AOM_OOM_COM_SpearThrow | 956878532 |
+| 1054 | CRE_RooftopEagles_SWA_Wings_14 | 292934713 |
+| 1055 | SHA_Necromancer_Barricade_EarthquakeBang | 603370536 |
+| 1056 | SHA_LastJusticiar_JusticiarAppears_AppearSweetener | 726330570 |
+| 1057 | SHA_SpiderMeatHunk_MeatDrop_A | 52906783 |
+| 1058 | SHA_Displacer_Feet_K | 975209025 |
+| 1059 | SCL_HarperScouts_SC_Creature_Grab_A | 633484811 |
+| 1060 | SCL_Drider_Caravan_HalfOrcCaster_MM_Lantern | 49024037 |
+| 1061 | MOO_Assault_TentaclelessJump_PulsatingVeins_A | 508999861 |
+| 1062 | HAV_EnteringHaven_TadpoleCheckpoint_RetriveBottle_C | 722187336, 175403873 |
+| 1063 | TWN_MizorasCapture_OM_Wyll_AOM_OOM_PortalClose | 710101692 |
+| 1064 | CRE_BloodOfLathander_BigCrystalMech | 312803344 |
+| 1065 | MOO_KethericHound_Hound_SwA_Salute | 175699040 |
+| 1066 | SHA_Necromancer_Barricade_ArmourRiser | 212948546 |
+| 1067 | COL_EntranceDoor_DoorPulse | 838245862, 401471221, 489427389 |
+| 1068 | CRE_GithInfirmary_Doctor_HandOff_B | 208567916 |
+| 1069 | MOO_CatBusiness_CatFeet_O | 538906886 |
+| 1070 | MOO_Assault_TentaclelessJump_Whoosh_A | 787388555 |
+| 1071 | SHA_NightsongsFate_OM_Shadowheart_AOM_OOM_COM_RocksRattling | 766118156 |
+| 1072 | CRE_BloodOfLathander_PortalActive_Loop | 177280252 |
+| 1073 | SHA_NightsongPrison_ArriveAtShadowfell_NecromancerLeaves | 690643262, 474937805 |
+| 1074 | SHA_SharWrath_OM_Shadowheart_AOM_HandStart | 340300074, 518614333 |
+| 1075 | SHA_NightsongsFate_OM_Shadowheart_AOM_OOM_COM_SharranDarkMagicFade | 326872971 |
+| 1076 | SCL_Hyena_I_Fly | 646572244 |
+| 1077 | SHA_NightsongPrison_NecroAndNightsong_SpellPrepareB | 740716337 |
+| 1078 | SCL_Drider_HarperRanger_001_AfterAmbush_BowLower_5 | 1041999328 |
+| 1079 | SCL_Hyena_I_Vox | 791790707 |
+| 1080 | HAV_LastLightOx002_WALLA_OxVocals_A | 743466461 |
+| 1081 | MOO_FlyingGhoul_B | 39177762 |
+| 1082 | SHA_Nightsong_CINE_NightsongsFlight_NS_Wings12 | 673064920 |
+| 1083 | TWN_CentralSquare_SharAltar_Grab_Dagger_B | 519715924 |
+| 1084 | HAV_Jaheira_PickupCup | 950118201 |
+| 1085 | HAV_LastLightOx002_FLY_SingleHoof_D | 120082306 |
+| 1086 | HAV_EnteringHaven_TadpoleCheckpoint_Magic_Hand_Stop | 463104996 |
+| 1087 | MOO_Docks_Vat_E | 196736644, 272555460, 557992046, 928564372 |
+| 1088 | MOO_EntranceCheckpoint_Drider_DriderSteps_6 | 377757335 |
+| 1089 | SCL_ServantOfTheRaven_ShadarKai_Wing5 | 387140381 |
+| 1090 | HAV_LastLightOx002_FLY_SingleHoof_E | 376326282 |
+| 1091 | INT_MeanwhileInTheCity_LordGortashCough | 763283266 |
+| 1092 | SCL_Drider_HarpersAndPlayersAmbush_DriderSteps_8 | 84742194 |
+| 1093 | MOO_KitchenFight_GnollMaster_Vox_New4 | 945272498 |
+| 1094 | HAV_EnteringHaven_TadpoleCheckpoint_Intro |  |
+| 1095 | SHA_Orthon_TrespassLair_CrossbowMoves_E | 145678648 |
+| 1096 | INT_MeanwhileInTheCity_Riser | 691481340 |
+| 1097 | CRE_GithInfirmary_Doctor_PsionicSphrereLoop_B_Stop | 8413174, 76083041 |
+| 1098 | CRE_General_VlaakithPortrait_Slip | 978132678 |
+| 1099 | INT_MeanwhileInTheCity_CanvasStab | 186602779 |
+| 1100 | SCL_Drider_CINE_CaravanIntro_3b | 328978112 |
+| 1101 | INT_MeanwhileInTheCity_BrushMove | 14989235, 824956785, 930306060, 404951171, 977926682 |
+| 1102 | HAV_EnteringHaven_TadpoleCheckpoint_TadpoleBottle_Die | 722187336, 214989633 |
+| 1103 | INT_EmperorRevealed_EmperorDies_PortalOpens | 166834399 |
+| 1104 | MOO_Assault_BossFightIntro_KethericTurnAround | 592116091 |
+| 1105 | SHA_Necromancer_GolemInvitation_FleshGolemReaction_B | 434845009 |
+| 1106 | COL_MizorasRescue_Mizora_Lands_A | 602962057 |
+| 1107 | CRE_GithInfirmary_Device_OM_Laezel_COM_Tinker | 615243746 |
+| 1108 | TWN_Tollhouse_Face_Greed_Mouth_4 | 204612190 |
+| 1109 | SCL_Drider_HarperRanger_001_AfterAmbush_HandLantern_2 | 919524499 |
+| 1110 | SCL_ServantOfTheRaven_Memories_Loop | 896306856 |
+| 1111 | MOO_Assault_BossFightIntro_NightSongPowerUp | 19198812 |
+| 1112 | SHA_Necromancer_GolemInvitation_FleshGolemReaction_C | 1062308065 |
+| 1113 | SHA_LastJusticiar_RatsCalm_RatSqueak_H | 480413910 |
+| 1114 | COL_Vault_Puzzle_D | 150545789 |
+| 1115 | SCL_Drider_CaravanStart_Hyena2D_DeathFX | 576040094 |
+| 1116 | MOO_InfernalVendor_OM_Astarion_COM_BiteLetGo_A_01 | 546610411 |
+| 1117 | SHA_AcademyAltar_B | 669656910 |
+| 1118 | CRE_BloodOfLathander_TowerCrystalRaiseEnv | 405252098 |
+| 1119 | SCL_Drider_HarpersAndPlayersAmbush_DriderStowSword | 643454815 |
+| 1120 | SHA_Orthon_TrespassLair_Feet_B | 372671037 |
+| 1121 | HAV_ProdigyLament_Hologram_Loop_Start | 168358092 |
+| 1122 | SHA_ObjectOfDarknessTrial_CutWrist2 | 642734034 |
+| 1123 | SHA_ObjectOfDarknessTrial_Unsheath3 | 32427855 |
+| 1124 | TWN_Tollhouse_TollhouseMaster_FirstConsume_FLY_A | 78312547, 816066433 |
+| 1125 | SCL_Drider_CaravanStart_Goblin3D_StruggleVOX1 | 230403150 |
+| 1126 | SHA_LastJusticiar_JusticiarAppears_RatTransform | 985861725 |
+| 1127 | SHA_NightsongsFate_OM_Shadowheart_AOM_OOM_COM__SoulCageHandsAppear_B | 772694509 |
+| 1128 | MOO_Assault_Jaheira_JaheiraStowSword_2 | 976799561 |
+| 1129 | SHA_LastJusticiar_JusticiarAppears_Standup | 215584002 |
+| 1130 | SHA_Nightsong_CINE_NightsongsFlight_NsShine_Start | 311171742 |
+| 1131 | SCL_Drider_HarpersAndPlayersAmbush_ShadowsAttack | 810665204 |
+| 1132 | MOO_Docks_Vat_C | 928564372, 196736644, 272555460, 782254088, 557992046 |
+| 1133 | MOO_Assault_BossFightIntro_KethericArmorGetUp_C | 232353647 |
+| 1134 | CRE_AstralPrison_Entering_InfernalBox | 880253524 |
+| 1135 | SHA_NightsongsFate_OM_Shadowheart_AOM_OOM_COM_SFX_StingerBeforeStabA | 151576807 |
+| 1136 | SHA_Displacer_RubDisplacer_C | 701031955 |
+| 1137 | CRE_RooftopEagles_SWA_Feet_6 | 226815446 |
+| 1138 | SCL_Drider_CaravanStart_Goblin2D_ThrowBoneLandFLY | 752749859 |
+| 1139 | MOO_CatBusiness_CatFeet_J | 300543638 |
+| 1140 | SHA_OrthonBed_Dead_Spell_Loop_A | 1037179799 |
+| 1141 | INT_GithyankiAmbush_ArriveIntermezzo_CampsiteSetup_B | 147768473 |
+| 1142 | SCL_Drider_CaravanStart_Goblin3D_FallBreathVOX | 489707141 |
+| 1143 | MOO_KitchenFight_GnollMaster_Feet2 | 657237460 |
+| 1144 | SHA_Displacer_Feet_H | 345945277 |
+| 1145 | TWN_ArabellasPowers_TownIntroduction_Vines4 | 938359067 |
+| 1146 | CRE_Lance_Disarm_MaceAura_Loop | 1037010338 |
+| 1147 | MOO_CatBusiness_CatFeet_D | 632663032 |
+| 1148 | SHA_Nightsong_CINE_NightsongsFlight_MyconidRoots | 27472548 |
+| 1149 | SHA_Nightsong_CINE_NightsongsFlight_NS_Wings2 | 712016049 |
+| 1150 | HAV_Jaheira_DrinkWine_B | 27103072 |
+| 1151 | SCL_Hyena_A_Vox | 752286030 |
+| 1152 | SHA_OrthonBed_Dead_Spell_FadeIn_A | 555111106 |
+| 1153 | COL_WyllDeath_POD_GAS | 624756873 |
+| 1154 | MOO_MintharaFate_Torture_Mind_End | 720089837, 449138713, 667814033 |
+| 1155 | MOO_Executioner_I | 560171465 |
+| 1156 | SCL_HarperScouts_SC_YonasDeath_A | 904139798 |
+| 1157 | INT_EmperorRevealed_EmperorDies_Weakened_C | 953817336 |
+| 1158 | SHA_Displacer_DisplacerBeast_Purr_B | 65151731 |
+| 1159 | CRE_RooftopEagles_SWA_Feet_2 | 251048583 |
+| 1160 | HAV_WrootRequest_Reunion_PocketOut | 110101385 |
+| 1161 | TWN_ArabellasPowers_TownIntroduction_Part_5_BG_Shadows_New_A | 845763041 |
+| 1162 | SCL_DriderCaravan_GoblinMelee_001_Checkpoint_Hyena_ShadowKilled_2D | 551719936 |
+| 1163 | MOO_KitchenFight_GnollMaster_Vox1 | 533598290 |
+| 1164 | MOO_WallTentacle_Tentacle_B | 440021728 |
+| 1165 | MOO_KitchenFight_GnollMaster_Vox7 | 667820581 |
+| 1166 | COL_MizorasRescue_Contract_Paper_A | 369211115 |
+| 1167 | INT_GithyankiAmbush_ArriveIntermezzo_CampsiteSetup_C | 665493692 |
+| 1168 | HAV_ProdigyLament_Rolan_Drink_A_New | 647935320 |
+| 1169 | SHA_NightsongsFate_OM_Shadowheart_AOM_OOM_COM_BodyFall_A | 50579796 |
+| 1170 | SCL_Pixie_InsideLantern_PixiePOVPlayerApproach | 17963961 |
+| 1171 | SHA_Necromancer_Barricade_Earthquake1_C | 37010795 |
+| 1172 | MOO_Docks_GuardJumper_FoleyMoves_A | 812410510 |
+| 1173 | HAV_MolsDeal_Lanceboard_ThreeWay_Mix_Intro_MuteFootsteps |  |
+| 1174 | MOO_EntranceCheckpoint_FLY_C | 242264211 |
+| 1175 | MOO_Assault_BossFightIntro_NightsongMurder | 297733778 |
+| 1176 | CRE_RooftopEagles_SWA_SecondaryEagle_Feet_4 | 713684262 |
+| 1177 | SHA_NightsongPrison_ArriveAtShadowfell_Arrival_UnmuteMIX |  |
+| 1178 | CRE_YouthTraining_Teacher_TeacherHit | 36732305 |
+| 1179 | HAV_LastLightOx002_StabWhooshD | 1061286130 |
+| 1180 | SHA_LastJusticiar_JusticiarAppears_Riser | 83102712 |
+| 1181 | INT_GithyankiAmbush_ArriveIntermezzo_CampsiteSetup_E | 688626492 |
+| 1182 | SHA_Mausoleum_CINE_DescendingIntoTemple_StatueFlash_A | 350139483 |
+| 1183 | SHA_Mausoleum_CINE_DescendingIntoTemple_Elevator_A | 467526634 |
+| 1184 | SCL_Drider_HarpersAndPlayersAmbush_DriderSteps_1 | 1063451977 |
+| 1185 | HAV_Siege_Intro_DomeCollapseStart | 524175502 |
+| 1186 | SCL_EntryPoint_Mountain_Footsteps | 831398025 |
+| 1187 | MOO_EntranceCheckpoint_Drider_DriderSteps_3 | 755953278 |
+| 1188 | TWN_Tollhouse_Face_Greed_Mouth_9 | 476825910 |
+| 1189 | SHA_Necromancer_Barricade_Vision | 604701982 |
+| 1190 | HAV_Cat_Growl_A | 135440017 |
+| 1191 | SHA_SpiderMeatHunk_Sniff_B | 354977005 |
+| 1192 | SHA_Displacer_Feet_B | 877832301 |
+| 1193 | MOO_Assault_BossFightIntro_KethericArmorFall_A | 112166784 |
+| 1194 | SHA_NightsongsFate_OM_Shadowheart_AOM_OOM_COM_SharranDarkMagicAppear | 325217319 |
+| 1195 | HAV_WrootRequest_Reunion_WalkAway | 631205124 |
+| 1196 | CRE_RooftopEagles_SWA_Vox_5 | 658842779 |
+| 1197 | SHA_NightsongPrison_CINE_EnterWater_GentlePull_EnterWaterFly | 923190802, 669225319 |
+| 1198 | MOO_CatBusiness_CatFeet_I | 195904720 |
+| 1199 | MOO_KitchenFight_GnollAttack_Whine_B | 687109154 |
+| 1200 | SHA_Nightsong_CINE_NightsongsFlight_LongWhoosh_C | 631926515 |
+| 1201 | SHA_Nightsong_CINE_NightsongsFlight_NS_Fly1 | 111157866 |
+| 1202 | CRE_GithInfirmary_Device_MindChair_Stop | 534019090 |
+| 1203 | SHA_Orthon_TrespassLair_Feet_F | 211715227 |
+| 1204 | MOO_Assault_TentaclelessJump_BodyPats_Group | 986773103 |
+| 1205 | MOO_FlyingGhoul_F | 566405226 |
+| 1206 | TWN_CentralSquare_SharAltar_Cut_Wrist_New | 169971974 |
+| 1207 | HAV_HalsinQuest_Portal_Summon_End | 803841834 |
+| 1208 | COL_Vault_Puzzle_B | 902266841 |
+| 1209 | SHA_Nightsong_CINE_NightsongsFlight_NS_Fly12 | 26152989 |
+| 1210 | CRE_GithInfirmary_Doctor_HandOff_A | 396509137 |
+| 1211 | SCL_Drider_HarpersAndPlayersAmbush_DriderSteps_5 | 548233794 |
+| 1212 | SHA_DoublesEncounterTrial_BloodSpill_B | 457271745 |
+| 1213 | SHA_Nightsong_CINE_NightsongsFlight_NS_Wings6 | 1018263949 |
+| 1214 | SCL_Drider_CaravanStart_Goblin2D_AliveStandupFLY | 552211412 |
+| 1215 | MOO_WallTentacle_Tentacle_I | 134991517 |
+| 1216 | HAV_LastLightOx002_FLY_Hooves_D | 1064688902 |
+| 1217 | CRE_BloodOfLathander_TowerCrystalLaserImpact | 349319350 |
+| 1218 | HAV_LastLightOx002_FLY_SingleHoof_B | 402886455 |
+| 1219 | CRE_ChainOfCommand_Captain_B | 845654048 |
+| 1220 | SCL_Pixie_InsideLantern_BellGive | 554772354 |
+| 1221 | COL_MizorasRescue_OM_Wyll_COM_AOM_OOM_FireRingGift | 160022847 |
+| 1222 | HAV_Cat_Growl_B | 775499942 |
+| 1223 | SCL_Drider_HarperRanger_001_AfterAmbush_LanternFlicker_2 | 300974056 |
+| 1224 | HAV_EnteringHaven_TadpoleCheckpoint_Marcus_C | 787256174 |
+| 1225 | HAV_EnteringHaven_TadpoleCheckpoint_Bottle_Loop | 722187336 |
+| 1226 | HAV_Siege_Intro_SV_Mute |  |
+| 1227 | SHA_Orthon_RaphaelFeet_B | 897992740 |
+| 1228 | SHA_PathOfDarknessTrial_BloodSpill_B | 712054478 |
+| 1229 | SCL_HarperScouts_ShadowCreatures_ShadowUnMute |  |
+| 1230 | CRE_RooftopEagles_SWA_Feet_4 | 55888375 |
+| 1231 | SCL_ServantOfTheRaven_ShadarKai_Caws | 1046094055 |
+| 1232 | SHA_Displacer_Feet_L | 438370351 |
+| 1233 | TWN_Tollhouse_TollhouseMaster_FirstConsume_FLY_B | 628453354 |
+| 1234 | HAV_ProdigyLament_Rolan_Drink_L_New | 182887655 |
+| 1235 | SCL_Hyena_G_Vox | 57791233 |
+| 1236 | CRE_General_VlaakithPortrait_Feet | 362519996 |
+| 1237 | HAV_Tieflingsurvivors_Weaponsmith_Loop_Stop | 625068272, 6529186, 77921960, 214366428 |
+| 1238 | CRE_YouthTraining_Teacher_TeacherBat_B | 858737179 |
+| 1239 | INT_MeanwhileInTheCity_Stinger | 651772293 |
+| 1240 | HAV_Jaheira_WineSlosh_E | 643183666 |
+| 1241 | MOO_KitchenFight_GnollAttack_WalkAway | 682874246 |
+| 1242 | MOO_WallTentacle_Tentacle_P | 7621810 |
+| 1243 | TWN_MizorasCapture_Hologram_002_Appear | 38933371 |
+| 1244 | INT_MeanwhileInTheCity_KnifeDraw | 406357729 |
+| 1245 | SHA_NightsongsFate_OM_Shadowheart_AOM_OOM_COM_SharranGlow | 825716732 |
+| 1246 | MOO_Audience_Skeletons_B | 121273653 |
+| 1247 | MOO_WallTentacle_Ogre_Tentacles_B | 1069829917 |
+| 1248 | COL_Morgue_Us_BrainLoop_Start | 527599879 |
+| 1249 | SHA_Nightsong_CINE_NightsongsFlight_NS_Fly8 | 963507983 |
+| 1250 | SHA_Nightsong_CINE_NightsongsFlight_NS_Wings13 | 160202520 |
+| 1251 | CRE_ChainOfCommand_CultistsCapture_GithShove | 90013179 |
+| 1252 | TWN_Tollhouse_Face_Greed_Mouth_6 | 728158605 |
+| 1253 | CRE_Lance_Disarm_CrestPress | 700298447 |
+| 1254 | SCL_ServantOfTheRaven_ShadarKai_WingsLoopStop | 577348635 |
+| 1255 | TWN_Tollhouse_Face_Regret_Mouth_5 | 467458510 |
+| 1256 | MOO_Executioner_F | 683804814 |
+| 1257 | SHA_Orthon_RaphaelFeet_A | 727605949 |
+| 1258 | MOO_CatBusiness_CatFeet_K | 756869942 |
+| 1259 | MOO_FlyingGhoul_H | 18996923 |
+| 1260 | SCL_Drider_Caravan_HalfOrcCaster_Fail_BodySteps_Drider | 251027739 |
+| 1261 | SCL_Pixie_InsideLantern_LOOP | 215031584 |
+| 1262 | SHA_Orthon_YurgirFeet_A | 120225980 |
+| 1263 | SHA_Nightsong_CINE_NightsongsFlight_NS_Fly9 | 874071713 |
+| 1264 | TWN_Tollhouse_TollhouseMaster_SecondConsume_FX | 377258696, 819730469 |
+| 1265 | TWN_Tollhouse_Face_Greed_Mouth_22 | 584562656 |
+| 1266 | SHA_Orthon_FingerSnap | 819917820 |
+| 1267 | INT_EmperorRevealed_WokenUpAtNight_SCO_InfernalBoxA | 169522373 |
+| 1268 | SHA_Nightsong_CINE_NightsongsFlight_NS_Fly6 | 861404581 |
+| 1269 | HAV_Jaheira_SniffWine_A | 971918404 |
+| 1270 | CRE_BloodOfLathander_CageForcefield_Loop | 962812894 |
+| 1271 | TWN_Tollhouse_Face_Greed_Mouth_5 | 540395750 |
+| 1272 | INT_MeanwhileInTheCity_CameraSubDrop | 809916293 |
+| 1273 | SHA_NightsongsFate_OM_Shadowheart_AOM_OOM_COM_NightsongSpearGrabFoley | 480696706 |
+| 1274 | SHA_Displacer_Feet_I | 911010434 |
+| 1275 | MOO_Assault_Jaheira_Angel_3 | 968440411 |
+| 1276 | SHA_Nightsong_CINE_NightsongsFlight_NS_Fly2 | 180364952 |
+| 1277 | INT_MeanwhileInTheCity_PaintStroke_B | 859091756 |
+| 1278 | CRE_RooftopEagles_SWA_Wings_13 | 874475146 |
+| 1279 | HAV_TieflingSurvivors_Mattis_PocketOut_B | 331835755 |
+| 1280 | HAV_EnteringHaven_TadpoleCheckpoint_Marcus_A | 650883073 |
+| 1281 | HAV_LastLightOx002_StabWhooshA | 1013456714 |
+| 1282 | MOO_Docks_Vat_B | 312393043, 446946496, 710250921 |
+| 1283 | SCL_EntryPoint_Mountain_TorchPass | 534357283 |
+| 1284 | TWN_MarchingArmy_Arrest_ArmyCampStop | 320081565 |
+| 1285 | TWN_Tollhouse_Face_Obedience_3 | 121646184 |
+| 1286 | HAV_EnteringHaven_TadpoleCheckpoint_Bottle_Loop_Stop | 722187336 |
+| 1287 | HAV_MolsDeal_Lanceboard_ThreeWay_ChessPiece_F | 123703782 |
+| 1288 | TWN_Tollhouse_Face_Greed_Mouth_23 | 410267511 |
+| 1289 | HAV_EnteringHaven_TadpoleCheckpoint_TadpoleBottle_B | 686752652, 722187336 |
+| 1290 | SHA_ObjectOfDarknessTrial_CutWrist1 | 111668223 |
+| 1291 | SHA_PathOfDarknessTrial_DaggerPat | 236697786 |
+| 1292 | MOO_KitchenFight_GnollMaster_Vox6 | 156669101 |
+| 1293 | SCL_Drider_HarperNarrator_AfterAmbush_D | 520054661 |
+| 1294 | HAV_HalsinQuest_PortalEmerge_Intro |  |
+| 1295 | COL_WyllDeath_OM_Wyll_AOM_OOM_POD_GAS | 898659690 |
+| 1296 | CRE_RooftopEagles_SWA_Wings_17 | 821482086 |
+| 1297 | SCL_Drider_CaravanStart_Drider2D_LeapAttackFX | 797243233, 887991283 |
+| 1298 | SHA_ObjectOfDarknessTrial_Unsheath2 | 443510945 |
+| 1299 | MOO_WallTentacle_Tentacle_P_End | 7621810 |
+| 1300 | HAV_Cat_Growl_C | 78198956 |
+| 1301 | SHA_Nightsong_CINE_NightsongsFlight_NS_Wings3 | 22187791 |
+| 1302 | SHA_Orthon_TrespassLair_NessaDisplacerBeast_Falls | 156975829 |
+| 1303 | SHA_Necromancer_Barricade_Armour | 873202580 |
+| 1304 | CRE_AstralPrison_Entering_InfernalBox_1 | 41193625 |
+| 1305 | INT_EmperorRevealed_EmperorDies_HelpStand | 952430906 |
+| 1306 | MOO_CatBusiness_CatFeet_B | 92634968 |
+| 1307 | SHA_Orthon_TrespassLair_MerregonsPrepareToBattle | 17980910 |
+| 1308 | MOO_FlyingGhoul_G | 441266521 |
+| 1309 | SHA_Orthon_TrespassLair_CrossbowMoves_C | 554051111 |
+| 1310 | INT_EmperorRevealed_WokenUpAtNight_SCO_GithFootstepsC | 901683252 |
+| 1311 | CRE_RooftopEagles_SWA_WingFold_1 | 344078567 |
+| 1312 | SHA_PathOfDarknessTrial_ShadowheartDx | 803529782 |
+| 1313 | HAV_HalsinQuest_PortalEmerge_Hand_Stop | 919133728 |
+| 1314 | SHA_LastJusticiar_JusticiarAppears_Foley_K | 574017016 |
+| 1315 | SHA_SharWrath_OM_Shadowheart_AOM_HandEnd | 340300074, 251671293 |
+| 1316 | MOO_InfernalVendor_OM_Astarion_COM_TakesOutAndPassesPotion_A_01 | 594596292 |
+| 1317 | HAV_Jaheira_DrinkWine_A | 411922869 |
+| 1318 | COL_WyllDeath_POD_INIT | 668645849 |
+| 1319 | CRE_GithInfirmary_Device_LatchOn | 497175267 |
+| 1320 | MOO_CatBusiness_CatFeet_A | 697081887 |
+| 1321 | INT_MeanwhileInTheCity_KnifePullCanvas | 1024142971 |
+| 1322 | SCL_Drider_HarperRanger_001_AfterAmbush_LoopStop | 1003934900 |
+| 1323 | SHA_Orthon_TrespassLair_CrossbowMoves_K | 332411625 |
+| 1324 | SHA_NightsongPrison_CINE_EnterWater_GentlePull_FX | 923190802, 967699746, 618818296, 669225319, 6921789, 701801884, 388478254, 424268733, 222408296, 560994337, 922554129, 106082802, 976593362, 88831996, 275006954 |
+| 1325 | HAV_TakingIsobel_BriefInRoom_PlayerMoonlanternRecieve | 889022761 |
+| 1326 | HAV_TakingIsobel_BriefInRoom_OrbImpact | 640454670 |
+| 1327 | SHA_SharWrath_OM_Shadowheart_AOM_PortalLoop | 676253327 |
+| 1328 | MOO_Assault_Jaheira_JaheiraDrawSword_1 | 29424898 |
+| 1329 | SCL_Drider_HarperRanger_001_AfterAmbush_LanternStow_5 | 648276127 |
+| 1330 | SCL_Drider_CaravanStart_Drider2D_TurnFLY | 634884409, 161343490, 321744139 |
+| 1331 | HAV_Siege_Intro_HarperTransform | 153512544 |
+| 1332 | TWN_ArabellasPowers_TownIntroduction_Part_3_New | 1061580351 |
+| 1333 | MOO_Assault_TentaclelessJump_PulsatingVeins_E | 929510474 |
+| 1334 | HAV_TakingIsobel_FollowUpSaved_ClothPats | 243345647 |
+| 1335 | SHA_Displacer_Feet_M | 836723356 |
+| 1336 | SHA_Nightsong_CINE_NightsongsFlight_NsFlyBy_A | 263029223 |
+| 1337 | MOO_WallTentacle_Tentacle_C | 583182166 |
+| 1338 | SHA_Orthon_TrespassLair_CrossbowMoves_O | 686040521 |
+| 1339 | SCL_EntryPoint_Mountain_TorchFlame_LoopStart | 861985578 |
+| 1340 | CRE_ChainOfCommand_CaptainSpeaksToTemplar_PortalLoopRND_Stop | 448534161 |
+| 1341 | INT_MeanwhileInTheCity_ExtUnSheath | 134137764 |
+| 1342 | MOO_CatBusiness_CatFeet_N | 33958435 |
+| 1343 | HAV_LastLightOx000_IdleFeet_A | 274434266 |
+| 1344 | HAV_MolsDeal_Lanceboard_ThreeWay_ChessPiece_C | 73096230 |
+| 1345 | HAV_Siege_Outro_Footsteps | 460199005, 1028475921, 639481238, 548367494, 325667351, 864275837, 1050615953, 783090182 |
+| 1346 | MOO_Executioner_B | 1005571941 |
+| 1347 | HAV_TieflingSurvivors_Mattis_ClothPats_A | 731577653 |
+| 1348 | INT_EmperorRevealed_WokenUpAtNight_SCO_GithFootstepsA | 136509561 |
+| 1349 | CRE_GithInfirmary_Device_ChairCreak_Stop | 758512370, 1068507139, 163673784, 849557595 |
+| 1350 | SHA_LastJusticiar_JusticiarAppears_Foley_B | 360632695 |
+| 1351 | SCL_Drider_CaravanStart_Hyena3D_RunFLY | 711630686 |
+| 1352 | SCL_ServantOfTheRaven_Memories_SpeakWithDeadSpell_6 | 1041451596 |
+| 1353 | SHA_Orthon_CrossbowMoves_E | 653935290 |
+| 1354 | INT_GithyankiAmbush_ArriveIntermezzo_CampsiteSetup_I | 361386300 |
+| 1355 | TWN_MizorasCapture_OM_Wyll_AOM_OOM_MizoraLeave | 351029340 |
+| 1356 | TWN_Tollhouse_Face_Cowardice_Skull_Flame | 807591775 |
+| 1357 | SCL_ServantOfTheRaven_Memories_Fire_Stop | 11675680 |
+| 1358 | CRE_YouthTraining_Teacher_DaggerStabStudent | 708543126 |
+| 1359 | SHA_Raphael_ClothesDisappear | 496888692 |
+| 1360 | SHA_Necromancer_Barricade_Earthquake1_B | 280377650 |
+| 1361 | TWN_CentralSquare_SharAltar_Grab_Dagger | 788419711 |
+| 1362 | CRE_ChainOfCommand_Captain_D | 100387340 |
+| 1363 | CRE_YouthTraining_Teacher_DaggerPullout | 885763698 |
+| 1364 | CRE_Hatchery_Egg_B | 108963916 |
+| 1365 | MOO_Assault_BossFightIntro_NightSongLiftSword | 842737430 |
+| 1366 | SHA_Necromancer_Barricade_Fire2 | 128250783 |
+| 1367 | SHA_Orthon_TrespassLair_MerregonMurder_A | 89521412 |
+| 1368 | CRE_RooftopEagles_SWA_Wings_18 | 222749520 |
+| 1369 | COL_Necromancer_EnterRoom_SpellInterrupt | 983015650 |
+| 1370 | SCL_ServantOfTheRaven_Memories_BookHand | 12546151 |
+| 1371 | SCE_IsobelNightsongReunion_WingsVFX | 653041419 |
+| 1372 | MOO_InfernalVendor_BiteLetGo_A | 546610411 |
+| 1373 | COL_MizorasRescue_OM_Wyll_COM_AOM_OOM_WyllNewPower | 63348314 |
+| 1374 | MOO_Docks_GuardJumper_FoleyMoves_B | 246504255 |
+| 1375 | SCL_Drider_HarpersAndPlayersAmbush_GoblinSwordUnsheath | 477241029 |
+| 1376 | CRE_BloodOfLathander_TakeMaceMechEnv | 628984289 |
+| 1377 | INT_EmperorRevealed_WokenUpAtNight_SCO_PortalStart | 743055060 |
+| 1378 | CRE_RooftopEagles_SWA_SecondaryEagle_Wings_1 | 877109592 |
+| 1379 | HAV_LastLightOx002_StabWhooshC | 297311568 |
+| 1380 | COL_WyllDeath_OM_Wyll_COM_Pod_Kill | 538270445 |
+| 1381 | CRE_YouthTraining_Teacher_SliceThroat | 566132024 |
+| 1382 | CRE_GithInfirmary_Device_Tadpole_Reactions | 258275041, 258010789, 178369580, 455004745, 1013488662, 815189716, 599873266, 1038900854 |
+| 1383 | SHA_Orthon_TrespassLair_CrossbowMoves_A | 860346871 |
+| 1384 | SHA_PathOfDarknessTrial_DaggerCut_B | 496829750 |
+| 1385 | INT_EmperorRevealed_EmperorDies_Dying | 154371501 |
+| 1386 | SCL_ServantOfTheRaven_Memories_SpeakWithDeadSpell_2 | 863254728 |
+| 1387 | MOO_KethericHound_Hound_SwA_SniffA | 651463595 |
+| 1388 | HAV_LastLightOx002_SFX_Horror_B | 336037032 |
+| 1389 | MOO_WallTentacle_Tentacle_H | 901260467 |
+| 1390 | HAV_EnteringHaven_TadpoleCheckpoint_MarcusPushAway | 281805623 |
+| 1391 | SCE_IsobelNightsongReunion_JumpLand | 519762775 |
+| 1392 | HAV_LastLightOx002_FLY_Hooves_C | 1010633409 |
+| 1393 | HAV_TakingIsobel_FollowUpSaved_SpellImpact | 661897783 |
+| 1394 | SHA_SpiderMeatHunk_Stinger | 265984225 |
+| 1395 | SHA_NightsongsFate_OM_Shadowheart_AOM_OOM_COM_ShoulderPatFoley | 435043743 |
+| 1396 | HAV_ProdigyLament_Hologram_HoloLoop | 168358092 |
+| 1397 | MOO_Assault_Jaheira_JaheiraStowSword_1 | 439632174 |
+| 1398 | SCL_Drider_CINE_CaravanIntro_3 | 427081410 |
+| 1399 | SCE_IsobelNightsongReunion_Embrace | 360647393 |
+| 1400 | SHA_NightsongPrison_NecroAndNightsong_HandsLeaveB | 246162106 |
+| 1401 | HAV_Siege_Intro_DevaStep | 687145094 |
+| 1402 | SCL_Drider_HarperRanger_001_AfterAmbush_LanternStow_4 | 421650102 |
+| 1403 | INT_MeanwhileInTheCity_HeadTwist | 503909242 |
+| 1404 | COL_WyllDeath_OM_Wyll_AOM_OOM_PSIONIC | 297622365 |
+| 1405 | CRE_Lance_Disarm_BigCrystalLaser_Loop | 956967217 |
+| 1406 | SCE_IsobelNightsongReunion_StandUp | 980441010 |
+| 1407 | HAV_LastLightOx002_FLY_Hooves_B | 1021471635 |
+| 1408 | MOO_Assault_Jaheira_Gen_Victory_EN_4_P | 579347409 |
+| 1409 | MOO_CatBusiness_CatFeet_M | 944347267 |
+| 1410 | SHA_LastJusticiar_RatsCalm_RatSqueak_E | 1035897261 |
+| 1411 | SCL_Drider_CaravanStart_Goblin3D_FallFLY | 203026708 |
+| 1412 | MOO_Assault_TentaclelessJump_PulsatingLoop_C | 297323574, 510110927, 744265368 |
+| 1413 | TWN_Tollhouse_Face_Greed_Mouth_3 | 441090955 |
+| 1414 | INT_MeanwhileInTheCity_PaintStroke_A | 979898482 |
+| 1415 | MOO_Jailbreak_Boat_FloatInWater | 487547058 |
+| 1416 | MOO_KitchenFight_GnollMaster_Vox9 | 74223685 |
+| 1417 | SCL_ServantOfTheRaven_Memories_SpeakWithDeadSpell_1 | 1071511379 |
+| 1418 | COL_MizorasRescue_Mizora_Leaves_A | 1049116053 |
+| 1419 | CRE_ChainOfCommand_CaptainSpeaksToTemplar_PortalActivate | 753508702 |
+| 1420 | INT_EmperorRevealed_WokenUpAtNight_SCO_StandUp | 701955953 |
+| 1421 | COL_Vault_Puzzle_E | 340889424 |
+| 1422 | INT_EmperorRevealed_EmperorDies_PortalRamp | 78098283 |
+| 1423 | SHA_Displacer_Feet_J | 734345854 |
+| 1424 | SHA_Displacer_Feet_N | 113691351 |
+| 1425 | SCL_Hyena_D_Vox | 980976813 |
+| 1426 | SCL_Pixie_InsideLantern_NodeOutro |  |
+| 1427 | HAV_Jaheira_WineSlosh_F | 689440080 |
+| 1428 | MOO_Assault_BossFightIntro_NightSongReveal | 846011512 |
+| 1429 | SHA_NightsongsFate_OM_Shadowheart_AOM_OOM_COM_SharranDarkMagicEnvelope | 99493945 |
+| 1430 | SCL_Drider_HarperRanger_001_AfterAmbush_LanternStow_6 | 375838077 |
+| 1431 | HAV_LastLightOx002_FLY_Hooves_E | 541064841 |
+| 1432 | HAV_WrootRequest_UnfortunateGnome_ItemPass | 822161881 |
+| 1433 | HAV_LastLightOx002_UnMuteMX_Fade |  |
+| 1434 | CRE_RooftopEagles_SWA_Wings_11 | 377887478 |
+| 1435 | SHA_AcademyAltar_F | 473935263 |
+| 1436 | SCL_Drider_CINE_CaravanIntro_1 | 663948671 |
+| 1437 | SCL_HarperScouts_ShadowCreatures_GreetingNode_01 | 949265543, 499593653, 978227108, 672256191, 902864156, 1034401178, 452013541, 1049153202, 842032439, 120303290 |
+| 1438 | SCL_EntryPoint_Underdark_DoorOpenClose_B | 512873989, 779793697 |
+| 1439 | SCL_OliversDiary_OliverShadow_PocketMove_B | 764243030 |
+| 1440 | CRE_RooftopEagles_SWA_SecondaryEagle_Feet_2 | 668304837 |
+| 1441 | MOO_KitchenFight_GnollMaster_Vox5 | 151796386 |
+| 1442 | CRE_GithInfirmary_Doctor_PsionicSphrereLoop_B | 8413174, 76083041 |
+| 1443 | MOO_MintharaFate_Torture_MindBreakSpell | 29461307 |
+| 1444 | MOO_CatBusiness_CatFeet_E | 834063581 |
+| 1445 | HAV_ProdigyLament_Rolan_Drink_D_New | 773460835 |
+| 1446 | CRE_BloodOfLathander_TakeMaceFinalImpact2D | 831976433 |
+| 1447 | CRE_GithInfirmary_Doctor_MicroscopeAdjust_B | 512416374 |
+| 1448 | SHA_Mausoleum_CINE_DescendingIntoTemple_Elevator_B | 550687613 |
+| 1449 | CRE_BloodOfLathander_PortalOpen | 529702227 |
+| 1450 | HAV_Cat_Feet_G | 993579640 |
+| 1451 | COL_WyllDeath_OM_Wyll_COM_Fire_Embelish | 1016453189 |
+| 1452 | SHA_Orthon_TrespassLair_CrossbowImpact | 706528095 |
+| 1453 | HAV_TakingIsobel_FollowUpSaved_PocketOut_Photo | 688013987 |
+| 1454 | MOO_KethericHound_Hound_SwA_GrowlB | 680397989 |
+| 1455 | TWN_CentralSquare_PlaqueOfWisdom_B | 207738125 |
+| 1456 | SHA_LastJusticiar_JusticiarAppears_Foley_J | 131033164 |
+| 1457 | CRE_YouthTraining_Teacher_TeacherBat_A | 784677040 |
+| 1458 | SHA_Orthon_YurgirFeet_B | 70223626 |
+| 1459 | SHA_LastJusticiar_RatsPanicked_Rat_Squeak_Long | 861452231 |
+| 1460 | SCL_Drider_HarperRanger_001_AfterAmbush_LanternStow_2 | 655499292 |
+| 1461 | SCL_DriderCaravan_GoblinMelee_001_Checkpoint_Goblin_Armed_3D | 39829745 |
+| 1462 | SCL_Drider_HarperNarrator_AfterAmbush_A | 156162904 |
+| 1463 | TWN_Tollhouse_TollhouseMaster_ThirdConsume_FX | 627030240, 377258696 |
+| 1464 | CRE_MonasteryApproach_Bird_SWA_Voice_Chirp | 441999363, 722295341, 36845431, 932844947, 571412018 |
+| 1465 | SHA_NightsongPrison_CINE_EnterWater_MuteAMB |  |
+| 1466 | CRE_UpperGuards_MainCheckpointTrespassing_PocketIn | 2273692 |
+| 1467 | CRE_ChainOfCommand_CultistsCapture_GnomeShove | 905669593 |
+| 1468 | SHA_NightsongsFate_OM_Shadowheart_AOM_OOM_COM_IncurableWound_A | 174283855 |
+| 1469 | SCL_OliversDiary_OliverShadow_KidDisappear | 487581479 |
+| 1470 | HAV_Jaheira_WineSlosh_C | 684842671 |
+| 1471 | COL_Vault_Puzzle_C | 420260330 |
+| 1472 | CRE_GithInfirmary_Doctor_PsionicSphrereLoop | 8413174, 76083041 |
+| 1473 | MOO_WallTentacle_Tentacle_D | 185210630 |
+| 1474 | COL_MizorasRescue_Pod_Kill_A | 465427420 |
+| 1475 | TWN_ArabellasPowers_TownIntroduction_Vines5 | 900594581 |
+| 1476 | HAV_HalsinQuest_PortalEmerge_Outro |  |
+| 1477 | SHA_DoublesEncounterTrial_DaggerIn | 959994963 |
+| 1478 | SHA_SpiderMeatHunk_MeatDrop_B | 93512588 |
+| 1479 | SHA_LastJusticiar_RatsPanicked_Rat_Squeak_Short2 | 479725582 |
+| 1480 | SCL_ServantOfTheRaven_Memories_Fire | 11675680 |
+| 1481 | MOO_CatBusiness_CatFeet_F | 55842090 |
+| 1482 | MOO_Assault_Jaheira_Gen_Victory_EN_2_P | 549301509 |
+| 1483 | SCL_Drider_HarperRanger_001_AfterAmbush_LanternStow_3 | 1026834846 |
+| 1484 | SHA_NightsongsFate_OM_Shadowheart_AOM_OOM_COM_SFX_RiserSpearThrow | 1025618832 |
+| 1485 | SCL_Drider_CaravanStart_Goblin2D_ThrowBoneFLY | 608009933 |
+| 1486 | SHA_SpiderMeatHunk_Lick | 447208016 |
+| 1487 | HAV_Siege_Intro_GhoulStep | 468355654 |
+| 1488 | COL_WyllDeath_OM_Wyll_COM_Hellish_Impact_C | 264554280 |
+| 1489 | MOO_WallTentacle_Tentacle_J_Loop | 449609764 |
+| 1490 | CRE_Lance_Disarm_TowerCrystalRaiseEnv | 685879375 |
+| 1491 | SCL_ServantOfTheRaven_ShadarKai_AggresiveWings | 942322596 |
+| 1492 | HAV_LastLightOx002_MuteMX_Fade |  |
+| 1493 | CRE_RooftopEagles_SWA_Vox_2 | 150527307 |
+| 1494 | CRE_General_VlaakithPortrait_Paint2 | 418012259 |
+| 1495 | CRE_MonasteryApproach_Bird_SWA_Voice_ChirpLong | 925727333, 210877966 |
+| 1496 | CRE_RooftopEagles_SWA_Wings_9 | 121236804 |
+| 1497 | HAV_Cat_Feet_E | 337497933 |
+| 1498 | TWN_ArabellasPowers_TownIntroduction_Vines3 | 343953985 |
+| 1499 | SCL_PixieBell_FlutteringMOStop | 221167332 |
+| 1500 | SHA_NightsongsFate_OM_Shadowheart_AOM_OOM_COM__SpearAppear | 162140094 |
+| 1501 | SCL_Drider_HarpersAndPlayersAmbush_DriderSteps_15 | 121029497 |
+| 1502 | SHA_Orthon_CrossbowMoves_D | 860490881 |
+| 1503 | TWN_Tollhouse_Face_Greed_Mouth_10 | 39526370 |
+| 1504 | SHA_NightsongPrison_NecroAndNightsong_SpellImpactA | 1032006052 |
+| 1505 | CRE_Lance_Disarm_HolyAura_Whoosh | 63938775 |
+| 1506 | SCL_ServantOfTheRaven_Raven_Caw_B | 678225648 |
+| 1507 | SHA_Orthon_TrespassLair_CrossbowMoves_H | 487256078 |
+| 1508 | MOO_KitchenFight_GnollMaster_Vox_New3 | 137168853 |
+| 1509 | HAV_Siege_Outro_Mix_Intro_MuteFootsteps_01 |  |
+| 1510 | TWN_ArabellasPowers_TownIntroduction_Part_4_New | 289902467 |
+| 1511 | MOO_Assault_Jaheira_DrawWeapons_2 | 1042581624 |
+| 1512 | MOO_Assault_CrestfallenHound_SwA_SniffA | 651463595 |
+| 1513 | SCL_HarperScouts_PostCombat_HarperScout_000_Writing | 318222992 |
+| 1514 | SHA_Orthon_TrespassLair_NessaDisplacerBeast_B | 955867941 |
+| 1515 | SCL_Drider_HarperNarrator_AfterAmbush_Writing_E | 358397688 |
+| 1516 | SHA_Necromancer_Barricade_Earthquake1_A | 1050640707 |
+| 1517 | HAV_LoneLover_Reunited_Embrace | 19596625 |
+| 1518 | CRE_GithInfirmary_Doctor_HandGrab | 598337930 |
+| 1519 | SHA_NightsongPrison_CINE_EnterWater_DragPull_FX | 923190802, 967699746, 388478254, 560994337, 922554129, 424268733 |
+| 1520 | TWN_Tollhouse_Face_Greed_Mouth_13 | 942850470 |
+| 1521 | SHA_LastJusticiar_JusticiarAppears_SFX_Whoosh | 974825334 |
+| 1522 | SHA_TadpoledSkeletons_Scouts_A | 138849054 |
+| 1523 | TWN_MizorasCapture_OM_Wyll_COM_AOM_OOM_MizoraLeave | 351029340 |
