@@ -1,1263 +1,1264 @@
+# 1371/1371 indexed
 | Index | Name |  WEM ID |
 | :---: | --- | --- |
-| 1 | LOW_Guildhall_Roah_OM_Minsc_COM_OOM_HamsterBooSqueakInsideArmour_B |  |
-| 2 | WYR_KillDirectorGortash_Ceremony_FootstepsB |  |
-| 3 | WYR_Circus_Beast_02_Dino_B_Short |  |
-| 4 | LOW_BhaalTemple_InWorldAbduction_Minthara_TransformMagic |  |
-| 5 | WYR_RaphaelTango_Raphael_FingerClick_A |  |
-| 6 | WYR_Posthouse_GalesTressym_OM_Gale_AOM_COM_OOM_Riaow_B |  |
-| 7 | LOW_SharGrotto_MemoryMirror_Air_Loop_Stop |  |
-| 8 | WYR_Circus_SculptorAssistant_Earth_Grumble_A |  |
-| 9 | COL_TadpolingCentre_Pods_PodRoom |  |
-| 10 | LOW_BonecloakApothecary_Cat01_CatMeow_B |  |
-| 11 | WYR_Posthouse_GalesTressym_Q_Cat |  |
-| 12 | LOW_SteelWatchFoundry_ScryScreen2_C |  |
-| 13 | WYR_South_Primary_StoneThrow |  |
-| 14 | LOW_SharGrotto_MemoryMirror_Memory02 |  |
-| 15 | LOW_SteelWatchFoundry_SwitchBoard_SteamMachinery |  |
-| 16 | LOW_HouseOfGrief_MeetingViconia_OM_Shadowheart_COM_ViconiaTakingoffHood_A |  |
-| 17 | LOW_BhaalTemple_PostBattle_BloodFling |  |
-| 18 | END_BrainBattle_EnterMind_ChainRattle_Singles_B |  |
-| 19 | LOW_SharGrotto_ViconiaDefeated_OM_Shadowheart_COM_Bodyfall_A |  |
-| 20 | LOW_CazadorsPalace_Coffin_DaggerGrab |  |
-| 21 | WYR_Circus_SculptorAssistant_Earth_Loop_A |  |
-| 22 | LOW_HouseOfGrief_MeetingViconia_OM_Shadowheart_COM_ProjectionDisappears_A |  |
-| 23 | END_BrainBattle_CombatOver_Nested_GithAreLeaving_MainDragonFlap |  |
-| 24 | LOW_BlushingMermaid_SavingVanra_KnifeStab2 |  |
-| 25 | END_GameFinale_DeathofKarlach_Karlach_Fire_Ignition_D_Stereo |  |
-| 26 | WYR_VampireSpawns_OM_Astarion_COM_VampireBurn_Loop |  |
-| 27 | WYR_OpenHand_HollyphantDetective_A_End |  |
-| 28 | LOW_BhaalTemple_PostBattleDarkUrge_Acceptance_SwordIn |  |
-| 29 | WYR_SharessCaress_Cat_Meow04 |  |
-| 30 | END_BrainBattle_CombatOver_Nested_AfterGithLeave_RatSqueakA |  |
-| 31 | WYR_KillDirectorGortash_Ceremony_OM_Karlach_COM_WatcherStomp |  |
-| 32 | WYR_Circus_Beast_02_Chomp_B |  |
-| 33 | WYR_RaphaelTango_Raphael_SoloScene_ContractDisappears_A |  |
-| 34 | END_BrainBattle_CombatOver_Nested_VlaakithLaezel_DragonLandA |  |
-| 35 | WYR_SharessCaress_HollyphantDetective_Flap_Away |  |
-| 36 | WYR_Circus_FortuneWheelWorker_CheeseWhoosh |  |
-| 37 | LOW_BaldursMouth_AutomatedPrinterDialog_Printer_D |  |
-| 38 | END_GameFinale_RaphaelCrownUpdate_PortalOpen |  |
-| 39 | END_GameFinale_DeathofKarlach_FireSweetener01 |  |
-| 40 | END_GameFinale_DeathofKarlach_FireIntenseBurn01 |  |
-| 41 | WYR_WyrmRock_MessHallStairs_SteelWatcherBodyLoop |  |
-| 42 | WYR_DaisyEmperorBalduran_MountainAmbience_Stop |  |
-| 43 | WYR_MeetingYenna_Cat__Purr |  |
-| 44 | WYR_Circus_FortuneWheelWorker_PocketIn |  |
-| 45 | LOW_KurwinCoffin_KoboldLooter_Gore |  |
-| 46 | LOW_SerialKiller_Dolor_Soliloquy_Stab |  |
-| 47 | WYR_DapperDrow_Intimacy_MagicalSnap |  |
-| 48 | END_BrainBattle_GaleExplosion_GaleVocalsB |  |
-| 49 | WYR_Posthouse_CrimeReaction_GalesTressym_Footsteps | 837489035, 1037005290, 119607465, 983854687, 120910919, 452624052, 256500699, 444171310 |
-| 50 | LOW_SorcerousSundries_NightsongConclusion_FoleyArmour_D |  |
-| 51 | END_BrainBattle_CombatOver_Nested_Conclusion_AstBurnLoopStop |  |
-| 52 | LOW_BlushingMermaid_SavingVanra_KnifeOut |  |
-| 53 | COL_TadpolingCentre_Pods_VictimA |  |
-| 54 | WYR_MerchantsHouse_ThugLeader_Confrontation_PunchMiss |  |
-| 55 | LOW_HouseOfHope_ROM_Incubus_IncubusTransformsIntoPlayer_A |  |
-| 56 | WYR_OrinsImpersonation_OrinJournalist_HeadTwistB |  |
-| 57 | WYR_Circus_Beast_01_DisplacerBeast_Roar_Long |  |
-| 58 | WYR_DaisyEmperorBalduran_Ocean_A |  |
-| 59 | LOW_FlorrickFightFallback_OM_Wyll_AOM_OOM_PolearmStow | 348751063, 456706993, 922084854, 25781985 |
-| 60 | LOW_SharGrotto_ConfrontViconia_OM_Shadowheart_AOM_OOM_Lightning |  |
-| 61 | LOW_SorcerousSundries_NightsongConclusion_FoleyArmour_M |  |
-| 62 | LOW_HagSurvivors_FirstMeeting_Adrielle_Kleidunn_Jatlo_VoodooDollDisappear |  |
-| 63 | END_BrainBattle_CombatOver_Nested_VlaakithLaezel_DaggerUnsheath |  |
-| 64 | LOW_MurderTribunal_Sarevok_BloodBaptism_StandingUp |  |
-| 65 | WYR_DaisyEmperorBalduran_BrainGroans_Loop |  |
-| 66 | WYR_MerchantsHouse_ThugLeader_Confrontation_FoleyMove_F |  |
-| 67 | LOW_CazadorsPalace_ElevatorDown_Wind_Stop |  |
-| 68 | WYR_AnsurGhost_HelmetPickup_PlayerFloat |  |
-| 69 | END_BrainBattle_CombatOver_Nested_VlaakithLaezel_DragonLaunchVoxC |  |
-| 70 | LOW_BhaalTemple_PostBattle_SlayerVocal_Death |  |
-| 71 | WYR_KillDirectorGortash_Ceremony_GrabSword |  |
-| 72 | END_GameFinale_RaphaelCrownUpdate_TeleportOut |  |
-| 73 | LOW_SharGrotto_MemoryMirror_End01 |  |
-| 74 | LOW_BhaalTemple_Orin_TransformationRiserB |  |
+| 1 | LOW_Guildhall_Roah_OM_Minsc_COM_OOM_HamsterBooSqueakInsideArmour_B | 804890217 |
+| 2 | WYR_KillDirectorGortash_Ceremony_FootstepsB | 1002818632 |
+| 3 | WYR_Circus_Beast_02_Dino_B_Short | 394361785 |
+| 4 | LOW_BhaalTemple_InWorldAbduction_Minthara_TransformMagic | 206247195 |
+| 5 | WYR_RaphaelTango_Raphael_FingerClick_A | 27253795 |
+| 6 | WYR_Posthouse_GalesTressym_OM_Gale_AOM_COM_OOM_Riaow_B | 39580352 |
+| 7 | LOW_SharGrotto_MemoryMirror_Air_Loop_Stop | 984006588 |
+| 8 | WYR_Circus_SculptorAssistant_Earth_Grumble_A | 620425306 |
+| 9 | COL_TadpolingCentre_Pods_PodRoom | 1029407890 |
+| 10 | LOW_BonecloakApothecary_Cat01_CatMeow_B | 1044903407 |
+| 11 | WYR_Posthouse_GalesTressym_Q_Cat | 339119341 |
+| 12 | LOW_SteelWatchFoundry_ScryScreen2_C | 637961812 |
+| 13 | WYR_South_Primary_StoneThrow | 41997536 |
+| 14 | LOW_SharGrotto_MemoryMirror_Memory02 | 111141481 |
+| 15 | LOW_SteelWatchFoundry_SwitchBoard_SteamMachinery | 22895705 |
+| 16 | LOW_HouseOfGrief_MeetingViconia_OM_Shadowheart_COM_ViconiaTakingoffHood_A | 221109981 |
+| 17 | LOW_BhaalTemple_PostBattle_BloodFling | 775637012 |
+| 18 | END_BrainBattle_EnterMind_ChainRattle_Singles_B | 700907202 |
+| 19 | LOW_SharGrotto_ViconiaDefeated_OM_Shadowheart_COM_Bodyfall_A | 242911453 |
+| 20 | LOW_CazadorsPalace_Coffin_DaggerGrab | 515993838 |
+| 21 | WYR_Circus_SculptorAssistant_Earth_Loop_A | 964359937 |
+| 22 | LOW_HouseOfGrief_MeetingViconia_OM_Shadowheart_COM_ProjectionDisappears_A | 292681170 |
+| 23 | END_BrainBattle_CombatOver_Nested_GithAreLeaving_MainDragonFlap | 510285804 |
+| 24 | LOW_BlushingMermaid_SavingVanra_KnifeStab2 | 171524935 |
+| 25 | END_GameFinale_DeathofKarlach_Karlach_Fire_Ignition_D_Stereo | 671446014 |
+| 26 | WYR_VampireSpawns_OM_Astarion_COM_VampireBurn_Loop | 168676824 |
+| 27 | WYR_OpenHand_HollyphantDetective_A_End | 805355044 |
+| 28 | LOW_BhaalTemple_PostBattleDarkUrge_Acceptance_SwordIn | 811764574 |
+| 29 | WYR_SharessCaress_Cat_Meow04 | 25859659 |
+| 30 | END_BrainBattle_CombatOver_Nested_AfterGithLeave_RatSqueakA | 21780911 |
+| 31 | WYR_KillDirectorGortash_Ceremony_OM_Karlach_COM_WatcherStomp | 932967159 |
+| 32 | WYR_Circus_Beast_02_Chomp_B | 732213131 |
+| 33 | WYR_RaphaelTango_Raphael_SoloScene_ContractDisappears_A | 484383793 |
+| 34 | END_BrainBattle_CombatOver_Nested_VlaakithLaezel_DragonLandA | 604514037 |
+| 35 | WYR_SharessCaress_HollyphantDetective_Flap_Away | 578656802, 624907004 |
+| 36 | WYR_Circus_FortuneWheelWorker_CheeseWhoosh | 414665279 |
+| 37 | LOW_BaldursMouth_AutomatedPrinterDialog_Printer_D | 495476467 |
+| 38 | END_GameFinale_RaphaelCrownUpdate_PortalOpen | 299193786 |
+| 39 | END_GameFinale_DeathofKarlach_FireSweetener01 | 957037792 |
+| 40 | END_GameFinale_DeathofKarlach_FireIntenseBurn01 | 926261487 |
+| 41 | WYR_WyrmRock_MessHallStairs_SteelWatcherBodyLoop | 389497816 |
+| 42 | WYR_DaisyEmperorBalduran_MountainAmbience_Stop | 985079644 |
+| 43 | WYR_MeetingYenna_Cat__Purr | 807131857 |
+| 44 | WYR_Circus_FortuneWheelWorker_PocketIn | 130810118 |
+| 45 | LOW_KurwinCoffin_KoboldLooter_Gore | 303365913 |
+| 46 | LOW_SerialKiller_Dolor_Soliloquy_Stab | 489220873 |
+| 47 | WYR_DapperDrow_Intimacy_MagicalSnap | 688783700 |
+| 48 | END_BrainBattle_GaleExplosion_GaleVocalsB | 890816497 |
+| 49 | WYR_Posthouse_CrimeReaction_GalesTressym_Footsteps | 452624052, 444171310, 119607465, 837489035, 256500699, 983854687, 1037005290, 120910919 |
+| 50 | LOW_SorcerousSundries_NightsongConclusion_FoleyArmour_D | 629020488 |
+| 51 | END_BrainBattle_CombatOver_Nested_Conclusion_AstBurnLoopStop | 830633296, 424842990 |
+| 52 | LOW_BlushingMermaid_SavingVanra_KnifeOut | 16834857 |
+| 53 | COL_TadpolingCentre_Pods_VictimA | 1050627022 |
+| 54 | WYR_MerchantsHouse_ThugLeader_Confrontation_PunchMiss | 835096609 |
+| 55 | LOW_HouseOfHope_ROM_Incubus_IncubusTransformsIntoPlayer_A | 185473629 |
+| 56 | WYR_OrinsImpersonation_OrinJournalist_HeadTwistB | 913386143 |
+| 57 | WYR_Circus_Beast_01_DisplacerBeast_Roar_Long | 1021609652 |
+| 58 | WYR_DaisyEmperorBalduran_Ocean_A | 99919761 |
+| 59 | LOW_FlorrickFightFallback_OM_Wyll_AOM_OOM_PolearmStow | 922084854, 456706993, 348751063, 25781985 |
+| 60 | LOW_SharGrotto_ConfrontViconia_OM_Shadowheart_AOM_OOM_Lightning | 81752467 |
+| 61 | LOW_SorcerousSundries_NightsongConclusion_FoleyArmour_M | 80997094 |
+| 62 | LOW_HagSurvivors_FirstMeeting_Adrielle_Kleidunn_Jatlo_VoodooDollDisappear | 640076442 |
+| 63 | END_BrainBattle_CombatOver_Nested_VlaakithLaezel_DaggerUnsheath | 683646851 |
+| 64 | LOW_MurderTribunal_Sarevok_BloodBaptism_StandingUp | 505020074 |
+| 65 | WYR_DaisyEmperorBalduran_BrainGroans_Loop | 324692187 |
+| 66 | WYR_MerchantsHouse_ThugLeader_Confrontation_FoleyMove_F | 202931813 |
+| 67 | LOW_CazadorsPalace_ElevatorDown_Wind_Stop | 96806331 |
+| 68 | WYR_AnsurGhost_HelmetPickup_PlayerFloat | 999975184 |
+| 69 | END_BrainBattle_CombatOver_Nested_VlaakithLaezel_DragonLaunchVoxC | 656904924 |
+| 70 | LOW_BhaalTemple_PostBattle_SlayerVocal_Death | 777649961 |
+| 71 | WYR_KillDirectorGortash_Ceremony_GrabSword | 912197366 |
+| 72 | END_GameFinale_RaphaelCrownUpdate_TeleportOut | 664313164 |
+| 73 | LOW_SharGrotto_MemoryMirror_End01 | 469202168 |
+| 74 | LOW_BhaalTemple_Orin_TransformationRiserB | 845861672 |
 | 75 | LOW_SorcerousSundries_NightsongSmash_MixIntro_MuteGlobalFoley |  |
-| 76 | LOW_SharGrotto_MemoryMirror_Memory07 |  |
-| 77 | WYR_DaisyEmperorBalduran_Tadpole_Ambience_A |  |
-| 78 | LOW_FlorrickFightFallback_OM_Wyll_WeaponOut_A |  |
-| 79 | WYR_Posthouse_GalesTressym_L_Cat |  |
-| 80 | WYR_Posthouse_GalesTressym_W |  |
-| 81 | LOW_SteelWatchFoundry_Outcome_Groan_B |  |
-| 82 | END_GameFinale_DeathofKarlach_Fire_Sweetener_D |  |
+| 76 | LOW_SharGrotto_MemoryMirror_Memory07 | 89402942 |
+| 77 | WYR_DaisyEmperorBalduran_Tadpole_Ambience_A | 387657570 |
+| 78 | LOW_FlorrickFightFallback_OM_Wyll_WeaponOut_A | 228254029 |
+| 79 | WYR_Posthouse_GalesTressym_L_Cat | 861030092 |
+| 80 | WYR_Posthouse_GalesTressym_W | 72151234 |
+| 81 | LOW_SteelWatchFoundry_Outcome_Groan_B | 747789380 |
+| 82 | END_GameFinale_DeathofKarlach_Fire_Sweetener_D | 495628483 |
 | 83 | LOW_BhaalTemple_PostBattle_OrinCrawl | 861792293, 81219961 |
 | 84 | LOW_BonecloakApothecary_Cat01_ArmorFoley_MuteGameObject |  |
-| 85 | END_GameFinale_DeathofKarlach_Karlach_Fire_Ignition_D_Mono |  |
-| 86 | LOW_HouseOfGrief_MeetingViconia_OM_Shadowheart_COM_GaleStandingUp_A |  |
-| 87 | WYR_Posthouse_CrimeReaction_GalesTressym_Wings_Foley_C |  |
-| 88 | LOW_SorcerousSundries_NightsongSmash_ThrowWhoosh |  |
-| 89 | WYR_EntranceStatue_OM_Wyll_COM_OOM_Door |  |
-| 90 | WYR_Posthouse_GalesTressym_R |  |
-| 91 | LOW_SorcerousSundries_NightsongSmash_FoleyKneel |  |
-| 92 | WYR_RefugeeCamp_BarnPig_Voice_LOCO_Run_F_Peace_01 | 428317163, 748176063, 347561958, 761658389 |
-| 93 | WYR_KillDirectorGortash_Ceremony_OM_Karlach_COM_KarlachFootstepsB |  |
-| 94 | END_GameFinale_DeathofKarlach_Karlach_Foley_Hand_Pat |  |
-| 95 | WYR_SharessCaress_HollyphantDetective_Wing_Loop_Start |  |
-| 96 | WYR_AnsurGhost_HelmetPickup_DomeDisappear |  |
-| 97 | LOW_BhaalTemple_Orin_Screams |  |
-| 98 | LOW_SteelWatchFoundry_DeadMansSwitchThreat_Collar_Loop |  |
-| 99 | WYR_Circus_FortuneWheelWorker_CheeseRoll |  |
-| 100 | WYR_Circus_LoveDryad_AMB_LightForest_Stop |  |
-| 101 | WYR_Circus_FortuneWheelWorker_WheelSuccess |  |
-| 102 | END_BrainBattle_CombatOver_Nested_Conclusion_drawspinA |  |
-| 103 | END_BrainBattle_GaleExplosion_HandGrab |  |
-| 104 | LOW_HagSurvivors_SurrogateMother_SheepForm_Horse |  |
-| 105 | END_GameFinale_DeathofKarlach_FireSweetener04 |  |
-| 106 | LOW_SorcerousSundries_RolanProjectionWarning_HologramStart_A |  |
-| 107 | END_BrainBattle_CombatOver_Nested_Conclusion_VoxB |  |
-| 108 | LOW_SharGrotto_MemoryMirror_Memory09 |  |
-| 109 | END_BrainBattle_CombatOver_Nested_Conclusion_DUStabD |  |
-| 110 | WYR_SentientAmulet_Zombie_GhostReturn01 |  |
-| 111 | WYR_KillDirectorGortash_Ceremony_CrowdLoop |  |
-| 112 | END_GameFinale_DeathofKarlach_Karlach_Fire_Ignition_B_Mono |  |
-| 113 | WYR_Circus_Beast_02_Dino_A |  |
-| 114 | WYR_KillDirectorGortash_Ceremony_OM_Karlach_COM_KarlachFootstepsA |  |
-| 115 | WYR_RaphaelTango_Raphael_GrabsQuill_A |  |
-| 116 | WYR_Circus_Beast_02_Feet |  |
-| 117 | LOW_SteelWatchFoundry_Outcome_Breathing_A |  |
-| 118 | LOW_Guildhall_BossFriol_OM_MinscJaheira_COM_CCM_OOM_OCM_TakeBooOut_A |  |
-| 119 | END_BrainBattle_EnterMind_ChainRattle_Singles_C |  |
-| 120 | LOW_Elfsong_HarvardWilloughby_SingleClap |  |
-| 121 | WYR_DaisyEmperorBalduran_WaterStream_A_Stop |  |
-| 122 | LOW_SorcerousSundries_LorroakanProjectionWarning_Hologram_Loop_A |  |
+| 85 | END_GameFinale_DeathofKarlach_Karlach_Fire_Ignition_D_Mono | 872909131 |
+| 86 | LOW_HouseOfGrief_MeetingViconia_OM_Shadowheart_COM_GaleStandingUp_A | 612014003 |
+| 87 | WYR_Posthouse_CrimeReaction_GalesTressym_Wings_Foley_C | 498368738 |
+| 88 | LOW_SorcerousSundries_NightsongSmash_ThrowWhoosh | 116584387 |
+| 89 | WYR_EntranceStatue_OM_Wyll_COM_OOM_Door | 1073716610 |
+| 90 | WYR_Posthouse_GalesTressym_R | 306253641 |
+| 91 | LOW_SorcerousSundries_NightsongSmash_FoleyKneel | 549770798 |
+| 92 | WYR_RefugeeCamp_BarnPig_Voice_LOCO_Run_F_Peace_01 | 748176063, 428317163, 347561958, 761658389 |
+| 93 | WYR_KillDirectorGortash_Ceremony_OM_Karlach_COM_KarlachFootstepsB | 1064076291 |
+| 94 | END_GameFinale_DeathofKarlach_Karlach_Foley_Hand_Pat | 914006806 |
+| 95 | WYR_SharessCaress_HollyphantDetective_Wing_Loop_Start | 578656802 |
+| 96 | WYR_AnsurGhost_HelmetPickup_DomeDisappear | 579238742 |
+| 97 | LOW_BhaalTemple_Orin_Screams | 878051781 |
+| 98 | LOW_SteelWatchFoundry_DeadMansSwitchThreat_Collar_Loop | 834644947 |
+| 99 | WYR_Circus_FortuneWheelWorker_CheeseRoll | 323309649 |
+| 100 | WYR_Circus_LoveDryad_AMB_LightForest_Stop | 69371084 |
+| 101 | WYR_Circus_FortuneWheelWorker_WheelSuccess | 655105000 |
+| 102 | END_BrainBattle_CombatOver_Nested_Conclusion_drawspinA | 33245966 |
+| 103 | END_BrainBattle_GaleExplosion_HandGrab | 632354578 |
+| 104 | LOW_HagSurvivors_SurrogateMother_SheepForm_Horse | 987436998 |
+| 105 | END_GameFinale_DeathofKarlach_FireSweetener04 | 1005209486 |
+| 106 | LOW_SorcerousSundries_RolanProjectionWarning_HologramStart_A | 510308638, 1016386315 |
+| 107 | END_BrainBattle_CombatOver_Nested_Conclusion_VoxB | 274810543 |
+| 108 | LOW_SharGrotto_MemoryMirror_Memory09 | 964042663 |
+| 109 | END_BrainBattle_CombatOver_Nested_Conclusion_DUStabD | 297786523 |
+| 110 | WYR_SentientAmulet_Zombie_GhostReturn01 | 1023758132 |
+| 111 | WYR_KillDirectorGortash_Ceremony_CrowdLoop | 921452501 |
+| 112 | END_GameFinale_DeathofKarlach_Karlach_Fire_Ignition_B_Mono | 219389218 |
+| 113 | WYR_Circus_Beast_02_Dino_A | 1056958561 |
+| 114 | WYR_KillDirectorGortash_Ceremony_OM_Karlach_COM_KarlachFootstepsA | 943694862 |
+| 115 | WYR_RaphaelTango_Raphael_GrabsQuill_A | 858587759 |
+| 116 | WYR_Circus_Beast_02_Feet | 796068085 |
+| 117 | LOW_SteelWatchFoundry_Outcome_Breathing_A | 33836077 |
+| 118 | LOW_Guildhall_BossFriol_OM_MinscJaheira_COM_CCM_OOM_OCM_TakeBooOut_A | 728194604 |
+| 119 | END_BrainBattle_EnterMind_ChainRattle_Singles_C | 454802107 |
+| 120 | LOW_Elfsong_HarvardWilloughby_SingleClap | 733301922 |
+| 121 | WYR_DaisyEmperorBalduran_WaterStream_A_Stop | 1007670257 |
+| 122 | LOW_SorcerousSundries_LorroakanProjectionWarning_Hologram_Loop_A | 242719942 |
 | 123 | LOW_SorcerousSundries_Aradin_Klank_KlankLoop_Start | 613122491 |
-| 124 | WYR_RefugeeCamp_DibbsDog_Feet1 |  |
-| 125 | LOW_BellyOfTheBeast_BeastmasterReward_RewardOut |  |
-| 126 | END_GameFinale_RaphaelCrownUpdate_PortalClose |  |
+| 124 | WYR_RefugeeCamp_DibbsDog_Feet1 | 104977861 |
+| 125 | LOW_BellyOfTheBeast_BeastmasterReward_RewardOut | 677920188 |
+| 126 | END_GameFinale_RaphaelCrownUpdate_PortalClose | 535220254 |
 | 127 | LOW_BonecloakApothecary_Cat01_ArmorFoley_UnMuteGameObject |  |
-| 128 | LOW_SharGrotto_ViconiaDefeated_OM_Shadowheart_AOM_OOM_ViconiaScream_B |  |
-| 129 | LOW_PhilgravesMansion_FatherCarrion_AbductionEnd |  |
-| 130 | LOW_BonecloakApothecary_Cat01_CatMeow_A |  |
-| 131 | LOW_PhilgravesMansion_DoorInteraction_Door_Loop |  |
-| 132 | END_BrainBattle_CombatOver_Nested_VlaakithLaezel_DaggerTwist |  |
-| 133 | WYR_Posthouse_GalesTressym_T |  |
-| 134 | END_GameFinale_MystraGaleConfrontation_GoodEnding_MystraSpellActivate |  |
-| 135 | LOW_SharGrotto_ConfrontViconia_OM_Shadowheart_AOM_OOM_CrowdStop |  |
-| 136 | WYR_Windmill_Mindflayer_MindMeld_LeadOut |  |
-| 137 | END_BrainBattle_CombatOver_Nested_VlaakithLaezel_DaggerWhoosh |  |
-| 138 | WYR_SharessCaress_HollyphantDetective_Elephant_Trumpet1 |  |
-| 139 | END_BrainBattle_CombatOver_Nested_VlaakithLaezel_DragonWhooshD |  |
-| 140 | WYR_Circus_Beast_02_Cloth_Foley_B |  |
-| 141 | WYR_RefugeeCamp_BarnPig_Voice_Pain | 964424777, 288182378, 202553035 |
-| 142 | WYR_RefugeeCamp_BarnPig_Voice_Combat_Dodge | 544981034, 331828773, 962462849, 753146611 |
-| 143 | LOW_Guildhall_BossFriol_OM_MinscJaheira_COM_CCM_OOM_OCM__Licking |  |
-| 144 | END_BrainBattle_GaleExplosion_FootGore | 809274088, 269309473, 246295618, 572612591, 775388750, 406297430 |
-| 145 | LOW_SharGrotto_ConfrontViconia_OM_Shadowheart_COM_B |  |
-| 146 | LOW_SorcerousSundries_Lorroakan_Miklaur_Crunch |  |
-| 147 | WYR_Posthouse_CourierDog_ScratchBark |  |
+| 128 | LOW_SharGrotto_ViconiaDefeated_OM_Shadowheart_AOM_OOM_ViconiaScream_B | 10123486 |
+| 129 | LOW_PhilgravesMansion_FatherCarrion_AbductionEnd | 682610407 |
+| 130 | LOW_BonecloakApothecary_Cat01_CatMeow_A | 1038763834 |
+| 131 | LOW_PhilgravesMansion_DoorInteraction_Door_Loop | 832255398 |
+| 132 | END_BrainBattle_CombatOver_Nested_VlaakithLaezel_DaggerTwist | 964368575 |
+| 133 | WYR_Posthouse_GalesTressym_T | 142482779 |
+| 134 | END_GameFinale_MystraGaleConfrontation_GoodEnding_MystraSpellActivate | 266037206 |
+| 135 | LOW_SharGrotto_ConfrontViconia_OM_Shadowheart_AOM_OOM_CrowdStop | 351452858 |
+| 136 | WYR_Windmill_Mindflayer_MindMeld_LeadOut | 685907066 |
+| 137 | END_BrainBattle_CombatOver_Nested_VlaakithLaezel_DaggerWhoosh | 507471075, 742145673 |
+| 138 | WYR_SharessCaress_HollyphantDetective_Elephant_Trumpet1 | 427434668 |
+| 139 | END_BrainBattle_CombatOver_Nested_VlaakithLaezel_DragonWhooshD | 490458202 |
+| 140 | WYR_Circus_Beast_02_Cloth_Foley_B | 196018666 |
+| 141 | WYR_RefugeeCamp_BarnPig_Voice_Pain | 202553035, 964424777, 288182378 |
+| 142 | WYR_RefugeeCamp_BarnPig_Voice_Combat_Dodge | 544981034, 753146611, 962462849, 331828773 |
+| 143 | LOW_Guildhall_BossFriol_OM_MinscJaheira_COM_CCM_OOM_OCM__Licking | 471446480 |
+| 144 | END_BrainBattle_GaleExplosion_FootGore | 246295618, 809274088, 406297430, 269309473, 775388750, 572612591 |
+| 145 | LOW_SharGrotto_ConfrontViconia_OM_Shadowheart_COM_B | 573992316 |
+| 146 | LOW_SorcerousSundries_Lorroakan_Miklaur_Crunch | 442034017 |
+| 147 | WYR_Posthouse_CourierDog_ScratchBark | 515572159 |
 | 148 | LOW_HouseOfHope_ROM_Incubus_IncubusFalls | 390956876 |
 | 149 | WYR_Circus_Beast_01_DisplacerBeast_Footstep_Double | 928535598, 612482370 |
-| 150 | LOW_SorcerousSundries_NightsongSmash_ArmourWalk_A |  |
-| 151 | LOW_Dammon_PutDown |  |
-| 152 | WYR_MerchantsHouse_ThugLeader_Confrontation_FoleyMove_I |  |
-| 153 | END_MorphicPool_GortashAttacked_Foley |  |
-| 154 | LOW_BhaalTemple_Orin_OrinTransformPlayerA |  |
-| 155 | IRN_IronThrone_MizoraAppears_DarkRise |  |
-| 156 | WYR_KillDirectorGortash_Ceremony_OM_Karlach_COM_CrowdLoopStop |  |
-| 157 | END_BrainBattle_CombatOver_Nested_VlaakithLaezel_DragonWhooshLanding |  |
-| 158 | LOW_FlorrickFightFallback_OM_Wyll_AOM_OOM_PolearmDraw | 63732877, 653575002, 840965438, 930519422 |
-| 159 | END_BrainBattle_GaleExplosion_KnifeStabB |  |
+| 150 | LOW_SorcerousSundries_NightsongSmash_ArmourWalk_A | 796785713 |
+| 151 | LOW_Dammon_PutDown | 948875995 |
+| 152 | WYR_MerchantsHouse_ThugLeader_Confrontation_FoleyMove_I | 1025595851 |
+| 153 | END_MorphicPool_GortashAttacked_Foley | 834243022 |
+| 154 | LOW_BhaalTemple_Orin_OrinTransformPlayerA | 415830210 |
+| 155 | IRN_IronThrone_MizoraAppears_DarkRise | 330415121 |
+| 156 | WYR_KillDirectorGortash_Ceremony_OM_Karlach_COM_CrowdLoopStop | 921452501 |
+| 157 | END_BrainBattle_CombatOver_Nested_VlaakithLaezel_DragonWhooshLanding | 429231909 |
+| 158 | LOW_FlorrickFightFallback_OM_Wyll_AOM_OOM_PolearmDraw | 930519422, 840965438, 653575002, 63732877 |
+| 159 | END_BrainBattle_GaleExplosion_KnifeStabB | 472032953 |
 | 160 | LOW_BhaalTemple_PostBattle_OrinVocal | 470044715, 550303965 |
-| 161 | END_BrainBattle_CombatOver_Nested_VlaakithLaezel_DragonWhooshA |  |
-| 162 | LOW_BaldursMouth_AutomatedPrinterDialog_Stamp | 801024021, 461583966, 869757926, 604161343, 695004384, 658641963 |
-| 163 | END_BrainBattle_CombatOver_Nested_VlaakithLaezel_DragonVoxLanding |  |
-| 164 | LOW_SorcerousSundries_AnimatedArmor_ArmourRattle | 454298022, 991842202, 324142223, 244341478, 840155472, 1069919419, 444848622, 1014680166 |
-| 165 | LOW_BonecloakApothecary_Cat01_PlayerFoley_A |  |
-| 166 | LOW_SorcerousSundries_CursedTomeKarsus_GaleOrb |  |
-| 167 | WYR_DaisyEmperorBalduran_ShipCreak_B |  |
-| 168 | END_BrainBattle_CombatOver_Nested_GithAreLeaving_MDragonB |  |
-| 169 | LOW_SorcerousSundries_Lorroakan_Rune |  |
-| 170 | WYR_Posthouse_GalesTressym_Q_Player |  |
-| 171 | SFX_LOW_SteelWatchFoundry_CrowdLoop_A |  |
-| 172 | LOW_Park_SWA_Rufie_Dog_Bark_C |  |
-| 173 | END_GatherYourAllies_GatheredAllies_DoorOpen |  |
-| 174 | END_GameFinale_DeathofKarlach_Karlach_Fire_Ignition_Static_B_Stereo |  |
-| 175 | WYR_OrinsImpersonation_OrinDyingAttacker_KnifeRemoveB |  |
-| 176 | LOW_CazadorsPalace_GuardTower_Rat_003_SwA_Squeak_B |  |
-| 177 | WYR_OrinsImpersonation_OrinJournalist_StingerA |  |
-| 178 | END_GameFinale_RaphaelCrownUpdate_TeleporOutSweet |  |
-| 179 | END_BrainBattle_CombatOver_Nested_GithAreLeaving_DragonFlapL |  |
-| 180 | END_GameFinale_DeathofKarlach_AMBStorm_Exit |  |
-| 181 | LOW_SorcerousSundries_RolanProjection_SorcerousSundries_Appear |  |
-| 182 | LOW_SharGrotto_MemoryMirror_VoiceStart01 |  |
-| 183 | END_BrainBattle_GaleExplosion_NautiloidByVox_A |  |
-| 184 | LOW_BhaalTemple_Orin_StabEyesB |  |
-| 185 | END_GameFinale_DeathofKarlach_Fire_VolumeDown |  |
-| 186 | LOW_Prison_Rat01_Ratsqueak | 861583274, 756117064, 581235478, 893117132, 725088226, 806117505, 541731163, 114204008, 769713837, 356753020 |
-| 187 | LOW_CazadorsPalace_Coffin_Tomb |  |
-| 188 | LOW_BhaalTemple_Orin_LickKnife |  |
-| 189 | IRN_IronThrone_MizoraAppears_WingFlap3 |  |
-| 190 | LOW_StormshoreTabernacle_MystraShrine_OM_Gale_AOM_OOM_teleportout |  |
-| 191 | LOW_HouseOfHope_HopeSpirit01_HopeSpellRiser |  |
-| 192 | LOW_BonecloakApothecary_Cat02_Cat_Voice_Rrr |  |
-| 193 | END_BrainBattle_CombatOver_Nested_VlaakithLaezel_DragonMountVoxA |  |
-| 194 | LOW_CountingHouse_HeadBanker_GoldPutAway |  |
-| 195 | WYR_VampireSpawns_OM_Astarion_COM_AstorianGrab |  |
-| 196 | WYR_DaisyEmperorBalduran_Sickness_Introspect |  |
-| 197 | END_BrainBattle_GaleExplosion_SpellBodyLoopStop |  |
-| 198 | END_BrainBattle_GaleExplosion_GaleFoleyE |  |
-| 199 | END_GameFinale_MystraGaleConfrontation__GaleAppears |  |
-| 200 | LOW_SteelWatchFoundry_SwitchBoard_Alarm |  |
+| 161 | END_BrainBattle_CombatOver_Nested_VlaakithLaezel_DragonWhooshA | 783260171 |
+| 162 | LOW_BaldursMouth_AutomatedPrinterDialog_Stamp | 801024021, 658641963, 604161343, 869757926, 461583966, 695004384 |
+| 163 | END_BrainBattle_CombatOver_Nested_VlaakithLaezel_DragonVoxLanding | 978019696 |
+| 164 | LOW_SorcerousSundries_AnimatedArmor_ArmourRattle | 454298022, 991842202, 1069919419, 244341478, 444848622, 1014680166, 324142223, 840155472 |
+| 165 | LOW_BonecloakApothecary_Cat01_PlayerFoley_A | 676039066 |
+| 166 | LOW_SorcerousSundries_CursedTomeKarsus_GaleOrb | 972990715 |
+| 167 | WYR_DaisyEmperorBalduran_ShipCreak_B | 479667915 |
+| 168 | END_BrainBattle_CombatOver_Nested_GithAreLeaving_MDragonB | 605955850 |
+| 169 | LOW_SorcerousSundries_Lorroakan_Rune | 166673537 |
+| 170 | WYR_Posthouse_GalesTressym_Q_Player | 954096856 |
+| 171 | SFX_LOW_SteelWatchFoundry_CrowdLoop_A | 890790422 |
+| 172 | LOW_Park_SWA_Rufie_Dog_Bark_C | 587183119 |
+| 173 | END_GatherYourAllies_GatheredAllies_DoorOpen | 790796364 |
+| 174 | END_GameFinale_DeathofKarlach_Karlach_Fire_Ignition_Static_B_Stereo | 407107610 |
+| 175 | WYR_OrinsImpersonation_OrinDyingAttacker_KnifeRemoveB | 238670589 |
+| 176 | LOW_CazadorsPalace_GuardTower_Rat_003_SwA_Squeak_B | 514378894 |
+| 177 | WYR_OrinsImpersonation_OrinJournalist_StingerA | 383524149 |
+| 178 | END_GameFinale_RaphaelCrownUpdate_TeleporOutSweet | 120921439 |
+| 179 | END_BrainBattle_CombatOver_Nested_GithAreLeaving_DragonFlapL | 496249199 |
+| 180 | END_GameFinale_DeathofKarlach_AMBStorm_Exit | 192741951 |
+| 181 | LOW_SorcerousSundries_RolanProjection_SorcerousSundries_Appear | 953738634 |
+| 182 | LOW_SharGrotto_MemoryMirror_VoiceStart01 | 523390492 |
+| 183 | END_BrainBattle_GaleExplosion_NautiloidByVox_A | 640491375 |
+| 184 | LOW_BhaalTemple_Orin_StabEyesB | 600053089 |
+| 185 | END_GameFinale_DeathofKarlach_Fire_VolumeDown | 158409114, 754475836, 957037792, 1005209486, 219389218, 340454877, 349078, 703393926, 737837340, 572313059, 160793053, 400788038, 239119917, 495628483, 872909131, 926261487, 520284519, 457127924, 14136019, 371599391 |
+| 186 | LOW_Prison_Rat01_Ratsqueak | 769713837, 806117505, 356753020, 893117132, 861583274, 541731163, 114204008, 756117064, 581235478, 725088226 |
+| 187 | LOW_CazadorsPalace_Coffin_Tomb | 166473365 |
+| 188 | LOW_BhaalTemple_Orin_LickKnife | 193583294 |
+| 189 | IRN_IronThrone_MizoraAppears_WingFlap3 | 598116180 |
+| 190 | LOW_StormshoreTabernacle_MystraShrine_OM_Gale_AOM_OOM_teleportout | 948803582 |
+| 191 | LOW_HouseOfHope_HopeSpirit01_HopeSpellRiser | 896776231 |
+| 192 | LOW_BonecloakApothecary_Cat02_Cat_Voice_Rrr | 378241628 |
+| 193 | END_BrainBattle_CombatOver_Nested_VlaakithLaezel_DragonMountVoxA | 652280807 |
+| 194 | LOW_CountingHouse_HeadBanker_GoldPutAway | 263625202 |
+| 195 | WYR_VampireSpawns_OM_Astarion_COM_AstorianGrab | 698250405 |
+| 196 | WYR_DaisyEmperorBalduran_Sickness_Introspect | 424894374 |
+| 197 | END_BrainBattle_GaleExplosion_SpellBodyLoopStop | 91258415, 755289020, 973075412, 376827801, 253867177, 1035378592, 859721011, 589928128, 47495257, 949927926 |
+| 198 | END_BrainBattle_GaleExplosion_GaleFoleyE | 323017183 |
+| 199 | END_GameFinale_MystraGaleConfrontation__GaleAppears | 545386743 |
+| 200 | LOW_SteelWatchFoundry_SwitchBoard_Alarm | 191611084 |
 | 201 | WYR_Windmill_Mindflayer_MindMeld_LoopStart | 621721177 |
-| 202 | LOW_FlorrickFight_OM_Wyll_AOM_OOM_ShieldDraw |  |
-| 203 | LOW_HouseOfGrief_MeetingViconia_OM_Shadowheart_COM_Footsteps_C | 590497908, 794569907, 348981785, 212125218, 249607686 |
-| 204 | LOW_HouseOfHope_RaphaelAppearance_OrthonTeleIn |  |
-| 205 | END_GameFinale_RaphaelCrownUpdate_TeleportInSweet |  |
-| 206 | LOW_SorcerousSundries_NightsongConclusion_FoleyArmour_H |  |
-| 207 | LOW_BonecloakApothecary_Cat03_Purr |  |
-| 208 | WYR_Posthouse_CrimeReaction_GalesTressym_Riaow_A |  |
-| 209 | LOW_SorcerousSundries_WaterElemental_Stop_Loop_A |  |
-| 210 | END_BrainBattle_GaleExplosion_CrownVFXLoop | 190647494, 473755160, 613449158, 585941768, 705225504, 14902398, 176610985, 240895717, 76076065 |
-| 211 | END_GameFinale_DeathofKarlach_FireSweetener05 |  |
-| 212 | WYR_Circus_Clown_PreShow_DogBite |  |
-| 213 | LOW_Park_SWA_Rufie_Dog_Bark_B |  |
-| 214 | WYR_RefugeeCamp_DibbsDog_Bark2 |  |
-| 215 | END_BrainBattle_CombatOver_Nested_VlaakithLaezel_DragonWingLanding |  |
+| 202 | LOW_FlorrickFight_OM_Wyll_AOM_OOM_ShieldDraw | 1014609859 |
+| 203 | LOW_HouseOfGrief_MeetingViconia_OM_Shadowheart_COM_Footsteps_C | 249607686, 794569907, 590497908, 348981785, 212125218 |
+| 204 | LOW_HouseOfHope_RaphaelAppearance_OrthonTeleIn | 853349591 |
+| 205 | END_GameFinale_RaphaelCrownUpdate_TeleportInSweet | 1041600040 |
+| 206 | LOW_SorcerousSundries_NightsongConclusion_FoleyArmour_H | 733865448 |
+| 207 | LOW_BonecloakApothecary_Cat03_Purr | 794597944 |
+| 208 | WYR_Posthouse_CrimeReaction_GalesTressym_Riaow_A | 628817255 |
+| 209 | LOW_SorcerousSundries_WaterElemental_Stop_Loop_A | 460564270 |
+| 210 | END_BrainBattle_GaleExplosion_CrownVFXLoop | 76076065, 473755160, 176610985, 550173085, 14902398, 240895717, 705225504, 190647494, 585941768, 613449158 |
+| 211 | END_GameFinale_DeathofKarlach_FireSweetener05 | 371599391 |
+| 212 | WYR_Circus_Clown_PreShow_DogBite | 622351053 |
+| 213 | LOW_Park_SWA_Rufie_Dog_Bark_B | 608876685 |
+| 214 | WYR_RefugeeCamp_DibbsDog_Bark2 | 101676465 |
+| 215 | END_BrainBattle_CombatOver_Nested_VlaakithLaezel_DragonWingLanding | 658262596 |
 | 216 | LOW_SorcerousSundries_NightsongSmash_MixOutro_MuteFootsteps |  |
-| 217 | WYR_GurCamp_Intro_OM_Astarion_COM_Fire_Start |  |
-| 218 | WYR_Circus_SculptorAssistant_Earth_Crack_A |  |
-| 219 | WYR_Circus_Beast_02_Meat |  |
-| 220 | END_GameFinale_DeathofKarlach_FeetOnDock01 |  |
-| 221 | END_BrainBattle_GaleExplosion_NautiloidByVox_B |  |
-| 222 | LOW_BhaalTemple_PostBattle_Slayer_FeetLight |  |
-| 223 | LOW_SerialKiller_Dolor_Soliloquy_Sturggle_Loop_Stop |  |
-| 224 | WYR_Circus_Beast_01_DisplacerBeast_Footstep_Land | 914588108, 281926457 |
-| 225 | LOW_SorcerousSundries_KlankCheckpoint_Voice_C |  |
-| 226 | WYR_Circus_LoveDryad_Waterfall01_Stop |  |
-| 227 | END_GameFinale_DeathofKarlach_FallOnDock01 |  |
-| 228 | END_LastStand_Soldiers_Run_02 |  |
-| 229 | END_BrainBattle_CombatOver_Nested_VlaakithLaezel_DragonFlapsFF |  |
-| 230 | END_BrainBattle_CombatOver_Nested_WhatNext_AstarionRun |  |
-| 231 | END_BrainBattle_CombatOver_Nested_AfterGithLeave_OrbLoop |  |
-| 232 | LOW_MurderTribunal_Sarevok_Trial_Summon_JaheiraKneel |  |
-| 233 | LOW_SorcerousSundries_NightsongSmash_KneeSmash |  |
-| 234 | LOW_BhaalTemple_Orin_SpellMovingSmokeB |  |
-| 235 | LOW_SorcerousSundries_RolanProjectionWarning_Stop_Hologram_Loop_A |  |
-| 236 | END_HighHallInterior_BrainStemBase_Enter |  |
-| 237 | END_GameFinale_DeathofKarlach_AMB_WaterLappingCreaks_Stop |  |
-| 238 | END_GameFinale_DeathofKarlach_Karlach_Fire_Ignition_Static_Sweetner_D_Mono |  |
-| 239 | LOW_SharGrotto_MemoryMirror_Loop01 |  |
-| 240 | LOW_BonecloakApothecary_Cat01_CatMeow_C |  |
-| 241 | LOW_SorcerousSundries_CursedTomeKarsus_GaleOrbOpen |  |
-| 242 | LOW_SharGrotto_MemoryMirror_Memory01 |  |
-| 243 | LOW_PhilgravesMansion_FatherCarrion_StaffStow | 517620920, 1012844378, 866427195, 726716038 |
-| 244 | WYR_DaisyEmperorBalduran_Ocean_B |  |
-| 245 | WYR_DaisyEmperorBalduran_WaterStream_B |  |
-| 246 | WYR_Posthouse_CrimeReaction_GalesTressym_Wings_Foley_B |  |
-| 247 | WYR_MerchantsHouse_ThugLeader_Confrontation_SkinPat_A |  |
-| 248 | WYR_Circus_SculptorAssistant_Stop_Earth_Loop_A_ |  |
-| 249 | WYR_MerchantsHouse_ThugLeader_Confrontation_WomanExhale_A |  |
-| 250 | WYR_KillDirectorGortash_NetherbrainMindmeld_HowlB |  |
-| 251 | LOW_FlorrickFightFallback_OM_Wyll_AOM_OOM_MetalPolearmStow | 40358311, 448216107, 1004954225, 28699778 |
-| 252 | WYR_RefugeeCamp_BarnPig_Voice_LOCO_Walk_F_Peace_01 | 1070939, 80987918, 660585905, 750184594 |
-| 253 | END_BrainBattle_CombatOver_Nested_Conclusion_GlyphB |  |
-| 254 | WYR_DaisyEmperorBalduran_Tadpole_Ambience_B |  |
-| 255 | LOW_CazadorsPalace_PreparationRoom_Astarion_MindResist_NEW |  |
-| 256 | LOW_CazadorsPalace_Coffin_CoffinClose |  |
-| 257 | WYR_Circus_Beast_02_Chomp_A |  |
-| 258 | LOW_SorcerousSundries_NightsongConclusion_FoleyArmour_L |  |
-| 259 | WYR_SentientAmulet_Zombie_GhostEntry01 |  |
-| 260 | LOW_HouseOfGrief_MeetingViconia_OM_Shadowheart_COM_Footsteps_A | 852260948, 355479008, 130833, 736007846, 517740742, 1026070839, 817355800, 676373855 |
-| 261 | WYR_Posthouse_Tara_OM_Gale_AOM_COM_OOM_B |  |
-| 262 | END_BrainBattle_GaleExplosion_GaleFoleyC |  |
-| 263 | END_BrainBattle_GaleExplosion_ShipDragonFly |  |
-| 264 | LOW_CazadorsPalace_Coffin_StaffStartUp |  |
-| 265 | END_Armoury_Door_Door_Unlock_A |  |
-| 266 | WYR_SentientAmulet_Zombie_GhostAppear01 |  |
-| 267 | LOW_HouseOfHope_ROM_Incubus_IncubusKissing_B |  |
-| 268 | WYR_Posthouse_GalesTressym_K |  |
-| 269 | WYR_MerchantsHouse_ThugLeader_Confrontation_FoleyMove_E |  |
-| 270 | WYR_VampireSpawns_OM_Astarion_COM_VampireBurn_LoopEnd |  |
-| 271 | LOW_PhilgravesMansion_FatherCarrion_StaffImpact |  |
-| 272 | LOW_BonecloakApothecary_Cat02_Cat_Voice_Hiss |  |
-| 273 | LOW_BlushingMermaid_DisguisedHag_Transformation |  |
-| 274 | LOW_VoloFate_Execution_Torch_Light_A |  |
-| 275 | END_BrainBattle_CombatOver_Nested_Conclusion_MF_Grab |  |
-| 276 | WYR_DaisyEmperorBalduran_BrainGroans_Single_A |  |
-| 277 | WYR_Circus_FortuneWheelWorker_WheelSpark_End |  |
-| 278 | LOW_BonecloakApothecary_Cat01_PlayerFoley_B |  |
-| 279 | LOW_BhaalTemple_PostBattleDarkUrge_Resistance_WitherFootsteps | 522365020, 254705614, 138145996, 25498451, 1313226, 393804574, 632775288 |
-| 280 | WYR_MerchantsHouse_ThugLeader_Confrontation_FoleyMove_C |  |
-| 281 | LOW_SorcerousSundries_Aradin_Klank_Voice_B |  |
+| 217 | WYR_GurCamp_Intro_OM_Astarion_COM_Fire_Start | 370090074 |
+| 218 | WYR_Circus_SculptorAssistant_Earth_Crack_A | 91801404 |
+| 219 | WYR_Circus_Beast_02_Meat | 724123441 |
+| 220 | END_GameFinale_DeathofKarlach_FeetOnDock01 | 72396695 |
+| 221 | END_BrainBattle_GaleExplosion_NautiloidByVox_B | 758416907 |
+| 222 | LOW_BhaalTemple_PostBattle_Slayer_FeetLight | 850594948 |
+| 223 | LOW_SerialKiller_Dolor_Soliloquy_Sturggle_Loop_Stop | 397312871 |
+| 224 | WYR_Circus_Beast_01_DisplacerBeast_Footstep_Land | 281926457, 914588108 |
+| 225 | LOW_SorcerousSundries_KlankCheckpoint_Voice_C | 814870910 |
+| 226 | WYR_Circus_LoveDryad_Waterfall01_Stop | 117308669 |
+| 227 | END_GameFinale_DeathofKarlach_FallOnDock01 | 513625980 |
+| 228 | END_LastStand_Soldiers_Run_02 | 1030183711 |
+| 229 | END_BrainBattle_CombatOver_Nested_VlaakithLaezel_DragonFlapsFF | 701870738 |
+| 230 | END_BrainBattle_CombatOver_Nested_WhatNext_AstarionRun | 726780720 |
+| 231 | END_BrainBattle_CombatOver_Nested_AfterGithLeave_OrbLoop | 214345563 |
+| 232 | LOW_MurderTribunal_Sarevok_Trial_Summon_JaheiraKneel | 721488689 |
+| 233 | LOW_SorcerousSundries_NightsongSmash_KneeSmash | 82010 |
+| 234 | LOW_BhaalTemple_Orin_SpellMovingSmokeB | 1038918872 |
+| 235 | LOW_SorcerousSundries_RolanProjectionWarning_Stop_Hologram_Loop_A | 510308638 |
+| 236 | END_HighHallInterior_BrainStemBase_Enter | 290132722 |
+| 237 | END_GameFinale_DeathofKarlach_AMB_WaterLappingCreaks_Stop | 1045522943 |
+| 238 | END_GameFinale_DeathofKarlach_Karlach_Fire_Ignition_Static_Sweetner_D_Mono | 239119917 |
+| 239 | LOW_SharGrotto_MemoryMirror_Loop01 | 910254137 |
+| 240 | LOW_BonecloakApothecary_Cat01_CatMeow_C | 633576758 |
+| 241 | LOW_SorcerousSundries_CursedTomeKarsus_GaleOrbOpen | 350513207 |
+| 242 | LOW_SharGrotto_MemoryMirror_Memory01 | 83860635 |
+| 243 | LOW_PhilgravesMansion_FatherCarrion_StaffStow | 726716038, 866427195, 517620920, 1012844378 |
+| 244 | WYR_DaisyEmperorBalduran_Ocean_B | 546653475 |
+| 245 | WYR_DaisyEmperorBalduran_WaterStream_B | 565076693 |
+| 246 | WYR_Posthouse_CrimeReaction_GalesTressym_Wings_Foley_B | 618500718 |
+| 247 | WYR_MerchantsHouse_ThugLeader_Confrontation_SkinPat_A | 992362604 |
+| 248 | WYR_Circus_SculptorAssistant_Stop_Earth_Loop_A_ | 964359937 |
+| 249 | WYR_MerchantsHouse_ThugLeader_Confrontation_WomanExhale_A | 85173549 |
+| 250 | WYR_KillDirectorGortash_NetherbrainMindmeld_HowlB | 198829019 |
+| 251 | LOW_FlorrickFightFallback_OM_Wyll_AOM_OOM_MetalPolearmStow | 40358311, 1004954225, 28699778, 448216107 |
+| 252 | WYR_RefugeeCamp_BarnPig_Voice_LOCO_Walk_F_Peace_01 | 660585905, 750184594, 80987918, 1070939 |
+| 253 | END_BrainBattle_CombatOver_Nested_Conclusion_GlyphB | 80817094 |
+| 254 | WYR_DaisyEmperorBalduran_Tadpole_Ambience_B | 961050084 |
+| 255 | LOW_CazadorsPalace_PreparationRoom_Astarion_MindResist_NEW | 394943001 |
+| 256 | LOW_CazadorsPalace_Coffin_CoffinClose | 547129974 |
+| 257 | WYR_Circus_Beast_02_Chomp_A | 148610546 |
+| 258 | LOW_SorcerousSundries_NightsongConclusion_FoleyArmour_L | 838600692 |
+| 259 | WYR_SentientAmulet_Zombie_GhostEntry01 | 195397363 |
+| 260 | LOW_HouseOfGrief_MeetingViconia_OM_Shadowheart_COM_Footsteps_A | 676373855, 736007846, 130833, 817355800, 355479008, 1026070839, 517740742, 852260948 |
+| 261 | WYR_Posthouse_Tara_OM_Gale_AOM_COM_OOM_B | 630369039 |
+| 262 | END_BrainBattle_GaleExplosion_GaleFoleyC | 413211877 |
+| 263 | END_BrainBattle_GaleExplosion_ShipDragonFly | 722811354 |
+| 264 | LOW_CazadorsPalace_Coffin_StaffStartUp | 887228703 |
+| 265 | END_Armoury_Door_Door_Unlock_A | 818399406 |
+| 266 | WYR_SentientAmulet_Zombie_GhostAppear01 | 250751778 |
+| 267 | LOW_HouseOfHope_ROM_Incubus_IncubusKissing_B | 772815885 |
+| 268 | WYR_Posthouse_GalesTressym_K | 43209938 |
+| 269 | WYR_MerchantsHouse_ThugLeader_Confrontation_FoleyMove_E | 1009540034 |
+| 270 | WYR_VampireSpawns_OM_Astarion_COM_VampireBurn_LoopEnd | 168676824 |
+| 271 | LOW_PhilgravesMansion_FatherCarrion_StaffImpact | 910120296 |
+| 272 | LOW_BonecloakApothecary_Cat02_Cat_Voice_Hiss | 210009439 |
+| 273 | LOW_BlushingMermaid_DisguisedHag_Transformation | 899746230 |
+| 274 | LOW_VoloFate_Execution_Torch_Light_A | 998854991 |
+| 275 | END_BrainBattle_CombatOver_Nested_Conclusion_MF_Grab | 1029975064 |
+| 276 | WYR_DaisyEmperorBalduran_BrainGroans_Single_A | 441478447 |
+| 277 | WYR_Circus_FortuneWheelWorker_WheelSpark_End | 459302690 |
+| 278 | LOW_BonecloakApothecary_Cat01_PlayerFoley_B | 693520724 |
+| 279 | LOW_BhaalTemple_PostBattleDarkUrge_Resistance_WitherFootsteps | 1313226, 632775288, 522365020, 393804574, 138145996, 254705614, 25498451 |
+| 280 | WYR_MerchantsHouse_ThugLeader_Confrontation_FoleyMove_C | 224215966 |
+| 281 | LOW_SorcerousSundries_Aradin_Klank_Voice_B | 839279974 |
 | 282 | LOW_SorcerousSundries_LorroakanProjection_Loop_Start | 242719942 |
-| 283 | LOW_BhaalTemple_PostBattle_Slayer_Body |  |
-| 284 | LOW_HouseOfHope_ROM_Incubus_IncubusGetsOnBedAndCrawls_A |  |
-| 285 | END_BrainBattle_CombatOver_Nested_VlaakithLaezel_DragonWhooshB |  |
-| 286 | LOW_SorcerousSundries_Aradin_Klank_KlankLoop_Stop |  |
-| 287 | LOW_BonecloakApothecary_Cat03_CatPetting |  |
-| 288 | LOW_CazadorsPalace_Cells_OM_Astarion_AOM_OOM_SebastianBangMetalBar |  |
-| 289 | WYR_Circus_FortuneWheelWorker_DjinniLoop_RND_LOOP_STOP |  |
-| 290 | WYR_VampireSpawns_OM_Astarion_COM_Teleport_Body_B |  |
-| 291 | LOW_SorcerousSundries_NightsongSmash_FoleyCloth_B |  |
-| 292 | LOW_JaheirasHouse_MessengerRat004_Squeak_A |  |
-| 293 | END_GameFinale_RaphaelCrownUpdate_PortalLoopStop |  |
-| 294 | LOW_CountingHouse_HeadBanker_GoldPullOut |  |
-| 295 | WYR_MerchantsHouse_ThugLeader_Confrontation_FoleyMove_D |  |
-| 296 | LOW_SteelWatchFoundry_DeadMansSwitchThreat_Crystal_Whoosh |  |
-| 297 | LOW_FlorrickFight_OM_Wyll_AOM_OOM_SwordDraw |  |
-| 298 | END_BrainBattle_CombatOver_Nested_VlaakithLaezel_DragonLaunchWings |  |
+| 283 | LOW_BhaalTemple_PostBattle_Slayer_Body | 964955464 |
+| 284 | LOW_HouseOfHope_ROM_Incubus_IncubusGetsOnBedAndCrawls_A | 183172898 |
+| 285 | END_BrainBattle_CombatOver_Nested_VlaakithLaezel_DragonWhooshB | 400648284 |
+| 286 | LOW_SorcerousSundries_Aradin_Klank_KlankLoop_Stop | 613122491 |
+| 287 | LOW_BonecloakApothecary_Cat03_CatPetting | 833085781 |
+| 288 | LOW_CazadorsPalace_Cells_OM_Astarion_AOM_OOM_SebastianBangMetalBar | 581145600 |
+| 289 | WYR_Circus_FortuneWheelWorker_DjinniLoop_RND_LOOP_STOP | 806280168, 473792506, 318474968, 422189005 |
+| 290 | WYR_VampireSpawns_OM_Astarion_COM_Teleport_Body_B | 63588876 |
+| 291 | LOW_SorcerousSundries_NightsongSmash_FoleyCloth_B | 136614914 |
+| 292 | LOW_JaheirasHouse_MessengerRat004_Squeak_A | 821275071 |
+| 293 | END_GameFinale_RaphaelCrownUpdate_PortalLoopStop | 514032763 |
+| 294 | LOW_CountingHouse_HeadBanker_GoldPullOut | 588647465 |
+| 295 | WYR_MerchantsHouse_ThugLeader_Confrontation_FoleyMove_D | 508359368 |
+| 296 | LOW_SteelWatchFoundry_DeadMansSwitchThreat_Crystal_Whoosh | 739722042 |
+| 297 | LOW_FlorrickFight_OM_Wyll_AOM_OOM_SwordDraw | 333976826 |
+| 298 | END_BrainBattle_CombatOver_Nested_VlaakithLaezel_DragonLaunchWings | 1059943651 |
 | 299 | WYR_RefugeeCamp_BarnPig_Voice_Death | 488046092, 931422795, 409718901 |
-| 300 | LOW_BonecloakApothecary_Cat01_CatMeow_E |  |
-| 301 | END_GatherYourAllies_GatheredAllies_DoorClose |  |
-| 302 | WYR_Circus_Clown_PreShow_Companions_DogBarks_A |  |
-| 303 | LOW_FlorrickFightFallback_OM_Wyll_WeaponIn_B |  |
-| 304 | END_IllithidOptions_RaphaelLastChance_Writing |  |
-| 305 | WYR_OrinsImpersonation_OrinJournalist_HeadTilt |  |
-| 306 | WYR_Posthouse_CrimeReaction_GalesTressym_Wings_Foley_A |  |
-| 307 | WYR_KillDirectorGortash_GortashInOffice_GiantKnight1 |  |
-| 308 | WYR_RefugeeCamp_DibbsDog_Feet6 |  |
-| 309 | WYR_DaisyEmperorBalduran_MountainAmbience |  |
-| 310 | LOW_BonecloakApothecary_Cat03_Meow_C |  |
-| 311 | LOW_CazadorsPalace_Coffin_DaggerStab |  |
-| 312 | WYR_Circus_Beast_01_DisplacerBeast_Grr_02 |  |
-| 313 | LOW_HouseOfHope_HopeSpirit01_HopeSpellImpact |  |
-| 314 | LOW_StormshoreTabernacle_GenericShrine_LightBeamLoopStart |  |
-| 315 | LOW_BonecloakApothecary_Cat03_Meow_B |  |
-| 316 | LOW_CazadorsPalace_PreparationRoom_Astarion_Chained |  |
-| 317 | WYR_GurCamp_Intro_NoAstarion_Ceremonial_Pyre_Loop_A_Stop |  |
-| 318 | LOW_SharGrotto_MemoryMirror_Memory08 |  |
-| 319 | LOW_BhaalTemple_MainDoor_EndFlash02 |  |
-| 320 | LOW_Guildhall_BossFriol_OM_MinscJaheira_COM_CCM_OOM_OCM_HamsterBooShoulderClimb_A |  |
-| 321 | WYR_Posthouse_GalesTressym_E |  |
-| 322 | LOW_SteelWatchFoundry_DeadMansSwitchThreat_Collar_Loop_Stop |  |
-| 323 | WYR_Circus_Clown_PreShow_Companions_CrowdCheer |  |
-| 324 | LOW_SorcerousSundries_FireElemental_Loop | 11358044, 1067417869, 284528470 |
-| 325 | LOW_SorcerousSundries_Klank_H |  |
-| 326 | LOW_SerialKiller_SwA_RatWitness_Ratsqueak_A |  |
-| 327 | LOW_Guildhall_BossFriol_OM_MinscJaheira_COM_CCM_OOM_OCM_HamsterBooShoulderNoises_A |  |
-| 328 | LOW_SteelWatchFoundry_DeadMansSwitchThreat_CrystalActivated_Loop_Stop |  |
-| 329 | LOW_HagSurvivors_FirstMeeting_Adrielle_Kleidunn_Jatlo_VoodooDollAppear |  |
-| 330 | IRN_IronThrone_MizoraAppears_WingFlap2 |  |
-| 331 | LOW_BhaalTemple_Orin_SpellSummonCircle |  |
-| 332 | LOW_SorcerousSundries_Klank_I |  |
-| 333 | WYR_RefugeeCamp_BarnPig_Voice_Combat_Stow | 49562514, 793130943, 920969975, 698194595 |
-| 334 | LOW_HouseOfHope_TreasureBlocker_ForceField_Loop_Start |  |
-| 335 | END_BrainBattle_CombatOver_Nested_VlaakithLaezel_DragonLandB |  |
-| 336 | LOW_SharGrotto_MemoryMirror_Air_Loop_Start |  |
-| 337 | LOW_SorcerousSundries_Aradin_Klank_Armor_D |  |
-| 338 | END_GameFinale_DeathofKarlach_Karlach_Fire_Explosion_Mono |  |
-| 339 | WYR_OrinsImpersonation_OrinJournalist_BookDrop |  |
-| 340 | LOW_SorcerousSundries_Lorroakan_Lorroakan_Left_Hand |  |
-| 341 | LOW_SorcerousSundries_NightsongConclusion_FoleyArmour_I |  |
-| 342 | END_GameFinale_DeathofKarlach_Fire_Loop_Stereo_Stop |  |
-| 343 | LOW_Elfsong_HarvardWilloughby_ApplauseBig |  |
-| 344 | WYR_Posthouse_GalesTressym_O_Pocket |  |
-| 345 | WYR_South_Primary_Steelwatcher_B |  |
-| 346 | WYR_VampireSpawns_OM_Astarion_COM_Teleport_Lowend_StereoB |  |
-| 347 | LOW_HouseOfHope_HopeSpirit01_HopeDisappears |  |
-| 348 | WYR_DaisyEmperorBalduran_CinematicBursts |  |
-| 349 | LOW_FlorrickFight_OM_Wyll_AOM_OOM_PolearmStow |  |
-| 350 | LOW_PhilgravesMansion_FatherCarrion_Calling_Loop |  |
-| 351 | LOW_CazadorsPalace_PreparationRoom_Ritualist_SpellCast_LeftHand |  |
-| 352 | LOW_SorcerousSundries_NightsongSmash_GetUp |  |
-| 353 | LOW_BaldursMouth_AutomatedPrinterDialog_Printer_Stop_C |  |
-| 354 | END_GameFinale_RaphaelCrownUpdate_PortalLoop |  |
-| 355 | WYR_KillDirectorGortash_GortashInOffice_Netherstone2 |  |
-| 356 | WYR_Posthouse_GalesTressym_J |  |
-| 357 | LOW_FlorrickFight_DialogHook_B |  |
-| 358 | LOW_CazadorsPalace_GuardTower_Rat_004_SwA_Squeak_A |  |
-| 359 | WYR_MeetingYenna_Cat__Rrrriow |  |
-| 360 | WYR_KillDirectorGortash_Ceremony_WatcherStep |  |
-| 361 | WYR_AnsurGhost_HelmetPickup_EmperorAppear |  |
-| 362 | WYR_Circus_Beast_02_Fullmix_A |  |
-| 363 | END_GameFinale_DeathofKarlach_Fire_VolumeUp |  |
-| 364 | LOW_CazadorsPalace_Cells_OM_Astarion_COM_MetalScrapeA |  |
-| 365 | WYR_MeetingMizora_MizoraLeave |  |
-| 366 | LOW_SorcerousSundries_WaterElemental_Loop_A |  |
-| 367 | LOW_SorcerousSundries_KlankCheckpoint_Voice_B |  |
-| 368 | END_GameFinale_MystraGaleConfrontation_BadEnding_MystraSpellActivate |  |
-| 369 | END_GameFinale_DeathofKarlach_Karlach_Fire_Ignition_Static_Sweetner_D_Stereo |  |
-| 370 | LOW_CazadorsPalace_GuardTower_Rat_001_SwA_Squeak_A |  |
-| 371 | LOW_CazadorsPalace_Ballroom_MainDoor_Ring |  |
-| 372 | LOW_CazadorsPalace_GuardTower_Rat_003_SwA_Squeak_C |  |
-| 373 | LOW_SteelWatchFoundry_DeadMansSwitchThreat_Crystal_Loop |  |
-| 374 | LOW_CazadorsPalace_GuardTower_Rat_002_SwA_Squeak_A |  |
-| 375 | LOW_SorcerousSundries_Lorroakan_Lorroakan_Right_Hand |  |
-| 376 | WYR_VampireSpawns_NoAstarion_GlowHands_A |  |
-| 377 | WYR_RefugeeCamp_DibbsDog_Feet3 |  |
-| 378 | LOW_CazadorsPalace_Cells_OM_Astarion_COM_Foley |  |
-| 379 | WYR_MeetingMizora_OM_Wyll_COM_AOM_OOM_MizouraLeave |  |
-| 380 | LOW_BonecloakApothecary_Cat03_Meoww |  |
-| 381 | WYR_Posthouse_GalesTressym_N |  |
-| 382 | LOW_SorcerousSundries_KlankCheckpoint_Armor_C |  |
-| 383 | WYR_Circus_Clown_PreShow_Companions_KidClaps |  |
-| 384 | END_HighHallInterior_Nautiloid_DragonA |  |
-| 385 | WYR_VampireSpawns_NoAstarion_RefTrack |  |
-| 386 | WYR_AnsurGhost_HelmetPickup_OutroRoar |  |
-| 387 | WYR_RefugeeCamp_DibbsDog_Sniff2 |  |
-| 388 | WYR_Posthouse_CrimeReaction_GalesTressym_Hiss_B |  |
-| 389 | WYR_KillDirectorGortash_GortashInOffice_GiantKnight2 |  |
-| 390 | WYR_MerchantsHouse_ThugLeader_Confrontation_SkinPat_B |  |
-| 391 | LOW_Guildhall_BossFriol_OM_MinscJaheira_COM_CCM_OOM_OCM_CrackingKnuckles |  |
-| 392 | END_GameFinale_DeathofKarlach_AMBStorm |  |
-| 393 | WYR_DaisyEmperorBalduran_Tadpole_Squeek |  |
-| 394 | LOW_SorcerousSundries_NightsongSmash_LorGasps |  |
-| 395 | LOW_HouseOfGrief_MeetingViconia_OM_Shadowheart_COM_ShadowheartSittingDown_A |  |
-| 396 | WYR_KillDirectorGortash_GortashInOffice_GiantKnight3 |  |
-| 397 | WYR_Posthouse_GalesTressym_X |  |
-| 398 | WYR_SentientAmulet_AfterCombat_Fade_A |  |
-| 399 | LOW_SerialKiller_Dolor_Soliloquy_DeathONOS |  |
-| 400 | LOW_StormshoreTabernacle_MystraShrine_OM_Gale_AOM_OOM_MystraLoopStop |  |
-| 401 | WYR_KillDirectorGortash_Ceremony_WatcherStomp |  |
-| 402 | WYR_Circus_LoveDryad_WaterFall02_Stop |  |
-| 403 | LOW_Guildhall_Roah_OM_Minsc_COM_OOM_HamsterBooSqueakInsideArmour_A |  |
-| 404 | END_BrainBattle_CombatOver_Nested_VlaakithLaezel_DaggerStab |  |
-| 405 | WYR_Posthouse_CapturedDog_01_Bark_A |  |
-| 406 | END_BrainBattle_CombatOver_Nested_Conclusion_CoolBladeFallA |  |
-| 407 | LOW_HagSurvivors_FirstMeeting_Adrielle_Kleidunn_Jatlo_SwordDraw |  |
-| 408 | LOW_BlushingMermaid_HagVomitsOutDeadVanra_Vomit |  |
-| 409 | END_BrainBattle_CombatOver_Nested_Conclusion_RunBurn |  |
-| 410 | LOW_FlorrickFight_DialogHook_A |  |
-| 411 | WYR_Posthouse_Pigeon_WingsFlap_Single |  |
-| 412 | WYR_Circus_Beast_01_DisplacerBeast_Roar_Short |  |
-| 413 | WYR_Circus_Clown_PreShow_KidClaps |  |
-| 414 | LOW_BaldursMouth_AutomatedPrinterDialog_Printer_A |  |
-| 415 | LOW_SharGrotto_ViconiaDefeated_OM_Shadowheart_COM_Stab_B |  |
+| 300 | LOW_BonecloakApothecary_Cat01_CatMeow_E | 848623010 |
+| 301 | END_GatherYourAllies_GatheredAllies_DoorClose | 529137433 |
+| 302 | WYR_Circus_Clown_PreShow_Companions_DogBarks_A | 907652046 |
+| 303 | LOW_FlorrickFightFallback_OM_Wyll_WeaponIn_B | 1032394631 |
+| 304 | END_IllithidOptions_RaphaelLastChance_Writing | 960774157 |
+| 305 | WYR_OrinsImpersonation_OrinJournalist_HeadTilt | 167451001 |
+| 306 | WYR_Posthouse_CrimeReaction_GalesTressym_Wings_Foley_A | 785624148 |
+| 307 | WYR_KillDirectorGortash_GortashInOffice_GiantKnight1 | 381392636 |
+| 308 | WYR_RefugeeCamp_DibbsDog_Feet6 | 432882596 |
+| 309 | WYR_DaisyEmperorBalduran_MountainAmbience | 985079644 |
+| 310 | LOW_BonecloakApothecary_Cat03_Meow_C | 96053934 |
+| 311 | LOW_CazadorsPalace_Coffin_DaggerStab | 945483087 |
+| 312 | WYR_Circus_Beast_01_DisplacerBeast_Grr_02 | 441288310 |
+| 313 | LOW_HouseOfHope_HopeSpirit01_HopeSpellImpact | 644611096 |
+| 314 | LOW_StormshoreTabernacle_GenericShrine_LightBeamLoopStart | 789951533 |
+| 315 | LOW_BonecloakApothecary_Cat03_Meow_B | 452833878 |
+| 316 | LOW_CazadorsPalace_PreparationRoom_Astarion_Chained | 798056697 |
+| 317 | WYR_GurCamp_Intro_NoAstarion_Ceremonial_Pyre_Loop_A_Stop | 538580534 |
+| 318 | LOW_SharGrotto_MemoryMirror_Memory08 | 42056398 |
+| 319 | LOW_BhaalTemple_MainDoor_EndFlash02 | 128724171 |
+| 320 | LOW_Guildhall_BossFriol_OM_MinscJaheira_COM_CCM_OOM_OCM_HamsterBooShoulderClimb_A | 188548893 |
+| 321 | WYR_Posthouse_GalesTressym_E | 733258011 |
+| 322 | LOW_SteelWatchFoundry_DeadMansSwitchThreat_Collar_Loop_Stop | 834644947 |
+| 323 | WYR_Circus_Clown_PreShow_Companions_CrowdCheer | 393177532 |
+| 324 | LOW_SorcerousSundries_FireElemental_Loop | 1067417869, 284528470, 11358044 |
+| 325 | LOW_SorcerousSundries_Klank_H | 889617339 |
+| 326 | LOW_SerialKiller_SwA_RatWitness_Ratsqueak_A | 287283578 |
+| 327 | LOW_Guildhall_BossFriol_OM_MinscJaheira_COM_CCM_OOM_OCM_HamsterBooShoulderNoises_A | 769656811 |
+| 328 | LOW_SteelWatchFoundry_DeadMansSwitchThreat_CrystalActivated_Loop_Stop | 21109414 |
+| 329 | LOW_HagSurvivors_FirstMeeting_Adrielle_Kleidunn_Jatlo_VoodooDollAppear | 417197750 |
+| 330 | IRN_IronThrone_MizoraAppears_WingFlap2 | 461392544 |
+| 331 | LOW_BhaalTemple_Orin_SpellSummonCircle | 510369029 |
+| 332 | LOW_SorcerousSundries_Klank_I | 531265408 |
+| 333 | WYR_RefugeeCamp_BarnPig_Voice_Combat_Stow | 920969975, 49562514, 793130943, 698194595 |
+| 334 | LOW_HouseOfHope_TreasureBlocker_ForceField_Loop_Start | 884443052 |
+| 335 | END_BrainBattle_CombatOver_Nested_VlaakithLaezel_DragonLandB | 148819747 |
+| 336 | LOW_SharGrotto_MemoryMirror_Air_Loop_Start | 984006588 |
+| 337 | LOW_SorcerousSundries_Aradin_Klank_Armor_D | 1007577134 |
+| 338 | END_GameFinale_DeathofKarlach_Karlach_Fire_Explosion_Mono | 1022434054 |
+| 339 | WYR_OrinsImpersonation_OrinJournalist_BookDrop | 678099778 |
+| 340 | LOW_SorcerousSundries_Lorroakan_Lorroakan_Left_Hand | 966183888 |
+| 341 | LOW_SorcerousSundries_NightsongConclusion_FoleyArmour_I | 418288205 |
+| 342 | END_GameFinale_DeathofKarlach_Fire_Loop_Stereo_Stop | 386949588 |
+| 343 | LOW_Elfsong_HarvardWilloughby_ApplauseBig | 917147962 |
+| 344 | WYR_Posthouse_GalesTressym_O_Pocket | 788002875 |
+| 345 | WYR_South_Primary_Steelwatcher_B | 835011331 |
+| 346 | WYR_VampireSpawns_OM_Astarion_COM_Teleport_Lowend_StereoB | 884492176 |
+| 347 | LOW_HouseOfHope_HopeSpirit01_HopeDisappears | 324745235 |
+| 348 | WYR_DaisyEmperorBalduran_CinematicBursts | 267611345 |
+| 349 | LOW_FlorrickFight_OM_Wyll_AOM_OOM_PolearmStow | 1017642972 |
+| 350 | LOW_PhilgravesMansion_FatherCarrion_Calling_Loop | 548652937 |
+| 351 | LOW_CazadorsPalace_PreparationRoom_Ritualist_SpellCast_LeftHand | 855743309 |
+| 352 | LOW_SorcerousSundries_NightsongSmash_GetUp | 347473770 |
+| 353 | LOW_BaldursMouth_AutomatedPrinterDialog_Printer_Stop_C | 549228489 |
+| 354 | END_GameFinale_RaphaelCrownUpdate_PortalLoop | 514032763 |
+| 355 | WYR_KillDirectorGortash_GortashInOffice_Netherstone2 | 711505930 |
+| 356 | WYR_Posthouse_GalesTressym_J | 1017770137 |
+| 357 | LOW_FlorrickFight_DialogHook_B | 83233103 |
+| 358 | LOW_CazadorsPalace_GuardTower_Rat_004_SwA_Squeak_A | 578054367 |
+| 359 | WYR_MeetingYenna_Cat__Rrrriow | 666564560 |
+| 360 | WYR_KillDirectorGortash_Ceremony_WatcherStep | 280397226 |
+| 361 | WYR_AnsurGhost_HelmetPickup_EmperorAppear | 296816578 |
+| 362 | WYR_Circus_Beast_02_Fullmix_A | 582524109 |
+| 363 | END_GameFinale_DeathofKarlach_Fire_VolumeUp | 158409114, 754475836, 957037792, 1005209486, 219389218, 340454877, 349078, 703393926, 737837340, 572313059, 160793053, 400788038, 239119917, 495628483, 872909131, 926261487, 520284519, 457127924, 14136019, 371599391 |
+| 364 | LOW_CazadorsPalace_Cells_OM_Astarion_COM_MetalScrapeA | 561824054 |
+| 365 | WYR_MeetingMizora_MizoraLeave | 603198764 |
+| 366 | LOW_SorcerousSundries_WaterElemental_Loop_A | 460564270 |
+| 367 | LOW_SorcerousSundries_KlankCheckpoint_Voice_B | 10878001 |
+| 368 | END_GameFinale_MystraGaleConfrontation_BadEnding_MystraSpellActivate | 585993540 |
+| 369 | END_GameFinale_DeathofKarlach_Karlach_Fire_Ignition_Static_Sweetner_D_Stereo | 115069571 |
+| 370 | LOW_CazadorsPalace_GuardTower_Rat_001_SwA_Squeak_A | 154446758 |
+| 371 | LOW_CazadorsPalace_Ballroom_MainDoor_Ring | 497257820 |
+| 372 | LOW_CazadorsPalace_GuardTower_Rat_003_SwA_Squeak_C | 24434973 |
+| 373 | LOW_SteelWatchFoundry_DeadMansSwitchThreat_Crystal_Loop | 539446377 |
+| 374 | LOW_CazadorsPalace_GuardTower_Rat_002_SwA_Squeak_A | 451272702 |
+| 375 | LOW_SorcerousSundries_Lorroakan_Lorroakan_Right_Hand | 1003786491 |
+| 376 | WYR_VampireSpawns_NoAstarion_GlowHands_A | 705928840 |
+| 377 | WYR_RefugeeCamp_DibbsDog_Feet3 | 575628141 |
+| 378 | LOW_CazadorsPalace_Cells_OM_Astarion_COM_Foley | 444762886 |
+| 379 | WYR_MeetingMizora_OM_Wyll_COM_AOM_OOM_MizouraLeave | 87146494 |
+| 380 | LOW_BonecloakApothecary_Cat03_Meoww | 292529991 |
+| 381 | WYR_Posthouse_GalesTressym_N | 491446753 |
+| 382 | LOW_SorcerousSundries_KlankCheckpoint_Armor_C | 290699608 |
+| 383 | WYR_Circus_Clown_PreShow_Companions_KidClaps | 958923121 |
+| 384 | END_HighHallInterior_Nautiloid_DragonA | 429726450 |
+| 385 | WYR_VampireSpawns_NoAstarion_RefTrack | 1061661185 |
+| 386 | WYR_AnsurGhost_HelmetPickup_OutroRoar | 242217591 |
+| 387 | WYR_RefugeeCamp_DibbsDog_Sniff2 | 454710368 |
+| 388 | WYR_Posthouse_CrimeReaction_GalesTressym_Hiss_B | 137041197 |
+| 389 | WYR_KillDirectorGortash_GortashInOffice_GiantKnight2 | 1021672864 |
+| 390 | WYR_MerchantsHouse_ThugLeader_Confrontation_SkinPat_B | 170793440 |
+| 391 | LOW_Guildhall_BossFriol_OM_MinscJaheira_COM_CCM_OOM_OCM_CrackingKnuckles | 861817086 |
+| 392 | END_GameFinale_DeathofKarlach_AMBStorm | 192741951 |
+| 393 | WYR_DaisyEmperorBalduran_Tadpole_Squeek | 45528344 |
+| 394 | LOW_SorcerousSundries_NightsongSmash_LorGasps | 20497315 |
+| 395 | LOW_HouseOfGrief_MeetingViconia_OM_Shadowheart_COM_ShadowheartSittingDown_A | 521075381 |
+| 396 | WYR_KillDirectorGortash_GortashInOffice_GiantKnight3 | 1008813464 |
+| 397 | WYR_Posthouse_GalesTressym_X | 93223974 |
+| 398 | WYR_SentientAmulet_AfterCombat_Fade_A | 384671033 |
+| 399 | LOW_SerialKiller_Dolor_Soliloquy_DeathONOS | 930419783 |
+| 400 | LOW_StormshoreTabernacle_MystraShrine_OM_Gale_AOM_OOM_MystraLoopStop | 526902020 |
+| 401 | WYR_KillDirectorGortash_Ceremony_WatcherStomp | 673835426 |
+| 402 | WYR_Circus_LoveDryad_WaterFall02_Stop | 843232503 |
+| 403 | LOW_Guildhall_Roah_OM_Minsc_COM_OOM_HamsterBooSqueakInsideArmour_A | 455043323 |
+| 404 | END_BrainBattle_CombatOver_Nested_VlaakithLaezel_DaggerStab | 1068067987 |
+| 405 | WYR_Posthouse_CapturedDog_01_Bark_A | 380919496 |
+| 406 | END_BrainBattle_CombatOver_Nested_Conclusion_CoolBladeFallA | 994506654 |
+| 407 | LOW_HagSurvivors_FirstMeeting_Adrielle_Kleidunn_Jatlo_SwordDraw | 45951227 |
+| 408 | LOW_BlushingMermaid_HagVomitsOutDeadVanra_Vomit | 39330452 |
+| 409 | END_BrainBattle_CombatOver_Nested_Conclusion_RunBurn | 450209288 |
+| 410 | LOW_FlorrickFight_DialogHook_A | 165335644 |
+| 411 | WYR_Posthouse_Pigeon_WingsFlap_Single | 336354435 |
+| 412 | WYR_Circus_Beast_01_DisplacerBeast_Roar_Short | 1069921261 |
+| 413 | WYR_Circus_Clown_PreShow_KidClaps | 949962685 |
+| 414 | LOW_BaldursMouth_AutomatedPrinterDialog_Printer_A | 437591111 |
+| 415 | LOW_SharGrotto_ViconiaDefeated_OM_Shadowheart_COM_Stab_B | 621375742 |
 | 416 | LOW_BhaalTemple_PostBattle_Slayer_Feet | 687702444, 138426942, 462076447 |
 | 417 | UI_Gameplay_Coin_Removed_Unmute |  |
-| 418 | END_BrainBattle_CombatOver_Nested_GithAreLeaving_Portals |  |
-| 419 | END_BrainBattle_CombatOver_Nested_AfterGithLeave_OrbLoopStop |  |
-| 420 | LOW_PhilgravesMansion_FatherCarrion_StaffSlam_B |  |
-| 421 | END_LastStand_Soldiers_Bodyfall_F |  |
-| 422 | END_BrainBattle_CombatOver_Nested_VlaakithLaezel_DragonLaunchWhoosh |  |
-| 423 | WYR_OrinsImpersonation_OrinDyingAttacker_Rummage |  |
-| 424 | END_HighHallInterior_BrainStemBase_BrainGroans_A |  |
-| 425 | END_Armoury_Door_Door_Open_A |  |
-| 426 | END_IllithidOptions_RaphaelLastChance_Contract |  |
-| 427 | LOW_HagSurvivors_FirstMeeting_Adrielle_Kleidunn_Jatlo_DollTurn_A |  |
-| 428 | END_GameFinale_DeathofKarlach_FireExplode01 |  |
-| 429 | LOW_BhaalTemple_PostBattle_Blade_Wipe |  |
-| 430 | WYR_VampireSpawns_OM_Astarion_COM_VampireBurn_End |  |
-| 431 | WYR_Circus_Beast_01_CageHit |  |
-| 432 | LOW_BlushingMermaid_HagVomitsOutDeadVanra_HagFall |  |
-| 433 | LOW_Guildhall_BossFriol_OM_MinscJaheira_COM_CCM_OOM_OCM_HamsterBooScratching_A |  |
-| 434 | WYR_KillDirectorGortash_Ceremony_CrowdLoopStop |  |
-| 435 | LOW_SerialKiller_Dolor_Soliloquy_FigaroStruggle | 638752161, 113351968, 447531933, 932223156, 193597193 |
-| 436 | LOW_PhilgravesMansion_DoorInteraction_DoorFail |  |
-| 437 | LOW_HagSurvivors_FirstMeeting_Adrielle_Kleidunn_Jatlo_DollTurn_B |  |
-| 438 | LOW_SteelWatchFoundry_AlarmDoor_Alarm |  |
-| 439 | LOW_SorcerousSundries_Lorroakan_Wand |  |
-| 440 | LOW_JaheirasHouse_MessengerRat003_Squeak_A |  |
-| 441 | WYR_RefugeeCamp_DibbsDog_Sniff1 |  |
-| 442 | LOW_SharGrotto_ConfrontViconia_OM_Shadowheart_COM_A |  |
-| 443 | END_BrainBattle_CombatOver_Nested_Conclusion_Drop_C |  |
-| 444 | END_GameFinale_MystraGaleConfrontation_BadEnding_Stereo_SpellBuildUp_B |  |
-| 445 | LOW_HouseOfHope_HopeSpirit01_JailorFootsteps |  |
-| 446 | LOW_Elfsong_HarvardWilloughby_Laugh_B |  |
-| 447 | LOW_HouseOfHope_ROM_Incubus_IncubusKissing_A |  |
-| 448 | END_BrainBattle_CombatOver_Nested_Conclusion_DUStabA |  |
-| 449 | LOW_BhaalTemple_Orin_HeadMoveBloodB |  |
+| 418 | END_BrainBattle_CombatOver_Nested_GithAreLeaving_Portals | 708616432 |
+| 419 | END_BrainBattle_CombatOver_Nested_AfterGithLeave_OrbLoopStop | 214345563 |
+| 420 | LOW_PhilgravesMansion_FatherCarrion_StaffSlam_B | 45354325 |
+| 421 | END_LastStand_Soldiers_Bodyfall_F | 680901104 |
+| 422 | END_BrainBattle_CombatOver_Nested_VlaakithLaezel_DragonLaunchWhoosh | 1016504202 |
+| 423 | WYR_OrinsImpersonation_OrinDyingAttacker_Rummage | 1073470781 |
+| 424 | END_HighHallInterior_BrainStemBase_BrainGroans_A | 1029820981 |
+| 425 | END_Armoury_Door_Door_Open_A | 828706089 |
+| 426 | END_IllithidOptions_RaphaelLastChance_Contract | 235984377 |
+| 427 | LOW_HagSurvivors_FirstMeeting_Adrielle_Kleidunn_Jatlo_DollTurn_A | 778440507 |
+| 428 | END_GameFinale_DeathofKarlach_FireExplode01 | 266260693 |
+| 429 | LOW_BhaalTemple_PostBattle_Blade_Wipe | 96397870 |
+| 430 | WYR_VampireSpawns_OM_Astarion_COM_VampireBurn_End | 168676824, 643678256 |
+| 431 | WYR_Circus_Beast_01_CageHit | 760541967 |
+| 432 | LOW_BlushingMermaid_HagVomitsOutDeadVanra_HagFall | 750706387 |
+| 433 | LOW_Guildhall_BossFriol_OM_MinscJaheira_COM_CCM_OOM_OCM_HamsterBooScratching_A | 490027826 |
+| 434 | WYR_KillDirectorGortash_Ceremony_CrowdLoopStop | 921452501 |
+| 435 | LOW_SerialKiller_Dolor_Soliloquy_FigaroStruggle | 932223156, 638752161, 193597193, 113351968, 447531933 |
+| 436 | LOW_PhilgravesMansion_DoorInteraction_DoorFail | 1011575040 |
+| 437 | LOW_HagSurvivors_FirstMeeting_Adrielle_Kleidunn_Jatlo_DollTurn_B | 204879614 |
+| 438 | LOW_SteelWatchFoundry_AlarmDoor_Alarm | 470163288 |
+| 439 | LOW_SorcerousSundries_Lorroakan_Wand | 260932905 |
+| 440 | LOW_JaheirasHouse_MessengerRat003_Squeak_A | 9259455 |
+| 441 | WYR_RefugeeCamp_DibbsDog_Sniff1 | 924019775 |
+| 442 | LOW_SharGrotto_ConfrontViconia_OM_Shadowheart_COM_A | 799893815 |
+| 443 | END_BrainBattle_CombatOver_Nested_Conclusion_Drop_C | 877642575 |
+| 444 | END_GameFinale_MystraGaleConfrontation_BadEnding_Stereo_SpellBuildUp_B | 357126719 |
+| 445 | LOW_HouseOfHope_HopeSpirit01_JailorFootsteps | 452249332 |
+| 446 | LOW_Elfsong_HarvardWilloughby_Laugh_B | 162481368 |
+| 447 | LOW_HouseOfHope_ROM_Incubus_IncubusKissing_A | 952537118 |
+| 448 | END_BrainBattle_CombatOver_Nested_Conclusion_DUStabA | 936840501 |
+| 449 | LOW_BhaalTemple_Orin_HeadMoveBloodB | 998281981 |
 | 450 | LOW_SorcerousSundries_NightsongSmash_MixOutro_UnmuteGlobalFoley |  |
-| 451 | LOW_BonecloakApothecary_Cat03_MeowQuestion |  |
-| 452 | LOW_HouseOfGrief_ViconiaMapping_Armor |  |
-| 453 | WYR_Posthouse_GalesTressym_B |  |
-| 454 | WYR_RefugeeCamp_BarnPig_Voice_Combat_Draw | 722149894, 1022109686, 178746265, 361649765 |
-| 455 | WYR_DaisyEmperorBalduran_WaterStream_A |  |
-| 456 | LOW_SorcerousSundries_NightsongConclusion_FoleyArmour_C |  |
-| 457 | LOW_BhaalTemple_Orin_RemoveDaggerEyeA |  |
+| 451 | LOW_BonecloakApothecary_Cat03_MeowQuestion | 160405975 |
+| 452 | LOW_HouseOfGrief_ViconiaMapping_Armor | 959150554 |
+| 453 | WYR_Posthouse_GalesTressym_B | 948337203 |
+| 454 | WYR_RefugeeCamp_BarnPig_Voice_Combat_Draw | 178746265, 1022109686, 722149894, 361649765 |
+| 455 | WYR_DaisyEmperorBalduran_WaterStream_A | 1007670257 |
+| 456 | LOW_SorcerousSundries_NightsongConclusion_FoleyArmour_C | 200942056 |
+| 457 | LOW_BhaalTemple_Orin_RemoveDaggerEyeA | 563198869 |
 | 458 | END_HighHallInterior_BrainStemBase_Loop_A | 863722866, 210733185 |
-| 459 | WYR_VampireSpawns_NoAstarion_GlowHands_B |  |
-| 460 | COL_TadpolingCentre_Pods_VictimB |  |
-| 461 | LOW_SorcerousSundries_Lorroakan_Klank_Body |  |
-| 462 | LOW_BaldursMouth_AutomatedPrinterDialog_Thud_A |  |
-| 463 | LOW_HagSurvivors_SurrogateMother_SheepForm_CowShort |  |
-| 464 | LOW_SorcerousSundries_Klank_C |  |
-| 465 | LOW_CazadorsPalace_GuardTower_Rat_003_SwA_Squeak_A |  |
-| 466 | LOW_HouseOfHope_HopeSpirit01_DistantJailorPassing |  |
-| 467 | LOW_PhilgravesMansion_FatherCarrion_CarrionStaffWhoosh_B |  |
-| 468 | LOW_SorcerousSundries_AnimatedArmor_ArmourRattle_Stop |  |
-| 469 | WYR_VampireSpawns_OM_Astarion_COM_Teleport_Tail_StereoB |  |
-| 470 | WYR_RefugeeCamp_BarnPig_Voice_STAT_KO_01_End | 236865874, 502289773 |
-| 471 | WYR_Circus_FortuneWheelWorker_DjinniLoop_RND_LOOP_START | 318474968, 806280168, 422189005, 473792506 |
-| 472 | WYR_EntranceStatue_Rumble |  |
-| 473 | LOW_FlorrickFight_OM_Wyll_AOM_COM_OOM_Give_A |  |
-| 474 | END_BrainBattle_GaleExplosion_BellZoomOut |  |
+| 459 | WYR_VampireSpawns_NoAstarion_GlowHands_B | 749692339 |
+| 460 | COL_TadpolingCentre_Pods_VictimB | 58391878 |
+| 461 | LOW_SorcerousSundries_Lorroakan_Klank_Body | 207743835 |
+| 462 | LOW_BaldursMouth_AutomatedPrinterDialog_Thud_A | 475366331 |
+| 463 | LOW_HagSurvivors_SurrogateMother_SheepForm_CowShort | 35637747 |
+| 464 | LOW_SorcerousSundries_Klank_C | 214032579 |
+| 465 | LOW_CazadorsPalace_GuardTower_Rat_003_SwA_Squeak_A | 792426554 |
+| 466 | LOW_HouseOfHope_HopeSpirit01_DistantJailorPassing | 407619437 |
+| 467 | LOW_PhilgravesMansion_FatherCarrion_CarrionStaffWhoosh_B | 952947929 |
+| 468 | LOW_SorcerousSundries_AnimatedArmor_ArmourRattle_Stop | 454298022, 991842202, 1069919419, 244341478, 444848622, 1014680166, 324142223, 840155472 |
+| 469 | WYR_VampireSpawns_OM_Astarion_COM_Teleport_Tail_StereoB | 1073005743 |
+| 470 | WYR_RefugeeCamp_BarnPig_Voice_STAT_KO_01_End | 502289773, 236865874 |
+| 471 | WYR_Circus_FortuneWheelWorker_DjinniLoop_RND_LOOP_START | 806280168, 473792506, 318474968, 422189005 |
+| 472 | WYR_EntranceStatue_Rumble | 875841591 |
+| 473 | LOW_FlorrickFight_OM_Wyll_AOM_COM_OOM_Give_A | 1065817058 |
+| 474 | END_BrainBattle_GaleExplosion_BellZoomOut | 69791134 |
 | 475 | WYR_RefugeeCamp_BarnPig_Voice_UTIL_Use_Eat_01 | 261125005, 287982270 |
-| 476 | LOW_Elfsong_Cat_001_SwA_TambourineMeow_A |  |
-| 477 | LOW_SorcerousSundries_CursedTomeKarsus_Book_Loop |  |
-| 478 | WYR_Posthouse_CrimeReaction_GalesTressym_Hiss_A |  |
-| 479 | WYR_Posthouse_GalesTressym_L_Player |  |
-| 480 | WYR_OpenHand_HollyphantDetective_A |  |
-| 481 | END_BrainBattle_GaleExplosion_NautiloidTentacleWhoosh_A |  |
-| 482 | LOW_SorcerousSundries_Klank_G |  |
-| 483 | WYR_AnsurGhost_HelmetPickup_FloatLoopStop |  |
-| 484 | END_BrainBattle_GaleExplosion_NautiloidCreatureWhooshEnd |  |
-| 485 | WYR_MerchantsHouse_ThugLeader_Confrontation_PunchHit_B |  |
-| 486 | END_BrainBattle_CombatOver_Nested_VlaakithLaezel_DragonVoxF |  |
-| 487 | WYR_Circus_Beast_01_DisplacerBeast_Purr |  |
-| 488 | END_BrainBattle_GaleExplosion_KnifeGlowLoop |  |
-| 489 | LOW_PhilgravesMansion_DoorInteraction_DoorSuccess |  |
-| 490 | LOW_BonecloakApothecary_Cat01_CatMeow_D |  |
-| 491 | LOW_BhaalTemple_PostBattleDarkUrge_Resistance_AstarionFootstep_A |  |
-| 492 | END_BrainBattle_GaleExplosion_GaleFoleyB |  |
-| 493 | END_GameFinale_MystraGaleConfrontation_Stereo_SkySymbolGlow |  |
-| 494 | WYR_Circus_Beast_01_Clapping |  |
-| 495 | LOW_BhaalTemple_PostBattleDarkUrge_Acceptance_Boo |  |
-| 496 | WYR_VampireSpawns_NoAstarion_SpellBuild |  |
-| 497 | WYR_AnsurGhost_HelmetPickup_Sweetener |  |
-| 498 | END_BrainBattle_CombatOver_Nested_VlaakithLaezel_DragonLaunchAltA |  |
-| 499 | LOW_HouseOfHope_HopeSpirit01_DistantChains |  |
-| 500 | LOW_StormshoreTabernacle_GenericShrine_Coins |  |
-| 501 | WYR_SharessCaress_Cat_Meow05 |  |
-| 502 | LOW_BhaalTemple_Orin_HeadMoveBlood |  |
-| 503 | LOW_HouseOfHope_RaphaelAppearance_Orthon_EntranceGrunt |  |
-| 504 | LOW_StormshoreTabernacle_GenericShrine_LightBeamLoopStop |  |
-| 505 | LOW_BlushingMermaid_HagVomitsOutDeadVanra_StomachGurgle_C |  |
-| 506 | LOW_HagSurvivors_SurrogateMother_SheepForm_Snake |  |
-| 507 | LOW_SteelWatchFoundry_DeadMansSwitchThreat_CollarActivated_Loop_Stop |  |
-| 508 | WYR_Circus_FortuneWheelWorker_WheelLoop_LOOP_START_01 | 198353102, 1040923361, 39871875, 176730856, 687341791 |
-| 509 | WYR_MerchantsHouse_ThugLeader_Confrontation_PunchHit_A |  |
-| 510 | LOW_BhaalTemple_MainDoor_AmuletGlow01 |  |
-| 511 | END_IllithidOptions_RaphaelLastChance_Spark |  |
-| 512 | LOW_HagSurvivors_SurrogateMother_SheepForm_Cat_B |  |
-| 513 | END_GameFinale_DeathofKarlach_Karlach_Fire_Ignition_A_Stereo |  |
-| 514 | LOW_Park_SWA_Rufie_Dog_Bark_D |  |
-| 515 | END_GameFinale_DeathofKarlach_FireSweetener07 |  |
-| 516 | LOW_CazadorsPalace_Coffin_StomachBlood |  |
-| 517 | LOW_BhaalTemple_PostBattle_Slayer_Disappear |  |
-| 518 | LOW_FlorrickFight_OM_Wyll_AOM_OOM_PutAway |  |
-| 519 | WYR_Posthouse_GalesTressym_OM_Gale_AOM_COM_OOM_WingsOpen_B |  |
-| 520 | LOW_MurderTribunal_Sarevok_BloodBaptism_EnteringBlood |  |
-| 521 | END_BrainBattle_CombatOver_Nested_Conclusion_VoxC |  |
-| 522 | LOW_SteelWatchFoundry_DeadMansSwitchThreat_CollarActivated_Loop |  |
-| 523 | LOW_BhaalTemple_Orin_StabEyesA |  |
-| 524 | WYR_MerchantsHouse_ThugLeader_Confrontation_FoleyMove_J |  |
-| 525 | LOW_DevilsFee_Helsik_Hat |  |
-| 526 | END_BrainBattle_CombatOver_Nested_VlaakithLaezel_DragonVoxE |  |
-| 527 | WYR_MerchantsHouse_ThugLeader_Confrontation_FoleyMove_A |  |
-| 528 | WYR_Circus_FortuneWheelWorker_WheelSpark_End_C |  |
-| 529 | END_BrainBattle_CombatOver_Nested_AfterGithLeave_OrbStart | 214345563 |
-| 530 | LOW_Park_SWA_Rufie_Dog_Bark_A |  |
-| 531 | END_BrainBattle_CombatOver_Nested_Conclusion_MindFlayerFOL |  |
-| 532 | LOW_HouseOfHope_HopeSpirit01_HopeFlicker |  |
-| 533 | WYR_SharessCaress_HollyphantDetective_ChairSit |  |
+| 476 | LOW_Elfsong_Cat_001_SwA_TambourineMeow_A | 395187814 |
+| 477 | LOW_SorcerousSundries_CursedTomeKarsus_Book_Loop | 856889025 |
+| 478 | WYR_Posthouse_CrimeReaction_GalesTressym_Hiss_A | 689262119 |
+| 479 | WYR_Posthouse_GalesTressym_L_Player | 5861506 |
+| 480 | WYR_OpenHand_HollyphantDetective_A | 805355044 |
+| 481 | END_BrainBattle_GaleExplosion_NautiloidTentacleWhoosh_A | 253524485 |
+| 482 | LOW_SorcerousSundries_Klank_G | 55919723 |
+| 483 | WYR_AnsurGhost_HelmetPickup_FloatLoopStop | 98189623 |
+| 484 | END_BrainBattle_GaleExplosion_NautiloidCreatureWhooshEnd | 339517069 |
+| 485 | WYR_MerchantsHouse_ThugLeader_Confrontation_PunchHit_B | 898656889 |
+| 486 | END_BrainBattle_CombatOver_Nested_VlaakithLaezel_DragonVoxF | 825379012 |
+| 487 | WYR_Circus_Beast_01_DisplacerBeast_Purr | 459544317 |
+| 488 | END_BrainBattle_GaleExplosion_KnifeGlowLoop | 681795299 |
+| 489 | LOW_PhilgravesMansion_DoorInteraction_DoorSuccess | 1015987562 |
+| 490 | LOW_BonecloakApothecary_Cat01_CatMeow_D | 113540649 |
+| 491 | LOW_BhaalTemple_PostBattleDarkUrge_Resistance_AstarionFootstep_A | 403356784 |
+| 492 | END_BrainBattle_GaleExplosion_GaleFoleyB | 399149411 |
+| 493 | END_GameFinale_MystraGaleConfrontation_Stereo_SkySymbolGlow | 62452822 |
+| 494 | WYR_Circus_Beast_01_Clapping | 340336070 |
+| 495 | LOW_BhaalTemple_PostBattleDarkUrge_Acceptance_Boo | 352493505 |
+| 496 | WYR_VampireSpawns_NoAstarion_SpellBuild | 1032213633 |
+| 497 | WYR_AnsurGhost_HelmetPickup_Sweetener | 176857819 |
+| 498 | END_BrainBattle_CombatOver_Nested_VlaakithLaezel_DragonLaunchAltA | 32428575 |
+| 499 | LOW_HouseOfHope_HopeSpirit01_DistantChains | 462593859 |
+| 500 | LOW_StormshoreTabernacle_GenericShrine_Coins | 161067537 |
+| 501 | WYR_SharessCaress_Cat_Meow05 | 416866695 |
+| 502 | LOW_BhaalTemple_Orin_HeadMoveBlood | 559641592 |
+| 503 | LOW_HouseOfHope_RaphaelAppearance_Orthon_EntranceGrunt | 388036454 |
+| 504 | LOW_StormshoreTabernacle_GenericShrine_LightBeamLoopStop | 789951533 |
+| 505 | LOW_BlushingMermaid_HagVomitsOutDeadVanra_StomachGurgle_C | 241943856 |
+| 506 | LOW_HagSurvivors_SurrogateMother_SheepForm_Snake | 187625475 |
+| 507 | LOW_SteelWatchFoundry_DeadMansSwitchThreat_CollarActivated_Loop_Stop | 430082344 |
+| 508 | WYR_Circus_FortuneWheelWorker_WheelLoop_LOOP_START_01 | 39871875, 176730856, 687341791, 198353102, 1040923361 |
+| 509 | WYR_MerchantsHouse_ThugLeader_Confrontation_PunchHit_A | 515468708 |
+| 510 | LOW_BhaalTemple_MainDoor_AmuletGlow01 | 253461908 |
+| 511 | END_IllithidOptions_RaphaelLastChance_Spark | 783930429 |
+| 512 | LOW_HagSurvivors_SurrogateMother_SheepForm_Cat_B | 410225985 |
+| 513 | END_GameFinale_DeathofKarlach_Karlach_Fire_Ignition_A_Stereo | 252507611 |
+| 514 | LOW_Park_SWA_Rufie_Dog_Bark_D | 247989574 |
+| 515 | END_GameFinale_DeathofKarlach_FireSweetener07 | 572313059 |
+| 516 | LOW_CazadorsPalace_Coffin_StomachBlood | 721060317 |
+| 517 | LOW_BhaalTemple_PostBattle_Slayer_Disappear | 734469498 |
+| 518 | LOW_FlorrickFight_OM_Wyll_AOM_OOM_PutAway | 943545034 |
+| 519 | WYR_Posthouse_GalesTressym_OM_Gale_AOM_COM_OOM_WingsOpen_B | 777417028 |
+| 520 | LOW_MurderTribunal_Sarevok_BloodBaptism_EnteringBlood | 84839344 |
+| 521 | END_BrainBattle_CombatOver_Nested_Conclusion_VoxC | 951172653 |
+| 522 | LOW_SteelWatchFoundry_DeadMansSwitchThreat_CollarActivated_Loop | 430082344 |
+| 523 | LOW_BhaalTemple_Orin_StabEyesA | 659462682 |
+| 524 | WYR_MerchantsHouse_ThugLeader_Confrontation_FoleyMove_J | 99446910 |
+| 525 | LOW_DevilsFee_Helsik_Hat | 967705673 |
+| 526 | END_BrainBattle_CombatOver_Nested_VlaakithLaezel_DragonVoxE | 831020526 |
+| 527 | WYR_MerchantsHouse_ThugLeader_Confrontation_FoleyMove_A | 950087024 |
+| 528 | WYR_Circus_FortuneWheelWorker_WheelSpark_End_C | 267978267 |
+| 529 | END_BrainBattle_CombatOver_Nested_AfterGithLeave_OrbStart | 49298912, 214345563 |
+| 530 | LOW_Park_SWA_Rufie_Dog_Bark_A | 590180948 |
+| 531 | END_BrainBattle_CombatOver_Nested_Conclusion_MindFlayerFOL | 110053756 |
+| 532 | LOW_HouseOfHope_HopeSpirit01_HopeFlicker | 795949022 |
+| 533 | WYR_SharessCaress_HollyphantDetective_ChairSit | 819983952 |
 | 534 | WYR_RefugeeCamp_BarnPig_Voice_Idle_Random_Peace_01 | 805033592, 760712480, 320343416 |
-| 535 | LOW_HouseOfHope_ROM_Incubus_PlayerSlapsIncubus_A |  |
-| 536 | END_BrainBattle_CombatOver_Nested_VlaakithLaezel_DragonVoxA |  |
-| 537 | WYR_RefugeeCamp_BarnPig_Voice_Idle_Random_Combat_01 | 146292914, 222353135, 621150895, 762306328 |
-| 538 | LOW_StormshoreTabernacle_MystraShrine_OM_Gale_AOM_OOM_Teleport |  |
+| 535 | LOW_HouseOfHope_ROM_Incubus_PlayerSlapsIncubus_A | 515172723 |
+| 536 | END_BrainBattle_CombatOver_Nested_VlaakithLaezel_DragonVoxA | 661998080 |
+| 537 | WYR_RefugeeCamp_BarnPig_Voice_Idle_Random_Combat_01 | 222353135, 621150895, 146292914, 762306328 |
+| 538 | LOW_StormshoreTabernacle_MystraShrine_OM_Gale_AOM_OOM_Teleport | 954093487 |
 | 539 | END_GameFinale_DeathofKarlach_VO_Volume |  |
-| 540 | LOW_BlushingMermaid_HagVomitsOutDeadVanra_StomachGurgle_B |  |
-| 541 | WYR_RaphaelTango_Raphael_SoloScene_ContractAppears_A |  |
-| 542 | WYR_RaphaelTango_Raphael_SoloScene_SnapContract |  |
-| 543 | LOW_Guildhall_Roah_OM_Minsc_COM_OOM_HamsterBooShoulderNoises_A |  |
-| 544 | END_GameFinale_DeathofKarlach_FireSweetener06 |  |
-| 545 | WYR_Circus_FortuneWheelWorker_WheelSpark_RND | 277634257, 255681973, 319584979, 110356514, 272909202 |
-| 546 | WYR_KillDirectorGortash_NetherbrainMindmeld_Howl |  |
-| 547 | LOW_CountingHouse_HeadBanker_GoldHandover |  |
-| 548 | WYR_VampireSpawns_OM_Astarion_COM_PetrasChocked_B |  |
-| 549 | LOW_BaldursMouth_AutomatedPrinterDialog_Tampering_A |  |
-| 550 | LOW_BhaalTemple_PostBattleDarkUrge_Resistance_AstarionWakingFoley_D |  |
-| 551 | WYR_Circus_FortuneWheelWorker_CheeseRoll_B |  |
-| 552 | LOW_SteelWatchFoundry_ScryScreen2_B |  |
-| 553 | LOW_SteelWatchFoundry_DeadMansSwitchThreat_PutAway |  |
-| 554 | LOW_SorcerousSundries_RolanProjectionWarning_HologramStop_A |  |
-| 555 | LOW_SteelWatchFoundry_Explosion_BombTick |  |
-| 556 | WYR_SharessCaress_Cat_Meow01 |  |
-| 557 | LOW_OskarsBeloved_TarhunMnemonis_FurnitureBreakScream |  |
-| 558 | LOW_StormshoreTabernacle_GenericShrine_Blessing |  |
-| 559 | WYR_SharessCaress_HollyphantDetective_Wing_Loop_Stop |  |
-| 560 | LOW_SorcerousSundries_Lorroakan_Krank_Loop |  |
-| 561 | END_BrainBattle_EnterMind_ChainRattle_Singles_D |  |
-| 562 | LOW_StormshoreTabernacle_SeluneShrine |  |
-| 563 | LOW_DevilsFee_Helsik_CoinPickUp |  |
-| 564 | WYR_GurCamp_Intro_OM_Astarion_COM_Fire_LoopStop |  |
-| 565 | LOW_BhaalTemple_Orin_DaggerMovementA |  |
+| 540 | LOW_BlushingMermaid_HagVomitsOutDeadVanra_StomachGurgle_B | 362372066 |
+| 541 | WYR_RaphaelTango_Raphael_SoloScene_ContractAppears_A | 1053649426 |
+| 542 | WYR_RaphaelTango_Raphael_SoloScene_SnapContract | 143362125 |
+| 543 | LOW_Guildhall_Roah_OM_Minsc_COM_OOM_HamsterBooShoulderNoises_A | 667789029 |
+| 544 | END_GameFinale_DeathofKarlach_FireSweetener06 | 703393926 |
+| 545 | WYR_Circus_FortuneWheelWorker_WheelSpark_RND | 272909202, 110356514, 277634257, 319584979, 255681973 |
+| 546 | WYR_KillDirectorGortash_NetherbrainMindmeld_Howl | 666693359 |
+| 547 | LOW_CountingHouse_HeadBanker_GoldHandover | 296592603 |
+| 548 | WYR_VampireSpawns_OM_Astarion_COM_PetrasChocked_B | 549725027 |
+| 549 | LOW_BaldursMouth_AutomatedPrinterDialog_Tampering_A | 712842654 |
+| 550 | LOW_BhaalTemple_PostBattleDarkUrge_Resistance_AstarionWakingFoley_D | 358782549 |
+| 551 | WYR_Circus_FortuneWheelWorker_CheeseRoll_B | 790545801 |
+| 552 | LOW_SteelWatchFoundry_ScryScreen2_B | 556167124 |
+| 553 | LOW_SteelWatchFoundry_DeadMansSwitchThreat_PutAway | 1028537055 |
+| 554 | LOW_SorcerousSundries_RolanProjectionWarning_HologramStop_A | 510308638, 93216006 |
+| 555 | LOW_SteelWatchFoundry_Explosion_BombTick | 774047548 |
+| 556 | WYR_SharessCaress_Cat_Meow01 | 200118923 |
+| 557 | LOW_OskarsBeloved_TarhunMnemonis_FurnitureBreakScream | 208846774 |
+| 558 | LOW_StormshoreTabernacle_GenericShrine_Blessing | 183114796 |
+| 559 | WYR_SharessCaress_HollyphantDetective_Wing_Loop_Stop | 578656802 |
+| 560 | LOW_SorcerousSundries_Lorroakan_Krank_Loop | 562660125 |
+| 561 | END_BrainBattle_EnterMind_ChainRattle_Singles_D | 251106454 |
+| 562 | LOW_StormshoreTabernacle_SeluneShrine | 442704641 |
+| 563 | LOW_DevilsFee_Helsik_CoinPickUp | 754874241 |
+| 564 | WYR_GurCamp_Intro_OM_Astarion_COM_Fire_LoopStop | 873159229 |
+| 565 | LOW_BhaalTemple_Orin_DaggerMovementA | 550134249 |
 | 566 | LOW_BonecloakApothecary_Cat01_ArmorFoley_UnMuteGlobally |  |
-| 567 | WYR_KillDirectorGortash_Ceremony_OM_Karlach_COM_WatcherLoop_01 |  |
-| 568 | SFX_LOW_SteelWatchFoundry_Stop_CrowdLoop_A |  |
-| 569 | WYR_Circus_FortuneWheelWorker_FartSuccess |  |
-| 570 | END_BrainBattle_GaleExplosion_GaleFoleyI |  |
-| 571 | LOW_FlorrickFightFallback_WithoutWyll_SwordSheath_B |  |
-| 572 | WYR_KillDirectorGortash_NetherbrainMindmeld_ScreechB |  |
-| 573 | LOW_Elfsong_Cat_001_SwA_TambourineMeow_C |  |
-| 574 | END_BrainBattle_CombatOver_Nested_VlaakithLaezel_DragonFlapsE |  |
-| 575 | WYR_SentientAmulet_Zombie_GhostGlow01 |  |
-| 576 | WYR_MerchantsHouse_CaravanOx_Low |  |
-| 577 | LOW_CazadorsPalace_PreparationRoom_Godey_MagicLoopStop |  |
-| 578 | END_MorphicPool_BoatPassage_BoatEnter_A |  |
-| 579 | WYR_SharessCaress_Cat_Meow02 |  |
-| 580 | LOW_Guildhall_Roah_OM_Minsc_COM_OOM_TakeBooOut_A |  |
-| 581 | WYR_MerchantsHouse_ThugLeader_Confrontation_AfterHit |  |
-| 582 | LOW_BonecloakApothecary_Cat03_Meow_A |  |
-| 583 | COL_TadpolingCentre_Pods_MindFlayerPod |  |
-| 584 | END_BrainBattle_CombatOver_Nested_Conclusion_MF_Cast |  |
-| 585 | WYR_Posthouse_EquerryGroom_B |  |
-| 586 | END_BrainBattle_CombatOver_Nested_VlaakithLaezel_DragonVoxLanded |  |
-| 587 | LOW_SteelWatchFoundry_ScryScreen2_A_Stop |  |
-| 588 | END_BrainBattle_CombatOver_Nested_VlaakithLaezel_DragonLaunchWingClimb |  |
-| 589 | END_BrainBattle_CombatOver_Nested_VlaakithLaezel_DragonMountVoxB |  |
-| 590 | LOW_SteelWatchFoundry_Outcome_Clapping_A |  |
-| 591 | LOW_SteelWatchFoundry_AlarmDoor_LockSuccess |  |
-| 592 | END_BrainBattle_CombatOver_Nested_Conclusion_MF_Fall |  |
-| 593 | LOW_CazadorsPalace_Coffin_StaffGrabWood |  |
-| 594 | LOW_SerialKiller_Dolor_Soliloquy_PlayerFall |  |
-| 595 | END_GameFinale_MystraGaleConfrontation_GoodEnding_GaleChestGlow |  |
-| 596 | WYR_MerchantsHouse_ThugLeader_Confrontation_FoleyMove_H |  |
-| 597 | LOW_SteelWatchFoundry_Outcome_Groan_C |  |
-| 598 | WYR_RaphaelTango_Raphael_SoloScene_Writing_A |  |
-| 599 | LOW_SharGrotto_MemoryMirror_Loop04 |  |
-| 600 | WYR_OrinsImpersonation_OrinJournalist_StingerB |  |
-| 601 | END_BrainBattle_CombatOver_Nested_Conclusion_DUStabB |  |
-| 602 | WYR_OrinsImpersonation_OrinDyingAttacker_KnifeRemoveA |  |
-| 603 | LOW_BonecloakApothecary_Cat01_Petting |  |
-| 604 | END_GameFinale_DeathofKarlach_Karlach_Fire_Ignition_A_Mono |  |
-| 605 | LOW_MurderTribunal_Sarevok_Trial_Summon |  |
-| 606 | LOW_SharGrotto_MemoryMirror_Loop03 |  |
-| 607 | WYR_Circus_FortuneWheelWorker_WheelSpark_End_B |  |
-| 608 | LOW_SteelWatchFoundry_DeadMansSwitchThreat_CrystalActivated_Loop |  |
-| 609 | END_GatherYourAllies_GatheredAllies_CrowdCheer |  |
-| 610 | LOW_HouseOfGrief_MeetingViconia_OM_Shadowheart_COM_Footsteps_B | 440018981, 636033960, 475241719, 411306082 |
-| 611 | WYR_Posthouse_CourierDog_ScratchWhimper |  |
-| 612 | WYR_Circus_Beast_02_Belt_Foley |  |
-| 613 | LOW_SteelWatchFoundry_ScryScreen2_A |  |
-| 614 | WYR_Posthouse_GalesTressym_O_Player |  |
-| 615 | WYR_MerchantsHouse_ThugLeader_Confrontation_WomanGasp_B |  |
-| 616 | END_HighHallInterior_Nautiloid_DragonE |  |
-| 617 | LOW_Elfsong_Cat_001_SwA_TambourineMeow_B |  |
-| 618 | WYR_RefugeeCamp_DibbsDog_Feet2 |  |
-| 619 | LOW_SorcerousSundries_KlankCheckpoint_Armor_D |  |
-| 620 | END_MorphicPool_BoatPassage_GrabPaddle |  |
-| 621 | LOW_SharGrotto_MemoryMirror_Elec_Loop_Stop |  |
-| 622 | WYR_Circus_LoveDryad_AMB_LightForest |  |
-| 623 | LOW_HagSurvivors_FirstMeeting_Adrielle_Kleidunn_Jatlo_SwordStow |  |
-| 624 | WYR_Circus_LoveDryad_Waterfall01_Play |  |
-| 625 | WYR_Posthouse_Pigeon_Coo | 681509274, 116982696, 1019099766, 247056933 |
-| 626 | END_HighHallInterior_BrainStemBase_BrainGroans_B |  |
+| 567 | WYR_KillDirectorGortash_Ceremony_OM_Karlach_COM_WatcherLoop_01 | 379911671 |
+| 568 | SFX_LOW_SteelWatchFoundry_Stop_CrowdLoop_A | 890790422 |
+| 569 | WYR_Circus_FortuneWheelWorker_FartSuccess | 691868427 |
+| 570 | END_BrainBattle_GaleExplosion_GaleFoleyI | 53561702 |
+| 571 | LOW_FlorrickFightFallback_WithoutWyll_SwordSheath_B | 697795282 |
+| 572 | WYR_KillDirectorGortash_NetherbrainMindmeld_ScreechB | 481776371 |
+| 573 | LOW_Elfsong_Cat_001_SwA_TambourineMeow_C | 884401969 |
+| 574 | END_BrainBattle_CombatOver_Nested_VlaakithLaezel_DragonFlapsE | 676600144 |
+| 575 | WYR_SentientAmulet_Zombie_GhostGlow01 | 733577922 |
+| 576 | WYR_MerchantsHouse_CaravanOx_Low | 898100567 |
+| 577 | LOW_CazadorsPalace_PreparationRoom_Godey_MagicLoopStop | 1053729893 |
+| 578 | END_MorphicPool_BoatPassage_BoatEnter_A | 49845595 |
+| 579 | WYR_SharessCaress_Cat_Meow02 | 359825573 |
+| 580 | LOW_Guildhall_Roah_OM_Minsc_COM_OOM_TakeBooOut_A | 30394755 |
+| 581 | WYR_MerchantsHouse_ThugLeader_Confrontation_AfterHit | 148097385 |
+| 582 | LOW_BonecloakApothecary_Cat03_Meow_A | 373690555 |
+| 583 | COL_TadpolingCentre_Pods_MindFlayerPod | 131049690 |
+| 584 | END_BrainBattle_CombatOver_Nested_Conclusion_MF_Cast | 44999609 |
+| 585 | WYR_Posthouse_EquerryGroom_B | 808011028 |
+| 586 | END_BrainBattle_CombatOver_Nested_VlaakithLaezel_DragonVoxLanded | 161374263 |
+| 587 | LOW_SteelWatchFoundry_ScryScreen2_A_Stop | 842768296 |
+| 588 | END_BrainBattle_CombatOver_Nested_VlaakithLaezel_DragonLaunchWingClimb | 461230034 |
+| 589 | END_BrainBattle_CombatOver_Nested_VlaakithLaezel_DragonMountVoxB | 613832220 |
+| 590 | LOW_SteelWatchFoundry_Outcome_Clapping_A | 487497652 |
+| 591 | LOW_SteelWatchFoundry_AlarmDoor_LockSuccess | 494384129 |
+| 592 | END_BrainBattle_CombatOver_Nested_Conclusion_MF_Fall | 970982897 |
+| 593 | LOW_CazadorsPalace_Coffin_StaffGrabWood | 544499865 |
+| 594 | LOW_SerialKiller_Dolor_Soliloquy_PlayerFall | 761226135 |
+| 595 | END_GameFinale_MystraGaleConfrontation_GoodEnding_GaleChestGlow | 680379032 |
+| 596 | WYR_MerchantsHouse_ThugLeader_Confrontation_FoleyMove_H | 783674294 |
+| 597 | LOW_SteelWatchFoundry_Outcome_Groan_C | 90076405 |
+| 598 | WYR_RaphaelTango_Raphael_SoloScene_Writing_A | 345164701 |
+| 599 | LOW_SharGrotto_MemoryMirror_Loop04 | 393224941 |
+| 600 | WYR_OrinsImpersonation_OrinJournalist_StingerB | 572151367 |
+| 601 | END_BrainBattle_CombatOver_Nested_Conclusion_DUStabB | 756740007 |
+| 602 | WYR_OrinsImpersonation_OrinDyingAttacker_KnifeRemoveA | 11418062 |
+| 603 | LOW_BonecloakApothecary_Cat01_Petting | 852232863 |
+| 604 | END_GameFinale_DeathofKarlach_Karlach_Fire_Ignition_A_Mono | 400788038 |
+| 605 | LOW_MurderTribunal_Sarevok_Trial_Summon | 530769394 |
+| 606 | LOW_SharGrotto_MemoryMirror_Loop03 | 719788279 |
+| 607 | WYR_Circus_FortuneWheelWorker_WheelSpark_End_B | 908643694 |
+| 608 | LOW_SteelWatchFoundry_DeadMansSwitchThreat_CrystalActivated_Loop | 21109414 |
+| 609 | END_GatherYourAllies_GatheredAllies_CrowdCheer | 432603248 |
+| 610 | LOW_HouseOfGrief_MeetingViconia_OM_Shadowheart_COM_Footsteps_B | 636033960, 475241719, 440018981, 411306082 |
+| 611 | WYR_Posthouse_CourierDog_ScratchWhimper | 454907642 |
+| 612 | WYR_Circus_Beast_02_Belt_Foley | 548402173 |
+| 613 | LOW_SteelWatchFoundry_ScryScreen2_A | 842768296 |
+| 614 | WYR_Posthouse_GalesTressym_O_Player | 647931492 |
+| 615 | WYR_MerchantsHouse_ThugLeader_Confrontation_WomanGasp_B | 956555514 |
+| 616 | END_HighHallInterior_Nautiloid_DragonE | 1027481382 |
+| 617 | LOW_Elfsong_Cat_001_SwA_TambourineMeow_B | 489009571 |
+| 618 | WYR_RefugeeCamp_DibbsDog_Feet2 | 545444030 |
+| 619 | LOW_SorcerousSundries_KlankCheckpoint_Armor_D | 66695376 |
+| 620 | END_MorphicPool_BoatPassage_GrabPaddle | 254828285 |
+| 621 | LOW_SharGrotto_MemoryMirror_Elec_Loop_Stop | 881897020 |
+| 622 | WYR_Circus_LoveDryad_AMB_LightForest | 69371084 |
+| 623 | LOW_HagSurvivors_FirstMeeting_Adrielle_Kleidunn_Jatlo_SwordStow | 964611505 |
+| 624 | WYR_Circus_LoveDryad_Waterfall01_Play | 117308669 |
+| 625 | WYR_Posthouse_Pigeon_Coo | 1019099766, 116982696, 681509274, 247056933 |
+| 626 | END_HighHallInterior_BrainStemBase_BrainGroans_B | 733860293 |
 | 627 | LOW_SorcerousSundries_NightsongSmash_MixIntro_MuteFootsteps |  |
-| 628 | WYR_Posthouse_Pigeon_WingsFlap |  |
-| 629 | LOW_SorcerousSundries_NightsongConclusion_FoleyArmour_B |  |
-| 630 | LOW_SerialKiller_Dolor_Soliloquy_FigaroStruggle_Stop |  |
-| 631 | END_BrainBattle_CombatOver_Nested_Conclusion_GlobalLoopStop |  |
-| 632 | LOW_CazadorsPalace_Coffin_StaffBreak |  |
-| 633 | END_GameFinale_DeathofKarlach_AMB_WaterLappingCreaks |  |
-| 634 | LOW_JaheirasHouse_PostmasterBadger_Grunt_A |  |
-| 635 | LOW_HouseOfHope_HopeSpirit_Alarm_HopeHologram_Loop_Stop |  |
-| 636 | WYR_KillDirectorGortash_Ceremony_FootstepsA |  |
-| 637 | WYR_KillDirectorGortash_Ceremony_Netherstone |  |
-| 638 | WYR_Posthouse_GalesTressym_S_Cat |  |
-| 639 | WYR_AnsurGhost_HelmetPickup_InferalBox |  |
-| 640 | WYR_GortashConfrontation_OM_KarlachAndGortashEncounter_AOM_OOM_GiantKnight |  |
-| 641 | LOW_CazadorsPalace_Coffin_StaffImpactStereo |  |
-| 642 | WYR_Circus_Clown_PreShow_CrowdScream |  |
-| 643 | END_IllithidOptions_RaphaelLastChance_FireLoop |  |
-| 644 | END_HighHallInterior_Nautiloid_DragonB |  |
-| 645 | LOW_SharGrotto_ViconiaDefeated_OM_Shadowheart_COM_Stab_A |  |
-| 646 | LOW_HouseOfHope_ROM_Incubus_PlayerTakesOffClothes_A |  |
-| 647 | WYR_VampireSpawns_NoAstarion_ElementsCenter |  |
-| 648 | WYR_RaphaelTango_Raphael_Writing_A |  |
-| 649 | WYR_OrinsImpersonation_OrinDyingAttacker_Bodyfall |  |
-| 650 | WYR_SharessCaress_NymphRoom_Nymph_Breath |  |
-| 651 | LOW_BhaalTemple_Orin_RemoveDaggerEyeB |  |
-| 652 | END_HighHallInterior_BrainStemBase_Outro |  |
-| 653 | END_HighHallInterior_BrainStemBase_BrainGroans_C |  |
-| 654 | LOW_SteelWatchFoundry_Outcome_Fall_A |  |
-| 655 | WYR_DaisyEmperorBalduran_BrainGroans_Single_B |  |
-| 656 | COL_TadpolingCentre_Pods_PodA |  |
-| 657 | LOW_FlorrickFight_OM_Wyll_AOM_OOM_SwordStow |  |
-| 658 | LOW_Dammon_PickUp |  |
-| 659 | WYR_KillDirectorGortash_Ceremony_OM_Karlach_COM_WatcherMovement |  |
-| 660 | LOW_SharGrotto_ViconiaDefeated_OM_Shadowheart_COM_Grasp_Sword_A |  |
-| 661 | WYR_South_Primary_SteelwatcherLoop_Stop |  |
-| 662 | IRN_IronThrone_OmeluumMindMeld_WaterSteady_Loop_Stop |  |
-| 663 | LOW_DevilsFee_Helsik_CoinGiveHeavy |  |
-| 664 | END_BrainBattle_CombatOver_Nested_AfterGithLeave_OrbStop |  |
-| 665 | LOW_BaldursMouth_AutomatedPrinterDialog_Printer_Stop_A |  |
-| 666 | LOW_Minsc_SaveFromAbsolute_MinscGrowl |  |
-| 667 | LOW_Guildhall_BossFriol_OM_MinscJaheira_COM_CCM_OOM_OCM_HamsterBooSqueakInsideArmour_B |  |
-| 668 | LOW_SteelWatchFoundry_Explosion_Door |  |
-| 669 | END_MorphicPool_BoatPassage_BoatLeaving |  |
-| 670 | LOW_BonecloakApothecary_Cat01_CatHiss_B |  |
-| 671 | LOW_HouseOfGrief_MeetingViconia_OM_Shadowheart_COM_ViconiaStandingUp_A |  |
-| 672 | LOW_SorcerousSundries_NightsongConclusion_FoleyArmour_E |  |
-| 673 | LOW_SorcerousSundries_KlankCheckpoint_KlankLoop_RND |  |
-| 674 | WYR_VampireSpawns_OM_Astarion_COM_AstorianGrabFail |  |
-| 675 | LOW_BhaalTemple_PostBattleDarkUrge_Acceptance_Fall1 |  |
-| 676 | END_BrainBattle_CombatOver_Nested_VlaakithLaezel_TelepathyVFX_LoopRND_Stop |  |
-| 677 | LOW_BellyOfTheBeast_BeastmasterReward_TakeReward |  |
-| 678 | END_MorphicPool_BoatPassage_Boat |  |
-| 679 | END_GameFinale_DeathofKarlach_Karlach_Fire_Ignition_Static_D_Stereo |  |
-| 680 | WYR_RefugeeCamp_DibbsDog_Feet5 |  |
-| 681 | LOW_BaldursMouth_AutomatedPrinterDialog_Steam | 716055819, 417084384, 738832505, 661043335, 100649642 |
-| 682 | WYR_Circus_Clown_PreShow_DogBarks_B |  |
-| 683 | END_IllithidOptions_RaphaelLastChance_SnapB |  |
-| 684 | LOW_StormshoreTabernacle_MystraShrine_OM_Gale_AOM_OOM_MystraLoopStart |  |
-| 685 | LOW_SorcerousSundries_Klank_D |  |
-| 686 | WYR_Circus_Clown_PreShow_CrowdCheer |  |
-| 687 | WYR_Circus_Clown_PreShow_Companions_DogBite |  |
-| 688 | LOW_PhilgravesMansion_FatherCarrion_Calling_Loop_Stop |  |
-| 689 | END_BrainBattle_CombatOver_Nested_VlaakithLaezel_DragonFlapsEE |  |
-| 690 | LOW_BhaalTemple_InWorldAbduction_Minthara_BonesCrack |  |
-| 691 | WYR_Circus_Beast_02_Cloth_Foley_A |  |
+| 628 | WYR_Posthouse_Pigeon_WingsFlap | 796588372 |
+| 629 | LOW_SorcerousSundries_NightsongConclusion_FoleyArmour_B | 741874264 |
+| 630 | LOW_SerialKiller_Dolor_Soliloquy_FigaroStruggle_Stop | 932223156, 638752161, 193597193, 113351968, 447531933 |
+| 631 | END_BrainBattle_CombatOver_Nested_Conclusion_GlobalLoopStop | 830633296 |
+| 632 | LOW_CazadorsPalace_Coffin_StaffBreak | 446271919 |
+| 633 | END_GameFinale_DeathofKarlach_AMB_WaterLappingCreaks | 1045522943 |
+| 634 | LOW_JaheirasHouse_PostmasterBadger_Grunt_A | 471392019 |
+| 635 | LOW_HouseOfHope_HopeSpirit_Alarm_HopeHologram_Loop_Stop | 444232135 |
+| 636 | WYR_KillDirectorGortash_Ceremony_FootstepsA | 277657552 |
+| 637 | WYR_KillDirectorGortash_Ceremony_Netherstone | 509094416 |
+| 638 | WYR_Posthouse_GalesTressym_S_Cat | 440841817 |
+| 639 | WYR_AnsurGhost_HelmetPickup_InferalBox | 496982945 |
+| 640 | WYR_GortashConfrontation_OM_KarlachAndGortashEncounter_AOM_OOM_GiantKnight | 777214752 |
+| 641 | LOW_CazadorsPalace_Coffin_StaffImpactStereo | 38657906 |
+| 642 | WYR_Circus_Clown_PreShow_CrowdScream | 169473661 |
+| 643 | END_IllithidOptions_RaphaelLastChance_FireLoop | 747522232 |
+| 644 | END_HighHallInterior_Nautiloid_DragonB | 451444082 |
+| 645 | LOW_SharGrotto_ViconiaDefeated_OM_Shadowheart_COM_Stab_A | 337228020 |
+| 646 | LOW_HouseOfHope_ROM_Incubus_PlayerTakesOffClothes_A | 688704928 |
+| 647 | WYR_VampireSpawns_NoAstarion_ElementsCenter | 262537464 |
+| 648 | WYR_RaphaelTango_Raphael_Writing_A | 183959710 |
+| 649 | WYR_OrinsImpersonation_OrinDyingAttacker_Bodyfall | 258196055 |
+| 650 | WYR_SharessCaress_NymphRoom_Nymph_Breath | 265635142 |
+| 651 | LOW_BhaalTemple_Orin_RemoveDaggerEyeB | 1009774518 |
+| 652 | END_HighHallInterior_BrainStemBase_Outro | 990791173 |
+| 653 | END_HighHallInterior_BrainStemBase_BrainGroans_C | 205942575 |
+| 654 | LOW_SteelWatchFoundry_Outcome_Fall_A | 1040514290 |
+| 655 | WYR_DaisyEmperorBalduran_BrainGroans_Single_B | 764173671 |
+| 656 | COL_TadpolingCentre_Pods_PodA | 499073523 |
+| 657 | LOW_FlorrickFight_OM_Wyll_AOM_OOM_SwordStow | 152206753 |
+| 658 | LOW_Dammon_PickUp | 802266232 |
+| 659 | WYR_KillDirectorGortash_Ceremony_OM_Karlach_COM_WatcherMovement | 835516820 |
+| 660 | LOW_SharGrotto_ViconiaDefeated_OM_Shadowheart_COM_Grasp_Sword_A | 565758870 |
+| 661 | WYR_South_Primary_SteelwatcherLoop_Stop | 167592752 |
+| 662 | IRN_IronThrone_OmeluumMindMeld_WaterSteady_Loop_Stop | 879347155 |
+| 663 | LOW_DevilsFee_Helsik_CoinGiveHeavy | 208083396 |
+| 664 | END_BrainBattle_CombatOver_Nested_AfterGithLeave_OrbStop | 458364326 |
+| 665 | LOW_BaldursMouth_AutomatedPrinterDialog_Printer_Stop_A | 437591111 |
+| 666 | LOW_Minsc_SaveFromAbsolute_MinscGrowl | 137356976 |
+| 667 | LOW_Guildhall_BossFriol_OM_MinscJaheira_COM_CCM_OOM_OCM_HamsterBooSqueakInsideArmour_B | 469607592 |
+| 668 | LOW_SteelWatchFoundry_Explosion_Door | 866841958 |
+| 669 | END_MorphicPool_BoatPassage_BoatLeaving | 455270218 |
+| 670 | LOW_BonecloakApothecary_Cat01_CatHiss_B | 784370390 |
+| 671 | LOW_HouseOfGrief_MeetingViconia_OM_Shadowheart_COM_ViconiaStandingUp_A | 677018896 |
+| 672 | LOW_SorcerousSundries_NightsongConclusion_FoleyArmour_E | 157735859 |
+| 673 | LOW_SorcerousSundries_KlankCheckpoint_KlankLoop_RND | 301711106 |
+| 674 | WYR_VampireSpawns_OM_Astarion_COM_AstorianGrabFail | 775355160 |
+| 675 | LOW_BhaalTemple_PostBattleDarkUrge_Acceptance_Fall1 | 90346916 |
+| 676 | END_BrainBattle_CombatOver_Nested_VlaakithLaezel_TelepathyVFX_LoopRND_Stop | 929061917 |
+| 677 | LOW_BellyOfTheBeast_BeastmasterReward_TakeReward | 492275718 |
+| 678 | END_MorphicPool_BoatPassage_Boat | 1037717973 |
+| 679 | END_GameFinale_DeathofKarlach_Karlach_Fire_Ignition_Static_D_Stereo | 46954865 |
+| 680 | WYR_RefugeeCamp_DibbsDog_Feet5 | 145139949 |
+| 681 | LOW_BaldursMouth_AutomatedPrinterDialog_Steam | 100649642, 716055819, 661043335, 417084384, 738832505 |
+| 682 | WYR_Circus_Clown_PreShow_DogBarks_B | 261897372 |
+| 683 | END_IllithidOptions_RaphaelLastChance_SnapB | 1057482226 |
+| 684 | LOW_StormshoreTabernacle_MystraShrine_OM_Gale_AOM_OOM_MystraLoopStart | 526902020 |
+| 685 | LOW_SorcerousSundries_Klank_D | 399356562 |
+| 686 | WYR_Circus_Clown_PreShow_CrowdCheer | 704023960 |
+| 687 | WYR_Circus_Clown_PreShow_Companions_DogBite | 781164073 |
+| 688 | LOW_PhilgravesMansion_FatherCarrion_Calling_Loop_Stop | 548652937 |
+| 689 | END_BrainBattle_CombatOver_Nested_VlaakithLaezel_DragonFlapsEE | 1011279443 |
+| 690 | LOW_BhaalTemple_InWorldAbduction_Minthara_BonesCrack | 419798722 |
+| 691 | WYR_Circus_Beast_02_Cloth_Foley_A | 701536354 |
 | 692 | LOW_BhaalTemple_Orin_MuteTeleport |  |
-| 693 | LOW_BonecloakApothecary_Cat01_CatHiss |  |
-| 694 | WYR_OrinsImpersonation_SmithOrin_Teleport |  |
-| 695 | WYR_Wulbren_ItemHandover_A |  |
-| 696 | LOW_BhaalTemple_Orin_SpellMovingSmoke |  |
-| 697 | LOW_SteelWatchFoundry_DeadMansSwitchThreat_Crystal_Loop_Stop |  |
-| 698 | LOW_CazadorsPalace_Coffin_StaffFall_A |  |
-| 699 | WYR_SharessCaress_HollyphantDetective_Elephant_Trumpet2 |  |
-| 700 | LOW_SharGrotto_MemoryMirror_Memory05 |  |
-| 701 | LOW_BhaalTemple_PostBattle_Blade_Pickup |  |
-| 702 | END_BrainBattle_GaleExplosion_CrownLoop | 580658885, 419911119, 463023066, 175160362, 723323157 |
-| 703 | LOW_VoloFate_Execution_Torch_Loop_A |  |
-| 704 | END_BrainBattle_GaleExplosion_SpellBodyLoop | 973075412, 589928128, 253867177, 949927926, 859721011, 755289020, 376827801, 47495257, 91258415 |
-| 705 | LOW_SorcerousSundries_NightsongSmash_PushBodyfall |  |
-| 706 | LOW_CazadorsPalace_Coffin_StaffFall_B |  |
-| 707 | LOW_SorcerousSundries_LorroakanProjection_Loop_Stop |  |
-| 708 | END_BrainBattle_CombatOver_Nested_AfterGithLeave_Unlevitate |  |
-| 709 | END_LastStand_Soldiers_Bodyfall_M |  |
-| 710 | LOW_SteelWatchFoundry_Explosion_Rumble |  |
-| 711 | LOW_SorcerousSundries_NightsongConclusion_FoleyArmour_F |  |
-| 712 | WYR_Circus_Clown_PreShow_EerieStinger |  |
-| 713 | LOW_BhaalTemple_Orin_SlayerTransformed |  |
-| 714 | WYR_Circus_Beast_01_DisplacerBeast_Footstep_Single | 406287576, 640432638, 151608912 |
-| 715 | WYR_VampireSpawns_OM_Astarion_COM_Teleport_Body_A |  |
-| 716 | WYR_MerchantsHouse_ThugLeader_Confrontation_WomanGasp_A |  |
-| 717 | LOW_FlorrickFight_OM_Wyll_AOM_OOM_PullOut |  |
-| 718 | LOW_PhilgravesMansion_FatherCarrion_CallAura_B |  |
-| 719 | END_BrainBattle_CombatOver_Nested_Conclusion_CoolBladeFallB |  |
-| 720 | END_BrainBattle_GaleExplosion_GaleVocalsC |  |
-| 721 | LOW_PhilgravesMansion_FatherCarrion_CarrionStaff_Loop_Stop |  |
-| 722 | LOW_BlushingMermaid_SavingVanra_FleshCut |  |
-| 723 | WYR_Posthouse_GalesTressym_O_Cat |  |
-| 724 | WYR_Posthouse_GalesTressym_C |  |
-| 725 | LOW_StormshoreTabernacle_MystraShrine_OM_Gale_AOM_OOM_MystraAppears |  |
-| 726 | LOW_SteelWatchFoundry_SwitchBoard_CodeLock |  |
-| 727 | WYR_OrinsImpersonation_OrinDyingAttacker_KnifeThroat |  |
-| 728 | LOW_BhaalTemple_Orin_SpellExplosion |  |
-| 729 | WYR_Circus_Clown_PreShow_Companions_DogWhoosh |  |
-| 730 | END_GameFinale_DeathofKarlach_Fire_Sweetener_A |  |
-| 731 | LOW_SharGrotto_MemoryMirror_Loop02 |  |
-| 732 | WYR_KillDirectorGortash_NetherbrainMindmeld_Cry |  |
-| 733 | LOW_BhaalTemple_Orin_SpinDaggerA |  |
-| 734 | END_BrainBattle_CombatOver_Nested_AfterGithLeave_RatRunAway |  |
-| 735 | WYR_MerchantsHouse_ThugLeader_Confrontation_PunchHit_C |  |
-| 736 | LOW_BlushingMermaid_SavingVanra_DaggerOut |  |
-| 737 | END_IllithidOptions_RaphaelLastChance_SnapA |  |
-| 738 | LOW_SorcerousSundries_NightsongSmash_ThrowImpact |  |
-| 739 | LOW_CazadorsPalace_Ballroom_MainDoor_Foley |  |
-| 740 | LOW_Elfsong_HarvardWilloughby_ApplauseSingle |  |
-| 741 | WYR_Posthouse_Pigeon_WingsFlap_Fast |  |
-| 742 | WYR_Circus_Beast_02_Fullmix_B |  |
-| 743 | IRN_IronThrone_MizoraAppears_Vanish |  |
-| 744 | LOW_PhilgravesMansion_DoorInteraction_Door_Loop_Stop |  |
-| 745 | WYR_VampireSpawns_NoAstarion_DustParticles_Stereo |  |
-| 746 | LOW_SerialKiller_Dolor_Soliloquy_FemaleStruggle |  |
-| 747 | LOW_FlorrickFightFallback_WithoutWyll_BookGrab |  |
-| 748 | WYR_VampireSpawns_OM_Astarion_COM_PetrasChocked_A |  |
-| 749 | END_LastStand_Mindflayer_Mindblast_Tail |  |
-| 750 | LOW_StormshoreTabernacle_HelmShrine_HolyBlessing |  |
-| 751 | WYR_MeetingYenna_Cat__Hiss |  |
-| 752 | LOW_BlushingMermaid_HagVomitsOutDeadVanra_FeetStumble |  |
-| 753 | LOW_CazadorsPalace_Dungeon_DoorWithProtection_UnlockDoor |  |
-| 754 | LOW_HouseOfGrief_ViconiaMapping_Hood |  |
-| 755 | WYR_EntranceStatue_Door |  |
-| 756 | WYR_MerchantsHouse_ThugLeader_Confrontation_WomanHit |  |
-| 757 | LOW_MurderTribunal_Sarevok_BloodBaptism_BloodRise |  |
-| 758 | WYR_Posthouse_GalesTressym_M |  |
-| 759 | LOW_HouseOfHope_ROM_Incubus_IncubusTransformsIntoMale_A |  |
-| 760 | LOW_SharGrotto_ViconiaDefeated_OM_Shadowheart_COM_Stab_C |  |
+| 693 | LOW_BonecloakApothecary_Cat01_CatHiss | 810594518 |
+| 694 | WYR_OrinsImpersonation_SmithOrin_Teleport | 451433148 |
+| 695 | WYR_Wulbren_ItemHandover_A | 41875974 |
+| 696 | LOW_BhaalTemple_Orin_SpellMovingSmoke | 320191233 |
+| 697 | LOW_SteelWatchFoundry_DeadMansSwitchThreat_Crystal_Loop_Stop | 539446377 |
+| 698 | LOW_CazadorsPalace_Coffin_StaffFall_A | 1049170524 |
+| 699 | WYR_SharessCaress_HollyphantDetective_Elephant_Trumpet2 | 853324045 |
+| 700 | LOW_SharGrotto_MemoryMirror_Memory05 | 982036037 |
+| 701 | LOW_BhaalTemple_PostBattle_Blade_Pickup | 767365596 |
+| 702 | END_BrainBattle_GaleExplosion_CrownLoop | 491081092, 723323157, 463023066, 419911119, 580658885, 175160362 |
+| 703 | LOW_VoloFate_Execution_Torch_Loop_A | 665444510 |
+| 704 | END_BrainBattle_GaleExplosion_SpellBodyLoop | 91258415, 755289020, 973075412, 376827801, 253867177, 1035378592, 859721011, 589928128, 47495257, 949927926 |
+| 705 | LOW_SorcerousSundries_NightsongSmash_PushBodyfall | 873733693 |
+| 706 | LOW_CazadorsPalace_Coffin_StaffFall_B | 37899077 |
+| 707 | LOW_SorcerousSundries_LorroakanProjection_Loop_Stop | 242719942 |
+| 708 | END_BrainBattle_CombatOver_Nested_AfterGithLeave_Unlevitate | 812257210 |
+| 709 | END_LastStand_Soldiers_Bodyfall_M | 505178225 |
+| 710 | LOW_SteelWatchFoundry_Explosion_Rumble | 104096947 |
+| 711 | LOW_SorcerousSundries_NightsongConclusion_FoleyArmour_F | 917507490 |
+| 712 | WYR_Circus_Clown_PreShow_EerieStinger | 469224565 |
+| 713 | LOW_BhaalTemple_Orin_SlayerTransformed | 668255432 |
+| 714 | WYR_Circus_Beast_01_DisplacerBeast_Footstep_Single | 151608912, 406287576, 640432638 |
+| 715 | WYR_VampireSpawns_OM_Astarion_COM_Teleport_Body_A | 836449076 |
+| 716 | WYR_MerchantsHouse_ThugLeader_Confrontation_WomanGasp_A | 843243117 |
+| 717 | LOW_FlorrickFight_OM_Wyll_AOM_OOM_PullOut | 61885720 |
+| 718 | LOW_PhilgravesMansion_FatherCarrion_CallAura_B | 1021860049 |
+| 719 | END_BrainBattle_CombatOver_Nested_Conclusion_CoolBladeFallB | 947330859 |
+| 720 | END_BrainBattle_GaleExplosion_GaleVocalsC | 269379966 |
+| 721 | LOW_PhilgravesMansion_FatherCarrion_CarrionStaff_Loop_Stop | 860686640 |
+| 722 | LOW_BlushingMermaid_SavingVanra_FleshCut | 973450819 |
+| 723 | WYR_Posthouse_GalesTressym_O_Cat | 111121727 |
+| 724 | WYR_Posthouse_GalesTressym_C | 579100288 |
+| 725 | LOW_StormshoreTabernacle_MystraShrine_OM_Gale_AOM_OOM_MystraAppears | 856529460 |
+| 726 | LOW_SteelWatchFoundry_SwitchBoard_CodeLock | 753191779 |
+| 727 | WYR_OrinsImpersonation_OrinDyingAttacker_KnifeThroat | 606417017 |
+| 728 | LOW_BhaalTemple_Orin_SpellExplosion | 935027768 |
+| 729 | WYR_Circus_Clown_PreShow_Companions_DogWhoosh | 476699200 |
+| 730 | END_GameFinale_DeathofKarlach_Fire_Sweetener_A | 158409114 |
+| 731 | LOW_SharGrotto_MemoryMirror_Loop02 | 892286796 |
+| 732 | WYR_KillDirectorGortash_NetherbrainMindmeld_Cry | 227591906 |
+| 733 | LOW_BhaalTemple_Orin_SpinDaggerA | 253853161 |
+| 734 | END_BrainBattle_CombatOver_Nested_AfterGithLeave_RatRunAway | 825102122 |
+| 735 | WYR_MerchantsHouse_ThugLeader_Confrontation_PunchHit_C | 990532189 |
+| 736 | LOW_BlushingMermaid_SavingVanra_DaggerOut | 235722792 |
+| 737 | END_IllithidOptions_RaphaelLastChance_SnapA | 649478111 |
+| 738 | LOW_SorcerousSundries_NightsongSmash_ThrowImpact | 699540991 |
+| 739 | LOW_CazadorsPalace_Ballroom_MainDoor_Foley | 392254638 |
+| 740 | LOW_Elfsong_HarvardWilloughby_ApplauseSingle | 559297657 |
+| 741 | WYR_Posthouse_Pigeon_WingsFlap_Fast | 988603193 |
+| 742 | WYR_Circus_Beast_02_Fullmix_B | 460258737 |
+| 743 | IRN_IronThrone_MizoraAppears_Vanish | 783100677 |
+| 744 | LOW_PhilgravesMansion_DoorInteraction_Door_Loop_Stop | 832255398 |
+| 745 | WYR_VampireSpawns_NoAstarion_DustParticles_Stereo | 326959098 |
+| 746 | LOW_SerialKiller_Dolor_Soliloquy_FemaleStruggle | 1055072039 |
+| 747 | LOW_FlorrickFightFallback_WithoutWyll_BookGrab | 699488271 |
+| 748 | WYR_VampireSpawns_OM_Astarion_COM_PetrasChocked_A | 225197026 |
+| 749 | END_LastStand_Mindflayer_Mindblast_Tail | 592812688 |
+| 750 | LOW_StormshoreTabernacle_HelmShrine_HolyBlessing | 668252981 |
+| 751 | WYR_MeetingYenna_Cat__Hiss | 1003983060 |
+| 752 | LOW_BlushingMermaid_HagVomitsOutDeadVanra_FeetStumble | 906054143 |
+| 753 | LOW_CazadorsPalace_Dungeon_DoorWithProtection_UnlockDoor | 732291371 |
+| 754 | LOW_HouseOfGrief_ViconiaMapping_Hood | 1017620210 |
+| 755 | WYR_EntranceStatue_Door | 1024875338 |
+| 756 | WYR_MerchantsHouse_ThugLeader_Confrontation_WomanHit | 412343521 |
+| 757 | LOW_MurderTribunal_Sarevok_BloodBaptism_BloodRise | 999433196 |
+| 758 | WYR_Posthouse_GalesTressym_M | 221566509 |
+| 759 | LOW_HouseOfHope_ROM_Incubus_IncubusTransformsIntoMale_A | 1030759057 |
+| 760 | LOW_SharGrotto_ViconiaDefeated_OM_Shadowheart_COM_Stab_C | 764647775 |
 | 761 | LOW_BonecloakApothecary_Cat02_Cat_Voice_Meow | 642706100, 2381214, 1046961991 |
-| 762 | LOW_SorcerousSundries_Lorroakan_Miklaur_Footsteps |  |
-| 763 | WYR_DaisyEmperorBalduran_ShipCreak_A |  |
-| 764 | END_BrainBattle_CombatOver_Nested_AfterGithLeave_LandingFeet |  |
-| 765 | END_BrainBattle_GaleExplosion_GaleFoleyH |  |
-| 766 | END_BrainBattle_CombatOver_Nested_WhatNext_AstarionBurning |  |
-| 767 | WYR_Posthouse_GalesTressym_V_Player |  |
-| 768 | LOW_FlorrickFightFallback_OM_Wyll_WeaponIn_C |  |
-| 769 | END_MorphicPool_GortashAttacked_Foot |  |
-| 770 | WYR_VampireSpawns_OM_Astarion_COM_AstorianPivotyDrag |  |
-| 771 | WYR_Circus_FortuneWheelWorker_WheelLoop_End |  |
-| 772 | LOW_BaldursMouth_AutomatedPrinterDialog_Eject_A |  |
-| 773 | END_IllithidOptions_RaphaelLastChance_StashWeapon |  |
-| 774 | LOW_HouseOfHope_RaphaelAppearance_Appear |  |
-| 775 | END_GameFinale_DeathofKarlach_Fire_Sweetener_B |  |
-| 776 | LOW_BaldursMouth_AutomatedPrinterDialog_Printer_C |  |
-| 777 | WYR_Circus_Clown_PreShow_KidsCheer |  |
-| 778 | LOW_Dammon_HammerHit | 288993390, 485780995, 956173804, 566084114, 192115603, 292468943, 237938512, 415088960, 38345921, 531415251 |
-| 779 | END_BrainBattle_CombatOver_Nested_VlaakithLaezel_NonDiegeticPsychic |  |
-| 780 | LOW_HouseOfHope_ROM_Incubus_IncubusTransformsBack_A |  |
-| 781 | LOW_HagSurvivors_SurrogateMother_SheepForm_Cat_A |  |
-| 782 | END_LastStand_Mindflayer_Mindblast_Cast |  |
-| 783 | LOW_FlorrickFightFallback_WithoutWyll_BookStow |  |
-| 784 | WYR_RefugeeCamp_DibbsDog_Feet4 |  |
-| 785 | END_GameFinale_MystraGaleConfrontation_BadEnding_Stereo_Explosion |  |
-| 786 | LOW_BlushingMermaid_VomitsOutVanra_Hag_C |  |
-| 787 | LOW_SharGrotto_MemoryMirror_Loop3 |  |
-| 788 | WYR_OrinsImpersonation_OrinJournalist_Riser |  |
-| 789 | END_GameFinale_DeathofKarlach_Player_Foley_Bodyfall_A |  |
-| 790 | LOW_FlorrickFightFallback_OM_Wyll_WeaponOut_B |  |
-| 791 | END_BrainBattle_GaleExplosion_GaleVocalsA |  |
-| 792 | END_BrainBattle_GaleExplosion_ExplosionBuild |  |
-| 793 | LOW_FlorrickFight_OM_Wyll_AOM_OOM_MetalPolearmStow |  |
-| 794 | LOW_BhaalTemple_PostBattleDarkUrge_Resistance_AstarionWakingFoley_A |  |
-| 795 | WYR_Posthouse_EquerryGroom_D |  |
-| 796 | LOW_HouseOfHope_RaphaelAppearance_KorrillaTeleIn |  |
-| 797 | WYR_Circus_Clown_PreShow_Companions_WoodBodyfall |  |
-| 798 | END_GameFinale_DeathofKarlach_Player_Foley_Fist_Ground_A |  |
-| 799 | END_BrainBattle_CombatOver_Nested_Conclusion_IntroFX |  |
-| 800 | END_GameFinale_MystraGaleConfrontation__MystraAppears |  |
-| 801 | END_BrainBattle_EnterMind_Cineastics_Stereo |  |
-| 802 | LOW_SharGrotto_ViconiaDefeated_OM_Shadowheart_AOM_OOM_KnifeDraw |  |
+| 762 | LOW_SorcerousSundries_Lorroakan_Miklaur_Footsteps | 134942861 |
+| 763 | WYR_DaisyEmperorBalduran_ShipCreak_A | 751257277 |
+| 764 | END_BrainBattle_CombatOver_Nested_AfterGithLeave_LandingFeet | 869601641 |
+| 765 | END_BrainBattle_GaleExplosion_GaleFoleyH | 384966493 |
+| 766 | END_BrainBattle_CombatOver_Nested_WhatNext_AstarionBurning | 44812489 |
+| 767 | WYR_Posthouse_GalesTressym_V_Player | 363961197 |
+| 768 | LOW_FlorrickFightFallback_OM_Wyll_WeaponIn_C | 75734485 |
+| 769 | END_MorphicPool_GortashAttacked_Foot | 962942029 |
+| 770 | WYR_VampireSpawns_OM_Astarion_COM_AstorianPivotyDrag | 805512403 |
+| 771 | WYR_Circus_FortuneWheelWorker_WheelLoop_End | 39871875, 297928345, 176730856, 687341791, 198353102, 1040923361 |
+| 772 | LOW_BaldursMouth_AutomatedPrinterDialog_Eject_A | 339592282 |
+| 773 | END_IllithidOptions_RaphaelLastChance_StashWeapon | 224632867 |
+| 774 | LOW_HouseOfHope_RaphaelAppearance_Appear | 965727350 |
+| 775 | END_GameFinale_DeathofKarlach_Fire_Sweetener_B | 14136019 |
+| 776 | LOW_BaldursMouth_AutomatedPrinterDialog_Printer_C | 549228489 |
+| 777 | WYR_Circus_Clown_PreShow_KidsCheer | 626148386 |
+| 778 | LOW_Dammon_HammerHit | 38345921, 956173804, 292468943, 485780995, 415088960, 192115603, 531415251, 288993390, 566084114, 237938512 |
+| 779 | END_BrainBattle_CombatOver_Nested_VlaakithLaezel_NonDiegeticPsychic | 566179831 |
+| 780 | LOW_HouseOfHope_ROM_Incubus_IncubusTransformsBack_A | 850089022 |
+| 781 | LOW_HagSurvivors_SurrogateMother_SheepForm_Cat_A | 833623331 |
+| 782 | END_LastStand_Mindflayer_Mindblast_Cast | 786885653 |
+| 783 | LOW_FlorrickFightFallback_WithoutWyll_BookStow | 156884788 |
+| 784 | WYR_RefugeeCamp_DibbsDog_Feet4 | 151793861 |
+| 785 | END_GameFinale_MystraGaleConfrontation_BadEnding_Stereo_Explosion | 1059817896 |
+| 786 | LOW_BlushingMermaid_VomitsOutVanra_Hag_C | 829587423 |
+| 787 | LOW_SharGrotto_MemoryMirror_Loop3 | 430131325 |
+| 788 | WYR_OrinsImpersonation_OrinJournalist_Riser | 39348807 |
+| 789 | END_GameFinale_DeathofKarlach_Player_Foley_Bodyfall_A | 997199946 |
+| 790 | LOW_FlorrickFightFallback_OM_Wyll_WeaponOut_B | 56919243 |
+| 791 | END_BrainBattle_GaleExplosion_GaleVocalsA | 978375140 |
+| 792 | END_BrainBattle_GaleExplosion_ExplosionBuild | 832911337 |
+| 793 | LOW_FlorrickFight_OM_Wyll_AOM_OOM_MetalPolearmStow | 77212603 |
+| 794 | LOW_BhaalTemple_PostBattleDarkUrge_Resistance_AstarionWakingFoley_A | 372675907 |
+| 795 | WYR_Posthouse_EquerryGroom_D | 787524835 |
+| 796 | LOW_HouseOfHope_RaphaelAppearance_KorrillaTeleIn | 334856934 |
+| 797 | WYR_Circus_Clown_PreShow_Companions_WoodBodyfall | 815232347 |
+| 798 | END_GameFinale_DeathofKarlach_Player_Foley_Fist_Ground_A | 746047984 |
+| 799 | END_BrainBattle_CombatOver_Nested_Conclusion_IntroFX | 303942774 |
+| 800 | END_GameFinale_MystraGaleConfrontation__MystraAppears | 545365100 |
+| 801 | END_BrainBattle_EnterMind_Cineastics_Stereo | 429996586 |
+| 802 | LOW_SharGrotto_ViconiaDefeated_OM_Shadowheart_AOM_OOM_KnifeDraw | 176830111 |
 | 803 | WYR_RefugeeCamp_BarnPig_Voice_STAT_KO_01_Start | 502511489, 129511324 |
-| 804 | LOW_SharGrotto_ViconiaDefeated_OM_Shadowheart_COM_StandUp_A |  |
-| 805 | WYR_RaphaelTango_Raphael_SoloScene_FingerClick_A |  |
-| 806 | END_GameFinale_DeathofKarlach_Karlach_Fire_Ignition_Static_A_Mono |  |
-| 807 | WYR_RefugeeCamp_BarnPig_Voice_LOCO | 812537591, 1057343344, 896338829 |
-| 808 | WYR_Posthouse_GalesTressym_OM_Gale_AOM_COM_OOM_Meow_A |  |
-| 809 | LOW_SteelWatchFoundry_Outcome_Running_A |  |
-| 810 | LOW_SorcerousSundries_Klank_B |  |
-| 811 | WYR_Circus_Beast_01_DisplacerBeast_Grr_01 |  |
-| 812 | WYR_Circus_Clown_PreShow_DogBarks_A |  |
-| 813 | END_BrainBattle_EnterMind_ChainRattle_NearPortal |  |
-| 814 | LOW_BlushingMermaid_VomitsOutVanra_Hag_A |  |
-| 815 | END_BrainBattle_CombatOver_Nested_Conclusion_Disembowl |  |
-| 816 | LOW_SerialKiller_Dolor_Soliloquy_Sturggle_Loop |  |
-| 817 | WYR_OrinsImpersonation_OrinDyingAttacker_StandUp |  |
-| 818 | END_BrainBattle_GaleExplosion_GaleFoleyF |  |
-| 819 | LOW_HouseOfHope_ROM_Incubus_IncubusTransformsIntoFemale_A |  |
-| 820 | COL_TadpolingCentre_Pods_VictimC |  |
-| 821 | LOW_FlorrickFight_OM_Wyll_AOM_COM_OOM_Take_A |  |
-| 822 | WYR_SharessCaress_Cat_Purr01 |  |
-| 823 | END_BrainBattle_CombatOver_Nested_Conclusion_DUFallA |  |
-| 824 | END_GameFinale_DeathofKarlach_Player_Foley_Knees_A |  |
-| 825 | END_BrainBattle_CombatOver_Nested_VlaakithLaezel_DragonVoxC |  |
-| 826 | LOW_CazadorsPalace_Coffin_StaffGrab |  |
-| 827 | LOW_SharGrotto_ConfrontViconia_OM_Shadowheart_AOM_OOM_IncurableWound |  |
-| 828 | LOW_Elfsong_Cat_002_SwA_CatMeow |  |
-| 829 | END_GameFinale_MystraGaleConfrontation_BadEnding_Stereo_RumblingEnvironment |  |
-| 830 | END_GameFinale_DeathofKarlach_Karlach_Fire_Ignition_B_Stereo |  |
-| 831 | LOW_SteelWatchFoundry_DeadMansSwitchThreat_CrystalSequenceActivated |  |
-| 832 | LOW_SorcerousSundries_NightsongSmash_PickUp |  |
-| 833 | LOW_PhilgravesMansion_FatherCarrion_CallAura_A |  |
-| 834 | WYR_Posthouse_Tara_OM_Gale_AOM_COM_OOM_A |  |
+| 804 | LOW_SharGrotto_ViconiaDefeated_OM_Shadowheart_COM_StandUp_A | 682640210 |
+| 805 | WYR_RaphaelTango_Raphael_SoloScene_FingerClick_A | 325358335 |
+| 806 | END_GameFinale_DeathofKarlach_Karlach_Fire_Ignition_Static_A_Mono | 349078 |
+| 807 | WYR_RefugeeCamp_BarnPig_Voice_LOCO | 896338829, 1057343344, 812537591 |
+| 808 | WYR_Posthouse_GalesTressym_OM_Gale_AOM_COM_OOM_Meow_A | 980003951 |
+| 809 | LOW_SteelWatchFoundry_Outcome_Running_A | 487344967 |
+| 810 | LOW_SorcerousSundries_Klank_B | 999136945 |
+| 811 | WYR_Circus_Beast_01_DisplacerBeast_Grr_01 | 381378939 |
+| 812 | WYR_Circus_Clown_PreShow_DogBarks_A | 421706991 |
+| 813 | END_BrainBattle_EnterMind_ChainRattle_NearPortal | 300177717 |
+| 814 | LOW_BlushingMermaid_VomitsOutVanra_Hag_A | 838876642 |
+| 815 | END_BrainBattle_CombatOver_Nested_Conclusion_Disembowl | 514511823 |
+| 816 | LOW_SerialKiller_Dolor_Soliloquy_Sturggle_Loop | 397312871 |
+| 817 | WYR_OrinsImpersonation_OrinDyingAttacker_StandUp | 605501176 |
+| 818 | END_BrainBattle_GaleExplosion_GaleFoleyF | 794607565 |
+| 819 | LOW_HouseOfHope_ROM_Incubus_IncubusTransformsIntoFemale_A | 603470990 |
+| 820 | COL_TadpolingCentre_Pods_VictimC | 154908780 |
+| 821 | LOW_FlorrickFight_OM_Wyll_AOM_COM_OOM_Take_A | 401674071 |
+| 822 | WYR_SharessCaress_Cat_Purr01 | 792185160 |
+| 823 | END_BrainBattle_CombatOver_Nested_Conclusion_DUFallA | 393029328 |
+| 824 | END_GameFinale_DeathofKarlach_Player_Foley_Knees_A | 595117494 |
+| 825 | END_BrainBattle_CombatOver_Nested_VlaakithLaezel_DragonVoxC | 900571577 |
+| 826 | LOW_CazadorsPalace_Coffin_StaffGrab | 689044714 |
+| 827 | LOW_SharGrotto_ConfrontViconia_OM_Shadowheart_AOM_OOM_IncurableWound | 400396636 |
+| 828 | LOW_Elfsong_Cat_002_SwA_CatMeow | 801498589 |
+| 829 | END_GameFinale_MystraGaleConfrontation_BadEnding_Stereo_RumblingEnvironment | 279698272 |
+| 830 | END_GameFinale_DeathofKarlach_Karlach_Fire_Ignition_B_Stereo | 309182911 |
+| 831 | LOW_SteelWatchFoundry_DeadMansSwitchThreat_CrystalSequenceActivated | 113514559 |
+| 832 | LOW_SorcerousSundries_NightsongSmash_PickUp | 1018565852 |
+| 833 | LOW_PhilgravesMansion_FatherCarrion_CallAura_A | 810415918 |
+| 834 | WYR_Posthouse_Tara_OM_Gale_AOM_COM_OOM_A | 347524824 |
 | 835 | END_HighHallInterior_BrainStemBase_Loop_B | 863722866, 210733185 |
-| 836 | IRN_IronThrone_MizoraAppears_WingFlap1 |  |
-| 837 | LOW_HagSurvivors_SurrogateMother_SheepForm_Yip |  |
-| 838 | IRN_IronThrone_MizoraAppears_GuardKneel |  |
-| 839 | END_BrainBattle_GaleExplosion_PillarZoomOut |  |
-| 840 | WYR_Circus_Clown_PreShow_Companions_EerieStinger |  |
+| 836 | IRN_IronThrone_MizoraAppears_WingFlap1 | 475811661 |
+| 837 | LOW_HagSurvivors_SurrogateMother_SheepForm_Yip | 381539326 |
+| 838 | IRN_IronThrone_MizoraAppears_GuardKneel | 1042620615 |
+| 839 | END_BrainBattle_GaleExplosion_PillarZoomOut | 1047152402 |
+| 840 | WYR_Circus_Clown_PreShow_Companions_EerieStinger | 215343677 |
 | 841 | END_Items_Door_Generic_Metal_Double_Close_MUTE |  |
-| 842 | END_BrainBattle_CombatOver_Nested_VlaakithLaezel_DragonVoxB |  |
-| 843 | LOW_SharGrotto_ViconiaDefeated_OM_Shadowheart_AOM_OOM_KnifeStab_B |  |
-| 844 | END_GameFinale_DeathofKarlach_Karlach_Fire_Ignition_C_Stereo |  |
-| 845 | LOW_BhaalTemple_Orin_SquashTadpole |  |
-| 846 | LOW_SorcerousSundries_NightsongSmash_ArmourThrow |  |
-| 847 | END_BrainBattle_GaleExplosion_GaleFoleyG |  |
-| 848 | LOW_CazadorsPalace_Ballroom_MainDoor_Door |  |
-| 849 | WYR_VampireSpawns_OM_Astarion_COM_Teleport_A |  |
-| 850 | END_BrainBattle_EnterMind_Screech |  |
-| 851 | LOW_BhaalTemple_PostBattleDarkUrge_Resistance_AstarionWakingFoley_C |  |
-| 852 | END_BrainBattle_CombatOver_Nested_VlaakithLaezel_DragonFlapsB |  |
-| 853 | LOW_SteelWatchFoundry_Explosion_Blast |  |
-| 854 | COL_TadpolingCentre_Pods_PodB |  |
-| 855 | IRN_IronThrone_OmeluumMindMeld_WaterSteady_Loop |  |
-| 856 | LOW_SteelWatchFoundry_SwitchBoard_Button |  |
-| 857 | END_GameFinale_DeathofKarlach_Karlach_Fire_Ignition_Static_D_Mono |  |
-| 858 | END_HighHallInterior_Nautiloid_Explosions |  |
-| 859 | WYR_VampireSpawns_OM_Astarion_COM_Teleport_B |  |
-| 860 | LOW_SorcerousSundries_Klank_A_Stop |  |
+| 842 | END_BrainBattle_CombatOver_Nested_VlaakithLaezel_DragonVoxB | 245028227 |
+| 843 | LOW_SharGrotto_ViconiaDefeated_OM_Shadowheart_AOM_OOM_KnifeStab_B | 960719271 |
+| 844 | END_GameFinale_DeathofKarlach_Karlach_Fire_Ignition_C_Stereo | 592578407 |
+| 845 | LOW_BhaalTemple_Orin_SquashTadpole | 326702002 |
+| 846 | LOW_SorcerousSundries_NightsongSmash_ArmourThrow | 609976856 |
+| 847 | END_BrainBattle_GaleExplosion_GaleFoleyG | 477836668 |
+| 848 | LOW_CazadorsPalace_Ballroom_MainDoor_Door | 289742873 |
+| 849 | WYR_VampireSpawns_OM_Astarion_COM_Teleport_A | 593774893 |
+| 850 | END_BrainBattle_EnterMind_Screech | 157471477 |
+| 851 | LOW_BhaalTemple_PostBattleDarkUrge_Resistance_AstarionWakingFoley_C | 497777384 |
+| 852 | END_BrainBattle_CombatOver_Nested_VlaakithLaezel_DragonFlapsB | 1047452032 |
+| 853 | LOW_SteelWatchFoundry_Explosion_Blast | 1039045343 |
+| 854 | COL_TadpolingCentre_Pods_PodB | 937697938 |
+| 855 | IRN_IronThrone_OmeluumMindMeld_WaterSteady_Loop | 879347155 |
+| 856 | LOW_SteelWatchFoundry_SwitchBoard_Button | 1071682866 |
+| 857 | END_GameFinale_DeathofKarlach_Karlach_Fire_Ignition_Static_D_Mono | 340454877 |
+| 858 | END_HighHallInterior_Nautiloid_Explosions | 574752126 |
+| 859 | WYR_VampireSpawns_OM_Astarion_COM_Teleport_B | 540689311 |
+| 860 | LOW_SorcerousSundries_Klank_A_Stop | 301719752 |
 | 861 | LOW_BonecloakApothecary_Cat02_Cat_Voice_Purr | 447086585, 910642832 |
-| 862 | END_BrainBattle_CombatOver_Nested_VlaakithLaezel_KneeStumble |  |
-| 863 | WYR_Circus_FortuneWheelWorker_WheelLoop_Start | 198353102, 1040923361, 39871875, 176730856, 687341791 |
-| 864 | WYR_GortashConfrontation_SoulConsumption_ChestThump |  |
-| 865 | END_BrainBattle_CombatOver_Nested_VlaakithLaezel_DragonFlapsC |  |
-| 866 | WYR_OrinsImpersonation_OrinJournalist_WritingLoop |  |
-| 867 | LOW_DevilsFee_Helsik_Key |  |
-| 868 | LOW_SorcerousSundries_KlankCheckpoint_KlankLoop_Stop |  |
-| 869 | WYR_Circus_Clown_PreShow_Companions_CrowdScream |  |
-| 870 | END_BrainBattle_CombatOver_Nested_Conclusion_Drop_B |  |
-| 871 | WYR_VampireSpawns_OM_Astarion_COM_PetrasBurn_SFX |  |
-| 872 | END_BrainBattle_CombatOver_Nested_VlaakithLaezel_DragonLaunchVoxB |  |
-| 873 | END_GameFinale_MystraGaleConfrontation_BadEnding_Stereo_SkySymbolGlowTail |  |
-| 874 | WYR_MerchantsHouse_ThugLeader_Confrontation_PocketIn_A |  |
-| 875 | END_GameFinale_MystraGaleConfrontation_BadEnding_GaleSpellActivate |  |
-| 876 | WYR_Posthouse_GalesTressym_V_Cat |  |
-| 877 | WYR_KillDirectorGortash_NetherbrainMindmeld_Screech |  |
-| 878 | LOW_FlorrickFightFallback_OM_Wyll_AOM_OOM_MetalPolearmDraw | 581401633, 169985645, 1073510583, 984648199 |
-| 879 | WYR_VampireSpawns_OM_Astarion_COM_AstorianThrow |  |
-| 880 | LOW_HouseOfHope_RaphaelAppearance_TeleOpen |  |
-| 881 | END_GameFinale_MystraGaleConfrontation_BadEnding_Stereo_SkySymbolGlow |  |
-| 882 | END_GameFinale_RaphaelCrownUpdate_TeleportIn |  |
-| 883 | WYR_Posthouse_GalesTressym_H |  |
-| 884 | LOW_CazadorsPalace_GuardTower_Rat_001_SwA_Squeak_B |  |
-| 885 | LOW_JaheirasHouse_MessengerRat002_Squeak_A |  |
-| 886 | WYR_Circus_Clown_PreShow_Companions_CrowdConfused |  |
-| 887 | WYR_Circus_FortuneWheelWorker_WheelLoop_LOOP_STOP_02 |  |
-| 888 | LOW_HagSurvivors_FirstMeeting_Adrielle_Kleidunn_Jatlo_VoodooDollLoop_Stop |  |
-| 889 | WYR_Circus_Beast_01_DisplacerBeast_Grr_03 |  |
-| 890 | END_BrainBattle_CombatOver_Nested_GithAreLeaving_DragonVOXAMB |  |
-| 891 | END_GameFinale_DeathofKarlach_Player_Foley_Fist_Ground_B |  |
-| 892 | LOW_HouseOfHope_ROM_Incubus_IncubusRemoveClothesSpell_A |  |
-| 893 | END_GameFinale_DeathofKarlach_Fire_Sweetener_C |  |
-| 894 | END_BrainBattle_CombatOver_Nested_Conclusion_MindFlayerMunchBrain |  |
-| 895 | WYR_Posthouse_EquerryGroom_A |  |
+| 862 | END_BrainBattle_CombatOver_Nested_VlaakithLaezel_KneeStumble | 880153589 |
+| 863 | WYR_Circus_FortuneWheelWorker_WheelLoop_Start | 39871875, 1057180474, 176730856, 687341791, 198353102, 1040923361 |
+| 864 | WYR_GortashConfrontation_SoulConsumption_ChestThump | 413401343 |
+| 865 | END_BrainBattle_CombatOver_Nested_VlaakithLaezel_DragonFlapsC | 902776956 |
+| 866 | WYR_OrinsImpersonation_OrinJournalist_WritingLoop | 201630580 |
+| 867 | LOW_DevilsFee_Helsik_Key | 109321477 |
+| 868 | LOW_SorcerousSundries_KlankCheckpoint_KlankLoop_Stop | 301711106 |
+| 869 | WYR_Circus_Clown_PreShow_Companions_CrowdScream | 748291417 |
+| 870 | END_BrainBattle_CombatOver_Nested_Conclusion_Drop_B | 44944400 |
+| 871 | WYR_VampireSpawns_OM_Astarion_COM_PetrasBurn_SFX | 697808885 |
+| 872 | END_BrainBattle_CombatOver_Nested_VlaakithLaezel_DragonLaunchVoxB | 856971426 |
+| 873 | END_GameFinale_MystraGaleConfrontation_BadEnding_Stereo_SkySymbolGlowTail | 995249688 |
+| 874 | WYR_MerchantsHouse_ThugLeader_Confrontation_PocketIn_A | 193456666 |
+| 875 | END_GameFinale_MystraGaleConfrontation_BadEnding_GaleSpellActivate | 829977264 |
+| 876 | WYR_Posthouse_GalesTressym_V_Cat | 1061817525 |
+| 877 | WYR_KillDirectorGortash_NetherbrainMindmeld_Screech | 54127830 |
+| 878 | LOW_FlorrickFightFallback_OM_Wyll_AOM_OOM_MetalPolearmDraw | 169985645, 1073510583, 984648199, 581401633 |
+| 879 | WYR_VampireSpawns_OM_Astarion_COM_AstorianThrow | 232961731 |
+| 880 | LOW_HouseOfHope_RaphaelAppearance_TeleOpen | 218612433 |
+| 881 | END_GameFinale_MystraGaleConfrontation_BadEnding_Stereo_SkySymbolGlow | 866966796 |
+| 882 | END_GameFinale_RaphaelCrownUpdate_TeleportIn | 850149191 |
+| 883 | WYR_Posthouse_GalesTressym_H | 469145635 |
+| 884 | LOW_CazadorsPalace_GuardTower_Rat_001_SwA_Squeak_B | 6236242 |
+| 885 | LOW_JaheirasHouse_MessengerRat002_Squeak_A | 552523956 |
+| 886 | WYR_Circus_Clown_PreShow_Companions_CrowdConfused | 119880513 |
+| 887 | WYR_Circus_FortuneWheelWorker_WheelLoop_LOOP_STOP_02 | 39871875, 176730856, 687341791, 198353102, 1040923361 |
+| 888 | LOW_HagSurvivors_FirstMeeting_Adrielle_Kleidunn_Jatlo_VoodooDollLoop_Stop | 731817096 |
+| 889 | WYR_Circus_Beast_01_DisplacerBeast_Grr_03 | 294643303 |
+| 890 | END_BrainBattle_CombatOver_Nested_GithAreLeaving_DragonVOXAMB | 488977431 |
+| 891 | END_GameFinale_DeathofKarlach_Player_Foley_Fist_Ground_B | 983903236 |
+| 892 | LOW_HouseOfHope_ROM_Incubus_IncubusRemoveClothesSpell_A | 568689091 |
+| 893 | END_GameFinale_DeathofKarlach_Fire_Sweetener_C | 754475836 |
+| 894 | END_BrainBattle_CombatOver_Nested_Conclusion_MindFlayerMunchBrain | 681966452 |
+| 895 | WYR_Posthouse_EquerryGroom_A | 845517234 |
 | 896 | LOW_BhaalTemple_PostBattle_Slayer_Drop | 966029209 |
-| 897 | WYR_RefugeeCamp_DibbsDog_Bark1 |  |
-| 898 | END_BrainBattle_CombatOver_Nested_VlaakithLaezel_BodyFall |  |
-| 899 | WYR_Circus_FortuneWheelWorker_WheelLoop_LOOP_STOP_01 |  |
-| 900 | WYR_Circus_FortuneWheelWorker_DjinniSnap |  |
-| 901 | LOW_HouseOfHope_ROM_Incubus_Tap_A |  |
-| 902 | LOW_BhaalTemple_Orin_PlayerReactionStinger |  |
-| 903 | WYR_Windmill_Mindflayer_MindMeld_LeadIn_Extra |  |
-| 904 | LOW_HouseOfHope_RaphaelAppearance_PortalClose |  |
-| 905 | LOW_FlorrickFightFallback_OM_Wyll_Pocket_B |  |
-| 906 | END_BrainBattle_EnterMind_ChainRattle_Singles_A |  |
-| 907 | WYR_VampireSpawns_OM_Astarion_COM_Teleport_Lowend_StereoA |  |
-| 908 | LOW_PhilgravesMansion_FatherCarrion_CarrionStaffWhoosh_E |  |
-| 909 | END_MorphicPool_BoatPassage_PaddleUse |  |
-| 910 | LOW_PhilgravesMansion_FatherCarrion_StaffSlam |  |
-| 911 | END_BrainBattle_CombatOver_Nested_Conclusion_GlyphA |  |
-| 912 | LOW_SorcerousSundries_Lorroakan_Krank_Loop_Stop |  |
-| 913 | END_LastStand_Mindflayer_Land_Feet |  |
-| 914 | LOW_BhaalTemple_PostBattleDarkUrge_Resistance_AstarionFootstep_B |  |
-| 915 | LOW_HouseOfHope_TreasureBlocker_ForceField_Loop_Stop |  |
-| 916 | LOW_HagSurvivors_SurrogateMother_Cured_WandHandle01 |  |
-| 917 | WYR_VampireSpawns_OM_Astarion_COM_VampireBurn_Tail |  |
-| 918 | WYR_MerchantsHouse_ThugLeader_Confrontation_PocketIn_B |  |
-| 919 | LOW_VoloFate_Execution_Torch_Stop_Loop_A |  |
-| 920 | LOW_CazadorsPalace_PreparationRoom_Astarion_BreakChains |  |
-| 921 | WYR_OrinsImpersonation_OrinJournalist_HeadTwistA |  |
-| 922 | WYR_OrinsImpersonation_OrinJournalist_BodyGore |  |
-| 923 | LOW_BhaalTemple_Orin_SkullStinger |  |
-| 924 | END_BrainBattle_CombatOver_Nested_VlaakithLaezel_DragonWhooshC |  |
-| 925 | LOW_BlushingMermaid_VomitsOutVanra_Hag_D |  |
-| 926 | LOW_SorcerousSundries_NightsongConclusion_FoleyArmour_J |  |
-| 927 | LOW_SteelWatchFoundry_SwitchBoard_TakeBomb |  |
-| 928 | END_BrainBattle_CombatOver_Nested_Conclusion_RunFall |  |
-| 929 | END_GameFinale_MystraGaleConfrontation_Stereo_GlitteryStars |  |
-| 930 | LOW_BlushingMermaid_HagVomitsOutDeadVanra_StomachGurgle_A |  |
-| 931 | END_MorphicPool_GortashAttacked_LegWhoosh |  |
-| 932 | END_BrainBattle_CombatOver_Nested_Conclusion_Drop_D |  |
-| 933 | WYR_KillDirectorGortash_Ceremony_WatcherLoopStop |  |
-| 934 | WYR_RefugeeCamp_BarnPig_Voice_Combat_Attack | 700589099, 765143287, 1052712967, 420869961 |
-| 935 | END_BrainBattle_GaleExplosion_KnifeGlowLoopStop |  |
-| 936 | END_GameFinale_DeathofKarlach_Player_Foley_Bodyfall_B |  |
-| 937 | END_BrainBattle_CombatOver_Nested_Conclusion_EatBrain |  |
-| 938 | WYR_Circus_FortuneWheelWorker_WheelFail |  |
-| 939 | END_MorphicPool_BoatPassage_BoatEnter_B |  |
-| 940 | WYR_Posthouse_EquerryGroom_Whistle | 1029021987, 803531886, 621014918 |
-| 941 | END_BrainBattle_CombatOver_Nested_GaleExplodedIntro_Explosion |  |
-| 942 | LOW_BlushingMermaid_VomitsOutVanra_Hag_B |  |
-| 943 | LOW_BhaalTemple_PostBattleDarkUrge_Resistance_AstarionGroaning_A |  |
-| 944 | LOW_MurderTribunal_Sarevok_Trial_SarevokStand |  |
-| 945 | LOW_CazadorsPalace_ElevatorDown |  |
-| 946 | LOW_MurderTribunal_Sarevok_BloodBaptism_Submerging |  |
-| 947 | LOW_BaldursMouth_AutomatedPrinterDialog_Metal_Landing_A |  |
-| 948 | END_BrainBattle_CombatOver_Nested_GaleExplodedIntro_Explosion_Distant |  |
-| 949 | WYR_Circus_Clown_PreShow_CrowdConfused |  |
-| 950 | END_BrainBattle_CombatOver_Nested_VlaakithLaezel_DragonFlapsG |  |
-| 951 | LOW_FlorrickFight_OM_Wyll_AOM_OOM_MetalPolearmDraw |  |
-| 952 | END_GameFinale_MystraGaleConfrontation_BadEnding_GaleEyes |  |
-| 953 | LOW_BhaalTemple_Orin_HeadDrop |  |
-| 954 | LOW_MurderTribunal_Sarevok_Trial_MinscKneel |  |
-| 955 | END_BrainBattle_EnterMind_ChainRattle_Surrounding |  |
-| 956 | END_HighHallInterior_Nautiloid_Brainquake |  |
-| 957 | LOW_CazadorsPalace_GuardTower_Rat_004_SwA_Eek_A |  |
-| 958 | END_GameFinale_DeathofKarlach_FireSweetener03 |  |
-| 959 | WYR_Circus_FortuneWheelWorker_WheelLoop_LOOP_STOP |  |
-| 960 | LOW_DevilsFee_Helsik_HatPlace |  |
-| 961 | END_BrainBattle_CombatOver_Nested_GithAreLeaving_MDragonA |  |
-| 962 | WYR_GortashConfrontation_OM_KarlachAndGortashEncounter_AOM_OOM_BrainQuake |  |
-| 963 | LOW_CazadorsPalace_GuardTower_Rat_003_SwA_Squeak_D |  |
-| 964 | LOW_SharGrotto_ViconiaDefeated_OM_Shadowheart_AOM_OOM_BodyFall |  |
-| 965 | WYR_RaphaelTango_Raphael_SoloScene_GrabsQuill_A |  |
-| 966 | LOW_Guildhall_BossFriol_OM_MinscJaheira_COM_CCM_OOM_OCM_HamsterBooSqueakInsideArmour_A |  |
-| 967 | LOW_Guildhall_Roah_OM_Minsc_COM_OOM_HamsterBooShoulderClimb_A |  |
+| 897 | WYR_RefugeeCamp_DibbsDog_Bark1 | 318448371 |
+| 898 | END_BrainBattle_CombatOver_Nested_VlaakithLaezel_BodyFall | 654093109 |
+| 899 | WYR_Circus_FortuneWheelWorker_WheelLoop_LOOP_STOP_01 | 39871875, 176730856, 687341791, 198353102, 1040923361 |
+| 900 | WYR_Circus_FortuneWheelWorker_DjinniSnap | 1004149551 |
+| 901 | LOW_HouseOfHope_ROM_Incubus_Tap_A | 669486899 |
+| 902 | LOW_BhaalTemple_Orin_PlayerReactionStinger | 839584283 |
+| 903 | WYR_Windmill_Mindflayer_MindMeld_LeadIn_Extra | 368085899 |
+| 904 | LOW_HouseOfHope_RaphaelAppearance_PortalClose | 788887752 |
+| 905 | LOW_FlorrickFightFallback_OM_Wyll_Pocket_B | 209483674 |
+| 906 | END_BrainBattle_EnterMind_ChainRattle_Singles_A | 799006135 |
+| 907 | WYR_VampireSpawns_OM_Astarion_COM_Teleport_Lowend_StereoA | 1044748463 |
+| 908 | LOW_PhilgravesMansion_FatherCarrion_CarrionStaffWhoosh_E | 511568173 |
+| 909 | END_MorphicPool_BoatPassage_PaddleUse | 501315298 |
+| 910 | LOW_PhilgravesMansion_FatherCarrion_StaffSlam | 529647752 |
+| 911 | END_BrainBattle_CombatOver_Nested_Conclusion_GlyphA | 657541119 |
+| 912 | LOW_SorcerousSundries_Lorroakan_Krank_Loop_Stop | 562660125 |
+| 913 | END_LastStand_Mindflayer_Land_Feet | 682537737 |
+| 914 | LOW_BhaalTemple_PostBattleDarkUrge_Resistance_AstarionFootstep_B | 1068899813 |
+| 915 | LOW_HouseOfHope_TreasureBlocker_ForceField_Loop_Stop | 884443052 |
+| 916 | LOW_HagSurvivors_SurrogateMother_Cured_WandHandle01 | 217209536 |
+| 917 | WYR_VampireSpawns_OM_Astarion_COM_VampireBurn_Tail | 181360030 |
+| 918 | WYR_MerchantsHouse_ThugLeader_Confrontation_PocketIn_B | 959030081 |
+| 919 | LOW_VoloFate_Execution_Torch_Stop_Loop_A | 665444510 |
+| 920 | LOW_CazadorsPalace_PreparationRoom_Astarion_BreakChains | 868321157 |
+| 921 | WYR_OrinsImpersonation_OrinJournalist_HeadTwistA | 188145083 |
+| 922 | WYR_OrinsImpersonation_OrinJournalist_BodyGore | 132589470 |
+| 923 | LOW_BhaalTemple_Orin_SkullStinger | 573394067 |
+| 924 | END_BrainBattle_CombatOver_Nested_VlaakithLaezel_DragonWhooshC | 911263125 |
+| 925 | LOW_BlushingMermaid_VomitsOutVanra_Hag_D | 337597126 |
+| 926 | LOW_SorcerousSundries_NightsongConclusion_FoleyArmour_J | 433533915 |
+| 927 | LOW_SteelWatchFoundry_SwitchBoard_TakeBomb | 1003031857 |
+| 928 | END_BrainBattle_CombatOver_Nested_Conclusion_RunFall | 1024743786 |
+| 929 | END_GameFinale_MystraGaleConfrontation_Stereo_GlitteryStars | 697531887 |
+| 930 | LOW_BlushingMermaid_HagVomitsOutDeadVanra_StomachGurgle_A | 41140082 |
+| 931 | END_MorphicPool_GortashAttacked_LegWhoosh | 1037508132 |
+| 932 | END_BrainBattle_CombatOver_Nested_Conclusion_Drop_D | 4358498 |
+| 933 | WYR_KillDirectorGortash_Ceremony_WatcherLoopStop | 379911671 |
+| 934 | WYR_RefugeeCamp_BarnPig_Voice_Combat_Attack | 1052712967, 700589099, 420869961, 765143287 |
+| 935 | END_BrainBattle_GaleExplosion_KnifeGlowLoopStop | 681795299 |
+| 936 | END_GameFinale_DeathofKarlach_Player_Foley_Bodyfall_B | 913276787 |
+| 937 | END_BrainBattle_CombatOver_Nested_Conclusion_EatBrain | 685384319 |
+| 938 | WYR_Circus_FortuneWheelWorker_WheelFail | 602022515 |
+| 939 | END_MorphicPool_BoatPassage_BoatEnter_B | 650599689 |
+| 940 | WYR_Posthouse_EquerryGroom_Whistle | 803531886, 621014918, 1029021987 |
+| 941 | END_BrainBattle_CombatOver_Nested_GaleExplodedIntro_Explosion | 286360651 |
+| 942 | LOW_BlushingMermaid_VomitsOutVanra_Hag_B | 564367766 |
+| 943 | LOW_BhaalTemple_PostBattleDarkUrge_Resistance_AstarionGroaning_A | 1003560307 |
+| 944 | LOW_MurderTribunal_Sarevok_Trial_SarevokStand | 937049673 |
+| 945 | LOW_CazadorsPalace_ElevatorDown | 375503674 |
+| 946 | LOW_MurderTribunal_Sarevok_BloodBaptism_Submerging | 914139896 |
+| 947 | LOW_BaldursMouth_AutomatedPrinterDialog_Metal_Landing_A | 139993437 |
+| 948 | END_BrainBattle_CombatOver_Nested_GaleExplodedIntro_Explosion_Distant | 813032269 |
+| 949 | WYR_Circus_Clown_PreShow_CrowdConfused | 787706045 |
+| 950 | END_BrainBattle_CombatOver_Nested_VlaakithLaezel_DragonFlapsG | 1037478964 |
+| 951 | LOW_FlorrickFight_OM_Wyll_AOM_OOM_MetalPolearmDraw | 615915450 |
+| 952 | END_GameFinale_MystraGaleConfrontation_BadEnding_GaleEyes | 744127937 |
+| 953 | LOW_BhaalTemple_Orin_HeadDrop | 499961082 |
+| 954 | LOW_MurderTribunal_Sarevok_Trial_MinscKneel | 939655931 |
+| 955 | END_BrainBattle_EnterMind_ChainRattle_Surrounding | 528995638 |
+| 956 | END_HighHallInterior_Nautiloid_Brainquake | 591790583 |
+| 957 | LOW_CazadorsPalace_GuardTower_Rat_004_SwA_Eek_A | 691903144 |
+| 958 | END_GameFinale_DeathofKarlach_FireSweetener03 | 160793053 |
+| 959 | WYR_Circus_FortuneWheelWorker_WheelLoop_LOOP_STOP | 39871875, 176730856, 687341791, 198353102, 1040923361 |
+| 960 | LOW_DevilsFee_Helsik_HatPlace | 138511119 |
+| 961 | END_BrainBattle_CombatOver_Nested_GithAreLeaving_MDragonA | 837691107 |
+| 962 | WYR_GortashConfrontation_OM_KarlachAndGortashEncounter_AOM_OOM_BrainQuake | 411878525 |
+| 963 | LOW_CazadorsPalace_GuardTower_Rat_003_SwA_Squeak_D | 661332809 |
+| 964 | LOW_SharGrotto_ViconiaDefeated_OM_Shadowheart_AOM_OOM_BodyFall | 366608762 |
+| 965 | WYR_RaphaelTango_Raphael_SoloScene_GrabsQuill_A | 227043542 |
+| 966 | LOW_Guildhall_BossFriol_OM_MinscJaheira_COM_CCM_OOM_OCM_HamsterBooSqueakInsideArmour_A | 92050595 |
+| 967 | LOW_Guildhall_Roah_OM_Minsc_COM_OOM_HamsterBooShoulderClimb_A | 721847603 |
 | 968 | LOW_BonecloakApothecary_Cat01_UnMuteFoley |  |
-| 969 | LOW_BhaalTemple_Orin_DaggerMovementC |  |
-| 970 | END_BrainBattle_GaleExplosion_KnifeStabA |  |
-| 971 | END_BrainBattle_CombatOver_Nested_Conclusion_AstBurnLoopStart |  |
-| 972 | WYR_South_Primary_Steelwatcher_C |  |
-| 973 | WYR_Posthouse_GalesTressym_F |  |
-| 974 | END_BrainBattle_GaleExplosion_GaleFoleyD |  |
-| 975 | WYR_OrinsImpersonation_OrinDyingAttacker_KnifePoke |  |
-| 976 | END_GameFinale_DeathofKarlach_RunDownDock01 |  |
-| 977 | END_BrainBattle_CombatOver_Nested_VlaakithLaezel_DragonFlapsH |  |
-| 978 | LOW_CazadorsPalace_Coffin_StaffImpactMono |  |
-| 979 | LOW_CazadorsPalace_ElevatorUp |  |
-| 980 | END_GameFinale_DeathofKarlach_Karlach_Fire_Ignition_Static_A_Stereo |  |
-| 981 | WYR_Posthouse_GalesTressym_OM_Gale_AOM_COM_OOM_WingsOpen_A |  |
-| 982 | LOW_BhaalTemple_PostBattleDarkUrge_Resistance_AstarionStandsUp_A |  |
-| 983 | WYR_RefugeeCamp_BarnPig_Voice_Combat_Death | 343620602, 879219750, 89391688, 538081375 |
-| 984 | WYR_South_Primary_SteelwatcherLoop_StopGlo |  |
+| 969 | LOW_BhaalTemple_Orin_DaggerMovementC | 687418908 |
+| 970 | END_BrainBattle_GaleExplosion_KnifeStabA | 202060878 |
+| 971 | END_BrainBattle_CombatOver_Nested_Conclusion_AstBurnLoopStart | 685043825, 830633296 |
+| 972 | WYR_South_Primary_Steelwatcher_C | 890235885 |
+| 973 | WYR_Posthouse_GalesTressym_F | 343803591 |
+| 974 | END_BrainBattle_GaleExplosion_GaleFoleyD | 72097609 |
+| 975 | WYR_OrinsImpersonation_OrinDyingAttacker_KnifePoke | 82689039 |
+| 976 | END_GameFinale_DeathofKarlach_RunDownDock01 | 402492672 |
+| 977 | END_BrainBattle_CombatOver_Nested_VlaakithLaezel_DragonFlapsH | 318753696 |
+| 978 | LOW_CazadorsPalace_Coffin_StaffImpactMono | 928771986 |
+| 979 | LOW_CazadorsPalace_ElevatorUp | 420923073 |
+| 980 | END_GameFinale_DeathofKarlach_Karlach_Fire_Ignition_Static_A_Stereo | 946124001 |
+| 981 | WYR_Posthouse_GalesTressym_OM_Gale_AOM_COM_OOM_WingsOpen_A | 744137736 |
+| 982 | LOW_BhaalTemple_PostBattleDarkUrge_Resistance_AstarionStandsUp_A | 752108029 |
+| 983 | WYR_RefugeeCamp_BarnPig_Voice_Combat_Death | 538081375, 879219750, 89391688, 343620602 |
+| 984 | WYR_South_Primary_SteelwatcherLoop_StopGlo | 167592752 |
 | 985 | LOW_BhaalTemple_Orin_UnmuteTeleport |  |
-| 986 | LOW_PhilgravesMansion_FatherCarrion_CarrionStaff_Loop |  |
+| 986 | LOW_PhilgravesMansion_FatherCarrion_CarrionStaff_Loop | 860686640 |
 | 987 | WYR_South_Primary_SteelwatcherLoop | 167592752 |
-| 988 | LOW_PhilgravesMansion_FatherCarrion_CarrionStaffWhoosh_D |  |
-| 989 | END_BrainBattle_CombatOver_Nested_VlaakithLaezel_DragonFlapsI |  |
-| 990 | WYR_Posthouse_Tara_OM_Gale_AOM_COM_OOM_E |  |
-| 991 | LOW_CazadorsPalace_Cells_OM_Astarion_COM_MetalScrapeB |  |
-| 992 | LOW_HouseOfHope_ROM_Incubus_PlayerGetsOffBed_A |  |
-| 993 | LOW_SorcerousSundries_KlankCheckpoint_Voice_A |  |
-| 994 | LOW_SorcerousSundries_NightsongSmash_FoleyRaise |  |
-| 995 | LOW_HouseOfHope_TreasureBlocker_SpellBreak |  |
+| 988 | LOW_PhilgravesMansion_FatherCarrion_CarrionStaffWhoosh_D | 800035210 |
+| 989 | END_BrainBattle_CombatOver_Nested_VlaakithLaezel_DragonFlapsI | 1026370737 |
+| 990 | WYR_Posthouse_Tara_OM_Gale_AOM_COM_OOM_E | 1047024016 |
+| 991 | LOW_CazadorsPalace_Cells_OM_Astarion_COM_MetalScrapeB | 614644157 |
+| 992 | LOW_HouseOfHope_ROM_Incubus_PlayerGetsOffBed_A | 1034570822 |
+| 993 | LOW_SorcerousSundries_KlankCheckpoint_Voice_A | 615333186 |
+| 994 | LOW_SorcerousSundries_NightsongSmash_FoleyRaise | 910044853 |
+| 995 | LOW_HouseOfHope_TreasureBlocker_SpellBreak | 908253477 |
 | 996 | LOW_SorcerousSundries_Klank_A | 301719752 |
-| 997 | LOW_BonecloakApothecary_Cat03_MrrrMeow |  |
-| 998 | WYR_KillDirectorGortash_Ceremony_OM_Karlach_COM_CrowdLoop |  |
+| 997 | LOW_BonecloakApothecary_Cat03_MrrrMeow | 329210793 |
+| 998 | WYR_KillDirectorGortash_Ceremony_OM_Karlach_COM_CrowdLoop | 921452501 |
 | 999 | LOW_CazadorsPalace_PreparationRoom_Godey_MagicLoopStart | 1053729893 |
-| 1000 | WYR_South_Primary_Steelwatcher_A |  |
-| 1001 | LOW_HouseOfHope_ROM_Incubus_PlayerReceivesKey_A |  |
-| 1002 | WYR_RefugeeCamp_DibbsDog_Sniff3_01 |  |
-| 1003 | END_BrainBattle_CombatOver_Nested_VlaakithLaezel_DragonLandBVox |  |
-| 1004 | WYR_MerchantsHouse_ThugLeader_Confrontation_WomanExhale_B |  |
-| 1005 | LOW_BhaalTemple_PostBattleDarkUrge_Acceptance_SwordOut |  |
-| 1006 | LOW_SorcerousSundries_RolanProjection_SorcerousSundries_Disappear |  |
-| 1007 | END_BrainBattle_GaleExplosion_Explosion |  |
-| 1008 | WYR_VampireSpawns_NoAstarion_LowEnd_Stereo |  |
-| 1009 | END_IllithidOptions_RaphaelLastChance_Weapon |  |
-| 1010 | LOW_BhaalTemple_Orin_TransformationRiser |  |
-| 1011 | LOW_CazadorsPalace_Cells_OM_Astarion_COM_Bodyfall |  |
-| 1012 | WYR_RefugeeCamp_DibbsDog_Sniff3 |  |
-| 1013 | LOW_FlorrickFightFallback_OM_Wyll_Pocket_A |  |
-| 1014 | LOW_SorcerousSundries_Lorroakan_Miklaur_Foley |  |
-| 1015 | LOW_BhaalTemple_Orin_SkullActivate |  |
-| 1016 | END_BrainBattle_GaleExplosion_CathedralZoomOut |  |
-| 1017 | WYR_Posthouse_GalesTressym_G |  |
-| 1018 | END_GameFinale_DeathofKarlach_FireSweetener02 |  |
-| 1019 | LOW_SteelWatchFoundry_DeadMansSwitchThreat_takeOut |  |
-| 1020 | LOW_CazadorsPalace_Cells_OM_Astarion_AOM_OOM_MetalBarRattle |  |
-| 1021 | LOW_HouseOfGrief_ViconiaMapping_GetUp |  |
-| 1022 | COL_TadpolingCentre_Pods_Riser |  |
-| 1023 | LOW_BhaalTemple_InWorldAbduction_Minthara_EerieDesign |  |
-| 1024 | LOW_SteelWatchFoundry_SwitchBoard_Switch |  |
-| 1025 | WYR_KillDirectorGortash_GortashInOffice_Earthquake |  |
-| 1026 | END_GameFinale_DeathofKarlach_Karlach_Fire_Ignition_C_Mono |  |
-| 1027 | WYR_Circus_Beast_01_DisplacerBeast_Hiss_Long |  |
-| 1028 | WYR_Circus_FortuneWheelWorker_FartFail |  |
-| 1029 | LOW_JaheirasHouse_MessengerRat001_Squeak_A |  |
-| 1030 | WYR_RaphaelTango_Raphael_SoloScene_SnapTadpole |  |
-| 1031 | IRN_IronThrone_OmeluumMindMeld_WaterFlow_Loop_Stop |  |
-| 1032 | LOW_BhaalTemple_PostBattle_BladeDrop |  |
-| 1033 | WYR_GurCamp_Intro_NoAstarion_Ceremonial_Pyre_Loop_A |  |
-| 1034 | LOW_BhaalTemple_Orin_OrinTransformPlayerB |  |
-| 1035 | LOW_PhilgravesMansion_DoorInteraction_DoorOpen |  |
-| 1036 | END_GameFinale_RaphaelCrownUpdate_TeleportOutStereo |  |
-| 1037 | END_BrainBattle_GaleExplosion_HandGore | 438767550, 999028150, 811270825, 155002759, 279217380, 764107260 |
-| 1038 | WYR_MerchantsHouse_CaravanOx_Bellow |  |
-| 1039 | END_GameFinale_MystraGaleConfrontation_BadEnding_SFX_Transition |  |
-| 1040 | LOW_HagSurvivors_SurrogateMother_Cured_ZombieSpell01 |  |
-| 1041 | END_HighHallInterior_Nautiloid_DragonD |  |
-| 1042 | WYR_AnsurGhost_HelmetPickup_FloatLoop |  |
-| 1043 | WYR_RefugeeCamp_BarnPig_Voice_Combat_Pain | 294954426, 890750657, 456325437, 1061513718 |
-| 1044 | WYR_KillDirectorGortash_GortashInOffice_Netherstone1 |  |
-| 1045 | LOW_HouseOfHope_ROM_Incubus_IncubusGetsOffBed_A |  |
-| 1046 | LOW_DevilsFee_Helsik_Book |  |
-| 1047 | LOW_CazadorsPalace_Cells_OM_Astarion_COM_MetalImpact |  |
-| 1048 | END_BrainBattle_CombatOver_Nested_Conclusion_GoodBladeTwist |  |
+| 1000 | WYR_South_Primary_Steelwatcher_A | 748410534 |
+| 1001 | LOW_HouseOfHope_ROM_Incubus_PlayerReceivesKey_A | 637430714 |
+| 1002 | WYR_RefugeeCamp_DibbsDog_Sniff3_01 | 781751086 |
+| 1003 | END_BrainBattle_CombatOver_Nested_VlaakithLaezel_DragonLandBVox | 923524088 |
+| 1004 | WYR_MerchantsHouse_ThugLeader_Confrontation_WomanExhale_B | 723866536 |
+| 1005 | LOW_BhaalTemple_PostBattleDarkUrge_Acceptance_SwordOut | 820751397 |
+| 1006 | LOW_SorcerousSundries_RolanProjection_SorcerousSundries_Disappear | 659936809 |
+| 1007 | END_BrainBattle_GaleExplosion_Explosion | 659439435 |
+| 1008 | WYR_VampireSpawns_NoAstarion_LowEnd_Stereo | 196144506 |
+| 1009 | END_IllithidOptions_RaphaelLastChance_Weapon | 80915088 |
+| 1010 | LOW_BhaalTemple_Orin_TransformationRiser | 84545431 |
+| 1011 | LOW_CazadorsPalace_Cells_OM_Astarion_COM_Bodyfall | 959872611 |
+| 1012 | WYR_RefugeeCamp_DibbsDog_Sniff3 | 974622869 |
+| 1013 | LOW_FlorrickFightFallback_OM_Wyll_Pocket_A | 1011558593 |
+| 1014 | LOW_SorcerousSundries_Lorroakan_Miklaur_Foley | 65891671 |
+| 1015 | LOW_BhaalTemple_Orin_SkullActivate | 640310001 |
+| 1016 | END_BrainBattle_GaleExplosion_CathedralZoomOut | 351974107 |
+| 1017 | WYR_Posthouse_GalesTressym_G | 1053974847 |
+| 1018 | END_GameFinale_DeathofKarlach_FireSweetener02 | 457127924 |
+| 1019 | LOW_SteelWatchFoundry_DeadMansSwitchThreat_takeOut | 319848879 |
+| 1020 | LOW_CazadorsPalace_Cells_OM_Astarion_AOM_OOM_MetalBarRattle | 963944675 |
+| 1021 | LOW_HouseOfGrief_ViconiaMapping_GetUp | 338950263 |
+| 1022 | COL_TadpolingCentre_Pods_Riser | 160562044 |
+| 1023 | LOW_BhaalTemple_InWorldAbduction_Minthara_EerieDesign | 99430856 |
+| 1024 | LOW_SteelWatchFoundry_SwitchBoard_Switch | 522116611 |
+| 1025 | WYR_KillDirectorGortash_GortashInOffice_Earthquake | 237847070 |
+| 1026 | END_GameFinale_DeathofKarlach_Karlach_Fire_Ignition_C_Mono | 737837340 |
+| 1027 | WYR_Circus_Beast_01_DisplacerBeast_Hiss_Long | 25834219 |
+| 1028 | WYR_Circus_FortuneWheelWorker_FartFail | 778610324 |
+| 1029 | LOW_JaheirasHouse_MessengerRat001_Squeak_A | 785885412 |
+| 1030 | WYR_RaphaelTango_Raphael_SoloScene_SnapTadpole | 533611958 |
+| 1031 | IRN_IronThrone_OmeluumMindMeld_WaterFlow_Loop_Stop | 323710686 |
+| 1032 | LOW_BhaalTemple_PostBattle_BladeDrop | 76730446 |
+| 1033 | WYR_GurCamp_Intro_NoAstarion_Ceremonial_Pyre_Loop_A | 538580534 |
+| 1034 | LOW_BhaalTemple_Orin_OrinTransformPlayerB | 817488752 |
+| 1035 | LOW_PhilgravesMansion_DoorInteraction_DoorOpen | 604411827 |
+| 1036 | END_GameFinale_RaphaelCrownUpdate_TeleportOutStereo | 1064643766 |
+| 1037 | END_BrainBattle_GaleExplosion_HandGore | 764107260, 811270825, 999028150, 279217380, 155002759, 438767550 |
+| 1038 | WYR_MerchantsHouse_CaravanOx_Bellow | 451899475 |
+| 1039 | END_GameFinale_MystraGaleConfrontation_BadEnding_SFX_Transition | 158289434 |
+| 1040 | LOW_HagSurvivors_SurrogateMother_Cured_ZombieSpell01 | 211644490 |
+| 1041 | END_HighHallInterior_Nautiloid_DragonD | 315574508 |
+| 1042 | WYR_AnsurGhost_HelmetPickup_FloatLoop | 98189623 |
+| 1043 | WYR_RefugeeCamp_BarnPig_Voice_Combat_Pain | 456325437, 890750657, 1061513718, 294954426 |
+| 1044 | WYR_KillDirectorGortash_GortashInOffice_Netherstone1 | 703203239 |
+| 1045 | LOW_HouseOfHope_ROM_Incubus_IncubusGetsOffBed_A | 490902733 |
+| 1046 | LOW_DevilsFee_Helsik_Book | 845889742 |
+| 1047 | LOW_CazadorsPalace_Cells_OM_Astarion_COM_MetalImpact | 39689897 |
+| 1048 | END_BrainBattle_CombatOver_Nested_Conclusion_GoodBladeTwist | 949468372 |
 | 1049 | WYR_GurCamp_Intro_OM_Astarion_COM_Fire_LoopRND | 873159229 |
-| 1050 | WYR_AnsurGhost_HelmetPickup_DragonEyeGlow |  |
-| 1051 | COL_TadpolingCentre_Pods_PodC |  |
-| 1052 | END_BrainBattle_CombatOver_Nested_AfterGithLeave_RatSqueakB |  |
-| 1053 | LOW_FlorrickFightFallback_OM_Wyll_AOM_OOM_SwordStow | 433101253, 807980562, 882183144, 834562888 |
-| 1054 | END_GameFinale_DeathofKarlach_Karlach_Fire_Ignition_Static_B_Mono |  |
-| 1055 | LOW_SorcerousSundries_Lorroakan_Klank_Footsteps |  |
-| 1056 | WYR_SharessCaress_NymphRoom_Nymph_Ecstasy |  |
-| 1057 | END_BrainBattle_CombatOver_Nested_Conclusion_VoxA |  |
-| 1058 | WYR_VampireSpawns_OM_Astarion_COM_VampireBurn_SFX |  |
-| 1059 | END_BrainBattle_GaleExplosion_DragonVocal |  |
-| 1060 | END_GameFinale_DeathofKarlach_Karlach_Foley_Bodyfall_A |  |
-| 1061 | END_IllithidOptions_RaphaelLastChance_GrabWeapon |  |
+| 1050 | WYR_AnsurGhost_HelmetPickup_DragonEyeGlow | 1009874616 |
+| 1051 | COL_TadpolingCentre_Pods_PodC | 532739863 |
+| 1052 | END_BrainBattle_CombatOver_Nested_AfterGithLeave_RatSqueakB | 178093517 |
+| 1053 | LOW_FlorrickFightFallback_OM_Wyll_AOM_OOM_SwordStow | 807980562, 882183144, 433101253, 834562888 |
+| 1054 | END_GameFinale_DeathofKarlach_Karlach_Fire_Ignition_Static_B_Mono | 520284519 |
+| 1055 | LOW_SorcerousSundries_Lorroakan_Klank_Footsteps | 658720339 |
+| 1056 | WYR_SharessCaress_NymphRoom_Nymph_Ecstasy | 38258131 |
+| 1057 | END_BrainBattle_CombatOver_Nested_Conclusion_VoxA | 877066748 |
+| 1058 | WYR_VampireSpawns_OM_Astarion_COM_VampireBurn_SFX | 1062438978 |
+| 1059 | END_BrainBattle_GaleExplosion_DragonVocal | 573628423 |
+| 1060 | END_GameFinale_DeathofKarlach_Karlach_Foley_Bodyfall_A | 27272686 |
+| 1061 | END_IllithidOptions_RaphaelLastChance_GrabWeapon | 232196792 |
 | 1062 | LOW_SorcerousSundries_KlankCheckpoint_KlankLoop_Start | 301711106 |
-| 1063 | LOW_FlorrickFight_OM_Wyll_AOM_OOM_PolearmDraw |  |
-| 1064 | LOW_SharGrotto_ViconiaDefeated_OM_Shadowheart_COM_Draw_Sword_A |  |
-| 1065 | LOW_SorcerousSundries_NightsongConclusion_FoleyArmour_K |  |
-| 1066 | LOW_BhaalTemple_PostBattleDarkUrge_Resistance_WitherResurrectionSpell_A |  |
-| 1067 | WYR_Posthouse_GalesTressym_D |  |
-| 1068 | LOW_FlorrickFightFallback_OM_Wyll_AOM_OOM_SwordDraw | 88137515, 101908944, 815382725, 738259006 |
-| 1069 | LOW_SharGrotto_ViconiaDefeated_OM_Shadowheart_AOM_OOM_ViconiaScream_A |  |
-| 1070 | LOW_PhilgravesMansion_FatherCarrion_CarrionStaffWhoosh_A |  |
-| 1071 | END_BrainBattle_CombatOver_Nested_VlaakithLaezel_TelepathyVFX_Start | 929061917 |
-| 1072 | END_BrainBattle_CombatOver_Nested_GithAreLeaving_BackDragonVOX |  |
-| 1073 | LOW_SharGrotto_MemoryMirror_Memory06 |  |
-| 1074 | LOW_SharGrotto_MemoryMirror_Memory03 |  |
-| 1075 | LOW_HagSurvivors_SurrogateMother_SheepForm_Dog |  |
-| 1076 | WYR_Circus_Clown_PreShow_Companions_DogBarks_B |  |
-| 1077 | END_BrainBattle_CombatOver_Nested_AfterGithLeave_FlashWhiteWhoosh |  |
-| 1078 | IRN_IronThrone_OmeluumMindMeld_Water_StopGlo |  |
-| 1079 | END_HighHallInterior_BrainStemBaseLoop_Stop |  |
-| 1080 | WYR_VampireSpawns_NoAstarion_Spellcast_B |  |
-| 1081 | END_GameFinale_MystraGaleConfrontation_BadEnding_Stereo_SpellBuildUp_A |  |
+| 1063 | LOW_FlorrickFight_OM_Wyll_AOM_OOM_PolearmDraw | 893015680 |
+| 1064 | LOW_SharGrotto_ViconiaDefeated_OM_Shadowheart_COM_Draw_Sword_A | 769586919 |
+| 1065 | LOW_SorcerousSundries_NightsongConclusion_FoleyArmour_K | 13369480 |
+| 1066 | LOW_BhaalTemple_PostBattleDarkUrge_Resistance_WitherResurrectionSpell_A | 626641888 |
+| 1067 | WYR_Posthouse_GalesTressym_D | 667100378 |
+| 1068 | LOW_FlorrickFightFallback_OM_Wyll_AOM_OOM_SwordDraw | 101908944, 738259006, 88137515, 815382725 |
+| 1069 | LOW_SharGrotto_ViconiaDefeated_OM_Shadowheart_AOM_OOM_ViconiaScream_A | 118739309 |
+| 1070 | LOW_PhilgravesMansion_FatherCarrion_CarrionStaffWhoosh_A | 578562276 |
+| 1071 | END_BrainBattle_CombatOver_Nested_VlaakithLaezel_TelepathyVFX_Start | 185625470, 929061917 |
+| 1072 | END_BrainBattle_CombatOver_Nested_GithAreLeaving_BackDragonVOX | 653622138 |
+| 1073 | LOW_SharGrotto_MemoryMirror_Memory06 | 845957921 |
+| 1074 | LOW_SharGrotto_MemoryMirror_Memory03 | 935527739 |
+| 1075 | LOW_HagSurvivors_SurrogateMother_SheepForm_Dog | 926598188 |
+| 1076 | WYR_Circus_Clown_PreShow_Companions_DogBarks_B | 507326912 |
+| 1077 | END_BrainBattle_CombatOver_Nested_AfterGithLeave_FlashWhiteWhoosh | 1017005273 |
+| 1078 | IRN_IronThrone_OmeluumMindMeld_Water_StopGlo | 879347155, 323710686 |
+| 1079 | END_HighHallInterior_BrainStemBaseLoop_Stop | 863722866, 210733185 |
+| 1080 | WYR_VampireSpawns_NoAstarion_Spellcast_B | 1037199323 |
+| 1081 | END_GameFinale_MystraGaleConfrontation_BadEnding_Stereo_SpellBuildUp_A | 590037420 |
 | 1082 | END_Items_Door_Generic_Metal_Double_Close_UNMUTE |  |
-| 1083 | LOW_BhaalTemple_PostBattle_Slayer_FeetWet | 977296112, 531333863, 319889660 |
-| 1084 | LOW_SteelWatchFoundry_DeadMansSwitchThreat_CrystalSequenceDEactivated |  |
+| 1083 | LOW_BhaalTemple_PostBattle_Slayer_FeetWet | 319889660, 531333863, 977296112 |
+| 1084 | LOW_SteelWatchFoundry_DeadMansSwitchThreat_CrystalSequenceDEactivated | 120384515 |
 | 1085 | UI_Gameplay_Coin_Removed_Mute |  |
-| 1086 | END_BrainBattle_CombatOver_Nested_Conclusion_Drop_G |  |
-| 1087 | WYR_Posthouse_GalesTressym_P |  |
-| 1088 | IRN_IronThrone_OmeluumMindMeld_WaterFlow_Loop |  |
-| 1089 | WYR_Posthouse_GalesTressym_A |  |
-| 1090 | END_BrainBattle_CombatOver_Nested_VlaakithLaezel_DragonWind |  |
-| 1091 | LOW_HouseOfHope_ROM_Incubus_IncubusTransformsIntoPlayer_B |  |
-| 1092 | LOW_BhaalTemple_PostBattleDarkUrge_Resistance_WitherMovementFoley | 528859035, 714757998, 475332663, 1011350110, 363414467, 1009462564, 425211462 |
-| 1093 | WYR_Windmill_Mindflayer_MindMeld_LeadIn |  |
-| 1094 | WYR_OpenHand_YannisAndHollyphantDetective_A |  |
-| 1095 | END_IllithidOptions_RaphaelLastChance_FireLoopStop |  |
-| 1096 | END_BrainBattle_CombatOver_Nested_Conclusion_VoxD |  |
-| 1097 | LOW_BhaalTemple_PostBattle_OrinFall |  |
-| 1098 | LOW_HagSurvivors_SurrogateMother_Cured_WandHandle02 |  |
-| 1099 | END_GameFinale_DeathofKarlach_Karlach_Fire_Explosion_Stereo |  |
-| 1100 | WYR_DaisyEmperorBalduran_WaterStream_B_Stop |  |
-| 1101 | LOW_BlushingMermaid_SavingVanra_KnifeStab1 |  |
-| 1102 | LOW_HouseOfHope_HopeSpirit01_HopeHologram_Loop_Stop |  |
-| 1103 | WYR_Circus_Clown_PreShow_WoodBodyfall |  |
-| 1104 | LOW_StormshoreTabernacle_MystraShrine_OM_Gale_AOM_OOM_MystraShrineLoopStop |  |
-| 1105 | LOW_CazadorsPalace_ElevatorDown_Wind |  |
-| 1106 | LOW_SharGrotto_MemoryMirror_Elec_Loop_Start |  |
-| 1107 | END_GameFinale_MystraGaleConfrontation_GoodEnding_MystraDisappears |  |
-| 1108 | WYR_SharessCaress_Cat_Meow03 |  |
-| 1109 | LOW_BonecloakApothecary_Cat03_Rrrriow |  |
-| 1110 | WYR_SharessCaress_Cat_Hiss01 |  |
-| 1111 | END_BrainBattle_CombatOver_Nested_VlaakithLaezel_TelepathyVFX_Stop |  |
-| 1112 | END_BrainBattle_CombatOver_Nested_GithAreLeaving_BDragonFlap |  |
+| 1086 | END_BrainBattle_CombatOver_Nested_Conclusion_Drop_G | 893590785 |
+| 1087 | WYR_Posthouse_GalesTressym_P | 643824382 |
+| 1088 | IRN_IronThrone_OmeluumMindMeld_WaterFlow_Loop | 323710686 |
+| 1089 | WYR_Posthouse_GalesTressym_A | 557090958 |
+| 1090 | END_BrainBattle_CombatOver_Nested_VlaakithLaezel_DragonWind | 378488368 |
+| 1091 | LOW_HouseOfHope_ROM_Incubus_IncubusTransformsIntoPlayer_B | 944742426 |
+| 1092 | LOW_BhaalTemple_PostBattleDarkUrge_Resistance_WitherMovementFoley | 714757998, 363414467, 425211462, 528859035, 1011350110, 1009462564, 475332663 |
+| 1093 | WYR_Windmill_Mindflayer_MindMeld_LeadIn | 472980374 |
+| 1094 | WYR_OpenHand_YannisAndHollyphantDetective_A | 119922632 |
+| 1095 | END_IllithidOptions_RaphaelLastChance_FireLoopStop | 747522232 |
+| 1096 | END_BrainBattle_CombatOver_Nested_Conclusion_VoxD | 658506899 |
+| 1097 | LOW_BhaalTemple_PostBattle_OrinFall | 202731293 |
+| 1098 | LOW_HagSurvivors_SurrogateMother_Cured_WandHandle02 | 437613132 |
+| 1099 | END_GameFinale_DeathofKarlach_Karlach_Fire_Explosion_Stereo | 20077264 |
+| 1100 | WYR_DaisyEmperorBalduran_WaterStream_B_Stop | 565076693 |
+| 1101 | LOW_BlushingMermaid_SavingVanra_KnifeStab1 | 849877589 |
+| 1102 | LOW_HouseOfHope_HopeSpirit01_HopeHologram_Loop_Stop | 151702008 |
+| 1103 | WYR_Circus_Clown_PreShow_WoodBodyfall | 928927321 |
+| 1104 | LOW_StormshoreTabernacle_MystraShrine_OM_Gale_AOM_OOM_MystraShrineLoopStop | 827134328 |
+| 1105 | LOW_CazadorsPalace_ElevatorDown_Wind | 96806331 |
+| 1106 | LOW_SharGrotto_MemoryMirror_Elec_Loop_Start | 881897020 |
+| 1107 | END_GameFinale_MystraGaleConfrontation_GoodEnding_MystraDisappears | 304942490 |
+| 1108 | WYR_SharessCaress_Cat_Meow03 | 419863661 |
+| 1109 | LOW_BonecloakApothecary_Cat03_Rrrriow | 720654747 |
+| 1110 | WYR_SharessCaress_Cat_Hiss01 | 301226956 |
+| 1111 | END_BrainBattle_CombatOver_Nested_VlaakithLaezel_TelepathyVFX_Stop | 929061917, 245524682 |
+| 1112 | END_BrainBattle_CombatOver_Nested_GithAreLeaving_BDragonFlap | 528200721 |
 | 1113 | END_BrainBattle_CombatOver_Nested_VlaakithLaezel_TelepathyVFX_LoopRND | 929061917 |
-| 1114 | END_BrainBattle_CombatOver_Nested_Conclusion_CoolBladeStab |  |
-| 1115 | WYR_OrinsImpersonation_OrinJournalist_WritingLoopStop |  |
-| 1116 | LOW_BhaalTemple_PostBattle_SFX_SkullWallStinger |  |
-| 1117 | END_BrainBattle_GaleExplosion_StabMagic |  |
-| 1118 | END_BrainBattle_GaleExplosion_CrownStop |  |
-| 1119 | LOW_DevilsFee_Helsik_CoinStash |  |
-| 1120 | LOW_SteelWatchFoundry_SwitchBoard_PlaceBomb |  |
-| 1121 | LOW_FlorrickFightFallback_WithoutWyll_SwordSheath_A |  |
-| 1122 | LOW_BhaalTemple_PostBattle_Slayer_FeetDisappear |  |
-| 1123 | LOW_SteelWatchFoundry_AlarmDoor_LockFail |  |
-| 1124 | WYR_RaphaelTango_Raphael_ContractDisappears_A |  |
-| 1125 | WYR_Posthouse_GalesTressym_U_Cat |  |
-| 1126 | LOW_BhaalTemple_Orin_PlayerPulloutWeapon |  |
-| 1127 | WYR_MerchantsHouse_ThugLeader_Confrontation_FoleyMove_B |  |
-| 1128 | WYR_MeetingYenna_Cat__Meow_A |  |
-| 1129 | LOW_FlorrickFightFallback_OM_Wyll_WeaponOut_C |  |
-| 1130 | END_Armoury_Door_Door_Lock_Tighter_A |  |
-| 1131 | WYR_OrinsImpersonation_OrinJournalist_Transformation |  |
-| 1132 | LOW_BhaalTemple_MainDoor_EndFlash01 |  |
-| 1133 | LOW_SharGrotto_ConfrontViconia_OM_Shadowheart_AOM_OOM_CrowdLoop |  |
-| 1134 | WYR_VampireSpawns_OM_Astarion_COM_PetrasBurn |  |
-| 1135 | END_LastStand_Mindflayer_Vocalisation | 740040583, 340894193 |
-| 1136 | LOW_SorcerousSundries_NightsongSmash_FoleyCloth_A |  |
-| 1137 | LOW_CazadorsPalace_Cells_OM_Astarion_COM_Footsteps |  |
-| 1138 | LOW_MurderTribunal_Sarevok_BloodBaptism_WalkingBlood |  |
-| 1139 | LOW_HouseOfHope_HopeSpirit_Alarm_HopeHologram_Loop |  |
-| 1140 | WYR_Posthouse_Tara_OM_Gale_AOM_COM_OOM_D |  |
-| 1141 | LOW_HagSurvivors_SurrogateMother_SheepForm_CowLong |  |
-| 1142 | END_HighHallInterior_BrainStemBase_Intro |  |
-| 1143 | WYR_Circus_FortuneWheelWorker_WheelLoop_LOOP_START | 198353102, 1040923361, 39871875, 176730856, 687341791 |
-| 1144 | LOW_BhaalTemple_PostBattle_OrinBody | 1020305269, 1067374901 |
-| 1145 | WYR_RefugeeCamp_BarnPig_Voice_Dodge | 840279127, 631327615 |
-| 1146 | WYR_VampireSpawns_OM_Astarion_COM_VampireBurn_Start |  |
-| 1147 | LOW_CazadorsPalace_GuardTower_Rat_002_SwA_Hiss_A |  |
-| 1148 | LOW_SorcerousSundries_Klank_F |  |
-| 1149 | LOW_SorcerousSundries_KlankCheckpoint_Voice_D |  |
-| 1150 | END_BrainBattle_CombatOver_Nested_VlaakithLaezel_DragonVoxD |  |
-| 1151 | END_BrainBattle_CombatOver_Nested_GithAreLeaving_MDragonVOX |  |
-| 1152 | WYR_KillDirectorGortash_Ceremony_DrawSword |  |
-| 1153 | WYR_KillDirectorGortash_Ceremony_WatcherLoop |  |
-| 1154 | WYR_Posthouse_CapturedDog_02_Bark_A |  |
-| 1155 | LOW_BhaalTemple_PostBattleDarkUrge_Acceptance_Fall2 |  |
-| 1156 | WYR_OrinsImpersonation_OrinJournalist_Book |  |
-| 1157 | LOW_SteelWatchFoundry_Outcome_Groan_A |  |
-| 1158 | LOW_BhaalTemple_PostBattle_SFX_Tension |  |
-| 1159 | LOW_SorcerousSundries_CursedTomeKarsus_Book_Loop_Stop |  |
-| 1160 | LOW_SorcerousSundries_Klank_E |  |
-| 1161 | LOW_DevilsFee_Helsik_CoinGiveLight |  |
-| 1162 | WYR_RefugeeCamp_DibbsDog_Feet7 |  |
-| 1163 | WYR_SharessCaress_HollyphantDetective_HollyphantDrinking |  |
-| 1164 | END_LastStand_Mindflayer_Tentacles_MVS |  |
-| 1165 | END_BrainBattle_CombatOver_Nested_VlaakithLaezel_DragonFlapsA |  |
-| 1166 | LOW_FlorrickFight_OM_Wyll_AOM_OOM_ShieldStow |  |
-| 1167 | END_MorphicPool_BoatPassage_BoatEnter_C |  |
-| 1168 | LOW_BaldursMouth_AutomatedPrinterDialog_Printer_Stop_D |  |
-| 1169 | END_LastStand_Soldiers_Run_01 |  |
-| 1170 | LOW_HouseOfHope_ROM_Incubus_IncubusFoley_A |  |
-| 1171 | END_BrainBattle_CombatOver_Nested_GithAreLeaving_DragonFlapR |  |
-| 1172 | END_BrainBattle_CombatOver_Nested_GithAreLeaving_DragonFlapCtr |  |
-| 1173 | WYR_KillDirectorGortash_Ceremony_OM_Karlach_COM_WatcherLoop |  |
-| 1174 | END_BrainBattle_GaleExplosion_GaleFoleyA |  |
-| 1175 | LOW_BhaalTemple_Orin_SkullLoop |  |
-| 1176 | LOW_FlorrickFightFallback_WithoutWyll_SwordOut_A |  |
-| 1177 | END_BrainBattle_CombatOver_Nested_VlaakithLaezel_DragonVoxH |  |
-| 1178 | LOW_PhilgravesMansion_FatherCarrion_CallOpen |  |
-| 1179 | LOW_BhaalTemple_PostBattleDarkUrge_Resistance_AstarionWakingFoley_B |  |
-| 1180 | END_BrainBattle_CombatOver_Nested_VlaakithLaezel_DragonFlapsD |  |
-| 1181 | WYR_MerchantsHouse_ThugLeader_Confrontation_FoleyMove_G |  |
-| 1182 | LOW_DevilsFee_Helsik_CoinGiveMedium |  |
-| 1183 | WYR_RaphaelTango_Raphael_ContractAppears_A |  |
-| 1184 | LOW_BhaalTemple_Orin_SpinDaggerB |  |
-| 1185 | WYR_VampireSpawns_OM_Astarion_COM_Teleport_Tail_StereoA |  |
-| 1186 | WYR_Posthouse_GalesTressym_I |  |
+| 1114 | END_BrainBattle_CombatOver_Nested_Conclusion_CoolBladeStab | 441259082 |
+| 1115 | WYR_OrinsImpersonation_OrinJournalist_WritingLoopStop | 201630580 |
+| 1116 | LOW_BhaalTemple_PostBattle_SFX_SkullWallStinger | 733848239 |
+| 1117 | END_BrainBattle_GaleExplosion_StabMagic | 188610514 |
+| 1118 | END_BrainBattle_GaleExplosion_CrownStop | 76076065, 473755160, 491081092, 176610985, 723323157, 550173085, 14902398, 240895717, 705225504, 463023066, 190647494, 419911119, 580658885, 585941768, 175160362, 613449158 |
+| 1119 | LOW_DevilsFee_Helsik_CoinStash | 480236421 |
+| 1120 | LOW_SteelWatchFoundry_SwitchBoard_PlaceBomb | 266383138 |
+| 1121 | LOW_FlorrickFightFallback_WithoutWyll_SwordSheath_A | 111087155 |
+| 1122 | LOW_BhaalTemple_PostBattle_Slayer_FeetDisappear | 428681681 |
+| 1123 | LOW_SteelWatchFoundry_AlarmDoor_LockFail | 741780976 |
+| 1124 | WYR_RaphaelTango_Raphael_ContractDisappears_A | 460444343 |
+| 1125 | WYR_Posthouse_GalesTressym_U_Cat | 348442914 |
+| 1126 | LOW_BhaalTemple_Orin_PlayerPulloutWeapon | 504874998 |
+| 1127 | WYR_MerchantsHouse_ThugLeader_Confrontation_FoleyMove_B | 899274148 |
+| 1128 | WYR_MeetingYenna_Cat__Meow_A | 867988015 |
+| 1129 | LOW_FlorrickFightFallback_OM_Wyll_WeaponOut_C | 247413170 |
+| 1130 | END_Armoury_Door_Door_Lock_Tighter_A | 288436623 |
+| 1131 | WYR_OrinsImpersonation_OrinJournalist_Transformation | 427014872 |
+| 1132 | LOW_BhaalTemple_MainDoor_EndFlash01 | 662262524 |
+| 1133 | LOW_SharGrotto_ConfrontViconia_OM_Shadowheart_AOM_OOM_CrowdLoop | 351452858 |
+| 1134 | WYR_VampireSpawns_OM_Astarion_COM_PetrasBurn | 62434363 |
+| 1135 | END_LastStand_Mindflayer_Vocalisation | 340894193, 740040583 |
+| 1136 | LOW_SorcerousSundries_NightsongSmash_FoleyCloth_A | 465764596 |
+| 1137 | LOW_CazadorsPalace_Cells_OM_Astarion_COM_Footsteps | 683647643 |
+| 1138 | LOW_MurderTribunal_Sarevok_BloodBaptism_WalkingBlood | 609692858 |
+| 1139 | LOW_HouseOfHope_HopeSpirit_Alarm_HopeHologram_Loop | 444232135 |
+| 1140 | WYR_Posthouse_Tara_OM_Gale_AOM_COM_OOM_D | 645860723 |
+| 1141 | LOW_HagSurvivors_SurrogateMother_SheepForm_CowLong | 1059821442 |
+| 1142 | END_HighHallInterior_BrainStemBase_Intro | 290132722 |
+| 1143 | WYR_Circus_FortuneWheelWorker_WheelLoop_LOOP_START | 39871875, 176730856, 687341791, 198353102, 1040923361 |
+| 1144 | LOW_BhaalTemple_PostBattle_OrinBody | 1067374901, 1020305269 |
+| 1145 | WYR_RefugeeCamp_BarnPig_Voice_Dodge | 631327615, 840279127 |
+| 1146 | WYR_VampireSpawns_OM_Astarion_COM_VampireBurn_Start | 857853626 |
+| 1147 | LOW_CazadorsPalace_GuardTower_Rat_002_SwA_Hiss_A | 591597395 |
+| 1148 | LOW_SorcerousSundries_Klank_F | 398953646 |
+| 1149 | LOW_SorcerousSundries_KlankCheckpoint_Voice_D | 15686122 |
+| 1150 | END_BrainBattle_CombatOver_Nested_VlaakithLaezel_DragonVoxD | 796819608 |
+| 1151 | END_BrainBattle_CombatOver_Nested_GithAreLeaving_MDragonVOX | 178812495 |
+| 1152 | WYR_KillDirectorGortash_Ceremony_DrawSword | 598613760 |
+| 1153 | WYR_KillDirectorGortash_Ceremony_WatcherLoop | 379911671 |
+| 1154 | WYR_Posthouse_CapturedDog_02_Bark_A | 815752580 |
+| 1155 | LOW_BhaalTemple_PostBattleDarkUrge_Acceptance_Fall2 | 991367581 |
+| 1156 | WYR_OrinsImpersonation_OrinJournalist_Book | 334091590 |
+| 1157 | LOW_SteelWatchFoundry_Outcome_Groan_A | 460945152 |
+| 1158 | LOW_BhaalTemple_PostBattle_SFX_Tension | 124607995 |
+| 1159 | LOW_SorcerousSundries_CursedTomeKarsus_Book_Loop_Stop | 856889025 |
+| 1160 | LOW_SorcerousSundries_Klank_E | 262033928 |
+| 1161 | LOW_DevilsFee_Helsik_CoinGiveLight | 912658573 |
+| 1162 | WYR_RefugeeCamp_DibbsDog_Feet7 | 66725770 |
+| 1163 | WYR_SharessCaress_HollyphantDetective_HollyphantDrinking | 529723494 |
+| 1164 | END_LastStand_Mindflayer_Tentacles_MVS | 276112862 |
+| 1165 | END_BrainBattle_CombatOver_Nested_VlaakithLaezel_DragonFlapsA | 72015876 |
+| 1166 | LOW_FlorrickFight_OM_Wyll_AOM_OOM_ShieldStow | 886488657 |
+| 1167 | END_MorphicPool_BoatPassage_BoatEnter_C | 86890706 |
+| 1168 | LOW_BaldursMouth_AutomatedPrinterDialog_Printer_Stop_D | 495476467 |
+| 1169 | END_LastStand_Soldiers_Run_01 | 184198641 |
+| 1170 | LOW_HouseOfHope_ROM_Incubus_IncubusFoley_A | 544449250 |
+| 1171 | END_BrainBattle_CombatOver_Nested_GithAreLeaving_DragonFlapR | 552677050 |
+| 1172 | END_BrainBattle_CombatOver_Nested_GithAreLeaving_DragonFlapCtr | 667299603 |
+| 1173 | WYR_KillDirectorGortash_Ceremony_OM_Karlach_COM_WatcherLoop | 379911671 |
+| 1174 | END_BrainBattle_GaleExplosion_GaleFoleyA | 1031992843 |
+| 1175 | LOW_BhaalTemple_Orin_SkullLoop | 561930987 |
+| 1176 | LOW_FlorrickFightFallback_WithoutWyll_SwordOut_A | 541749922 |
+| 1177 | END_BrainBattle_CombatOver_Nested_VlaakithLaezel_DragonVoxH | 749342872 |
+| 1178 | LOW_PhilgravesMansion_FatherCarrion_CallOpen | 26586527 |
+| 1179 | LOW_BhaalTemple_PostBattleDarkUrge_Resistance_AstarionWakingFoley_B | 785390503 |
+| 1180 | END_BrainBattle_CombatOver_Nested_VlaakithLaezel_DragonFlapsD | 1048124554 |
+| 1181 | WYR_MerchantsHouse_ThugLeader_Confrontation_FoleyMove_G | 288841229 |
+| 1182 | LOW_DevilsFee_Helsik_CoinGiveMedium | 617910207 |
+| 1183 | WYR_RaphaelTango_Raphael_ContractAppears_A | 914191741 |
+| 1184 | LOW_BhaalTemple_Orin_SpinDaggerB | 634529388 |
+| 1185 | WYR_VampireSpawns_OM_Astarion_COM_Teleport_Tail_StereoA | 575100140 |
+| 1186 | WYR_Posthouse_GalesTressym_I | 579504000 |
 | 1187 | LOW_BhaalTemple_PostBattle_SlayerVocal | 280361164, 278455572 |
-| 1188 | LOW_HagSurvivors_FirstMeeting_Adrielle_Kleidunn_Jatlo_VoodooDollLoop |  |
-| 1189 | LOW_PhilgravesMansion_FatherCarrion_StaffDraw | 339361236, 513254685, 322646475, 724959557 |
-| 1190 | END_BrainBattle_GaleExplosion_DragonWhoosh |  |
-| 1191 | LOW_Elfsong_Cat_001_SwA_TambourineMeow_D |  |
-| 1192 | WYR_Circus_Clown_PreShow_DogWhoosh |  |
-| 1193 | LOW_SorcerousSundries_LorroakanProjectionWarning_Stop_Hologram_Loop_A |  |
-| 1194 | LOW_HouseOfHope_RaphaelAppearance_Fingersnap |  |
-| 1195 | COL_TadpolingCentre_Pods_Screams |  |
-| 1196 | LOW_Elfsong_HarvardWilloughby_Laugh |  |
-| 1197 | END_BrainBattle_CombatOver_Nested_VlaakithLaezel_DragonFlapsF |  |
-| 1198 | LOW_CazadorsPalace_GuardTower_Rat_001_SwA_Sniff_and_Squeak_A |  |
-| 1199 | END_BrainBattle_CombatOver_Nested_VlaakithLaezel_LZMountFoley |  |
-| 1200 | LOW_FlorrickFightFallback_OM_Wyll_WeaponIn_A |  |
-| 1201 | END_BrainBattle_CombatOver_Nested_AfterGithLeave_RatWalk |  |
-| 1202 | LOW_SorcerousSundries_CursedTomeKarsus_GaleOrbClose |  |
-| 1203 | END_HighHallInterior_BrainStemBase_Leave |  |
-| 1204 | LOW_BonecloakApothecary_Cat03_Hiss |  |
-| 1205 | END_BrainBattle_CombatOver_Nested_Conclusion_drawspinB |  |
-| 1206 | LOW_PhilgravesMansion_FatherCarrion_CarrionStaffWhoosh_C |  |
-| 1207 | END_GameFinale_DeathofKarlach_Karlach_Fire_Explosion_Debris_Stereo |  |
-| 1208 | WYR_MerchantsHouse_ThugLeader_Confrontation_PunchHit_D |  |
-| 1209 | END_BrainBattle_CombatOver_Nested_Conclusion_DUDies |  |
+| 1188 | LOW_HagSurvivors_FirstMeeting_Adrielle_Kleidunn_Jatlo_VoodooDollLoop | 731817096 |
+| 1189 | LOW_PhilgravesMansion_FatherCarrion_StaffDraw | 724959557, 339361236, 513254685, 322646475 |
+| 1190 | END_BrainBattle_GaleExplosion_DragonWhoosh | 341908487 |
+| 1191 | LOW_Elfsong_Cat_001_SwA_TambourineMeow_D | 956160230 |
+| 1192 | WYR_Circus_Clown_PreShow_DogWhoosh | 241739388 |
+| 1193 | LOW_SorcerousSundries_LorroakanProjectionWarning_Stop_Hologram_Loop_A | 242719942 |
+| 1194 | LOW_HouseOfHope_RaphaelAppearance_Fingersnap | 1009917659 |
+| 1195 | COL_TadpolingCentre_Pods_Screams | 310955230 |
+| 1196 | LOW_Elfsong_HarvardWilloughby_Laugh | 189226645 |
+| 1197 | END_BrainBattle_CombatOver_Nested_VlaakithLaezel_DragonFlapsF | 345160598 |
+| 1198 | LOW_CazadorsPalace_GuardTower_Rat_001_SwA_Sniff_and_Squeak_A | 972594818 |
+| 1199 | END_BrainBattle_CombatOver_Nested_VlaakithLaezel_LZMountFoley | 90795202 |
+| 1200 | LOW_FlorrickFightFallback_OM_Wyll_WeaponIn_A | 800365072 |
+| 1201 | END_BrainBattle_CombatOver_Nested_AfterGithLeave_RatWalk | 128361423 |
+| 1202 | LOW_SorcerousSundries_CursedTomeKarsus_GaleOrbClose | 356722156 |
+| 1203 | END_HighHallInterior_BrainStemBase_Leave | 990791173 |
+| 1204 | LOW_BonecloakApothecary_Cat03_Hiss | 628444687 |
+| 1205 | END_BrainBattle_CombatOver_Nested_Conclusion_drawspinB | 839712194 |
+| 1206 | LOW_PhilgravesMansion_FatherCarrion_CarrionStaffWhoosh_C | 902942637 |
+| 1207 | END_GameFinale_DeathofKarlach_Karlach_Fire_Explosion_Debris_Stereo | 33952515 |
+| 1208 | WYR_MerchantsHouse_ThugLeader_Confrontation_PunchHit_D | 414004029 |
+| 1209 | END_BrainBattle_CombatOver_Nested_Conclusion_DUDies | 430206688 |
 | 1210 | LOW_BonecloakApothecary_Cat01_MuteFoley |  |
-| 1211 | WYR_Circus_LoveDryad_Transition01 |  |
-| 1212 | WYR_AnsurGhost_HelmetPickup_DomeAppear |  |
-| 1213 | END_HighHallInterior_Nautiloid_DragonC |  |
-| 1214 | LOW_HouseOfHope_RaphaelAppearance_OrthonSweet |  |
-| 1215 | LOW_CazadorsPalace_Cells_OM_Astarion_AOM_OOM_SebastianArmRetract |  |
-| 1216 | LOW_FlorrickFightFallback_OM_Wyll_AOM_OOM_ShieldDraw | 321856021, 1052159971, 859769399, 377635624 |
-| 1217 | WYR_VampireSpawns_NoAstarion_Spellcast_A |  |
-| 1218 | END_BrainBattle_CombatOver_Nested_VlaakithLaezel_DragonLaunchVoxA |  |
-| 1219 | LOW_HouseOfHope_RaphaelAppearance_Orthin_Feet | 121865640, 12122704, 571461398, 853226397 |
-| 1220 | WYR_Posthouse_Tara_OM_Gale_AOM_COM_OOM_C |  |
-| 1221 | WYR_RefugeeCamp_DibbsDog_Growl |  |
-| 1222 | WYR_Wulbren_ItemHandover_B |  |
-| 1223 | WYR_Circus_LoveDryad_WaterFall02_Play |  |
-| 1224 | END_BrainBattle_CombatOver_Nested_VlaakithLaezel_DragonLandBWings |  |
-| 1225 | LOW_StormshoreTabernacle_MystraShrine_OM_Gale_AOM_OOM_MystraShrineLoopStart |  |
-| 1226 | LOW_CazadorsPalace_PreparationRoom_Ritualist_SpellCast_RightHand |  |
-| 1227 | WYR_Posthouse_GalesTressym_S_Player |  |
-| 1228 | LOW_SorcerousSundries_NightsongConclusion_FoleyArmour_G |  |
-| 1229 | LOW_StormshoreTabernacle_TyrShrine |  |
-| 1230 | LOW_BhaalTemple_Orin_DaggerMovementB |  |
-| 1231 | LOW_CazadorsPalace_Cells_OM_Astarion_COM_MetalRattle |  |
-| 1232 | LOW_SteelWatchFoundry_Explosion_Ticking |  |
-| 1233 | WYR_Circus_Clown_PreShow_Companions_KidsCheer |  |
-| 1234 | WYR_Posthouse_GalesTressym_OM_Gale_AOM_COM_OOM_Riaow_A |  |
-| 1235 | END_GameFinale_DeathofKarlach_Fire_Loop_Stereo |  |
-| 1236 | END_BrainBattle_CombatOver_Nested_VlaakithLaezel_DragonVoxG |  |
-| 1237 | LOW_Guildhall_BossFriol_OM_MinscJaheira_COM_CCM_OOM_OCM_HamsterBooScratchingNoises_A |  |
-| 1238 | LOW_SorcerousSundries_NightsongConclusion_FoleyArmour_A |  |
-| 1239 | LOW_SorcerousSundries_KlankCheckpoint_Armor_B |  |
-| 1240 | LOW_Guildhall_Roah_OM_Minsc_COM_OOM_HamsterBooScratchingNoises_A |  |
-| 1241 | LOW_HouseOfHope_ROM_Incubus_IncubusStandsUp_B |  |
-| 1242 | WYR_Posthouse_GalesTressym_U_Player |  |
-| 1243 | END_BrainBattle_GaleExplosion_KnifeSummon |  |
-| 1244 | END_BrainBattle_CombatOver_Nested_VlaakithLaezel_PlayerMountFoley |  |
-| 1245 | WYR_Circus_FortuneWheelWorker_CheeseMagic |  |
-| 1246 | WYR_OrinsImpersonation_OrinDyingAttacker_KnifeTwist |  |
-| 1247 | LOW_FlorrickFightFallback_OM_Wyll_AOM_OOM_ShieldStow | 715176077, 311390102, 749387446, 508668506 |
-| 1248 | WYR_Windmill_Mindflayer_MindMeld_LoopStop |  |
-| 1249 | LOW_Guildhall_Roah_OM_Minsc_COM_OOM_HamsterBooScratching_A |  |
-| 1250 | LOW_HouseOfHope_HopeSpirit01_HopeHologram_Loop |  |
-| 1251 | WYR_Posthouse_EquerryGroom_C |  |
-| 1252 | LOW_HouseOfHope_ROM_Incubus_IncubusStandsUp_A |  |
-| 1253 | END_LastStand_Mindflayer_Land_Vocalisation |  |
-| 1254 | WYR_Circus_Beast_02_Dino_B |  |
-| 1255 | LOW_SharGrotto_ViconiaDefeated_OM_Shadowheart_AOM_OOM_KnifeStab_A |  |
-| 1256 | LOW_FlorrickFightFallback_WithoutWyll_SwordOut_B |  |
-| 1257 | END_LastStand_Soldiers_Run | 184198641, 1030183711 |
-| 1258 | LOW_CazadorsPalace_Coffin_StomachExplosion |  |
-| 1259 | END_BrainBattle_CombatOver_Nested_Conclusion_AstBurnCave |  |
-| 1260 | END_BrainBattle_CombatOver_Nested_Conclusion_DUStabC |  |
-| 1261 | LOW_HouseOfHope_ROM_Incubus_SoulTaken_A |  |
+| 1211 | WYR_Circus_LoveDryad_Transition01 | 98822333 |
+| 1212 | WYR_AnsurGhost_HelmetPickup_DomeAppear | 530880476 |
+| 1213 | END_HighHallInterior_Nautiloid_DragonC | 443206518 |
+| 1214 | LOW_HouseOfHope_RaphaelAppearance_OrthonSweet | 381403516 |
+| 1215 | LOW_CazadorsPalace_Cells_OM_Astarion_AOM_OOM_SebastianArmRetract | 886045012 |
+| 1216 | LOW_FlorrickFightFallback_OM_Wyll_AOM_OOM_ShieldDraw | 321856021, 1052159971, 377635624, 859769399 |
+| 1217 | WYR_VampireSpawns_NoAstarion_Spellcast_A | 513133477 |
+| 1218 | END_BrainBattle_CombatOver_Nested_VlaakithLaezel_DragonLaunchVoxA | 990712581 |
+| 1219 | LOW_HouseOfHope_RaphaelAppearance_Orthin_Feet | 853226397, 571461398, 12122704, 121865640 |
+| 1220 | WYR_Posthouse_Tara_OM_Gale_AOM_COM_OOM_C | 927842278 |
+| 1221 | WYR_RefugeeCamp_DibbsDog_Growl | 610229827 |
+| 1222 | WYR_Wulbren_ItemHandover_B | 461241745 |
+| 1223 | WYR_Circus_LoveDryad_WaterFall02_Play | 843232503 |
+| 1224 | END_BrainBattle_CombatOver_Nested_VlaakithLaezel_DragonLandBWings | 293871070 |
+| 1225 | LOW_StormshoreTabernacle_MystraShrine_OM_Gale_AOM_OOM_MystraShrineLoopStart | 827134328 |
+| 1226 | LOW_CazadorsPalace_PreparationRoom_Ritualist_SpellCast_RightHand | 384328276 |
+| 1227 | WYR_Posthouse_GalesTressym_S_Player | 510740271 |
+| 1228 | LOW_SorcerousSundries_NightsongConclusion_FoleyArmour_G | 969431577 |
+| 1229 | LOW_StormshoreTabernacle_TyrShrine | 495140729 |
+| 1230 | LOW_BhaalTemple_Orin_DaggerMovementB | 688224226 |
+| 1231 | LOW_CazadorsPalace_Cells_OM_Astarion_COM_MetalRattle | 390184804 |
+| 1232 | LOW_SteelWatchFoundry_Explosion_Ticking | 630179168 |
+| 1233 | WYR_Circus_Clown_PreShow_Companions_KidsCheer | 54049465 |
+| 1234 | WYR_Posthouse_GalesTressym_OM_Gale_AOM_COM_OOM_Riaow_A | 964664677 |
+| 1235 | END_GameFinale_DeathofKarlach_Fire_Loop_Stereo | 386949588 |
+| 1236 | END_BrainBattle_CombatOver_Nested_VlaakithLaezel_DragonVoxG | 520548265 |
+| 1237 | LOW_Guildhall_BossFriol_OM_MinscJaheira_COM_CCM_OOM_OCM_HamsterBooScratchingNoises_A | 550216902 |
+| 1238 | LOW_SorcerousSundries_NightsongConclusion_FoleyArmour_A | 41990725 |
+| 1239 | LOW_SorcerousSundries_KlankCheckpoint_Armor_B | 193221945 |
+| 1240 | LOW_Guildhall_Roah_OM_Minsc_COM_OOM_HamsterBooScratchingNoises_A | 1044208562 |
+| 1241 | LOW_HouseOfHope_ROM_Incubus_IncubusStandsUp_B | 174326025 |
+| 1242 | WYR_Posthouse_GalesTressym_U_Player | 735028673 |
+| 1243 | END_BrainBattle_GaleExplosion_KnifeSummon | 121393897 |
+| 1244 | END_BrainBattle_CombatOver_Nested_VlaakithLaezel_PlayerMountFoley | 234671127 |
+| 1245 | WYR_Circus_FortuneWheelWorker_CheeseMagic | 628602260 |
+| 1246 | WYR_OrinsImpersonation_OrinDyingAttacker_KnifeTwist | 892191607 |
+| 1247 | LOW_FlorrickFightFallback_OM_Wyll_AOM_OOM_ShieldStow | 508668506, 749387446, 311390102, 715176077 |
+| 1248 | WYR_Windmill_Mindflayer_MindMeld_LoopStop | 621721177 |
+| 1249 | LOW_Guildhall_Roah_OM_Minsc_COM_OOM_HamsterBooScratching_A | 1041547294 |
+| 1250 | LOW_HouseOfHope_HopeSpirit01_HopeHologram_Loop | 151702008 |
+| 1251 | WYR_Posthouse_EquerryGroom_C | 96913327 |
+| 1252 | LOW_HouseOfHope_ROM_Incubus_IncubusStandsUp_A | 2051248 |
+| 1253 | END_LastStand_Mindflayer_Land_Vocalisation | 47940021 |
+| 1254 | WYR_Circus_Beast_02_Dino_B | 832645959 |
+| 1255 | LOW_SharGrotto_ViconiaDefeated_OM_Shadowheart_AOM_OOM_KnifeStab_A | 191964058 |
+| 1256 | LOW_FlorrickFightFallback_WithoutWyll_SwordOut_B | 124588079 |
+| 1257 | END_LastStand_Soldiers_Run | 1030183711, 184198641 |
+| 1258 | LOW_CazadorsPalace_Coffin_StomachExplosion | 843291566 |
+| 1259 | END_BrainBattle_CombatOver_Nested_Conclusion_AstBurnCave | 201807036 |
+| 1260 | END_BrainBattle_CombatOver_Nested_Conclusion_DUStabC | 257864121 |
+| 1261 | LOW_HouseOfHope_ROM_Incubus_SoulTaken_A | 312577545 |
