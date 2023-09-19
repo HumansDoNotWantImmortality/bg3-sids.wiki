@@ -1,1048 +1,1049 @@
+# 1001/1001 indexed
 | Index | Name |  WEM ID |
 | :---: | --- | --- |
-| 1 | END_MorphicPool_NetherbrainConfrontation_NetherbrainPsychicBlastGrowl |  |
-| 2 | END_IllithidOptions_OrpheusFreed_ShieldShatter |  |
-| 3 | END_HighHall_Arrival_ShipAppear4 |  |
-| 4 | END_IllithidOptions_OrpheusFreed_MindflayerVocalsC |  |
-| 5 | LOW_BhaalTemple_OM_OrinDarkUrge_AOM_SkullStinger |  |
-| 6 | LOW_BhaalTemple_OM_OrinDarkUrge_AOM_PlayerReactionStinger |  |
-| 7 | LOW_CazadorsPalace_RitualRoom_PostCombat_OM_Astarion_KnifeO |  |
-| 8 | END_MorphicPool_NetherbrainConfrontation_NautiloidTeleportVox_A |  |
-| 9 | END_MorphicPool_NetherbrainConfrontation_NetherbrainDXGrowl_F |  |
-| 10 | LOW_BhaalTemple_PostBattleDarkUrge_PlayerRefuseDying_A |  |
-| 11 | END_MorphicPool_NetherbrainConfrontation_NetherbrainMultiCastPainVox |  |
-| 12 | END_MorphicPool_NetherbrainConfrontation_CitizenStasisFoley |  |
-| 13 | END_BrainBattle_FinalDecision_EmperorOnNetherBrain_VOX_St |  |
-| 14 | END_MorphicPool_NetherbrainConfrontation_NautiloidByVox_A |  |
-| 15 | END_MorphicPool_NetherbrainConfrontation_NetherbrainEarthImpact_A |  |
-| 16 | END_BrainBattle_FinalDecision_StabClothFOL_A |  |
-| 17 | END_HighHall_Arrival_DragonWings5 |  |
-| 18 | END_MorphicPool_NetherbrainConfrontation_BystanderReactFoley |  |
-| 19 | END_HighHall_Arrival_GunsFire3 |  |
-| 20 | END_BrainBattle_FinalDecision_BetrayedIllithidVOX_E |  |
-| 21 | END_GameFinale_SequeToElfsong_BGWallaLoop_Stop |  |
-| 22 | END_MorphicPool_NetherbrainConfrontation_NetherbrainDXGrowl_E |  |
-| 23 | LOW_CazadorsPalace_RitualRoom_PostCombat_OM_Astarion_AOM_COM_OOM_DaggerImpact |  |
-| 24 | END_BrainBattle_FinalDecision_DragonFallImpact |  |
-| 25 | LOW_SharGrotto_ParentsFate_OM_Shadowheart_COM_SpellLoop |  |
-| 26 | END_MorphicPool_NetherbrainConfrontation_NetherbrainHarpoonSnap_E |  |
-| 27 | END_BrainBattle_Intro_DragonRoar_B |  |
-| 28 | END_BrainBattle_CombatOver_PlyKillLae_Kneel |  |
-| 29 | LOW_CountingHouse_Heist_AddTobaccoPipe |  |
-| 30 | END_BrainBattle_CombatOver_SplatE |  |
-| 31 | END_BrainBattle_DestructionOfBrain_Netherbrain_Vox3 |  |
-| 32 | END_GameFinale_TheHerosRevelry_Ft_MindFlayerB |  |
-| 33 | END_BrainBattle_Intro_SquishGrab_I |  |
-| 34 | END_BrainBattle_DestructionOfBrain_Netherbrain_Vox2 |  |
-| 35 | END_GameFinale_TheHerosRevelry_MindFlayerVOXE |  |
-| 36 | IRN_IronThrone_Destruction_Foley_D |  |
-| 37 | LOW_SharGrotto_ParentsFate_OM_Shadowheart_COM_ShackleLoopStop |  |
-| 38 | IRN_IronThrone_Destruction_Explosion_B |  |
-| 39 | END_GameFinale_SequeToElfsong_Sweep |  |
-| 40 | END_MorphicPool_NetherbrainConfrontation_NetherbrainWaterRumbleEmerge |  |
-| 41 | END_BrainBattle_FinalDecision_NetherStoneAssembles_Stereo |  |
-| 42 | END_IllithidOptions_OrpheusFreed_OrpheusSpellBPrepare |  |
-| 43 | LOW_CazadorsPalace_RitualRoom_PostCombat_OM_Astarion_PORiser |  |
-| 44 | END_BrainBattle_Intro_GaleBigTeleport_B |  |
-| 45 | IRN_IronThrone_Arrival_Sub_Move_A |  |
-| 46 | END_MorphicPool_Arrival_Brain_CloseUp_Whoosh |  |
-| 47 | END_MorphicPool_NetherbrainConfrontation_HarpoonTetherPull_A |  |
-| 48 | END_MorphicPool_NetherbrainConfrontation_NautiloidTeleportVox_C |  |
-| 49 | LOW_SharGrotto_ParentsFate_OM_Shadowheart_COM_MoonMoteLoop |  |
-| 50 | END_MorphicPool_NetherbrainConfrontation_NetherbrainHarpoonPainVox_B |  |
-| 51 | END_MorphicPool_NetherbrainConfrontation_NautiloidTeleportCast_C |  |
-| 52 | LOW_BhaalTemple_PostBattleDarkUrge_OrinSlayerRise_2D_BuildUp |  |
-| 53 | END_BrainBattle_Intro_SquishBodyfallGust |  |
-| 54 | LOW_CazadorsPalace_RitualRoom_PreCombat_OM_Astarion_AOM_COM_OOM_TattooGlow |  |
-| 55 | WYR_SharessCaress_NymphRoom_ThreeWay_NymphFlamingFist_JaraTransform_Vox1_Scream |  |
-| 56 | END_BrainBattle_Intro_SquishGrab_A |  |
-| 57 | GLO_Tadpole_UseSupremeTadpole_TadpoleFoley | 761344921, 108895612, 714509794, 234334807 |
-| 58 | END_BrainBattle_FinalDecision_BrainTentacleDouble_01 |  |
-| 59 | END_MorphicPool_NetherbrainConfrontation_MindflayerStasisCast |  |
-| 60 | LOW_CazadorsPalace_RitualRoom_PreCombat_OM_Astarion_AOM_COM_OOM_AstStunnedSweetB |  |
-| 61 | END_MorphicPool_NetherbrainConfrontation_StasisVictimVox |  |
-| 62 | END_MorphicPool_NetherbrainConfrontation_Walla_D |  |
-| 63 | END_MorphicPool_NetherbrainConfrontation_NetherbrainHarpoonPainVox_A |  |
+| 1 | END_MorphicPool_NetherbrainConfrontation_NetherbrainPsychicBlastGrowl | 735492682 |
+| 2 | END_IllithidOptions_OrpheusFreed_ShieldShatter | 938997739 |
+| 3 | END_HighHall_Arrival_ShipAppear4 | 264147190 |
+| 4 | END_IllithidOptions_OrpheusFreed_MindflayerVocalsC | 812647586 |
+| 5 | LOW_BhaalTemple_OM_OrinDarkUrge_AOM_SkullStinger | 788131822 |
+| 6 | LOW_BhaalTemple_OM_OrinDarkUrge_AOM_PlayerReactionStinger | 1018254520 |
+| 7 | LOW_CazadorsPalace_RitualRoom_PostCombat_OM_Astarion_KnifeO | 1059750553 |
+| 8 | END_MorphicPool_NetherbrainConfrontation_NautiloidTeleportVox_A | 938510322 |
+| 9 | END_MorphicPool_NetherbrainConfrontation_NetherbrainDXGrowl_F | 808745275 |
+| 10 | LOW_BhaalTemple_PostBattleDarkUrge_PlayerRefuseDying_A | 355678251 |
+| 11 | END_MorphicPool_NetherbrainConfrontation_NetherbrainMultiCastPainVox | 86130043 |
+| 12 | END_MorphicPool_NetherbrainConfrontation_CitizenStasisFoley | 726975825 |
+| 13 | END_BrainBattle_FinalDecision_EmperorOnNetherBrain_VOX_St | 204061779 |
+| 14 | END_MorphicPool_NetherbrainConfrontation_NautiloidByVox_A | 640491375 |
+| 15 | END_MorphicPool_NetherbrainConfrontation_NetherbrainEarthImpact_A | 988558745 |
+| 16 | END_BrainBattle_FinalDecision_StabClothFOL_A | 1000182646 |
+| 17 | END_HighHall_Arrival_DragonWings5 | 771943044 |
+| 18 | END_MorphicPool_NetherbrainConfrontation_BystanderReactFoley | 107585753 |
+| 19 | END_HighHall_Arrival_GunsFire3 | 620693461 |
+| 20 | END_BrainBattle_FinalDecision_BetrayedIllithidVOX_E | 985401734 |
+| 21 | END_GameFinale_SequeToElfsong_BGWallaLoop_Stop | 57293526 |
+| 22 | END_MorphicPool_NetherbrainConfrontation_NetherbrainDXGrowl_E | 397194308 |
+| 23 | LOW_CazadorsPalace_RitualRoom_PostCombat_OM_Astarion_AOM_COM_OOM_DaggerImpact | 294011983 |
+| 24 | END_BrainBattle_FinalDecision_DragonFallImpact | 1052558429 |
+| 25 | LOW_SharGrotto_ParentsFate_OM_Shadowheart_COM_SpellLoop | 391325530 |
+| 26 | END_MorphicPool_NetherbrainConfrontation_NetherbrainHarpoonSnap_E | 50518000 |
+| 27 | END_BrainBattle_Intro_DragonRoar_B | 321944403 |
+| 28 | END_BrainBattle_CombatOver_PlyKillLae_Kneel | 326023632 |
+| 29 | LOW_CountingHouse_Heist_AddTobaccoPipe | 510309451 |
+| 30 | END_BrainBattle_CombatOver_SplatE | 580015637 |
+| 31 | END_BrainBattle_DestructionOfBrain_Netherbrain_Vox3 | 765577311 |
+| 32 | END_GameFinale_TheHerosRevelry_Ft_MindFlayerB | 274554342 |
+| 33 | END_BrainBattle_Intro_SquishGrab_I | 483871779 |
+| 34 | END_BrainBattle_DestructionOfBrain_Netherbrain_Vox2 | 452630901 |
+| 35 | END_GameFinale_TheHerosRevelry_MindFlayerVOXE | 218932561 |
+| 36 | IRN_IronThrone_Destruction_Foley_D | 789746248 |
+| 37 | LOW_SharGrotto_ParentsFate_OM_Shadowheart_COM_ShackleLoopStop | 25614963 |
+| 38 | IRN_IronThrone_Destruction_Explosion_B | 577605159 |
+| 39 | END_GameFinale_SequeToElfsong_Sweep | 711067692 |
+| 40 | END_MorphicPool_NetherbrainConfrontation_NetherbrainWaterRumbleEmerge | 638488610 |
+| 41 | END_BrainBattle_FinalDecision_NetherStoneAssembles_Stereo | 193259153 |
+| 42 | END_IllithidOptions_OrpheusFreed_OrpheusSpellBPrepare | 553657324 |
+| 43 | LOW_CazadorsPalace_RitualRoom_PostCombat_OM_Astarion_PORiser | 790694563 |
+| 44 | END_BrainBattle_Intro_GaleBigTeleport_B | 1015397815 |
+| 45 | IRN_IronThrone_Arrival_Sub_Move_A | 773132916 |
+| 46 | END_MorphicPool_Arrival_Brain_CloseUp_Whoosh | 464470264 |
+| 47 | END_MorphicPool_NetherbrainConfrontation_HarpoonTetherPull_A | 921822297 |
+| 48 | END_MorphicPool_NetherbrainConfrontation_NautiloidTeleportVox_C | 1068712836 |
+| 49 | LOW_SharGrotto_ParentsFate_OM_Shadowheart_COM_MoonMoteLoop | 996570176 |
+| 50 | END_MorphicPool_NetherbrainConfrontation_NetherbrainHarpoonPainVox_B | 48025442 |
+| 51 | END_MorphicPool_NetherbrainConfrontation_NautiloidTeleportCast_C | 1061316027 |
+| 52 | LOW_BhaalTemple_PostBattleDarkUrge_OrinSlayerRise_2D_BuildUp | 47195578 |
+| 53 | END_BrainBattle_Intro_SquishBodyfallGust | 903761546 |
+| 54 | LOW_CazadorsPalace_RitualRoom_PreCombat_OM_Astarion_AOM_COM_OOM_TattooGlow | 853475367 |
+| 55 | WYR_SharessCaress_NymphRoom_ThreeWay_NymphFlamingFist_JaraTransform_Vox1_Scream | 296473425 |
+| 56 | END_BrainBattle_Intro_SquishGrab_A | 261148903 |
+| 57 | GLO_Tadpole_UseSupremeTadpole_TadpoleFoley | 108895612, 714509794, 761344921, 234334807 |
+| 58 | END_BrainBattle_FinalDecision_BrainTentacleDouble_01 | 745658588 |
+| 59 | END_MorphicPool_NetherbrainConfrontation_MindflayerStasisCast | 699024291 |
+| 60 | LOW_CazadorsPalace_RitualRoom_PreCombat_OM_Astarion_AOM_COM_OOM_AstStunnedSweetB | 331525661 |
+| 61 | END_MorphicPool_NetherbrainConfrontation_StasisVictimVox | 168166697 |
+| 62 | END_MorphicPool_NetherbrainConfrontation_Walla_D | 965635368 |
+| 63 | END_MorphicPool_NetherbrainConfrontation_NetherbrainHarpoonPainVox_A | 669373032 |
 | 64 | END_BrainBattle_FinalDecision_AMB |  |
-| 65 | END_MorphicPool_Arrival_Water_Movement_Loop |  |
-| 66 | END_IllithidOptions_OrpheusFreed_OrpheusBodyfallA |  |
-| 67 | END_BrainBattle_FinalDecision_StabClothFOL_B |  |
-| 68 | LOW_BhaalTemple_PostBattleDarkUrge_PlayerDeadPain_2D_BuildUp |  |
-| 69 | LOW_CazadorsPalace_RitualRoom_PreCombat_OM_Astarion_AOM_COM_OOM_AstStunnedSweetA |  |
-| 70 | END_MorphicPool_NetherbrainConfrontation_PlayerShovedByGortash |  |
-| 71 | END_BrainBattle_FinalDecision_MindFlayerFloat_B_Stereo |  |
-| 72 | END_MorphicPool_NetherbrainConfrontation_NetherbrainMultiCastImpact_A |  |
-| 73 | LOW_SharGrotto_ParentsFate_OM_Shadowheart_COM_LocationChange |  |
-| 74 | LOW_SharGrotto_ParentsFate_OM_Shadowheart_COM_SpellPrepare |  |
-| 75 | LOW_BhaalTemple_OM_OrinDarkUrge_AOM_HeadMoveBloodB |  |
-| 76 | END_MorphicPool_NetherbrainConfrontation_HarpoonTetherCast_A |  |
-| 77 | END_BrainBattle_Intro_NetherbrainVox_A |  |
-| 78 | END_MorphicPool_NetherbrainConfrontation_NetherbrainToweringGrowl |  |
-| 79 | END_GameFinale_SequeToElfsong_Chicken02 |  |
-| 80 | END_IllithidOptions_Assimilation_InfernalChainsRight_Loop |  |
-| 81 | END_BrainBattle_FinalDecision_KnifeUnSheathFOL |  |
-| 82 | END_MorphicPool_NetherbrainConfrontation_ClothesLineFlaps_B |  |
-| 83 | LOW_CazadorsPalace_RitualRoom_PostCombat_OM_Astarion_AOM_COM_OOM_StaffGlowLong |  |
-| 84 | END_BrainBattle_Intro_NetherbrainCrownVFX |  |
+| 65 | END_MorphicPool_Arrival_Water_Movement_Loop | 167148358 |
+| 66 | END_IllithidOptions_OrpheusFreed_OrpheusBodyfallA | 989193737 |
+| 67 | END_BrainBattle_FinalDecision_StabClothFOL_B | 118069579 |
+| 68 | LOW_BhaalTemple_PostBattleDarkUrge_PlayerDeadPain_2D_BuildUp | 135346587 |
+| 69 | LOW_CazadorsPalace_RitualRoom_PreCombat_OM_Astarion_AOM_COM_OOM_AstStunnedSweetA | 714717321 |
+| 70 | END_MorphicPool_NetherbrainConfrontation_PlayerShovedByGortash | 357667683 |
+| 71 | END_BrainBattle_FinalDecision_MindFlayerFloat_B_Stereo | 790053247 |
+| 72 | END_MorphicPool_NetherbrainConfrontation_NetherbrainMultiCastImpact_A | 177153600 |
+| 73 | LOW_SharGrotto_ParentsFate_OM_Shadowheart_COM_LocationChange | 999468810 |
+| 74 | LOW_SharGrotto_ParentsFate_OM_Shadowheart_COM_SpellPrepare | 1035655748, 391325530 |
+| 75 | LOW_BhaalTemple_OM_OrinDarkUrge_AOM_HeadMoveBloodB | 998281981 |
+| 76 | END_MorphicPool_NetherbrainConfrontation_HarpoonTetherCast_A | 505850541 |
+| 77 | END_BrainBattle_Intro_NetherbrainVox_A | 565566089 |
+| 78 | END_MorphicPool_NetherbrainConfrontation_NetherbrainToweringGrowl | 927407277 |
+| 79 | END_GameFinale_SequeToElfsong_Chicken02 | 711754809 |
+| 80 | END_IllithidOptions_Assimilation_InfernalChainsRight_Loop | 34487248 |
+| 81 | END_BrainBattle_FinalDecision_KnifeUnSheathFOL | 738228626 |
+| 82 | END_MorphicPool_NetherbrainConfrontation_ClothesLineFlaps_B | 395749582 |
+| 83 | LOW_CazadorsPalace_RitualRoom_PostCombat_OM_Astarion_AOM_COM_OOM_StaffGlowLong | 734896715 |
+| 84 | END_BrainBattle_Intro_NetherbrainCrownVFX | 434846875 |
 | 85 | IRN_IronThrone_Arrival_AtmosesMute |  |
-| 86 | END_BrainBattle_FinalDecision_AMB_NautiloidShipDragonFall |  |
-| 87 | IRN_IronThrone_Destruction_Foley_C |  |
-| 88 | END_GameFinale_TheHerosRevelry_Ft_FHumanA |  |
-| 89 | END_IllithidOptions_OrpheusFreed_PullSwordSpell |  |
-| 90 | END_IllithidOptions_OrpheusFreed_HoverEndB |  |
-| 91 | END_GameFinale_TheHerosRevelry_MindFlayer2VOXB |  |
-| 92 | END_MorphicPool_Arrival_Brain_Movement3D_Loop |  |
-| 93 | END_IllithidOptions_OrpheusFreed_HoverLoopStop |  |
-| 94 | IRN_IronThrone_Destruction_Foley_A |  |
-| 95 | END_MorphicPool_NetherbrainConfrontation_RegaliaVFXMultiCast |  |
-| 96 | LOW_CazadorsPalace_RitualRoom_PreCombat_OM_Astarion_AOM_COM_OOM_AstPunchDeflect |  |
-| 97 | END_HighHall_Arrival_DragonFire3 |  |
-| 98 | LOW_BhaalTemple_PostBattleDarkUrge_OrinHumanDying |  |
-| 99 | LOW_CountingHouse_Heist_EnemyNpcAppears_A |  |
+| 86 | END_BrainBattle_FinalDecision_AMB_NautiloidShipDragonFall | 213660810 |
+| 87 | IRN_IronThrone_Destruction_Foley_C | 661074187 |
+| 88 | END_GameFinale_TheHerosRevelry_Ft_FHumanA | 717031414 |
+| 89 | END_IllithidOptions_OrpheusFreed_PullSwordSpell | 726351121 |
+| 90 | END_IllithidOptions_OrpheusFreed_HoverEndB | 64952113 |
+| 91 | END_GameFinale_TheHerosRevelry_MindFlayer2VOXB | 73343697 |
+| 92 | END_MorphicPool_Arrival_Brain_Movement3D_Loop | 315426640 |
+| 93 | END_IllithidOptions_OrpheusFreed_HoverLoopStop | 884674168 |
+| 94 | IRN_IronThrone_Destruction_Foley_A | 85701996 |
+| 95 | END_MorphicPool_NetherbrainConfrontation_RegaliaVFXMultiCast | 592824907 |
+| 96 | LOW_CazadorsPalace_RitualRoom_PreCombat_OM_Astarion_AOM_COM_OOM_AstPunchDeflect | 110406868 |
+| 97 | END_HighHall_Arrival_DragonFire3 | 752891512 |
+| 98 | LOW_BhaalTemple_PostBattleDarkUrge_OrinHumanDying | 998079640 |
+| 99 | LOW_CountingHouse_Heist_EnemyNpcAppears_A | 748661802 |
 | 100 | END_BrainBattle_DestructionOfBrain_VO_Grunts |  |
-| 101 | LOW_SharGrotto_ParentsFate_OM_Shadowheart_AOM_OOM_SHChargeUp |  |
-| 102 | END_IllithidOptions_OrpheusFreed_ShieldShatterPrepare |  |
-| 103 | END_BrainBattle_FinalDecision_SFX_DragonWings |  |
-| 104 | LOW_BhaalTemple_PostBattleDarkUrge_PlayerRefuseDying_2D_BuildUp |  |
-| 105 | END_MorphicPool_Arrival_Water_Amb_Loop_Stop |  |
-| 106 | END_BrainBattle_CombatOver_DragonFlapsI |  |
-| 107 | END_BrainBattle_FinalDecision_DragonFlysAroundNautioid |  |
-| 108 | END_BrainBattle_DestructionOfBrain_Netherbrain_Blast4 |  |
-| 109 | END_MorphicPool_NetherbrainConfrontation_TristoneWhoosh_A |  |
-| 110 | END_MorphicPool_NetherbrainConfrontation_TristoneRegaliaActivate_A |  |
-| 111 | END_BrainBattle_FinalDecision_Stab_B |  |
-| 112 | END_BrainBattle_FinalDecision_BetrayedIllithidVOX_D |  |
-| 113 | END_HighHall_Arrival_Feet2 |  |
-| 114 | END_IllithidOptions_Assimilation_MindflayerVocalsA |  |
-| 115 | END_BrainBattle_FinalDecision_DevourerVOX_C |  |
-| 116 | END_MorphicPool_NetherbrainConfrontation_NautiloidTentacleWhoosh_A |  |
-| 117 | LOW_CazadorsPalace_RitualRoom_PostCombat_OM_Astarion_AOM_COM_OOM_StaffGlowTelekinesis |  |
-| 118 | END_BrainBattle_CombatOver_OrpIllithoidDyingVOXA |  |
-| 119 | END_MorphicPool_NetherbrainConfrontation_CitizenRunByFoley_A |  |
-| 120 | END_BrainBattle_Intro_GaleWhiteFlash_B |  |
-| 121 | LOW_CazadorsPalace_RitualRoom_PostCombat_OM_Astarion_AOM_COM_OOM_StaffPushIn |  |
-| 122 | END_MorphicPool_NetherbrainConfrontation_TristoneWhoosh_C |  |
-| 123 | END_GameFinale_SequeToElfsong_PigeonWing |  |
-| 124 | END_BrainBattle_FinalDecision_NetherstoneCloseShot_Stereo |  |
-| 125 | END_BrainBattle_DestructionOfBrain_Netherbrain_Tail_Whip |  |
-| 126 | END_GameFinale_TheHerosRevelry_St_MindBlastTail |  |
-| 127 | END_BrainBattle_Intro_GaleCastStart_A |  |
-| 128 | END_MorphicPool_NetherbrainConfrontation_TristoneTwirlMerge_B |  |
-| 129 | END_BrainBattle_CombatOver_DragFlyFin |  |
-| 130 | END_MorphicPool_NetherbrainConfrontation_CathedralZoomOut |  |
-| 131 | END_BrainBattle_DestructionOfBrain_Netherbrain_Blast6 |  |
-| 132 | END_BrainBattle_FinalDecision_DragonVOX_A |  |
-| 133 | WYR_SharessCaress_NymphRoom_ThreeWay_NymphFlamingFist_JaraTransform_Amb_2D |  |
-| 134 | END_MorphicPool_NetherbrainConfrontation_CitizenRunByFoley_E |  |
-| 135 | LOW_SharGrotto_ParentsFate_OM_Shadowheart_AOM_OOM_SHTorture_A |  |
-| 136 | LOW_SharGrotto_ParentsFate_OM_Shadowheart_AOM_OOM_SHTorture_C |  |
+| 101 | LOW_SharGrotto_ParentsFate_OM_Shadowheart_AOM_OOM_SHChargeUp | 571357418 |
+| 102 | END_IllithidOptions_OrpheusFreed_ShieldShatterPrepare | 747622438 |
+| 103 | END_BrainBattle_FinalDecision_SFX_DragonWings | 374381604 |
+| 104 | LOW_BhaalTemple_PostBattleDarkUrge_PlayerRefuseDying_2D_BuildUp | 52843773 |
+| 105 | END_MorphicPool_Arrival_Water_Amb_Loop_Stop | 752976007 |
+| 106 | END_BrainBattle_CombatOver_DragonFlapsI | 43297254 |
+| 107 | END_BrainBattle_FinalDecision_DragonFlysAroundNautioid | 744897878 |
+| 108 | END_BrainBattle_DestructionOfBrain_Netherbrain_Blast4 | 518241137 |
+| 109 | END_MorphicPool_NetherbrainConfrontation_TristoneWhoosh_A | 453031836 |
+| 110 | END_MorphicPool_NetherbrainConfrontation_TristoneRegaliaActivate_A | 608638642 |
+| 111 | END_BrainBattle_FinalDecision_Stab_B | 622862613 |
+| 112 | END_BrainBattle_FinalDecision_BetrayedIllithidVOX_D | 2824816 |
+| 113 | END_HighHall_Arrival_Feet2 | 377049695 |
+| 114 | END_IllithidOptions_Assimilation_MindflayerVocalsA | 880480492 |
+| 115 | END_BrainBattle_FinalDecision_DevourerVOX_C | 445443867 |
+| 116 | END_MorphicPool_NetherbrainConfrontation_NautiloidTentacleWhoosh_A | 253524485 |
+| 117 | LOW_CazadorsPalace_RitualRoom_PostCombat_OM_Astarion_AOM_COM_OOM_StaffGlowTelekinesis | 467249924 |
+| 118 | END_BrainBattle_CombatOver_OrpIllithoidDyingVOXA | 551762114 |
+| 119 | END_MorphicPool_NetherbrainConfrontation_CitizenRunByFoley_A | 90377707 |
+| 120 | END_BrainBattle_Intro_GaleWhiteFlash_B | 1047473455 |
+| 121 | LOW_CazadorsPalace_RitualRoom_PostCombat_OM_Astarion_AOM_COM_OOM_StaffPushIn | 750672510 |
+| 122 | END_MorphicPool_NetherbrainConfrontation_TristoneWhoosh_C | 891452157 |
+| 123 | END_GameFinale_SequeToElfsong_PigeonWing | 4493267 |
+| 124 | END_BrainBattle_FinalDecision_NetherstoneCloseShot_Stereo | 158443866 |
+| 125 | END_BrainBattle_DestructionOfBrain_Netherbrain_Tail_Whip | 788956980 |
+| 126 | END_GameFinale_TheHerosRevelry_St_MindBlastTail | 722515061 |
+| 127 | END_BrainBattle_Intro_GaleCastStart_A | 578704682 |
+| 128 | END_MorphicPool_NetherbrainConfrontation_TristoneTwirlMerge_B | 751207405 |
+| 129 | END_BrainBattle_CombatOver_DragFlyFin | 159199251 |
+| 130 | END_MorphicPool_NetherbrainConfrontation_CathedralZoomOut | 351974107 |
+| 131 | END_BrainBattle_DestructionOfBrain_Netherbrain_Blast6 | 565388204 |
+| 132 | END_BrainBattle_FinalDecision_DragonVOX_A | 586276231 |
+| 133 | WYR_SharessCaress_NymphRoom_ThreeWay_NymphFlamingFist_JaraTransform_Amb_2D | 304190701 |
+| 134 | END_MorphicPool_NetherbrainConfrontation_CitizenRunByFoley_E | 148679730 |
+| 135 | LOW_SharGrotto_ParentsFate_OM_Shadowheart_AOM_OOM_SHTorture_A | 208167093 |
+| 136 | LOW_SharGrotto_ParentsFate_OM_Shadowheart_AOM_OOM_SHTorture_C | 675063252 |
 | 137 | WYR_RaphaelTango_Raphael_SoloScene_Snap_UnMuteAmb_01 |  |
-| 138 | END_IllithidOptions_OrpheusFreed_PlayerLeap |  |
-| 139 | END_MorphicPool_Arrival_Brain_Movement3D_Loop_Stop |  |
-| 140 | END_BrainBattle_Intro_DragonBy_B_02 |  |
-| 141 | END_MorphicPool_NetherbrainConfrontation_PlayerVFXRegaliaCast_C |  |
-| 142 | END_IllithidOptions_OrpheusFreed_OrpheusSpellA |  |
-| 143 | END_BrainBattle_Intro_SpinalSlither |  |
-| 144 | LOW_CazadorsPalace_RitualRoom_PostCombat_OM_Astarion_AOM_COM_OOM_CpffinPushB |  |
-| 145 | END_MorphicPool_NetherbrainConfrontation_TristoneWhoosh_G |  |
-| 146 | END_IllithidOptions_Assimilation_MindflayerVocalsB |  |
-| 147 | END_GameFinale_TheHerosRevelry_MHumanVictoryFOL |  |
-| 148 | END_MorphicPool_Arrival_Brain_Madness2D_Loop |  |
-| 149 | END_GameFinale_TheHerosRevelry_MindFlayerVOXF |  |
-| 150 | Minsc_Recruitment_Boo_AA |  |
-| 151 | END_IllithidOptions_Assimilation_HoverEndA |  |
-| 152 | LOW_BhaalTemple_PostBattleDarkUrge_PlayerDeadDarkUrge |  |
-| 153 | END_BrainBattle_CombatOver_BothDragonLand2 |  |
-| 154 | LOW_CazadorsPalace_RitualRoom_PostCombat_OM_Astarion_AOM_COM_OOM_CazadorStabbedG |  |
-| 155 | LOW_CazadorsPalace_RitualRoom_PostCombat_OM_Astarion_SpellW |  |
-| 156 | LOW_SharGrotto_ParentsFate_OM_Shadowheart_COM_LightningStrike |  |
-| 157 | LOW_CountingHouse_Heist_LoopStop |  |
-| 158 | END_IllithidOptions_Assimilation_ClothesAppearB |  |
-| 159 | LOW_CazadorsPalace_RitualRoom_PostCombat_OM_Astarion_AOM_COM_OOM_CazadorStabbedDD |  |
-| 160 | END_BrainBattle_FinalDecision_DevourerVOX_A |  |
-| 161 | WYR_RaphaelTango_Raphael_SoloScene_SnapReverb |  |
-| 162 | END_GameFinale_SequeToElfsong_Chicken01 |  |
-| 163 | END_GameFinale_TheHerosRevelry_Ft_MindFlayerA |  |
+| 138 | END_IllithidOptions_OrpheusFreed_PlayerLeap | 188844061 |
+| 139 | END_MorphicPool_Arrival_Brain_Movement3D_Loop_Stop | 315426640 |
+| 140 | END_BrainBattle_Intro_DragonBy_B_02 | 649017625 |
+| 141 | END_MorphicPool_NetherbrainConfrontation_PlayerVFXRegaliaCast_C | 992723656 |
+| 142 | END_IllithidOptions_OrpheusFreed_OrpheusSpellA | 380358144 |
+| 143 | END_BrainBattle_Intro_SpinalSlither | 955967236 |
+| 144 | LOW_CazadorsPalace_RitualRoom_PostCombat_OM_Astarion_AOM_COM_OOM_CpffinPushB | 527969187 |
+| 145 | END_MorphicPool_NetherbrainConfrontation_TristoneWhoosh_G | 1009159365 |
+| 146 | END_IllithidOptions_Assimilation_MindflayerVocalsB | 253755285 |
+| 147 | END_GameFinale_TheHerosRevelry_MHumanVictoryFOL | 856601834 |
+| 148 | END_MorphicPool_Arrival_Brain_Madness2D_Loop | 390141470 |
+| 149 | END_GameFinale_TheHerosRevelry_MindFlayerVOXF | 402169355 |
+| 150 | Minsc_Recruitment_Boo_AA | 496716478 |
+| 151 | END_IllithidOptions_Assimilation_HoverEndA | 897013361 |
+| 152 | LOW_BhaalTemple_PostBattleDarkUrge_PlayerDeadDarkUrge | 794461000 |
+| 153 | END_BrainBattle_CombatOver_BothDragonLand2 | 951735851 |
+| 154 | LOW_CazadorsPalace_RitualRoom_PostCombat_OM_Astarion_AOM_COM_OOM_CazadorStabbedG | 261050751 |
+| 155 | LOW_CazadorsPalace_RitualRoom_PostCombat_OM_Astarion_SpellW | 756936553 |
+| 156 | LOW_SharGrotto_ParentsFate_OM_Shadowheart_COM_LightningStrike | 373437047 |
+| 157 | LOW_CountingHouse_Heist_LoopStop | 193965008 |
+| 158 | END_IllithidOptions_Assimilation_ClothesAppearB | 161630597 |
+| 159 | LOW_CazadorsPalace_RitualRoom_PostCombat_OM_Astarion_AOM_COM_OOM_CazadorStabbedDD | 625681430 |
+| 160 | END_BrainBattle_FinalDecision_DevourerVOX_A | 158534278 |
+| 161 | WYR_RaphaelTango_Raphael_SoloScene_SnapReverb | 1069025774 |
+| 162 | END_GameFinale_SequeToElfsong_Chicken01 | 177242714 |
+| 163 | END_GameFinale_TheHerosRevelry_Ft_MindFlayerA | 678353266 |
 | 164 | LOW_CazadorsPalace_RitualRoom_PostCombat_OM_Astarion_Screams_Start | 802982144 |
-| 165 | END_HighHall_Arrival_DragonWings2 |  |
-| 166 | END_BrainBattle_FinalDecision_NetherBrainVOXFinal_St |  |
-| 167 | LOW_CazadorsPalace_RitualRoom_PostCombat_OM_Astarion_AOM_COM_OOM_CazadorGrabbed_Short |  |
-| 168 | LOW_CazadorsPalace_RitualRoom_PostCombat_OM_Astarion_AOM_COM_OOM_StaffGlow |  |
+| 165 | END_HighHall_Arrival_DragonWings2 | 252303887 |
+| 166 | END_BrainBattle_FinalDecision_NetherBrainVOXFinal_St | 371009313 |
+| 167 | LOW_CazadorsPalace_RitualRoom_PostCombat_OM_Astarion_AOM_COM_OOM_CazadorGrabbed_Short | 1042896558 |
+| 168 | LOW_CazadorsPalace_RitualRoom_PostCombat_OM_Astarion_AOM_COM_OOM_StaffGlow | 69977324 |
 | 169 | IRN_IronThrone_Destruction_SetVoice |  |
-| 170 | LOW_CazadorsPalace_RitualRoom_PostCombat_OM_Astarion_GoreSE |  |
-| 171 | LOW_SharGrotto_ParentsFate_OM_Shadowheart_AOM_OOM_ParentWispA_03 |  |
-| 172 | END_BrainBattle_FinalDecision_MindEnthralled_Stereo |  |
-| 173 | END_MorphicPool_NetherbrainConfrontation_CitizenTransformFX_A |  |
-| 174 | END_BrainBattle_Intro_PodBurst_E |  |
-| 175 | WYR_RaphaelTango_Raphael_SoloScene_Whispers_Silence |  |
-| 176 | LOW_SharGrotto_ParentsFate_OM_Shadowheart_COM_SpellCast |  |
-| 177 | END_IllithidOptions_Assimilation_InfernalChainsStop |  |
-| 178 | LOW_CazadorsPalace_RitualRoom_PostCombat_OM_Astarion_AOM_COM_OOM_StaffWhooshUp |  |
-| 179 | END_BrainBattle_DestructionOfBrain_Netherbrain1 |  |
-| 180 | LOW_CazadorsPalace_RitualRoom_PostCombat_OM_Astarion_SDrop |  |
-| 181 | END_BrainBattle_FinalDecision_DragonFallingCryDistant |  |
-| 182 | END_HighHall_Arrival_GunsExplosion |  |
-| 183 | END_IllithidOptions_Assimilation_ConsumeTadpole |  |
-| 184 | END_BrainBattle_DestructionOfBrain_Netherbrain1_Stop |  |
-| 185 | LOW_CountingHouse_Heist_MinscBreakout |  |
-| 186 | END_HighHall_Arrival_ShipAppear1 |  |
-| 187 | END_BrainBattle_CombatOver_DragonFlapsB |  |
-| 188 | END_IllithidOptions_Assimilation_InfernalChainsLeft_Loop |  |
-| 189 | END_IllithidOptions_Assimilation_PlayerLeap |  |
-| 190 | END_HighHall_Arrival_GunsDragonHit |  |
-| 191 | LOW_BhaalTemple_OM_OrinDarkUrge_AOM_SlayerTransformed |  |
-| 192 | END_BrainBattle_DestructionOfBrain_Wood_Debris |  |
-| 193 | LOW_CazadorsPalace_RitualRoom_PostCombat_OM_Astarion_AOM_COM_OOM_CazadorStabbedB |  |
-| 194 | END_BrainBattle_DestructionOfBrain_Netherbrain_Fall_Whoosh |  |
-| 195 | END_GameFinale_TheHerosRevelry_FHuman1VOXB |  |
-| 196 | END_BrainBattle_CombatOver_DragonFlapsA |  |
-| 197 | LOW_BhaalTemple_PostBattleDarkUrge_PlayerBhaalDakrUrgeSpell_2D_BuildUp |  |
-| 198 | END_MorphicPool_NetherbrainConfrontation_NautiloidTeleportCast_E |  |
-| 199 | END_MorphicPool_NetherbrainConfrontation_CitizenTransformFoley_C |  |
-| 200 | LOW_BhaalTemple_OM_OrinDarkUrge_AOM_SpellMovingSmoke |  |
-| 201 | END_IllithidOptions_Assimilation_EatBrain |  |
-| 202 | END_BrainBattle_FinalDecision_PersuadedPreCast |  |
-| 203 | END_MorphicPool_NetherbrainConfrontation_NetherbrainWaterSweetener |  |
-| 204 | END_BrainBattle_CombatOver_SecondTakeoff |  |
-| 205 | LOW_SharGrotto_ParentsFate_OM_Shadowheart_COM_PlateGlow |  |
-| 206 | END_BrainBattle_FinalDecision_BrainMassive_D |  |
-| 207 | END_BrainBattle_FinalDecision_Walla |  |
-| 208 | END_BrainBattle_FinalDecision_MindFlayerVOX_B |  |
-| 209 | END_HighHall_Arrival_DragonWings1 |  |
-| 210 | LOW_CazadorsPalace_RitualRoom_PostCombat_OM_Astarion_AOM_COM_OOM_CazadorStabbed |  |
-| 211 | LOW_CazadorsPalace_RitualRoom_PostCombat_OM_Astarion_AOM_COM_OOM_CazadorStabbedF |  |
-| 212 | END_BrainBattle_Intro_DragonFire_Vox |  |
-| 213 | END_MorphicPool_NetherbrainConfrontation_PlayerEmotionalDamage |  |
-| 214 | LOW_CazadorsPalace_RitualRoom_PostCombat_OM_Astarion_AOM_COM_OOM_SacrificeSquibA |  |
-| 215 | END_BrainBattle_Intro_NetherbrainVox_F |  |
-| 216 | LOW_CazadorsPalace_RitualRoom_PostCombat_OM_Astarion_AOM_COM_OOM_CazadorBodyfall |  |
-| 217 | END_HighHall_Arrival_ShipAppear2 |  |
-| 218 | END_MorphicPool_Arrival_DripShake_MiddlePlayer |  |
-| 219 | END_MorphicPool_NetherbrainConfrontation_CitizenVox_C |  |
-| 220 | LOW_CazadorsPalace_RitualRoom_PostCombat_OM_Astarion_AOM_COM_OOM_StaffDestroy |  |
-| 221 | END_BrainBattle_DestructionOfBrain_Netherbrain_Flesh_Layer1 |  |
-| 222 | LOW_CazadorsPalace_RitualRoom_PreCombat_OM_Astarion_AOM_COM_OOM_CazadorStaffSlam |  |
-| 223 | LOW_SharGrotto_ParentsFate_OM_Shadowheart_COM_BodyfallA |  |
-| 224 | LOW_BhaalTemple_PostBattleDarkUrge_BhaalNear |  |
-| 225 | END_BrainBattle_FinalDecision_MindFlayerToss |  |
-| 226 | END_BrainBattle_FinalDecision_SFX_GdEndingBrainDisappears |  |
-| 227 | END_IllithidOptions_OrpheusFreed_ConsumeTadpole |  |
-| 228 | END_BrainBattle_FinalDecision_CompanionBleedLoop_Stop |  |
-| 229 | END_BrainBattle_FinalDecision_CompanionBleedLoop |  |
-| 230 | END_BrainBattle_Intro_NetherbrainCrackle_B |  |
-| 231 | END_BrainBattle_Intro_SquishGrab_J |  |
-| 232 | END_BrainBattle_FinalDecision_NautiloidPassbyVOX_St |  |
-| 233 | LOW_CountingHouse_Heist_FakeJahiraDisappears |  |
-| 234 | END_BrainBattle_DestructionOfBrain_Netherbrain_Explode |  |
-| 235 | END_MorphicPool_Arrival_Crash_Player_Splash_Water_A |  |
-| 236 | LOW_CazadorsPalace_RitualRoom_PostCombat_OM_Astarion_AOM_COM_OOM_RitualWindsB |  |
-| 237 | END_BrainBattle_CombatOver_OrphMount |  |
-| 238 | LOW_SharGrotto_ParentsFate_OM_Shadowheart_AOM_OOM_SHKneeFall |  |
-| 239 | LOW_CazadorsPalace_RitualRoom_PostCombat_OM_Astarion_SPC |  |
-| 240 | END_BrainBattle_CombatOver_LaeKillOrph2_Melee |  |
-| 241 | END_GameFinale_TheHerosRevelry_Ft_FHumanB |  |
-| 242 | LOW_BhaalTemple_PostBattleDarkUrge_SkullActivate |  |
-| 243 | END_BrainBattle_CombatOver_OrphDaggerHold |  |
-| 244 | LOW_CountingHouse_Heist_MinscVOX_B |  |
-| 245 | END_BrainBattle_CombatOver_PlyrKillLae_Splat |  |
-| 246 | END_BrainBattle_DestructionOfBrain_Netherbrain_Tail_Boat_Impact |  |
-| 247 | END_MorphicPool_NetherbrainConfrontation_NautiloidTeleportCast_D |  |
-| 248 | END_MorphicPool_NetherbrainConfrontation_PlayerFoleyRegaliaCast_A |  |
-| 249 | END_MorphicPool_NetherbrainConfrontation_RegaliaVFXSweetener |  |
-| 250 | LOW_BhaalTemple_OM_OrinDarkUrge_AOM_OrinTransformPlayerA |  |
-| 251 | LOW_CazadorsPalace_RitualRoom_PostCombat_OM_Astarion_GoreSD |  |
-| 252 | LOW_CountingHouse_Heist_MinscBreakout_02 |  |
-| 253 | LOW_CazadorsPalace_RitualRoom_PostCombat_OM_Astarion_AOM_COM_OOM_StaffSlam |  |
-| 254 | END_MorphicPool_NetherbrainConfrontation_TetherFailure_B |  |
-| 255 | END_MorphicPool_Arrival_Brain_Madness2D_Pre_Loop |  |
-| 256 | LOW_CountingHouse_Heist_PipeDrag |  |
-| 257 | END_BrainBattle_FinalDecision_CompanionDrop_A |  |
-| 258 | LOW_CazadorsPalace_RitualRoom_PostCombat_OM_Astarion_AOM_COM_OOM_CazadorStabbedN |  |
-| 259 | END_MorphicPool_Arrival_Wet_Footstep | 526303336, 333717750, 885588645, 13612124, 196641957, 110204872 |
-| 260 | LOW_BhaalTemple_PostBattleDarkUrge_OrinSlayerDying |  |
-| 261 | END_BrainBattle_Intro_PodBurst_F |  |
-| 262 | END_IllithidOptions_OrpheusFreed_TransformBodyfall |  |
-| 263 | END_GameFinale_TheHerosRevelry_MindFlayerVOXI |  |
-| 264 | END_BrainBattle_CombatOver_OrphSuicide_Fall |  |
+| 170 | LOW_CazadorsPalace_RitualRoom_PostCombat_OM_Astarion_GoreSE | 296582362 |
+| 171 | LOW_SharGrotto_ParentsFate_OM_Shadowheart_AOM_OOM_ParentWispA_03 | 914352070 |
+| 172 | END_BrainBattle_FinalDecision_MindEnthralled_Stereo | 501972578 |
+| 173 | END_MorphicPool_NetherbrainConfrontation_CitizenTransformFX_A | 1019158195 |
+| 174 | END_BrainBattle_Intro_PodBurst_E | 1061141309 |
+| 175 | WYR_RaphaelTango_Raphael_SoloScene_Whispers_Silence | 302516807 |
+| 176 | LOW_SharGrotto_ParentsFate_OM_Shadowheart_COM_SpellCast | 391325530, 564640135 |
+| 177 | END_IllithidOptions_Assimilation_InfernalChainsStop | 146185117, 34487248 |
+| 178 | LOW_CazadorsPalace_RitualRoom_PostCombat_OM_Astarion_AOM_COM_OOM_StaffWhooshUp | 348594725 |
+| 179 | END_BrainBattle_DestructionOfBrain_Netherbrain1 | 182098706 |
+| 180 | LOW_CazadorsPalace_RitualRoom_PostCombat_OM_Astarion_SDrop | 992460831 |
+| 181 | END_BrainBattle_FinalDecision_DragonFallingCryDistant | 71075423 |
+| 182 | END_HighHall_Arrival_GunsExplosion | 183788583 |
+| 183 | END_IllithidOptions_Assimilation_ConsumeTadpole | 19650265 |
+| 184 | END_BrainBattle_DestructionOfBrain_Netherbrain1_Stop | 182098706 |
+| 185 | LOW_CountingHouse_Heist_MinscBreakout | 124041372 |
+| 186 | END_HighHall_Arrival_ShipAppear1 | 598073425 |
+| 187 | END_BrainBattle_CombatOver_DragonFlapsB | 928061163 |
+| 188 | END_IllithidOptions_Assimilation_InfernalChainsLeft_Loop | 146185117 |
+| 189 | END_IllithidOptions_Assimilation_PlayerLeap | 188844061 |
+| 190 | END_HighHall_Arrival_GunsDragonHit | 486886295 |
+| 191 | LOW_BhaalTemple_OM_OrinDarkUrge_AOM_SlayerTransformed | 53156684 |
+| 192 | END_BrainBattle_DestructionOfBrain_Wood_Debris | 507863218 |
+| 193 | LOW_CazadorsPalace_RitualRoom_PostCombat_OM_Astarion_AOM_COM_OOM_CazadorStabbedB | 633092721 |
+| 194 | END_BrainBattle_DestructionOfBrain_Netherbrain_Fall_Whoosh | 104258972 |
+| 195 | END_GameFinale_TheHerosRevelry_FHuman1VOXB | 69381170 |
+| 196 | END_BrainBattle_CombatOver_DragonFlapsA | 140443969 |
+| 197 | LOW_BhaalTemple_PostBattleDarkUrge_PlayerBhaalDakrUrgeSpell_2D_BuildUp | 626660010 |
+| 198 | END_MorphicPool_NetherbrainConfrontation_NautiloidTeleportCast_E | 567162624 |
+| 199 | END_MorphicPool_NetherbrainConfrontation_CitizenTransformFoley_C | 757275863 |
+| 200 | LOW_BhaalTemple_OM_OrinDarkUrge_AOM_SpellMovingSmoke | 907012753 |
+| 201 | END_IllithidOptions_Assimilation_EatBrain | 43512026 |
+| 202 | END_BrainBattle_FinalDecision_PersuadedPreCast | 553861107 |
+| 203 | END_MorphicPool_NetherbrainConfrontation_NetherbrainWaterSweetener | 734095175 |
+| 204 | END_BrainBattle_CombatOver_SecondTakeoff | 726004126 |
+| 205 | LOW_SharGrotto_ParentsFate_OM_Shadowheart_COM_PlateGlow | 284722538 |
+| 206 | END_BrainBattle_FinalDecision_BrainMassive_D | 608381090 |
+| 207 | END_BrainBattle_FinalDecision_Walla | 1067837874 |
+| 208 | END_BrainBattle_FinalDecision_MindFlayerVOX_B | 810369166 |
+| 209 | END_HighHall_Arrival_DragonWings1 | 151482009 |
+| 210 | LOW_CazadorsPalace_RitualRoom_PostCombat_OM_Astarion_AOM_COM_OOM_CazadorStabbed | 171892531 |
+| 211 | LOW_CazadorsPalace_RitualRoom_PostCombat_OM_Astarion_AOM_COM_OOM_CazadorStabbedF | 551716591 |
+| 212 | END_BrainBattle_Intro_DragonFire_Vox | 108620288 |
+| 213 | END_MorphicPool_NetherbrainConfrontation_PlayerEmotionalDamage | 544419572 |
+| 214 | LOW_CazadorsPalace_RitualRoom_PostCombat_OM_Astarion_AOM_COM_OOM_SacrificeSquibA | 623342869 |
+| 215 | END_BrainBattle_Intro_NetherbrainVox_F | 570014785 |
+| 216 | LOW_CazadorsPalace_RitualRoom_PostCombat_OM_Astarion_AOM_COM_OOM_CazadorBodyfall | 445732888 |
+| 217 | END_HighHall_Arrival_ShipAppear2 | 17538637 |
+| 218 | END_MorphicPool_Arrival_DripShake_MiddlePlayer | 660516914 |
+| 219 | END_MorphicPool_NetherbrainConfrontation_CitizenVox_C | 81037173 |
+| 220 | LOW_CazadorsPalace_RitualRoom_PostCombat_OM_Astarion_AOM_COM_OOM_StaffDestroy | 1062196110 |
+| 221 | END_BrainBattle_DestructionOfBrain_Netherbrain_Flesh_Layer1 | 368148643 |
+| 222 | LOW_CazadorsPalace_RitualRoom_PreCombat_OM_Astarion_AOM_COM_OOM_CazadorStaffSlam | 471750653 |
+| 223 | LOW_SharGrotto_ParentsFate_OM_Shadowheart_COM_BodyfallA | 211965236 |
+| 224 | LOW_BhaalTemple_PostBattleDarkUrge_BhaalNear | 269597836 |
+| 225 | END_BrainBattle_FinalDecision_MindFlayerToss | 970098369 |
+| 226 | END_BrainBattle_FinalDecision_SFX_GdEndingBrainDisappears | 440522958 |
+| 227 | END_IllithidOptions_OrpheusFreed_ConsumeTadpole | 19650265 |
+| 228 | END_BrainBattle_FinalDecision_CompanionBleedLoop_Stop | 96769290 |
+| 229 | END_BrainBattle_FinalDecision_CompanionBleedLoop | 96769290 |
+| 230 | END_BrainBattle_Intro_NetherbrainCrackle_B | 255242689 |
+| 231 | END_BrainBattle_Intro_SquishGrab_J | 7158855 |
+| 232 | END_BrainBattle_FinalDecision_NautiloidPassbyVOX_St | 81443058 |
+| 233 | LOW_CountingHouse_Heist_FakeJahiraDisappears | 679012493 |
+| 234 | END_BrainBattle_DestructionOfBrain_Netherbrain_Explode | 949035357 |
+| 235 | END_MorphicPool_Arrival_Crash_Player_Splash_Water_A | 327019694 |
+| 236 | LOW_CazadorsPalace_RitualRoom_PostCombat_OM_Astarion_AOM_COM_OOM_RitualWindsB | 480039469 |
+| 237 | END_BrainBattle_CombatOver_OrphMount | 215711498 |
+| 238 | LOW_SharGrotto_ParentsFate_OM_Shadowheart_AOM_OOM_SHKneeFall | 344205799 |
+| 239 | LOW_CazadorsPalace_RitualRoom_PostCombat_OM_Astarion_SPC | 849267531 |
+| 240 | END_BrainBattle_CombatOver_LaeKillOrph2_Melee | 882372138 |
+| 241 | END_GameFinale_TheHerosRevelry_Ft_FHumanB | 576271434 |
+| 242 | LOW_BhaalTemple_PostBattleDarkUrge_SkullActivate | 486939150 |
+| 243 | END_BrainBattle_CombatOver_OrphDaggerHold | 280993636 |
+| 244 | LOW_CountingHouse_Heist_MinscVOX_B | 385788560 |
+| 245 | END_BrainBattle_CombatOver_PlyrKillLae_Splat | 6722100 |
+| 246 | END_BrainBattle_DestructionOfBrain_Netherbrain_Tail_Boat_Impact | 240909128 |
+| 247 | END_MorphicPool_NetherbrainConfrontation_NautiloidTeleportCast_D | 803959857 |
+| 248 | END_MorphicPool_NetherbrainConfrontation_PlayerFoleyRegaliaCast_A | 888145974 |
+| 249 | END_MorphicPool_NetherbrainConfrontation_RegaliaVFXSweetener | 101033939 |
+| 250 | LOW_BhaalTemple_OM_OrinDarkUrge_AOM_OrinTransformPlayerA | 287586607 |
+| 251 | LOW_CazadorsPalace_RitualRoom_PostCombat_OM_Astarion_GoreSD | 190131684 |
+| 252 | LOW_CountingHouse_Heist_MinscBreakout_02 | 741132830 |
+| 253 | LOW_CazadorsPalace_RitualRoom_PostCombat_OM_Astarion_AOM_COM_OOM_StaffSlam | 241770731 |
+| 254 | END_MorphicPool_NetherbrainConfrontation_TetherFailure_B | 859537119 |
+| 255 | END_MorphicPool_Arrival_Brain_Madness2D_Pre_Loop | 530051267 |
+| 256 | LOW_CountingHouse_Heist_PipeDrag | 283744579 |
+| 257 | END_BrainBattle_FinalDecision_CompanionDrop_A | 262496190 |
+| 258 | LOW_CazadorsPalace_RitualRoom_PostCombat_OM_Astarion_AOM_COM_OOM_CazadorStabbedN | 219535499 |
+| 259 | END_MorphicPool_Arrival_Wet_Footstep | 885588645, 13612124, 110204872, 196641957, 333717750, 526303336 |
+| 260 | LOW_BhaalTemple_PostBattleDarkUrge_OrinSlayerDying | 534754295 |
+| 261 | END_BrainBattle_Intro_PodBurst_F | 986379753 |
+| 262 | END_IllithidOptions_OrpheusFreed_TransformBodyfall | 16918581 |
+| 263 | END_GameFinale_TheHerosRevelry_MindFlayerVOXI | 433250852 |
+| 264 | END_BrainBattle_CombatOver_OrphSuicide_Fall | 802467662 |
 | 265 | END_GameFinale_SequeToElfsong_Bell_LoopStart | 575708902 |
-| 266 | END_IllithidOptions_Assimilation_TransformBodyfall |  |
-| 267 | END_BrainBattle_CombatOver_OrphSuicide_ThrowKnife |  |
+| 266 | END_IllithidOptions_Assimilation_TransformBodyfall | 16918581 |
+| 267 | END_BrainBattle_CombatOver_OrphSuicide_ThrowKnife | 514169064 |
 | 268 | END_BrainBattle_FinalDecision_MuteHumanONO |  |
-| 269 | END_MorphicPool_NetherbrainConfrontation_TetherFailure_A |  |
-| 270 | END_MorphicPool_Arrival_Crash_Boat_Wood |  |
-| 271 | END_MorphicPool_NetherbrainConfrontation_NetherbrainHarpoonImpact_A |  |
-| 272 | END_MorphicPool_NetherbrainConfrontation_ThunderCloud |  |
-| 273 | IRN_IronThrone_Arrival_Explosion_B |  |
-| 274 | END_BrainBattle_CombatOver_DragTakeoff |  |
-| 275 | END_HighHall_Arrival_DragonVox4 |  |
-| 276 | END_MorphicPool_NetherbrainConfrontation_NetherbrainDXGrowl_K |  |
-| 277 | END_MorphicPool_NetherbrainConfrontation_NetherbrainAngryGrowl |  |
-| 278 | LOW_CazadorsPalace_RitualRoom_PostCombat_OM_Astarion_AOM_COM_OOM_AstDaggerSliceA |  |
-| 279 | Minsc_Recruitment_Foley_EE |  |
-| 280 | END_GameFinale_TheHerosRevelry_MindFlayerVOXH |  |
-| 281 | END_BrainBattle_FinalDecision_MindFlayerVOX_A |  |
-| 282 | LOW_CazadorsPalace_RitualRoom_PostCombat_OM_Astarion_GoreSC |  |
-| 283 | WYR_SharessCaress_NymphRoom_ThreeWay_NymphFlamingFist_FlayerAmbLight_Loop_Stop |  |
-| 284 | END_MorphicPool_NetherbrainConfrontation_GortashFoleyStumble |  |
-| 285 | END_BrainBattle_DestructionOfBrain_Netherbrain_Vox4 |  |
+| 269 | END_MorphicPool_NetherbrainConfrontation_TetherFailure_A | 366246531 |
+| 270 | END_MorphicPool_Arrival_Crash_Boat_Wood | 446822372 |
+| 271 | END_MorphicPool_NetherbrainConfrontation_NetherbrainHarpoonImpact_A | 705787555 |
+| 272 | END_MorphicPool_NetherbrainConfrontation_ThunderCloud | 842368890 |
+| 273 | IRN_IronThrone_Arrival_Explosion_B | 831297475, 223030953, 899691570, 115414158 |
+| 274 | END_BrainBattle_CombatOver_DragTakeoff | 56479482 |
+| 275 | END_HighHall_Arrival_DragonVox4 | 335743863 |
+| 276 | END_MorphicPool_NetherbrainConfrontation_NetherbrainDXGrowl_K | 1049243152 |
+| 277 | END_MorphicPool_NetherbrainConfrontation_NetherbrainAngryGrowl | 695562795 |
+| 278 | LOW_CazadorsPalace_RitualRoom_PostCombat_OM_Astarion_AOM_COM_OOM_AstDaggerSliceA | 948849953 |
+| 279 | Minsc_Recruitment_Foley_EE | 917294165 |
+| 280 | END_GameFinale_TheHerosRevelry_MindFlayerVOXH | 164333040 |
+| 281 | END_BrainBattle_FinalDecision_MindFlayerVOX_A | 653975040 |
+| 282 | LOW_CazadorsPalace_RitualRoom_PostCombat_OM_Astarion_GoreSC | 482885250 |
+| 283 | WYR_SharessCaress_NymphRoom_ThreeWay_NymphFlamingFist_FlayerAmbLight_Loop_Stop | 17695847 |
+| 284 | END_MorphicPool_NetherbrainConfrontation_GortashFoleyStumble | 99890933 |
+| 285 | END_BrainBattle_DestructionOfBrain_Netherbrain_Vox4 | 710066830 |
 | 286 | END_BrainBattle_FinalDecision_VO_3dB_High |  |
-| 287 | END_GameFinale_TheHerosRevelry_MindFlayer2VOXA |  |
+| 287 | END_GameFinale_TheHerosRevelry_MindFlayer2VOXA | 1050748729 |
 | 288 | LOW_CazadorsPalace_RitualRoom_PreCombat_OM_Astarion_AOM_COM_OOM_AstHandVFXLoopRND | 8694668 |
-| 289 | END_BrainBattle_FinalDecision_BrainTentacleSingle_01 |  |
-| 290 | END_GameFinale_TheHerosRevelry_SFX_BlackOutFight |  |
-| 291 | END_MorphicPool_NetherbrainConfrontation_TristoneWhoosh_00A |  |
-| 292 | END_MorphicPool_NetherbrainConfrontation_NetherbrainEmergeGrowl |  |
-| 293 | LOW_CazadorsPalace_RitualRoom_PreCombat_OM_Astarion_AOM_COM_OOM_SacrificeBurstD |  |
-| 294 | LOW_BhaalTemple_OM_OrinDarkUrge_AOM_DaggerMovementC |  |
-| 295 | GLO_Tadpole_UseSupremeTadpole_TadpoleVocal | 947996073, 1006046326, 120213091, 35547200 |
-| 296 | END_MorphicPool_NetherbrainConfrontation_Walla_B |  |
-| 297 | LOW_CazadorsPalace_RitualRoom_PreCombat_OM_Astarion_AOM_COM_OOM_GroundVFXSpread |  |
-| 298 | END_BrainBattleCombatOver_AvaLaeKillOrph_Fall |  |
-| 299 | END_BrainBattle_FinalDecision_DragonRightDive |  |
-| 300 | END_BrainBattle_CombatOver_SplatB |  |
-| 301 | END_GameFinale_SequeToElfsong_DogPant |  |
-| 302 | LOW_CountingHouse_Heist_ThrowMimic_01 |  |
-| 303 | Minsc_Recruitment_Foley_BB |  |
-| 304 | END_IllithidOptions_OrpheusFreed_TransformOrpheus |  |
-| 305 | LOW_CazadorsPalace_RitualRoom_PostCombat_OM_Astarion_AOM_COM_OOM_CoffinPushA |  |
-| 306 | END_MorphicPool_NetherbrainConfrontation_ClothesLineFlaps_A |  |
-| 307 | LOW_BhaalTemple_PostBattleDarkUrge_SceleritasBloodDrip |  |
-| 308 | WYR_SharessCaress_NymphRoom_ThreeWay_NymphFlamingFist_FlayerAmbHeavy_Loop_Stop |  |
-| 309 | END_BrainBattle_Intro_NetherbrainVox_E |  |
+| 289 | END_BrainBattle_FinalDecision_BrainTentacleSingle_01 | 819323792 |
+| 290 | END_GameFinale_TheHerosRevelry_SFX_BlackOutFight | 42732411 |
+| 291 | END_MorphicPool_NetherbrainConfrontation_TristoneWhoosh_00A | 645432600 |
+| 292 | END_MorphicPool_NetherbrainConfrontation_NetherbrainEmergeGrowl | 334932974 |
+| 293 | LOW_CazadorsPalace_RitualRoom_PreCombat_OM_Astarion_AOM_COM_OOM_SacrificeBurstD | 857431356 |
+| 294 | LOW_BhaalTemple_OM_OrinDarkUrge_AOM_DaggerMovementC | 982686176 |
+| 295 | GLO_Tadpole_UseSupremeTadpole_TadpoleVocal | 35547200, 1006046326, 120213091, 947996073 |
+| 296 | END_MorphicPool_NetherbrainConfrontation_Walla_B | 75538926 |
+| 297 | LOW_CazadorsPalace_RitualRoom_PreCombat_OM_Astarion_AOM_COM_OOM_GroundVFXSpread | 570363849 |
+| 298 | END_BrainBattleCombatOver_AvaLaeKillOrph_Fall | 846311487 |
+| 299 | END_BrainBattle_FinalDecision_DragonRightDive | 291245187 |
+| 300 | END_BrainBattle_CombatOver_SplatB | 765647405 |
+| 301 | END_GameFinale_SequeToElfsong_DogPant | 920747037 |
+| 302 | LOW_CountingHouse_Heist_ThrowMimic_01 | 509307163 |
+| 303 | Minsc_Recruitment_Foley_BB | 684066508 |
+| 304 | END_IllithidOptions_OrpheusFreed_TransformOrpheus | 721660060 |
+| 305 | LOW_CazadorsPalace_RitualRoom_PostCombat_OM_Astarion_AOM_COM_OOM_CoffinPushA | 898616375 |
+| 306 | END_MorphicPool_NetherbrainConfrontation_ClothesLineFlaps_A | 654360856 |
+| 307 | LOW_BhaalTemple_PostBattleDarkUrge_SceleritasBloodDrip | 41979829 |
+| 308 | WYR_SharessCaress_NymphRoom_ThreeWay_NymphFlamingFist_FlayerAmbHeavy_Loop_Stop | 565328613 |
+| 309 | END_BrainBattle_Intro_NetherbrainVox_E | 1041488126 |
 | 310 | END_BrainBattle_DestructionOfBrain_VO_Reset |  |
-| 311 | END_HighHall_Arrival_Feet3 |  |
-| 312 | END_IllithidOptions_OrpheusFreed_ClothesAppearOrpheus |  |
-| 313 | LOW_SharGrotto_ParentsFate_OM_Shadowheart_COM_Landing |  |
-| 314 | END_GameFinale_TheHerosRevelry_MindFlayerAxed |  |
-| 315 | END_GameFinale_TheHerosRevelry_WoundedMindFlayerVOXA |  |
-| 316 | END_MorphicPool_NetherbrainConfrontation_PortalClose_A |  |
-| 317 | END_GameFinale_SequeToElfsong_Bell_LoopStopGLO |  |
-| 318 | END_BrainBattle_DestructionOfBrain_Netherbrain2 |  |
-| 319 | END_MorphicPool_NetherbrainConfrontation_NautiloidTentacleWhoosh_B |  |
-| 320 | END_HighHall_Arrival_DragonWings3 |  |
-| 321 | IRN_IronThrone_Arrival_Sub_Move_E |  |
-| 322 | END_HighHall_Arrival_DragonWings4 |  |
-| 323 | END_BrainBattle_DestructionOfBrain_Netherbrain_Vox8 |  |
-| 324 | END_BrainBattle_CombatOver_DragonVoxC |  |
-| 325 | END_BrainBattle_Intro_DragonFire_Breath |  |
-| 326 | END_BrainBattle_FinalDecision_BetrayedIllithidVOX_B |  |
-| 327 | END_BrainBattle_CombatOver_PlyrKillOrphMF2_Fall |  |
-| 328 | END_IllithidOptions_OrpheusFreed_OrpheusBodyfallB |  |
-| 329 | END_BrainBattle_Intro_SquishGrab_G |  |
-| 330 | END_BrainBattle_CombatOver_DragonFlapsH |  |
-| 331 | END_BrainBattle_DestructionOfBrain_Netherbrain_Flesh_Layer2 |  |
-| 332 | END_BrainBattle_Intro_SquishGrab_F |  |
-| 333 | LOW_CazadorsPalace_RitualRoom_PostCombat_OM_Astarion_AOM_COM_OOM_AstStabbing |  |
-| 334 | END_MorphicPool_NetherbrainConfrontation_TristoneWhoosh_D |  |
-| 335 | IRN_IronThrone_Destruction_Bubbles_A |  |
-| 336 | END_IllithidOptions_OrpheusFreed_HoverTurnB |  |
-| 337 | LOW_SharGrotto_ParentsFate_OM_Shadowheart_AOM_OOM_BodyfallB |  |
-| 338 | END_BrainBattle_CombatOver_PlyrKillLae_Wipe |  |
-| 339 | END_BrainBattle_FinalDecision_BrainTentacleDouble_02 |  |
-| 340 | END_MorphicPool_Arrival_Water_Amb_Loop |  |
-| 341 | LOW_CazadorsPalace_RitualRoom_PreCombat_OM_Astarion_AOM_COM_OOM_AstStunnedSweetE |  |
-| 342 | Minsc_Recruitment_Boo_AC |  |
-| 343 | IRN_IronThrone_Arrival_Sub_Move_D |  |
-| 344 | END_BrainBattle_DestructionOfBrain_Sparks1 |  |
-| 345 | END_GameFinale_TheHerosRevelry_MindFlayerStruggleFoley |  |
-| 346 | LOW_CountingHouse_Heist_MinscVOX_A |  |
-| 347 | END_BrainBattle_FinalDecision_SFX_MagicEnergySweetener |  |
-| 348 | END_MorphicPool_NetherbrainConfrontation_NautiloidTeleportCast_F |  |
-| 349 | END_BrainBattle_FinalDecision_SFX_EmperorCast |  |
-| 350 | END_BrainBattle_DestructionOfBrain_Netherbrain_Blast5 |  |
-| 351 | LOW_CazadorsPalace_RitualRoom_PostCombat_OM_Astarion_AOM_COM_OOM_RitualClose |  |
-| 352 | END_IllithidOptions_OrpheusFreed_HoverTurnA |  |
-| 353 | END_IllithidOptions_EmperorProposal_FloatLand |  |
-| 354 | END_IllithidOptions_Assimilation_MindflayerVocalsC |  |
-| 355 | Minsc_Recruitment_Boo_H |  |
-| 356 | END_MorphicPool_NetherbrainConfrontation_EmperorFloatLand |  |
-| 357 | END_BrainBattle_FinalDecision_MindEnthralledEnd |  |
-| 358 | END_IllithidOptions_OrpheusFreed_ClothesAppearPlayer |  |
-| 359 | END_MorphicPool_NetherbrainConfrontation_Walla_C |  |
-| 360 | END_GameFinale_TheHerosRevelry_FDwarfVOX |  |
+| 311 | END_HighHall_Arrival_Feet3 | 1055684255 |
+| 312 | END_IllithidOptions_OrpheusFreed_ClothesAppearOrpheus | 32237264 |
+| 313 | LOW_SharGrotto_ParentsFate_OM_Shadowheart_COM_Landing | 108315324 |
+| 314 | END_GameFinale_TheHerosRevelry_MindFlayerAxed | 1014586208 |
+| 315 | END_GameFinale_TheHerosRevelry_WoundedMindFlayerVOXA | 492752740 |
+| 316 | END_MorphicPool_NetherbrainConfrontation_PortalClose_A | 226277089 |
+| 317 | END_GameFinale_SequeToElfsong_Bell_LoopStopGLO | 575708902 |
+| 318 | END_BrainBattle_DestructionOfBrain_Netherbrain2 | 1017576957 |
+| 319 | END_MorphicPool_NetherbrainConfrontation_NautiloidTentacleWhoosh_B | 310114199 |
+| 320 | END_HighHall_Arrival_DragonWings3 | 671016789 |
+| 321 | IRN_IronThrone_Arrival_Sub_Move_E | 761886660 |
+| 322 | END_HighHall_Arrival_DragonWings4 | 749857068 |
+| 323 | END_BrainBattle_DestructionOfBrain_Netherbrain_Vox8 | 192224831 |
+| 324 | END_BrainBattle_CombatOver_DragonVoxC | 280819883 |
+| 325 | END_BrainBattle_Intro_DragonFire_Breath | 498687914 |
+| 326 | END_BrainBattle_FinalDecision_BetrayedIllithidVOX_B | 579871006 |
+| 327 | END_BrainBattle_CombatOver_PlyrKillOrphMF2_Fall | 330074348 |
+| 328 | END_IllithidOptions_OrpheusFreed_OrpheusBodyfallB | 87431986 |
+| 329 | END_BrainBattle_Intro_SquishGrab_G | 693021776 |
+| 330 | END_BrainBattle_CombatOver_DragonFlapsH | 975828825 |
+| 331 | END_BrainBattle_DestructionOfBrain_Netherbrain_Flesh_Layer2 | 598420081 |
+| 332 | END_BrainBattle_Intro_SquishGrab_F | 848955236 |
+| 333 | LOW_CazadorsPalace_RitualRoom_PostCombat_OM_Astarion_AOM_COM_OOM_AstStabbing | 335329524 |
+| 334 | END_MorphicPool_NetherbrainConfrontation_TristoneWhoosh_D | 275826517 |
+| 335 | IRN_IronThrone_Destruction_Bubbles_A | 735368860 |
+| 336 | END_IllithidOptions_OrpheusFreed_HoverTurnB | 465030715 |
+| 337 | LOW_SharGrotto_ParentsFate_OM_Shadowheart_AOM_OOM_BodyfallB | 985434150 |
+| 338 | END_BrainBattle_CombatOver_PlyrKillLae_Wipe | 537172664 |
+| 339 | END_BrainBattle_FinalDecision_BrainTentacleDouble_02 | 915894956 |
+| 340 | END_MorphicPool_Arrival_Water_Amb_Loop | 752976007 |
+| 341 | LOW_CazadorsPalace_RitualRoom_PreCombat_OM_Astarion_AOM_COM_OOM_AstStunnedSweetE | 491041286 |
+| 342 | Minsc_Recruitment_Boo_AC | 992583404 |
+| 343 | IRN_IronThrone_Arrival_Sub_Move_D | 386075487 |
+| 344 | END_BrainBattle_DestructionOfBrain_Sparks1 | 152019876 |
+| 345 | END_GameFinale_TheHerosRevelry_MindFlayerStruggleFoley | 301139275 |
+| 346 | LOW_CountingHouse_Heist_MinscVOX_A | 193827728 |
+| 347 | END_BrainBattle_FinalDecision_SFX_MagicEnergySweetener | 827919520 |
+| 348 | END_MorphicPool_NetherbrainConfrontation_NautiloidTeleportCast_F | 40977751 |
+| 349 | END_BrainBattle_FinalDecision_SFX_EmperorCast | 652048084 |
+| 350 | END_BrainBattle_DestructionOfBrain_Netherbrain_Blast5 | 417224273 |
+| 351 | LOW_CazadorsPalace_RitualRoom_PostCombat_OM_Astarion_AOM_COM_OOM_RitualClose | 649591435 |
+| 352 | END_IllithidOptions_OrpheusFreed_HoverTurnA | 827298415 |
+| 353 | END_IllithidOptions_EmperorProposal_FloatLand | 880983044 |
+| 354 | END_IllithidOptions_Assimilation_MindflayerVocalsC | 812647586 |
+| 355 | Minsc_Recruitment_Boo_H | 190820748 |
+| 356 | END_MorphicPool_NetherbrainConfrontation_EmperorFloatLand | 592520301 |
+| 357 | END_BrainBattle_FinalDecision_MindEnthralledEnd | 377953481 |
+| 358 | END_IllithidOptions_OrpheusFreed_ClothesAppearPlayer | 616267998 |
+| 359 | END_MorphicPool_NetherbrainConfrontation_Walla_C | 772883431 |
+| 360 | END_GameFinale_TheHerosRevelry_FDwarfVOX | 335786956 |
 | 361 | IRN_IronThrone_Destruction_WaterSprayStart | 1032638334 |
-| 362 | END_BrainBattle_CombatOver_KulosCall |  |
-| 363 | END_BrainBattle_FinalDecision_DragonMidFlap |  |
+| 362 | END_BrainBattle_CombatOver_KulosCall | 650614816 |
+| 363 | END_BrainBattle_FinalDecision_DragonMidFlap | 973265928 |
 | 364 | WYR_RaphaelTango_Raphael_SoloScene_Snap_MuteAmb |  |
-| 365 | LOW_CazadorsPalace_RitualRoom_PostCombat_OM_Astarion_AOM_COM_OOM_DaggerGrab |  |
-| 366 | END_MorphicPool_NetherbrainConfrontation_NetherbrainPsychicBlastVox |  |
-| 367 | END_BrainBattle_CombatOver_DarkUrgeOrphVOXD |  |
-| 368 | END_HighHall_Arrival_GunsWhoosh |  |
-| 369 | END_BrainBattle_DestructionOfBrain_Illithid_Metal |  |
-| 370 | END_BrainBattle_FinalDecision_DragonLeftFlap |  |
-| 371 | END_BrainBattle_CombatOver_LaezelStepUpDrag |  |
-| 372 | END_GameFinale_TheHerosRevelry_SFX_MindFlayerApproach |  |
-| 373 | LOW_CazadorsPalace_RitualRoom_PostCombat_OM_Astarion_AOM_COM_OOM_SacrificeSquibD |  |
-| 374 | END_BrainBattle_FinalDecision_DragonFlapA |  |
-| 375 | END_MorphicPool_NetherbrainConfrontation_TetherFailure_D |  |
-| 376 | LOW_SharGrotto_ParentsFate_OM_Shadowheart_COM_Hug |  |
-| 377 | END_MorphicPool_NetherbrainConfrontation_CitizenTransformVox_B |  |
+| 365 | LOW_CazadorsPalace_RitualRoom_PostCombat_OM_Astarion_AOM_COM_OOM_DaggerGrab | 784527975 |
+| 366 | END_MorphicPool_NetherbrainConfrontation_NetherbrainPsychicBlastVox | 1036397824 |
+| 367 | END_BrainBattle_CombatOver_DarkUrgeOrphVOXD | 368653499 |
+| 368 | END_HighHall_Arrival_GunsWhoosh | 737949303 |
+| 369 | END_BrainBattle_DestructionOfBrain_Illithid_Metal | 1026882755 |
+| 370 | END_BrainBattle_FinalDecision_DragonLeftFlap | 548167642 |
+| 371 | END_BrainBattle_CombatOver_LaezelStepUpDrag | 1010049267 |
+| 372 | END_GameFinale_TheHerosRevelry_SFX_MindFlayerApproach | 720065429 |
+| 373 | LOW_CazadorsPalace_RitualRoom_PostCombat_OM_Astarion_AOM_COM_OOM_SacrificeSquibD | 716071802 |
+| 374 | END_BrainBattle_FinalDecision_DragonFlapA | 133178121 |
+| 375 | END_MorphicPool_NetherbrainConfrontation_TetherFailure_D | 363041474 |
+| 376 | LOW_SharGrotto_ParentsFate_OM_Shadowheart_COM_Hug | 151817508 |
+| 377 | END_MorphicPool_NetherbrainConfrontation_CitizenTransformVox_B | 845949805 |
 | 378 | LOW_CazadorsPalace_RitualRoom_PostCombat_OM_Astarion_AOM_COM_OOM_RitualVFX_LoopRND | 370949988 |
-| 379 | IRN_IronThrone_Arrival_Sub_Move_C |  |
-| 380 | END_BrainBattle_FinalDecision_StabBloodSplurt |  |
-| 381 | LOW_CazadorsPalace_RitualRoom_PostCombat_OM_Astarion_AOM_COM_OOM_RitualWindsA |  |
-| 382 | END_BrainBattle_FinalDecision_MindFlayerNoticesBrain |  |
-| 383 | END_MorphicPool_NetherbrainConfrontation_NetherbrainTentacleSlither_B |  |
-| 384 | END_MorphicPool_NetherbrainConfrontation_NetherbrainHarpoonSnap_D |  |
-| 385 | END_BrainBattle_FinalDecision_NautiloidFinalVOX_C_St |  |
-| 386 | END_MorphicPool_NetherbrainConfrontation_PlayerStandupFoley |  |
-| 387 | END_IllithidOptions_OrpheusFreed_HoverEndA |  |
-| 388 | END_HighHall_Arrival_GiantBrain |  |
-| 389 | LOW_SharGrotto_ParentsFate_OM_Shadowheart_AOM_OOM_ParentWispA_01 |  |
-| 390 | LOW_BhaalTemple_PostBattleDarkUrge_BhaalSpellCircle |  |
-| 391 | END_BrainBattle_FinalDecision_NetherStoneWhoosh_B |  |
-| 392 | END_GameFinale_SequeToElfsong_CollectBodies |  |
-| 393 | END_BrainBattle_CombatOver_DragonVoxB |  |
-| 394 | END_HighHall_Arrival_Feet1 |  |
-| 395 | LOW_CazadorsPalace_RitualRoom_PostCombat_OM_Astarion_AOM_COM_OOM_StaffThrowRight |  |
-| 396 | END_BrainBattle_FinalDecision_NetherStoneAssembleEnergy_St |  |
-| 397 | END_BrainBattle_FinalDecision_RedEnergyStart |  |
-| 398 | LOW_CazadorsPalace_RitualRoom_PostCombat_OM_Astarion_ScreamE |  |
-| 399 | LOW_SharGrotto_ParentsFate_OM_Shadowheart_COM_Mind |  |
-| 400 | END_GameFinale_TheHerosRevelry_MindFlayerPiercePull |  |
-| 401 | END_GameFinale_TheHerosRevelry_MindFlayerVOXC |  |
-| 402 | END_GameFinale_SequeToElfsong_BGWallaLoop_GloStop |  |
-| 403 | LOW_CountingHouse_Heist_EnemyNpcAppears_B |  |
-| 404 | END_GameFinale_TheHerosRevelry_FHuman2VOX |  |
-| 405 | END_BrainBattle_CombatOver_PlyrKillOrphMF2 |  |
-| 406 | END_IllithidOptions_OrpheusFreed_HoverStart |  |
-| 407 | END_GameFinale_TheHerosRevelry_Ft_MHuman1C |  |
-| 408 | END_HighHall_Arrival_DragonVox7 |  |
-| 409 | END_BrainBattle_FinalDecision_NautiloidFinalVOX_A_St |  |
-| 410 | LOW_SharGrotto_ParentsFate_OM_Shadowheart_AOM_OOM_SacrificeFlash |  |
-| 411 | END_IllithidOptions_Assimilation_OrpheusBodyfall |  |
-| 412 | END_BrainBattle_FinalDecision_MindEnthralledLoop_Stop |  |
-| 413 | END_GameFinale_TheHerosRevelry_FThieflingVOX |  |
-| 414 | END_BrainBattle_FinalDecision_SFX_MindFlayerNoticesBrain |  |
-| 415 | END_BrainBattle_FinalDecision_CompanionDrop_B |  |
-| 416 | END_IllithidOptions_OrpheusFreed_TransformPlayer |  |
-| 417 | END_MorphicPool_NetherbrainConfrontation_MindflayerVox |  |
-| 418 | LOW_CazadorsPalace_RitualRoom_PostCombat_OM_Astarion_AOM_COM_OOM_CazadorStabbedP |  |
-| 419 | END_GameFinale_TheHerosRevelry_PostFightrCitizenSit |  |
-| 420 | END_MorphicPool_NetherbrainConfrontation_TetherFailure_C |  |
-| 421 | END_BrainBattle_CombatOver_LaezelDaggerWhoosh |  |
-| 422 | END_MorphicPool_Arrival_Brain_Release_Whoosh |  |
-| 423 | END_BrainBattle_CombatOver_DragonFlapsFF |  |
-| 424 | END_BrainBattle_CombatOver_OrpIllithoidDyingVOXB |  |
-| 425 | END_MorphicPool_NetherbrainConfrontation_NetherbrainDXGrowl_L |  |
-| 426 | END_IllithidOptions_Assimilation_HoverStart |  |
-| 427 | LOW_BhaalTemple_OM_OrinDarkUrge_AOM_DaggerMovementB |  |
-| 428 | END_BrainBattle_Intro_PodBurst_C |  |
-| 429 | END_BrainBattle_CombatOver_1DragLanding |  |
-| 430 | END_BrainBattle_CombatOver_DragonFlapsE |  |
-| 431 | END_MorphicPool_NetherbrainConfrontation_NautiloidTeleportVox_B |  |
-| 432 | END_HighHall_Arrival_NautiloidShip3 |  |
-| 433 | LOW_SharGrotto_ParentsFate_OM_Shadowheart_COM_IncurableWoundA |  |
-| 434 | LOW_CazadorsPalace_RitualRoom_PostCombat_OM_Astarion_AOM_COM_OOM_GroundVFXSpread |  |
-| 435 | END_IllithidOptions_Assimilation_TadpoleFloat |  |
-| 436 | END_BrainBattle_CombatOver_AvaLaeKillOrph_Stab |  |
-| 437 | END_BrainBattle_DestructionOfBrain_PC_Whoosh |  |
-| 438 | LOW_CountingHouse_Heist_MinscBreakout_B |  |
-| 439 | LOW_CazadorsPalace_RitualRoom_PostCombat_OM_Astarion_DagW |  |
-| 440 | END_MorphicPool_Arrival_Emerge_Player_TreadWater |  |
-| 441 | END_BrainBattle_FinalDecision_RedEnergyLoop |  |
-| 442 | END_BrainBattle_CombatOver_LaezelMount |  |
-| 443 | LOW_CazadorsPalace_RitualRoom_PostCombat_OM_Astarion_AOM_COM_OOM_FadeToBlack |  |
-| 444 | END_MorphicPool_NetherbrainConfrontation_HarpoonTetherWhoosh_D |  |
-| 445 | END_BrainBattle_CombatOver_CallBothDrag |  |
-| 446 | LOW_CazadorsPalace_RitualRoom_PostCombat_OM_Astarion_ScreamF |  |
-| 447 | LOW_CazadorsPalace_RitualRoom_PreCombat_OM_Astarion_AOM_COM_OOM_SacrificeBurstB |  |
-| 448 | LOW_CazadorsPalace_RitualRoom_PostCombat_OM_Astarion_SPA |  |
-| 449 | END_MorphicPool_NetherbrainConfrontation_NetherbrainDXGrowl_J |  |
-| 450 | LOW_CazadorsPalace_RitualRoom_PostCombat_OM_Astarion_AOM_COM_OOM_AstDaggerStabA |  |
-| 451 | Minsc_Recruitment_Foley_D |  |
-| 452 | END_GameFinale_TheHerosRevelry_St_MindBlastDistant |  |
-| 453 | END_BrainBattle_FinalDecision_SFX_GdEndingBrainControlled |  |
-| 454 | LOW_CazadorsPalace_RitualRoom_PostCombat_OM_Astarion_ScreamB |  |
-| 455 | END_BrainBattle_DestructionOfBrain_Netherbrain_Vox6 |  |
-| 456 | LOW_SharGrotto_ParentsFate_OM_Shadowheart_AOM_OOM_ParentWispB_01 |  |
-| 457 | LOW_CazadorsPalace_RitualRoom_PreCombat_OM_Astarion_AOM_COM_OOM_AstBreakFree |  |
-| 458 | WYR_RaphaelTango_Raphael_SoloScene_Snap |  |
-| 459 | END_GameFinale_TheHerosRevelry_FHuman3VOX |  |
-| 460 | END_IllithidOptions_OrpheusFreed_EatBrain |  |
-| 461 | END_MorphicPool_NetherbrainConfrontation_PlayerBodyFallFailure |  |
-| 462 | END_GameFinale_TheHerosRevelry_Ft_FHumanD |  |
-| 463 | END_BrainBattle_FinalDecision_DragonRightFlap |  |
-| 464 | END_BrainBattle_CombatOver_DragonVoxF |  |
-| 465 | END_BrainBattle_FinalDecision_BrainTentacleSingle_02 |  |
-| 466 | END_HighHall_Arrival_DragonFire1 |  |
-| 467 | END_BrainBattle_CombatOver_DragonFlapsF |  |
-| 468 | END_MorphicPool_Arrival_DripShake_LeftPlayer |  |
-| 469 | IRN_IronThrone_Arrival_Blowup_C |  |
-| 470 | END_IllithidOptions_OrpheusFreed_SwordStow |  |
-| 471 | END_BrainBattle_CombatOver_PLYRLaeMount |  |
-| 472 | LOW_CazadorsPalace_RitualRoom_PostCombat_OM_Astarion_DaggerStabs | 651458220, 621813992, 170178785, 1028086180, 118165741, 931785274, 355370457, 903712023 |
-| 473 | END_BrainBattle_FinalDecision_FirstStab |  |
-| 474 | LOW_BhaalTemple_OM_OrinDarkUrge_AOM_StabEyesB |  |
-| 475 | END_MorphicPool_NetherbrainConfrontation_EmperorPortalWhoosh |  |
+| 379 | IRN_IronThrone_Arrival_Sub_Move_C | 1031196044 |
+| 380 | END_BrainBattle_FinalDecision_StabBloodSplurt | 818550678 |
+| 381 | LOW_CazadorsPalace_RitualRoom_PostCombat_OM_Astarion_AOM_COM_OOM_RitualWindsA | 182623011 |
+| 382 | END_BrainBattle_FinalDecision_MindFlayerNoticesBrain | 284677525 |
+| 383 | END_MorphicPool_NetherbrainConfrontation_NetherbrainTentacleSlither_B | 1016469589 |
+| 384 | END_MorphicPool_NetherbrainConfrontation_NetherbrainHarpoonSnap_D | 908278267 |
+| 385 | END_BrainBattle_FinalDecision_NautiloidFinalVOX_C_St | 293047048 |
+| 386 | END_MorphicPool_NetherbrainConfrontation_PlayerStandupFoley | 800078738 |
+| 387 | END_IllithidOptions_OrpheusFreed_HoverEndA | 897013361 |
+| 388 | END_HighHall_Arrival_GiantBrain | 531863516 |
+| 389 | LOW_SharGrotto_ParentsFate_OM_Shadowheart_AOM_OOM_ParentWispA_01 | 1068215108 |
+| 390 | LOW_BhaalTemple_PostBattleDarkUrge_BhaalSpellCircle | 859660451 |
+| 391 | END_BrainBattle_FinalDecision_NetherStoneWhoosh_B | 600691108 |
+| 392 | END_GameFinale_SequeToElfsong_CollectBodies | 327918101 |
+| 393 | END_BrainBattle_CombatOver_DragonVoxB | 740425508 |
+| 394 | END_HighHall_Arrival_Feet1 | 420845185 |
+| 395 | LOW_CazadorsPalace_RitualRoom_PostCombat_OM_Astarion_AOM_COM_OOM_StaffThrowRight | 313840825 |
+| 396 | END_BrainBattle_FinalDecision_NetherStoneAssembleEnergy_St | 972427227 |
+| 397 | END_BrainBattle_FinalDecision_RedEnergyStart | 641453941, 2198386 |
+| 398 | LOW_CazadorsPalace_RitualRoom_PostCombat_OM_Astarion_ScreamE | 741795683 |
+| 399 | LOW_SharGrotto_ParentsFate_OM_Shadowheart_COM_Mind | 842622125 |
+| 400 | END_GameFinale_TheHerosRevelry_MindFlayerPiercePull | 342518904 |
+| 401 | END_GameFinale_TheHerosRevelry_MindFlayerVOXC | 609324078 |
+| 402 | END_GameFinale_SequeToElfsong_BGWallaLoop_GloStop | 57293526 |
+| 403 | LOW_CountingHouse_Heist_EnemyNpcAppears_B | 701290632 |
+| 404 | END_GameFinale_TheHerosRevelry_FHuman2VOX | 282191791 |
+| 405 | END_BrainBattle_CombatOver_PlyrKillOrphMF2 | 440559356 |
+| 406 | END_IllithidOptions_OrpheusFreed_HoverStart | 779556979 |
+| 407 | END_GameFinale_TheHerosRevelry_Ft_MHuman1C | 322548288 |
+| 408 | END_HighHall_Arrival_DragonVox7 | 116388387 |
+| 409 | END_BrainBattle_FinalDecision_NautiloidFinalVOX_A_St | 693225416 |
+| 410 | LOW_SharGrotto_ParentsFate_OM_Shadowheart_AOM_OOM_SacrificeFlash | 919925389 |
+| 411 | END_IllithidOptions_Assimilation_OrpheusBodyfall | 87431986 |
+| 412 | END_BrainBattle_FinalDecision_MindEnthralledLoop_Stop | 1058046683 |
+| 413 | END_GameFinale_TheHerosRevelry_FThieflingVOX | 262243318 |
+| 414 | END_BrainBattle_FinalDecision_SFX_MindFlayerNoticesBrain | 856562235 |
+| 415 | END_BrainBattle_FinalDecision_CompanionDrop_B | 30412584 |
+| 416 | END_IllithidOptions_OrpheusFreed_TransformPlayer | 1004445743 |
+| 417 | END_MorphicPool_NetherbrainConfrontation_MindflayerVox | 451783759 |
+| 418 | LOW_CazadorsPalace_RitualRoom_PostCombat_OM_Astarion_AOM_COM_OOM_CazadorStabbedP | 563772906 |
+| 419 | END_GameFinale_TheHerosRevelry_PostFightrCitizenSit | 161943733 |
+| 420 | END_MorphicPool_NetherbrainConfrontation_TetherFailure_C | 989710151 |
+| 421 | END_BrainBattle_CombatOver_LaezelDaggerWhoosh | 1061373668 |
+| 422 | END_MorphicPool_Arrival_Brain_Release_Whoosh | 198970999 |
+| 423 | END_BrainBattle_CombatOver_DragonFlapsFF | 695893895 |
+| 424 | END_BrainBattle_CombatOver_OrpIllithoidDyingVOXB | 300527573 |
+| 425 | END_MorphicPool_NetherbrainConfrontation_NetherbrainDXGrowl_L | 715451788 |
+| 426 | END_IllithidOptions_Assimilation_HoverStart | 779556979 |
+| 427 | LOW_BhaalTemple_OM_OrinDarkUrge_AOM_DaggerMovementB | 873381245 |
+| 428 | END_BrainBattle_Intro_PodBurst_C | 455831238 |
+| 429 | END_BrainBattle_CombatOver_1DragLanding | 422693909 |
+| 430 | END_BrainBattle_CombatOver_DragonFlapsE | 462255199 |
+| 431 | END_MorphicPool_NetherbrainConfrontation_NautiloidTeleportVox_B | 583074463 |
+| 432 | END_HighHall_Arrival_NautiloidShip3 | 682727489 |
+| 433 | LOW_SharGrotto_ParentsFate_OM_Shadowheart_COM_IncurableWoundA | 810760639 |
+| 434 | LOW_CazadorsPalace_RitualRoom_PostCombat_OM_Astarion_AOM_COM_OOM_GroundVFXSpread | 902512289 |
+| 435 | END_IllithidOptions_Assimilation_TadpoleFloat | 349761094 |
+| 436 | END_BrainBattle_CombatOver_AvaLaeKillOrph_Stab | 793620520 |
+| 437 | END_BrainBattle_DestructionOfBrain_PC_Whoosh | 889699583 |
+| 438 | LOW_CountingHouse_Heist_MinscBreakout_B | 401936026 |
+| 439 | LOW_CazadorsPalace_RitualRoom_PostCombat_OM_Astarion_DagW | 534973809 |
+| 440 | END_MorphicPool_Arrival_Emerge_Player_TreadWater | 415256293 |
+| 441 | END_BrainBattle_FinalDecision_RedEnergyLoop | 2198386 |
+| 442 | END_BrainBattle_CombatOver_LaezelMount | 350391370 |
+| 443 | LOW_CazadorsPalace_RitualRoom_PostCombat_OM_Astarion_AOM_COM_OOM_FadeToBlack | 680816558 |
+| 444 | END_MorphicPool_NetherbrainConfrontation_HarpoonTetherWhoosh_D | 289355969 |
+| 445 | END_BrainBattle_CombatOver_CallBothDrag | 924927140 |
+| 446 | LOW_CazadorsPalace_RitualRoom_PostCombat_OM_Astarion_ScreamF | 157538750 |
+| 447 | LOW_CazadorsPalace_RitualRoom_PreCombat_OM_Astarion_AOM_COM_OOM_SacrificeBurstB | 858558144 |
+| 448 | LOW_CazadorsPalace_RitualRoom_PostCombat_OM_Astarion_SPA | 633448749 |
+| 449 | END_MorphicPool_NetherbrainConfrontation_NetherbrainDXGrowl_J | 563929454 |
+| 450 | LOW_CazadorsPalace_RitualRoom_PostCombat_OM_Astarion_AOM_COM_OOM_AstDaggerStabA | 166242552 |
+| 451 | Minsc_Recruitment_Foley_D | 588177268 |
+| 452 | END_GameFinale_TheHerosRevelry_St_MindBlastDistant | 714559520 |
+| 453 | END_BrainBattle_FinalDecision_SFX_GdEndingBrainControlled | 208287805 |
+| 454 | LOW_CazadorsPalace_RitualRoom_PostCombat_OM_Astarion_ScreamB | 3625135 |
+| 455 | END_BrainBattle_DestructionOfBrain_Netherbrain_Vox6 | 569981238 |
+| 456 | LOW_SharGrotto_ParentsFate_OM_Shadowheart_AOM_OOM_ParentWispB_01 | 224153038 |
+| 457 | LOW_CazadorsPalace_RitualRoom_PreCombat_OM_Astarion_AOM_COM_OOM_AstBreakFree | 289172719 |
+| 458 | WYR_RaphaelTango_Raphael_SoloScene_Snap | 291055778 |
+| 459 | END_GameFinale_TheHerosRevelry_FHuman3VOX | 108562747 |
+| 460 | END_IllithidOptions_OrpheusFreed_EatBrain | 43512026 |
+| 461 | END_MorphicPool_NetherbrainConfrontation_PlayerBodyFallFailure | 417814096 |
+| 462 | END_GameFinale_TheHerosRevelry_Ft_FHumanD | 135091425 |
+| 463 | END_BrainBattle_FinalDecision_DragonRightFlap | 906289574 |
+| 464 | END_BrainBattle_CombatOver_DragonVoxF | 34902405 |
+| 465 | END_BrainBattle_FinalDecision_BrainTentacleSingle_02 | 210004588 |
+| 466 | END_HighHall_Arrival_DragonFire1 | 345622187 |
+| 467 | END_BrainBattle_CombatOver_DragonFlapsF | 811445030 |
+| 468 | END_MorphicPool_Arrival_DripShake_LeftPlayer | 819193860 |
+| 469 | IRN_IronThrone_Arrival_Blowup_C | 790199337, 977354759 |
+| 470 | END_IllithidOptions_OrpheusFreed_SwordStow | 535751528 |
+| 471 | END_BrainBattle_CombatOver_PLYRLaeMount | 117069729 |
+| 472 | LOW_CazadorsPalace_RitualRoom_PostCombat_OM_Astarion_DaggerStabs | 621813992, 355370457, 118165741, 651458220, 931785274, 1028086180, 170178785, 903712023 |
+| 473 | END_BrainBattle_FinalDecision_FirstStab | 994024396 |
+| 474 | LOW_BhaalTemple_OM_OrinDarkUrge_AOM_StabEyesB | 594134028 |
+| 475 | END_MorphicPool_NetherbrainConfrontation_EmperorPortalWhoosh | 463470225 |
 | 476 | END_BrainBattle_DestructionOfBrain_VO_Grunts_Reset |  |
-| 477 | LOW_CazadorsPalace_RitualRoom_PreCombat_OM_Astarion_AOM_COM_OOM_SacrificeBurstA |  |
-| 478 | END_BrainBattle_FinalDecision_DragonLeftDive |  |
-| 479 | END_MorphicPool_NetherbrainConfrontation_MindflayerLevitateLeft |  |
-| 480 | END_MorphicPool_NetherbrainConfrontation_CitizenRunByVox_C |  |
-| 481 | LOW_SharGrotto_ParentsFate_OM_Shadowheart_COM_Explosion |  |
-| 482 | END_GameFinale_TheHerosRevelry_Ft_MHuman1A |  |
-| 483 | END_GameFinale_TheHerosRevelry_MindFlayerVOXJ |  |
-| 484 | END_BrainBattle_FinalDecision_EvilAura |  |
-| 485 | END_BrainBattle_Intro_SquishGrab_D |  |
-| 486 | END_IllithidOptions_Assimilation_Stinger |  |
-| 487 | LOW_CazadorsPalace_RitualRoom_PostCombat_OM_Astarion_GoreSA |  |
-| 488 | LOW_BhaalTemple_PostBattleDarkUrge_PlayerDeadPainStabbings_2D_Dark |  |
-| 489 | LOW_CazadorsPalace_RitualRoom_PostCombat_OM_Astarion_AOM_COM_OOM_RaiseArms |  |
-| 490 | LOW_BhaalTemple_PostBattleDarkUrge_BhaalCast_2D_BuildUp |  |
-| 491 | LOW_BhaalTemple_PostBattleDarkUrge_SkullLoop |  |
-| 492 | END_BrainBattle_FinalDecision_NetherStonesEnergyLoop |  |
-| 493 | END_BrainBattle_DestructionOfBrain_Illithid_Metal_Impact |  |
+| 477 | LOW_CazadorsPalace_RitualRoom_PreCombat_OM_Astarion_AOM_COM_OOM_SacrificeBurstA | 781483218 |
+| 478 | END_BrainBattle_FinalDecision_DragonLeftDive | 595543161 |
+| 479 | END_MorphicPool_NetherbrainConfrontation_MindflayerLevitateLeft | 877801635 |
+| 480 | END_MorphicPool_NetherbrainConfrontation_CitizenRunByVox_C | 873878395 |
+| 481 | LOW_SharGrotto_ParentsFate_OM_Shadowheart_COM_Explosion | 436581675 |
+| 482 | END_GameFinale_TheHerosRevelry_Ft_MHuman1A | 1065882855 |
+| 483 | END_GameFinale_TheHerosRevelry_MindFlayerVOXJ | 992416354 |
+| 484 | END_BrainBattle_FinalDecision_EvilAura | 729623587 |
+| 485 | END_BrainBattle_Intro_SquishGrab_D | 931827494 |
+| 486 | END_IllithidOptions_Assimilation_Stinger | 872484771 |
+| 487 | LOW_CazadorsPalace_RitualRoom_PostCombat_OM_Astarion_GoreSA | 92172471 |
+| 488 | LOW_BhaalTemple_PostBattleDarkUrge_PlayerDeadPainStabbings_2D_Dark | 94048737 |
+| 489 | LOW_CazadorsPalace_RitualRoom_PostCombat_OM_Astarion_AOM_COM_OOM_RaiseArms | 1033061897 |
+| 490 | LOW_BhaalTemple_PostBattleDarkUrge_BhaalCast_2D_BuildUp | 1025356920 |
+| 491 | LOW_BhaalTemple_PostBattleDarkUrge_SkullLoop | 1016167405 |
+| 492 | END_BrainBattle_FinalDecision_NetherStonesEnergyLoop | 508586070 |
+| 493 | END_BrainBattle_DestructionOfBrain_Illithid_Metal_Impact | 65611667 |
 | 494 | END_IllithidOptions_Assimilation_TadpoleVocal | 35547200, 1006046326, 120213091, 947996073 |
-| 495 | LOW_BhaalTemple_OM_OrinDarkUrge_AOM_DaggerMovementB2 |  |
-| 496 | LOW_BhaalTemple_PostBattleDarkUrge_LevitateLoop_End |  |
-| 497 | END_BrainBattle_DestructionOfBrain_Netherbrain2_Stop |  |
+| 495 | LOW_BhaalTemple_OM_OrinDarkUrge_AOM_DaggerMovementB2 | 512145194 |
+| 496 | LOW_BhaalTemple_PostBattleDarkUrge_LevitateLoop_End | 960270836 |
+| 497 | END_BrainBattle_DestructionOfBrain_Netherbrain2_Stop | 1017576957 |
 | 498 | END_BrainBattle_FinalDecision_UnmuteHumanONO |  |
-| 499 | END_IllithidOptions_EmperorProposal_LevitateLift |  |
+| 499 | END_IllithidOptions_EmperorProposal_LevitateLift | 5391244 |
 | 500 | END_BrainBattle_DestructionOfBrain_BusUnMute |  |
-| 501 | END_GameFinale_TheHerosRevelry_Ft_FThielfingB |  |
-| 502 | WYR_SharessCaress_NymphRoom_ThreeWay_NymphFlamingFist_FlayerAmbLight_Loop |  |
-| 503 | END_MorphicPool_NetherbrainConfrontation_NetherbrainAngryLiftRoar |  |
-| 504 | LOW_SharGrotto_ParentsFate_OM_Shadowheart_AOM_OOM_ParentWispB_03 |  |
-| 505 | END_MorphicPool_NetherbrainConfrontation_EmperorTelekinesisHand |  |
-| 506 | END_IllithidOptions_OrpheusFreed_Hunger |  |
-| 507 | WYR_SharessCaress_NymphRoom_ThreeWay_NymphFlamingFist_JaraTransform_Foley_GrabHead |  |
-| 508 | IRN_IronThrone_Arrival_Blowup_A |  |
-| 509 | LOW_BhaalTemple_OM_OrinDarkUrge_AOM_StabEyesA |  |
-| 510 | END_IllithidOptions_Assimilation_ClothesAppearA |  |
-| 511 | LOW_BhaalTemple_OM_OrinDarkUrge_AOM_SpellSummonCircle |  |
-| 512 | END_MorphicPool_NetherbrainConfrontation_NautiloidTeleportCast_B |  |
-| 513 | END_BrainBattle_CombatOver_PLYRmount |  |
-| 514 | END_BrainBattle_FinalDecision_BetrayedIllithidVOX_C |  |
-| 515 | END_MorphicPool_NetherbrainConfrontation_HarpoonTetherWhoosh_C |  |
-| 516 | LOW_CazadorsPalace_RitualRoom_PostCombat_OM_Astarion_AOM_COM_OOM_CazadorStabbedC |  |
-| 517 | END_GameFinale_TheHerosRevelry_MHuman2VOXA |  |
-| 518 | END_BrainBattle_FinalDecision_NetherBrainPsionicBlastVOX_st |  |
-| 519 | END_BrainBattle_FinalDecision_BrainMassive_C |  |
-| 520 | END_HighHall_Arrival_DragonWings6 |  |
-| 521 | END_BrainBattle_DestructionOfBrain_Netherbrain_Vox5 |  |
-| 522 | END_BrainBattle_FinalDecision_PlayerClap |  |
-| 523 | END_MorphicPool_Arrival_BrainQuake |  |
-| 524 | END_MorphicPool_NetherbrainConfrontation_PlayerVFXRegaliaCast_A |  |
-| 525 | END_BrainBattle_CombatOver_DistantFlapShot |  |
-| 526 | END_GameFinale_TheHerosRevelry_SFX_NoticesPitchFork |  |
-| 527 | END_MorphicPool_NetherbrainConfrontation_NetherbrainHarpoonImpact_0B |  |
-| 528 | LOW_CazadorsPalace_RitualRoom_PostCombat_OM_Astarion_AOM_COM_OOM_SacrificeSquibE |  |
-| 529 | Minsc_Recruitment_Boo_E |  |
-| 530 | END_MorphicPool_NetherbrainConfrontation_PortalClose_B |  |
-| 531 | END_BrainBattle_Intro_EmperorFloat |  |
-| 532 | LOW_CazadorsPalace_RitualRoom_PostCombat_OM_Astarion_SBreak |  |
-| 533 | END_MorphicPool_NetherbrainConfrontation_NetherbrainDXGrowl_I |  |
-| 534 | END_MorphicPool_NetherbrainConfrontation_NetherbrainPsychicBlastCast |  |
-| 535 | LOW_CazadorsPalace_RitualRoom_PostCombat_OM_Astarion_Screams_Stop |  |
-| 536 | LOW_BhaalTemple_OM_OrinDarkUrge_AOM_SkullActivate |  |
-| 537 | Minsc_Recruitment_Foley_C |  |
-| 538 | END_BrainBattle_FinalDecision_NautiloidTeleport_C |  |
-| 539 | END_MorphicPool_NetherbrainConfrontation_CitizenTransformFoley_B |  |
-| 540 | END_MorphicPool_NetherbrainConfrontation_Walla_A |  |
-| 541 | IRN_IronThrone_Destruction_Explosion_A |  |
-| 542 | END_MorphicPool_Arrival_Brain_Enter_Whoosh |  |
-| 543 | WYR_SharessCaress_NymphRoom_ThreeWay_NymphFlamingFist_JaraTransform_Foley_BodyFall |  |
-| 544 | END_MorphicPool_NetherbrainConfrontation_PlayerGrabPullWhoosh_A |  |
-| 545 | LOW_CazadorsPalace_RitualRoom_PostCombat_OM_Astarion_AOM_COM_OOM_CazadorStabbedI |  |
-| 546 | END_MorphicPool_NetherbrainConfrontation_GortashNetherstoneFloat |  |
-| 547 | END_IllithidOptions_OrpheusFreed_Stinger |  |
-| 548 | END_BrainBattle_Intro_NetherbrainVox_G |  |
-| 549 | LOW_CazadorsPalace_RitualRoom_PostCombat_OM_Astarion_DaggerGore | 197994875, 296430750, 337803829, 299320745, 1055912712, 978877651, 893072518, 220750231 |
-| 550 | END_BrainBattle_Intro_PodBurst_B |  |
-| 551 | END_MorphicPool_NetherbrainConfrontation_NetherbrainHarpoonImpact_B |  |
-| 552 | LOW_CazadorsPalace_RitualRoom_PreCombat_OM_Astarion_AOM_COM_OOM_CazadorRaiseArms |  |
-| 553 | Minsc_Recruitment_Boo_HH |  |
-| 554 | END_BrainBattle_CombatOver_OrphKneel |  |
-| 555 | END_BrainBattle_FinalDecision_FlamingFistNeckSnap |  |
+| 501 | END_GameFinale_TheHerosRevelry_Ft_FThielfingB | 937175816 |
+| 502 | WYR_SharessCaress_NymphRoom_ThreeWay_NymphFlamingFist_FlayerAmbLight_Loop | 17695847 |
+| 503 | END_MorphicPool_NetherbrainConfrontation_NetherbrainAngryLiftRoar | 816734336 |
+| 504 | LOW_SharGrotto_ParentsFate_OM_Shadowheart_AOM_OOM_ParentWispB_03 | 376653911 |
+| 505 | END_MorphicPool_NetherbrainConfrontation_EmperorTelekinesisHand | 203670153 |
+| 506 | END_IllithidOptions_OrpheusFreed_Hunger | 243996384 |
+| 507 | WYR_SharessCaress_NymphRoom_ThreeWay_NymphFlamingFist_JaraTransform_Foley_GrabHead | 1051258004 |
+| 508 | IRN_IronThrone_Arrival_Blowup_A | 917024912 |
+| 509 | LOW_BhaalTemple_OM_OrinDarkUrge_AOM_StabEyesA | 941403659 |
+| 510 | END_IllithidOptions_Assimilation_ClothesAppearA | 559541772 |
+| 511 | LOW_BhaalTemple_OM_OrinDarkUrge_AOM_SpellSummonCircle | 413257165 |
+| 512 | END_MorphicPool_NetherbrainConfrontation_NautiloidTeleportCast_B | 887743076 |
+| 513 | END_BrainBattle_CombatOver_PLYRmount | 794013629 |
+| 514 | END_BrainBattle_FinalDecision_BetrayedIllithidVOX_C | 661457904 |
+| 515 | END_MorphicPool_NetherbrainConfrontation_HarpoonTetherWhoosh_C | 674854329 |
+| 516 | LOW_CazadorsPalace_RitualRoom_PostCombat_OM_Astarion_AOM_COM_OOM_CazadorStabbedC | 734439880 |
+| 517 | END_GameFinale_TheHerosRevelry_MHuman2VOXA | 174428614 |
+| 518 | END_BrainBattle_FinalDecision_NetherBrainPsionicBlastVOX_st | 390231938 |
+| 519 | END_BrainBattle_FinalDecision_BrainMassive_C | 412442884 |
+| 520 | END_HighHall_Arrival_DragonWings6 | 1004269330 |
+| 521 | END_BrainBattle_DestructionOfBrain_Netherbrain_Vox5 | 571062971 |
+| 522 | END_BrainBattle_FinalDecision_PlayerClap | 263058194 |
+| 523 | END_MorphicPool_Arrival_BrainQuake | 670661501 |
+| 524 | END_MorphicPool_NetherbrainConfrontation_PlayerVFXRegaliaCast_A | 302739231 |
+| 525 | END_BrainBattle_CombatOver_DistantFlapShot | 294774122 |
+| 526 | END_GameFinale_TheHerosRevelry_SFX_NoticesPitchFork | 982529302 |
+| 527 | END_MorphicPool_NetherbrainConfrontation_NetherbrainHarpoonImpact_0B | 271158339 |
+| 528 | LOW_CazadorsPalace_RitualRoom_PostCombat_OM_Astarion_AOM_COM_OOM_SacrificeSquibE | 764798167 |
+| 529 | Minsc_Recruitment_Boo_E | 71318476 |
+| 530 | END_MorphicPool_NetherbrainConfrontation_PortalClose_B | 908691468 |
+| 531 | END_BrainBattle_Intro_EmperorFloat | 206670955 |
+| 532 | LOW_CazadorsPalace_RitualRoom_PostCombat_OM_Astarion_SBreak | 93550410 |
+| 533 | END_MorphicPool_NetherbrainConfrontation_NetherbrainDXGrowl_I | 555711675 |
+| 534 | END_MorphicPool_NetherbrainConfrontation_NetherbrainPsychicBlastCast | 865953449 |
+| 535 | LOW_CazadorsPalace_RitualRoom_PostCombat_OM_Astarion_Screams_Stop | 802982144 |
+| 536 | LOW_BhaalTemple_OM_OrinDarkUrge_AOM_SkullActivate | 624147529 |
+| 537 | Minsc_Recruitment_Foley_C | 578130643 |
+| 538 | END_BrainBattle_FinalDecision_NautiloidTeleport_C | 1046729896 |
+| 539 | END_MorphicPool_NetherbrainConfrontation_CitizenTransformFoley_B | 944436915 |
+| 540 | END_MorphicPool_NetherbrainConfrontation_Walla_A | 789967922 |
+| 541 | IRN_IronThrone_Destruction_Explosion_A | 586015748 |
+| 542 | END_MorphicPool_Arrival_Brain_Enter_Whoosh | 365171106 |
+| 543 | WYR_SharessCaress_NymphRoom_ThreeWay_NymphFlamingFist_JaraTransform_Foley_BodyFall | 283287837 |
+| 544 | END_MorphicPool_NetherbrainConfrontation_PlayerGrabPullWhoosh_A | 259617418 |
+| 545 | LOW_CazadorsPalace_RitualRoom_PostCombat_OM_Astarion_AOM_COM_OOM_CazadorStabbedI | 646734023 |
+| 546 | END_MorphicPool_NetherbrainConfrontation_GortashNetherstoneFloat | 818169340 |
+| 547 | END_IllithidOptions_OrpheusFreed_Stinger | 872484771 |
+| 548 | END_BrainBattle_Intro_NetherbrainVox_G | 226922012 |
+| 549 | LOW_CazadorsPalace_RitualRoom_PostCombat_OM_Astarion_DaggerGore | 978877651, 893072518, 220750231, 1055912712, 197994875, 299320745, 296430750, 337803829 |
+| 550 | END_BrainBattle_Intro_PodBurst_B | 994445332 |
+| 551 | END_MorphicPool_NetherbrainConfrontation_NetherbrainHarpoonImpact_B | 574139389 |
+| 552 | LOW_CazadorsPalace_RitualRoom_PreCombat_OM_Astarion_AOM_COM_OOM_CazadorRaiseArms | 585762376 |
+| 553 | Minsc_Recruitment_Boo_HH | 814311226 |
+| 554 | END_BrainBattle_CombatOver_OrphKneel | 949394809 |
+| 555 | END_BrainBattle_FinalDecision_FlamingFistNeckSnap | 422862340 |
 | 556 | LOW_BhaalTemple_OM_OrinDarkUrge_AOM_UnmuteTeleport |  |
-| 557 | LOW_CazadorsPalace_RitualRoom_PostCombat_OM_Astarion_AOM_COM_OOM_CazadorStabbedM |  |
-| 558 | END_HighHall_Arrival_DragonVox2 |  |
-| 559 | END_MorphicPool_NetherbrainConfrontation_NetherbrainTriumphRoar_B |  |
-| 560 | END_BrainBattle_CombatOver_LaeKillOrph2_Fall |  |
-| 561 | LOW_CazadorsPalace_RitualRoom_PostCombat_OM_Astarion_AOM_COM_OOM_CazadorStabbedE |  |
-| 562 | END_MorphicPool_NetherbrainConfrontation_TristoneWhoosh_0A |  |
-| 563 | LOW_CazadorsPalace_RitualRoom_PostCombat_OM_Astarion_AOM_COM_OOM_AstKneefall |  |
-| 564 | END_BrainBattle_CombatOver_DragonFlapsG |  |
-| 565 | END_HighHall_Arrival_PortalLoop |  |
-| 566 | IRN_IronThrone_Destruction_Foley_B |  |
-| 567 | END_BrainBattle_CombatOver_SplatF |  |
-| 568 | END_GameFinale_TheHerosRevelry_MHuman1VOX |  |
-| 569 | END_BrainBattle_Intro_EmperorCast |  |
-| 570 | END_BrainBattle_FinalDecision_FirstStabClothFOL |  |
-| 571 | END_GameFinale_TheHerosRevelry_Ft_FHumanE |  |
-| 572 | LOW_CazadorsPalace_RitualRoom_PostCombat_OM_Astarion_AOM_COM_OOM_CazadorStabbedO |  |
-| 573 | LOW_CazadorsPalace_RitualRoom_PostCombat_OM_Astarion_AOM_COM_OOM_AstDaggerSliceD |  |
-| 574 | END_BrainBattle_DestructionOfBrain_Netherbrain_descend |  |
-| 575 | LOW_CountingHouse_Heist_FakeJahiraFirstAppear |  |
-| 576 | END_BrainBattle_CombatOver_DragonFlapsEE |  |
-| 577 | LOW_CazadorsPalace_RitualRoom_PostCombat_OM_Astarion_AOM_COM_OOM_DaggerBleed |  |
-| 578 | END_BrainBattle_FinalDecision_EmperorSitsOnChairFOL |  |
-| 579 | END_BrainBattle_CombatOver_BothDragonLand |  |
-| 580 | END_HighHall_Arrival_DragonVox6 |  |
-| 581 | END_GameFinale_TheHerosRevelry_MindFlayerPierceA |  |
-| 582 | END_MorphicPool_NetherbrainConfrontation_HarpoonTetherPull_B |  |
-| 583 | END_MorphicPool_NetherbrainConfrontation_NetherbrainWideZoomVox |  |
+| 557 | LOW_CazadorsPalace_RitualRoom_PostCombat_OM_Astarion_AOM_COM_OOM_CazadorStabbedM | 474587054 |
+| 558 | END_HighHall_Arrival_DragonVox2 | 891365087 |
+| 559 | END_MorphicPool_NetherbrainConfrontation_NetherbrainTriumphRoar_B | 483249727 |
+| 560 | END_BrainBattle_CombatOver_LaeKillOrph2_Fall | 565395766 |
+| 561 | LOW_CazadorsPalace_RitualRoom_PostCombat_OM_Astarion_AOM_COM_OOM_CazadorStabbedE | 749753 |
+| 562 | END_MorphicPool_NetherbrainConfrontation_TristoneWhoosh_0A | 828605248 |
+| 563 | LOW_CazadorsPalace_RitualRoom_PostCombat_OM_Astarion_AOM_COM_OOM_AstKneefall | 186267845 |
+| 564 | END_BrainBattle_CombatOver_DragonFlapsG | 714768226 |
+| 565 | END_HighHall_Arrival_PortalLoop | 133576491 |
+| 566 | IRN_IronThrone_Destruction_Foley_B | 642199782 |
+| 567 | END_BrainBattle_CombatOver_SplatF | 76765450 |
+| 568 | END_GameFinale_TheHerosRevelry_MHuman1VOX | 106699861 |
+| 569 | END_BrainBattle_Intro_EmperorCast | 394495465 |
+| 570 | END_BrainBattle_FinalDecision_FirstStabClothFOL | 492940309 |
+| 571 | END_GameFinale_TheHerosRevelry_Ft_FHumanE | 834147328 |
+| 572 | LOW_CazadorsPalace_RitualRoom_PostCombat_OM_Astarion_AOM_COM_OOM_CazadorStabbedO | 86778693 |
+| 573 | LOW_CazadorsPalace_RitualRoom_PostCombat_OM_Astarion_AOM_COM_OOM_AstDaggerSliceD | 397897042 |
+| 574 | END_BrainBattle_DestructionOfBrain_Netherbrain_descend | 814619875 |
+| 575 | LOW_CountingHouse_Heist_FakeJahiraFirstAppear | 279415407 |
+| 576 | END_BrainBattle_CombatOver_DragonFlapsEE | 299304034 |
+| 577 | LOW_CazadorsPalace_RitualRoom_PostCombat_OM_Astarion_AOM_COM_OOM_DaggerBleed | 88945588 |
+| 578 | END_BrainBattle_FinalDecision_EmperorSitsOnChairFOL | 882384341 |
+| 579 | END_BrainBattle_CombatOver_BothDragonLand | 1061051777 |
+| 580 | END_HighHall_Arrival_DragonVox6 | 860026723 |
+| 581 | END_GameFinale_TheHerosRevelry_MindFlayerPierceA | 830306747 |
+| 582 | END_MorphicPool_NetherbrainConfrontation_HarpoonTetherPull_B | 487242891 |
+| 583 | END_MorphicPool_NetherbrainConfrontation_NetherbrainWideZoomVox | 1048165614 |
 | 584 | IRN_IronThrone_Destruction_ReSetVoice |  |
-| 585 | END_BrainBattle_FinalDecision_PsionicBlastHitDragonDistB |  |
-| 586 | LOW_CazadorsPalace_RitualRoom_PreCombat_OM_Astarion_AOM_COM_OOM_SacrificeBurstC |  |
-| 587 | END_BrainBattle_Intro_NetherbrainCrackleLong |  |
-| 588 | IRN_IronThrone_Arrival_Bomb_A |  |
-| 589 | END_BrainBattle_Intro_SquishGrab_L |  |
-| 590 | END_BrainBattle_Intro_PodBurst_D |  |
-| 591 | END_BrainBattle_Intro_PodLayer |  |
-| 592 | END_MorphicPool_NetherbrainConfrontation_MindFlayerLevitateVox |  |
-| 593 | END_BrainBattle_FinalDecision_NautiloidFinalVOX_B_St |  |
-| 594 | LOW_CazadorsPalace_RitualRoom_PreCombat_OM_Astarion_AOM_COM_OOM_AstStunnedSweetD |  |
-| 595 | END_MorphicPool_NetherbrainConfrontation_HarpoonTetherWhoosh_A |  |
-| 596 | END_BrainBattle_CombatOver_OverheadAlt |  |
-| 597 | END_MorphicPool_NetherbrainConfrontation_MindflayerHeadchompWrap |  |
-| 598 | END_BrainBattle_FinalDecision_SFX_GdEndingZoomInBrain |  |
-| 599 | END_BrainBattle_CombatOver_DragonVoxD |  |
-| 600 | END_BrainBattle_Intro_PodOpen_B |  |
-| 601 | LOW_BhaalTemple_OM_OrinDarkUrge_AOM_Screams |  |
-| 602 | LOW_CazadorsPalace_RitualRoom_PostCombat_OM_Astarion_AOM_COM_OOM_AstDaggerSliceC |  |
-| 603 | END_MorphicPool_NetherbrainConfrontation_NautiloidCreatureWhooshEnd |  |
-| 604 | END_BrainBattle_FinalDecision__SitOnThroneEvilAura_Stereo |  |
-| 605 | END_BrainBattle_Intro_PodBurst_A |  |
+| 585 | END_BrainBattle_FinalDecision_PsionicBlastHitDragonDistB | 940650040 |
+| 586 | LOW_CazadorsPalace_RitualRoom_PreCombat_OM_Astarion_AOM_COM_OOM_SacrificeBurstC | 826682884 |
+| 587 | END_BrainBattle_Intro_NetherbrainCrackleLong | 170611825 |
+| 588 | IRN_IronThrone_Arrival_Bomb_A | 393917047 |
+| 589 | END_BrainBattle_Intro_SquishGrab_L | 430326759 |
+| 590 | END_BrainBattle_Intro_PodBurst_D | 875950568 |
+| 591 | END_BrainBattle_Intro_PodLayer | 1025754967 |
+| 592 | END_MorphicPool_NetherbrainConfrontation_MindFlayerLevitateVox | 817924145 |
+| 593 | END_BrainBattle_FinalDecision_NautiloidFinalVOX_B_St | 969785063 |
+| 594 | LOW_CazadorsPalace_RitualRoom_PreCombat_OM_Astarion_AOM_COM_OOM_AstStunnedSweetD | 861201180 |
+| 595 | END_MorphicPool_NetherbrainConfrontation_HarpoonTetherWhoosh_A | 64368131 |
+| 596 | END_BrainBattle_CombatOver_OverheadAlt | 1032740484 |
+| 597 | END_MorphicPool_NetherbrainConfrontation_MindflayerHeadchompWrap | 963350249 |
+| 598 | END_BrainBattle_FinalDecision_SFX_GdEndingZoomInBrain | 135122432 |
+| 599 | END_BrainBattle_CombatOver_DragonVoxD | 823933463 |
+| 600 | END_BrainBattle_Intro_PodOpen_B | 388355222 |
+| 601 | LOW_BhaalTemple_OM_OrinDarkUrge_AOM_Screams | 84050523 |
+| 602 | LOW_CazadorsPalace_RitualRoom_PostCombat_OM_Astarion_AOM_COM_OOM_AstDaggerSliceC | 219763640 |
+| 603 | END_MorphicPool_NetherbrainConfrontation_NautiloidCreatureWhooshEnd | 339517069 |
+| 604 | END_BrainBattle_FinalDecision__SitOnThroneEvilAura_Stereo | 308443018 |
+| 605 | END_BrainBattle_Intro_PodBurst_A | 621823576 |
 | 606 | END_BrainBattle_FinalDecision_AMB_Lower |  |
-| 607 | END_MorphicPool_Arrival_Stalegtite_Quake_BreakOff |  |
-| 608 | END_MorphicPool_NetherbrainConfrontation_BellZoomOut |  |
-| 609 | END_MorphicPool_NetherbrainConfrontation_MindflayerHeadchompVox |  |
-| 610 | END_MorphicPool_NetherbrainConfrontation_NautiloidTeleportCast_A |  |
-| 611 | END_MorphicPool_Arrival_Crash_Stalegtite_Rock |  |
-| 612 | Minsc_Recruitment_Boo_C |  |
-| 613 | END_BrainBattle_DestructionOfBrain_Illithid_Metal_Swishes |  |
-| 614 | Minsc_Recruitment_Foley_A |  |
-| 615 | END_MorphicPool_NetherbrainConfrontation_NetherbrainDXGrowl_C |  |
-| 616 | END_IllithidOptions_Assimilation_PortalOpen |  |
-| 617 | END_GameFinale_SequeToElfsong_Bell_LoopStop |  |
-| 618 | END_BrainBattle_Intro_NetherbrainVox_D |  |
-| 619 | LOW_CazadorsPalace_RitualRoom_PostCombat_OM_Astarion_ConcB |  |
-| 620 | END_BrainBattle_FinalDecision_PsionicBlastHitDragonDistA |  |
-| 621 | LOW_BhaalTemple_PostBattleDarkUrge_SceleritasDying |  |
-| 622 | END_BrainBattle_FinalDecision_StabNeck |  |
-| 623 | END_BrainBattle_CombatOver_LaeKillOrph2_Stab |  |
-| 624 | END_BrainBattle_FinalDecision_Stab_A |  |
-| 625 | END_MorphicPool_NetherbrainConfrontation_NetherbrainDXGrowl_A |  |
-| 626 | END_BrainBattle_CombatOver_SplatD |  |
-| 627 | END_BrainBattle_DestructionOfBrain_Netherbrain_Blast2 |  |
-| 628 | LOW_CazadorsPalace_RitualRoom_PostCombat_OM_Astarion_AOM_COM_OOM_CazadorStabbedD |  |
-| 629 | LOW_CazadorsPalace_RitualRoom_PostCombat_OM_Astarion_AOM_COM_OOM_AstRaiseDagger |  |
-| 630 | END_BrainBattle_FinalDecision_BrainMassive_A |  |
-| 631 | END_BrainBattle_FinalDecision_FlamingFistVOX |  |
+| 607 | END_MorphicPool_Arrival_Stalegtite_Quake_BreakOff | 14128282 |
+| 608 | END_MorphicPool_NetherbrainConfrontation_BellZoomOut | 69791134 |
+| 609 | END_MorphicPool_NetherbrainConfrontation_MindflayerHeadchompVox | 44077343 |
+| 610 | END_MorphicPool_NetherbrainConfrontation_NautiloidTeleportCast_A | 694683287 |
+| 611 | END_MorphicPool_Arrival_Crash_Stalegtite_Rock | 762046635 |
+| 612 | Minsc_Recruitment_Boo_C | 940435124 |
+| 613 | END_BrainBattle_DestructionOfBrain_Illithid_Metal_Swishes | 928893173 |
+| 614 | Minsc_Recruitment_Foley_A | 629049544 |
+| 615 | END_MorphicPool_NetherbrainConfrontation_NetherbrainDXGrowl_C | 727667251 |
+| 616 | END_IllithidOptions_Assimilation_PortalOpen | 157149764 |
+| 617 | END_GameFinale_SequeToElfsong_Bell_LoopStop | 575708902 |
+| 618 | END_BrainBattle_Intro_NetherbrainVox_D | 766919370 |
+| 619 | LOW_CazadorsPalace_RitualRoom_PostCombat_OM_Astarion_ConcB | 934025392 |
+| 620 | END_BrainBattle_FinalDecision_PsionicBlastHitDragonDistA | 1020878557 |
+| 621 | LOW_BhaalTemple_PostBattleDarkUrge_SceleritasDying | 693067102 |
+| 622 | END_BrainBattle_FinalDecision_StabNeck | 796627639 |
+| 623 | END_BrainBattle_CombatOver_LaeKillOrph2_Stab | 876750608 |
+| 624 | END_BrainBattle_FinalDecision_Stab_A | 901029901 |
+| 625 | END_MorphicPool_NetherbrainConfrontation_NetherbrainDXGrowl_A | 714006420 |
+| 626 | END_BrainBattle_CombatOver_SplatD | 751347487 |
+| 627 | END_BrainBattle_DestructionOfBrain_Netherbrain_Blast2 | 44840371 |
+| 628 | LOW_CazadorsPalace_RitualRoom_PostCombat_OM_Astarion_AOM_COM_OOM_CazadorStabbedD | 769888989 |
+| 629 | LOW_CazadorsPalace_RitualRoom_PostCombat_OM_Astarion_AOM_COM_OOM_AstRaiseDagger | 1036164996 |
+| 630 | END_BrainBattle_FinalDecision_BrainMassive_A | 711445664 |
+| 631 | END_BrainBattle_FinalDecision_FlamingFistVOX | 359266989 |
 | 632 | END_BrainBattle_DestructionOfBrain_VO_High |  |
-| 633 | END_IllithidOptions_OrpheusFreed_InfernalChainsRight_Loop |  |
-| 634 | END_MorphicPool_NetherbrainConfrontation_PlayerFallFoley |  |
-| 635 | LOW_BhaalTemple_PostBattleDarkUrge_OrinSlayerRise |  |
-| 636 | END_MorphicPool_NetherbrainConfrontation_TristoneWhoosh_H |  |
-| 637 | END_BrainBattle_Intro_SquishGrab_K |  |
-| 638 | END_BrainBattle_FinalDecision_DragonFlapB |  |
-| 639 | END_IllithidOptions_OrpheusFreed_MindflayerVocalsB |  |
-| 640 | END_MorphicPool_NetherbrainConfrontation_NetherbrainDXGrowl_B |  |
-| 641 | END_IllithidOptions_EmperorProposal_WakeUp |  |
-| 642 | END_MorphicPool_NetherbrainConfrontation_CitizenRunByVox_D |  |
-| 643 | END_MorphicPool_Arrival_Crash_Splash_Water |  |
-| 644 | END_MorphicPool_NetherbrainConfrontation_NetherbrainHarpoonSnapGrowl |  |
-| 645 | END_HighHall_Arrival_GunsFire1 |  |
-| 646 | LOW_BhaalTemple_OM_OrinDarkUrge_AOM_SkullLoop |  |
-| 647 | END_MorphicPool_NetherbrainConfrontation_TristoneRegaliaActivate |  |
+| 633 | END_IllithidOptions_OrpheusFreed_InfernalChainsRight_Loop | 34487248 |
+| 634 | END_MorphicPool_NetherbrainConfrontation_PlayerFallFoley | 950589417 |
+| 635 | LOW_BhaalTemple_PostBattleDarkUrge_OrinSlayerRise | 232883680 |
+| 636 | END_MorphicPool_NetherbrainConfrontation_TristoneWhoosh_H | 677039558 |
+| 637 | END_BrainBattle_Intro_SquishGrab_K | 784755648 |
+| 638 | END_BrainBattle_FinalDecision_DragonFlapB | 866492714 |
+| 639 | END_IllithidOptions_OrpheusFreed_MindflayerVocalsB | 253755285 |
+| 640 | END_MorphicPool_NetherbrainConfrontation_NetherbrainDXGrowl_B | 671310501 |
+| 641 | END_IllithidOptions_EmperorProposal_WakeUp | 894948933 |
+| 642 | END_MorphicPool_NetherbrainConfrontation_CitizenRunByVox_D | 903762819 |
+| 643 | END_MorphicPool_Arrival_Crash_Splash_Water | 838262634 |
+| 644 | END_MorphicPool_NetherbrainConfrontation_NetherbrainHarpoonSnapGrowl | 792262768 |
+| 645 | END_HighHall_Arrival_GunsFire1 | 307666914 |
+| 646 | LOW_BhaalTemple_OM_OrinDarkUrge_AOM_SkullLoop | 427021435 |
+| 647 | END_MorphicPool_NetherbrainConfrontation_TristoneRegaliaActivate | 95482154 |
 | 648 | END_BrainBattle_DestructionOfBrain_BusMute |  |
-| 649 | LOW_CazadorsPalace_RitualRoom_PreCombat_OM_Astarion_AOM_COM_OOM_AstWhoosh |  |
+| 649 | LOW_CazadorsPalace_RitualRoom_PreCombat_OM_Astarion_AOM_COM_OOM_AstWhoosh | 1037340423 |
 | 650 | END_BrainBattle_FinalDecision_VO_Reset |  |
-| 651 | END_BrainBattle_Intro_DragonSnarlClose |  |
-| 652 | END_MorphicPool_NetherbrainConfrontation_NetherbrainTriumphRoar_A |  |
-| 653 | END_GameFinale_TheHerosRevelry_MindFlayerFall |  |
-| 654 | END_BrainBattle_Intro_DragonBy_B |  |
-| 655 | LOW_BhaalTemple_OM_OrinDarkUrge_AOM_SquashTadpole |  |
-| 656 | END_BrainBattle_Intro_SquishClimbLeft |  |
-| 657 | END_MorphicPool_NetherbrainConfrontation_ThunderCloudDarken |  |
-| 658 | LOW_BhaalTemple_OM_OrinDarkUrge_AOM_HeadMoveBlood |  |
-| 659 | END_BrainBattle_CombatOver_DragonFlapsC |  |
-| 660 | END_IllithidOptions_OrpheusFreed_HoverLoop |  |
-| 661 | END_BrainBattle_FinalDecision_EmperorHandsOnChairFOL |  |
-| 662 | END_BrainBattle_DestructionOfBrain_Netherbrain_Flesh_Layer5 |  |
-| 663 | END_MorphicPool_NetherbrainConfrontation_CitizenTransformVox_A |  |
-| 664 | LOW_CazadorsPalace_RitualRoom_PreCombat_OM_Astarion_AOM_COM_OOM_AstTelekinesis |  |
-| 665 | LOW_CazadorsPalace_RitualRoom_PreCombat_OM_Astarion_AOM_COM_OOM_FloorRuneGlow |  |
-| 666 | IRN_IronThrone_Destruction_Lands_A |  |
-| 667 | END_MorphicPool_NetherbrainConfrontation_TristoneWhoosh_E |  |
-| 668 | END_MorphicPool_Arrival_Boat_Creak |  |
-| 669 | LOW_CazadorsPalace_RitualRoom_PostCombat_OM_Astarion_GoreSB |  |
-| 670 | END_BrainBattle_FinalDecision_PsionicBlastHitDragon |  |
-| 671 | END_IllithidOptions_Assimilation_HoverTurnB |  |
-| 672 | END_BrainBattle_FinalDecision_MindEnthralledLoop |  |
-| 673 | LOW_CountingHouse_Heist_RetrivePipe |  |
-| 674 | LOW_BhaalTemple_OM_OrinDarkUrge_AOM_TransformationRiserB |  |
-| 675 | END_MorphicPool_NetherbrainConfrontation_TristoneWhoosh_000A |  |
-| 676 | LOW_BhaalTemple_OM_OrinDarkUrge_AOM_SpellExplosion |  |
-| 677 | END_BrainBattle_Intro_DragonBy_B_03 |  |
-| 678 | LOW_CazadorsPalace_RitualRoom_PostCombat_OM_Astarion_AOM_COM_OOM_SacrificeLandB |  |
-| 679 | END_BrainBattle_FinalDecision_KnifePullNeck |  |
-| 680 | END_MorphicPool_Arrival_Brain_Madness2D_Loop_Stop |  |
-| 681 | END_BrainBattle_CombatOver_MidFlight_002 |  |
-| 682 | END_MorphicPool_NetherbrainConfrontation_PlayerPsychicBlastFoley |  |
-| 683 | END_GameFinale_TheHerosRevelry_MDwarfVOX |  |
-| 684 | LOW_CazadorsPalace_RitualRoom_PreCombat_OM_Astarion_AOM_COM_OOM_AstHandVFXLoopRND_Stop |  |
-| 685 | END_GameFinale_TheHerosRevelry_PostFightrCitizenHug |  |
-| 686 | LOW_CazadorsPalace_RitualRoom_PostCombat_OM_Astarion_AOM_COM_OOM_CazadorLevitated |  |
-| 687 | END_MorphicPool_NetherbrainConfrontation_NetherbrainTentacleGrowl |  |
-| 688 | Minsc_Recruitment_Boo_D |  |
-| 689 | LOW_CazadorsPalace_RitualRoom_PostCombat_OM_Astarion_AOM_COM_OOM_AstDaggerSliceB |  |
-| 690 | END_BrainBattle_CombatOver_PlyrKillOrphMF |  |
-| 691 | IRN_IronThrone_Destruction_Explosion_E |  |
-| 692 | END_BrainBattle_FinalDecision_BrainMassive_B |  |
-| 693 | END_BrainBattle_FinalDecision_HandsOnFloorFOL |  |
-| 694 | END_HighHall_Arrival_DragonFire2 |  |
-| 695 | LOW_CazadorsPalace_RitualRoom_PostCombat_OM_Astarion_SPB |  |
-| 696 | END_MorphicPool_NetherbrainConfrontation_NetherbrainPsychicBlastWave |  |
-| 697 | IRN_IronThrone_Destruction_Explosion_D |  |
-| 698 | END_BrainBattle_CombatOver_AvaLaeKillOrph_Melee |  |
-| 699 | END_MorphicPool_NetherbrainConfrontation_CitizenTransformVox_C |  |
-| 700 | END_GameFinale_TheHerosRevelry_CrowdCheerDistant |  |
-| 701 | END_BrainBattle_FinalDecision_DevourerVOX_B |  |
-| 702 | END_MorphicPool_NetherbrainConfrontation_NetherbrainCityEmergeRoar |  |
-| 703 | LOW_CazadorsPalace_RitualRoom_PostCombat_OM_Astarion_AOM_COM_OOM_RitualFlamesFlare |  |
-| 704 | LOW_CazadorsPalace_RitualRoom_PostCombat_OM_Astarion_AOM_COM_OOM_PrisonerSquibA |  |
-| 705 | END_BrainBattle_Intro_GaleCastStart_B |  |
-| 706 | END_IllithidOptions_OrpheusFreed_PortalOpen |  |
-| 707 | LOW_CountingHouse_Heist_ThrowMimic |  |
-| 708 | END_BrainBattle_FinalDecision_BrainMassive_E |  |
-| 709 | END_BrainBattle_FinalDecision_MindFlayerFloat_A_Stereo |  |
-| 710 | LOW_BhaalTemple_OM_OrinDarkUrge_AOM_RemoveDaggerEyeA |  |
-| 711 | END_GameFinale_TheHerosRevelry_MindFlayerVOXB |  |
-| 712 | END_IllithidOptions_Assimilation_HoverTurnC |  |
-| 713 | END_GameFinale_TheHerosRevelry_CheerWallaB |  |
-| 714 | END_BrainBattle_FinalDecision_SFX_PsionicBlastCameraPan |  |
-| 715 | END_MorphicPool_NetherbrainConfrontation_NetherbrainMultiCastImpact_B |  |
-| 716 | END_HighHall_Arrival_ShipAppear3 |  |
-| 717 | END_BrainBattle_DestructionOfBrain_PC_Bodyfall |  |
-| 718 | END_BrainBattle_FinalDecision_EmperorMindSignal |  |
-| 719 | Minsc_Recruitment_Boo_B |  |
-| 720 | END_BrainBattle_Intro_SquishClimbRight |  |
-| 721 | END_BrainBattle_DestructionOfBrain_Nautiloid_Ship_Passby |  |
-| 722 | END_MorphicPool_NetherbrainConfrontation_NetherbrainHarpoonSnap_C |  |
-| 723 | END_IllithidOptions_OrpheusFreed_SwordGrab |  |
-| 724 | END_BrainBattle_DestructionOfBrain_Dragon3 |  |
-| 725 | END_BrainBattle_FinalDecision_DragonFallImpact_Stereo |  |
-| 726 | IRN_IronThrone_Destruction_DetatchesandSwimsAway_A |  |
-| 727 | END_MorphicPool_NetherbrainConfrontation_GortashNetherstoneGlow |  |
-| 728 | END_MorphicPool_NetherbrainConfrontation_CitizenVox_A |  |
-| 729 | END_BrainBattle_DestructionOfBrain_Illithid_Red_Energy |  |
-| 730 | END_GameFinale_TheHerosRevelry_FHuman1VOXE |  |
-| 731 | LOW_CazadorsPalace_RitualRoom_PostCombat_OM_Astarion_AOM_COM_OOM_SacrificeSquibB |  |
-| 732 | LOW_CazadorsPalace_RitualRoom_PostCombat_OM_Astarion_AOM_COM_OOM_CazadorStabbedL |  |
-| 733 | END_GameFinale_SequeToElfsong_ChickenWing |  |
-| 734 | END_BrainBattle_Intro_NetherbrainVox_C |  |
-| 735 | END_HighHall_Arrival_DragonVox3 |  |
-| 736 | END_BrainBattle_DestructionOfBrain_Netherbrain_Flesh_Layer4 |  |
-| 737 | END_GameFinale_SequeToElfsong_Salute |  |
-| 738 | LOW_CountingHouse_Heist_MinscBreakout_01 |  |
-| 739 | END_IllithidOptions_OrpheusFreed_HoverTurnC |  |
-| 740 | END_BrainBattle_FinalDecision_BetrayedIllithidVOX_A |  |
-| 741 | END_MorphicPool_NetherbrainConfrontation_NetherbrainHarpoonSnap_B |  |
-| 742 | END_HighHall_Arrival_DragonWings7 |  |
-| 743 | LOW_BhaalTemple_OM_OrinDarkUrge_AOM_SpinDaggerA |  |
-| 744 | END_MorphicPool_NetherbrainConfrontation_NetherbrainDXGrowl_H |  |
-| 745 | END_HighHall_Arrival_Dust2 |  |
-| 746 | LOW_BhaalTemple_OM_OrinDarkUrge_AOM_LickKnife |  |
-| 747 | END_BrainBattle_Intro_SquishGrab_O |  |
-| 748 | LOW_SharGrotto_ParentsFate_OM_Shadowheart_COM_IncurableWoundB |  |
-| 749 | LOW_BhaalTemple_PostBattleDarkUrge_SceleritasStabbings |  |
-| 750 | END_GameFinale_TheHerosRevelry_MindFlayerApproaching |  |
-| 751 | END_MorphicPool_Arrival_Emerge_Player_Splash_Water |  |
-| 752 | END_BrainBattle_DestructionOfBrain_Sparks2 |  |
-| 753 | END_MorphicPool_NetherbrainConfrontation_NetherbrainDXGrowl_M |  |
-| 754 | END_BrainBattle_CombatOver_DragonVoxG |  |
-| 755 | END_BrainBattle_DestructionOfBrain_Break_Building |  |
-| 756 | END_MorphicPool_NetherbrainConfrontation_NetherbrainMultiCastImpact_C |  |
-| 757 | LOW_CazadorsPalace_RitualRoom_PostCombat_OM_Astarion_AOM_COM_OOM_SacrificeLandC |  |
-| 758 | END_BrainBattle_DestructionOfBrain_Illithid_Explode |  |
-| 759 | LOW_CazadorsPalace_RitualRoom_PostCombat_OM_Astarion_AOM_COM_OOM_GroundEffectsOverheadSweeten |  |
-| 760 | LOW_CazadorsPalace_RitualRoom_PostCombat_OM_Astarion_AOM_COM_OOM_AstDaggerFlick |  |
-| 761 | END_HighHall_Arrival_PortalStart |  |
-| 762 | LOW_CountingHouse_Heist_MinscBreakout_03 |  |
-| 763 | END_GameFinale_TheHerosRevelry_Ft_FThielfingA |  |
-| 764 | WYR_SharessCaress_NymphRoom_ThreeWay_NymphFlamingFist_JaraTransform_FlayerBirth_Impact |  |
-| 765 | END_MorphicPool_NetherbrainConfrontation_CitizenRunByVox_B |  |
-| 766 | END_BrainBattle_FinalDecision_MindFlayerFOL |  |
-| 767 | END_GameFinale_TheHerosRevelry_SFX_PierceMindFlayerRiser |  |
-| 768 | END_BrainBattle_FinalDecision_StabNeckClothFOL |  |
-| 769 | END_BrainBattle_Intro_SquishGrab_N |  |
-| 770 | END_MorphicPool_Arrival_Water_Movement_Loop_Stop |  |
-| 771 | END_BrainBattle_FinalDecision_NetherBrainAppearVOX_St |  |
-| 772 | END_BrainBattle_DestructionOfBrain_Netherbrain_Water_Impact |  |
-| 773 | END_BrainBattle_Intro_GaleBigTeleport_A |  |
-| 774 | END_GameFinale_TheHerosRevelry_Ft_FThielfingC |  |
-| 775 | END_BrainBattle_DestructionOfBrain_Illithid_Screams |  |
-| 776 | END_BrainBattle_DestructionOfBrain_Netherbrain_Flesh_Layer6 |  |
-| 777 | LOW_CazadorsPalace_RitualRoom_PostCombat_OM_Astarion_AOM_COM_OOM_DaggerThrow |  |
-| 778 | LOW_CazadorsPalace_RitualRoom_PostCombat_OM_Astarion_ScreamC |  |
-| 779 | END_BrainBattle_DestructionOfBrain_Netherbrain_Blood |  |
-| 780 | LOW_SharGrotto_ParentsFate_OM_Shadowheart_AOM_OOM_BodyfallA |  |
-| 781 | LOW_CazadorsPalace_RitualRoom_PostCombat_OM_Astarion_AOM_COM_OOM_RitualCast |  |
-| 782 | LOW_BhaalTemple_PostBattleDarkUrge_PlayerDeadLevitateLoop_End |  |
-| 783 | LOW_CazadorsPalace_RitualRoom_PreCombat_OM_Astarion_AOM_COM_OOM_AstSnared |  |
-| 784 | END_BrainBattle_CombatOver_PlyrKillOrphMF_Fall |  |
-| 785 | END_BrainBattle_CombatOver_DarkUrgeOrphVOXA |  |
-| 786 | END_MorphicPool_NetherbrainConfrontation_NetherbrainEarthImpact_B |  |
-| 787 | END_BrainBattle_CombatOver_AvaLaeKillOrph_Disarm |  |
-| 788 | END_MorphicPool_NetherbrainConfrontation_RegaliaVFXWhoosh |  |
-| 789 | LOW_CountingHouse_Heist_MinscBreakout_04 |  |
-| 790 | END_GameFinale_TheHerosRevelry_KnifePull |  |
-| 791 | END_BrainBattle_CombatOver_DragonVoxE |  |
-| 792 | END_GameFinale_TheHerosRevelry_SFX_MindBlastImpact |  |
-| 793 | IRN_IronThrone_Arrival_Blowup_B |  |
-| 794 | END_GameFinale_TheHerosRevelry_Ft_MHuman1D |  |
-| 795 | END_MorphicPool_NetherbrainConfrontation_TristoneTwirlMerge_C |  |
-| 796 | LOW_BhaalTemple_OM_OrinDarkUrge_AOM_HeadDrop |  |
-| 797 | END_BrainBattle_FinalDecision_SFX_PersuadedEmperorCast |  |
-| 798 | END_BrainBattle_Intro_PodOpen_C |  |
-| 799 | END_GameFinale_TheHerosRevelry_St_MindBlastWhoosh |  |
-| 800 | END_BrainBattle_DestructionOfBrain_Netherbrain_Vox9 |  |
-| 801 | END_MorphicPool_NetherbrainConfrontation_TristoneSwirling |  |
-| 802 | LOW_BhaalTemple_OM_OrinDarkUrge_AOM_SpellMovingSmokeB |  |
-| 803 | LOW_CazadorsPalace_RitualRoom_PostCombat_OM_Astarion_AOM_COM_OOM_StaffThrowLeft |  |
-| 804 | END_HighHall_Arrival_DragonFire4 |  |
-| 805 | IRN_IronThrone_Arrival_Sub_Move_B |  |
-| 806 | END_MorphicPool_NetherbrainConfrontation_CitizenVox_B |  |
-| 807 | END_MorphicPool_NetherbrainConfrontation_TristoneWhoosh_B |  |
-| 808 | END_GameFinale_TheHerosRevelry_MindFlayer2VOXC |  |
-| 809 | END_MorphicPool_NetherbrainConfrontation_TristoneUnstable |  |
-| 810 | END_BrainBattle_Intro_NetherbrainCrackle_D |  |
-| 811 | LOW_SharGrotto_ParentsFate_OM_Shadowheart_AOM_OOM_ParentWispB_02 |  |
-| 812 | END_IllithidOptions_OrpheusFreed_VoicesInHead |  |
-| 813 | LOW_CazadorsPalace_RitualRoom_PostCombat_OM_Astarion_AOM_COM_OOM_CellGateOpen |  |
-| 814 | END_BrainBattle_FinalDecision_PsionicBlast_Stereo |  |
-| 815 | END_BrainBattle_FinalDecision_SFX_ZoomOutBrain |  |
-| 816 | END_MorphicPool_NetherbrainConfrontation_TristoneWhoosh_I |  |
-| 817 | END_HighHall_Arrival_Dust4 |  |
-| 818 | END_BrainBattle_DestructionOfBrain_Dragon1 |  |
-| 819 | END_IllithidOptions_OrpheusFreed_TadpoleFloat |  |
-| 820 | END_BrainBattle_FinalDecision_NetherStoneMagicCast |  |
-| 821 | END_BrainBattle_FinalDecision_SFX_ZoomInBrain |  |
+| 651 | END_BrainBattle_Intro_DragonSnarlClose | 351117246 |
+| 652 | END_MorphicPool_NetherbrainConfrontation_NetherbrainTriumphRoar_A | 287261253 |
+| 653 | END_GameFinale_TheHerosRevelry_MindFlayerFall | 304560323 |
+| 654 | END_BrainBattle_Intro_DragonBy_B | 645845861 |
+| 655 | LOW_BhaalTemple_OM_OrinDarkUrge_AOM_SquashTadpole | 666926616 |
+| 656 | END_BrainBattle_Intro_SquishClimbLeft | 879774057 |
+| 657 | END_MorphicPool_NetherbrainConfrontation_ThunderCloudDarken | 752650130 |
+| 658 | LOW_BhaalTemple_OM_OrinDarkUrge_AOM_HeadMoveBlood | 89952159 |
+| 659 | END_BrainBattle_CombatOver_DragonFlapsC | 153137141 |
+| 660 | END_IllithidOptions_OrpheusFreed_HoverLoop | 884674168 |
+| 661 | END_BrainBattle_FinalDecision_EmperorHandsOnChairFOL | 1025065982 |
+| 662 | END_BrainBattle_DestructionOfBrain_Netherbrain_Flesh_Layer5 | 632141171 |
+| 663 | END_MorphicPool_NetherbrainConfrontation_CitizenTransformVox_A | 793335633 |
+| 664 | LOW_CazadorsPalace_RitualRoom_PreCombat_OM_Astarion_AOM_COM_OOM_AstTelekinesis | 303062572 |
+| 665 | LOW_CazadorsPalace_RitualRoom_PreCombat_OM_Astarion_AOM_COM_OOM_FloorRuneGlow | 159456803 |
+| 666 | IRN_IronThrone_Destruction_Lands_A | 358895426 |
+| 667 | END_MorphicPool_NetherbrainConfrontation_TristoneWhoosh_E | 838987133 |
+| 668 | END_MorphicPool_Arrival_Boat_Creak | 51585340 |
+| 669 | LOW_CazadorsPalace_RitualRoom_PostCombat_OM_Astarion_GoreSB | 763732589 |
+| 670 | END_BrainBattle_FinalDecision_PsionicBlastHitDragon | 190494747 |
+| 671 | END_IllithidOptions_Assimilation_HoverTurnB | 465030715 |
+| 672 | END_BrainBattle_FinalDecision_MindEnthralledLoop | 1058046683 |
+| 673 | LOW_CountingHouse_Heist_RetrivePipe | 346664533 |
+| 674 | LOW_BhaalTemple_OM_OrinDarkUrge_AOM_TransformationRiserB | 845861672 |
+| 675 | END_MorphicPool_NetherbrainConfrontation_TristoneWhoosh_000A | 22944937 |
+| 676 | LOW_BhaalTemple_OM_OrinDarkUrge_AOM_SpellExplosion | 639237180 |
+| 677 | END_BrainBattle_Intro_DragonBy_B_03 | 266345367 |
+| 678 | LOW_CazadorsPalace_RitualRoom_PostCombat_OM_Astarion_AOM_COM_OOM_SacrificeLandB | 399356244 |
+| 679 | END_BrainBattle_FinalDecision_KnifePullNeck | 270242629 |
+| 680 | END_MorphicPool_Arrival_Brain_Madness2D_Loop_Stop | 390141470 |
+| 681 | END_BrainBattle_CombatOver_MidFlight_002 | 893072221 |
+| 682 | END_MorphicPool_NetherbrainConfrontation_PlayerPsychicBlastFoley | 28670774 |
+| 683 | END_GameFinale_TheHerosRevelry_MDwarfVOX | 2633201 |
+| 684 | LOW_CazadorsPalace_RitualRoom_PreCombat_OM_Astarion_AOM_COM_OOM_AstHandVFXLoopRND_Stop | 8694668 |
+| 685 | END_GameFinale_TheHerosRevelry_PostFightrCitizenHug | 52511159 |
+| 686 | LOW_CazadorsPalace_RitualRoom_PostCombat_OM_Astarion_AOM_COM_OOM_CazadorLevitated | 512302057 |
+| 687 | END_MorphicPool_NetherbrainConfrontation_NetherbrainTentacleGrowl | 31017725 |
+| 688 | Minsc_Recruitment_Boo_D | 468790844 |
+| 689 | LOW_CazadorsPalace_RitualRoom_PostCombat_OM_Astarion_AOM_COM_OOM_AstDaggerSliceB | 911715562 |
+| 690 | END_BrainBattle_CombatOver_PlyrKillOrphMF | 365972539 |
+| 691 | IRN_IronThrone_Destruction_Explosion_E | 608652644 |
+| 692 | END_BrainBattle_FinalDecision_BrainMassive_B | 1012820140 |
+| 693 | END_BrainBattle_FinalDecision_HandsOnFloorFOL | 999690433 |
+| 694 | END_HighHall_Arrival_DragonFire2 | 143145334 |
+| 695 | LOW_CazadorsPalace_RitualRoom_PostCombat_OM_Astarion_SPB | 762156911 |
+| 696 | END_MorphicPool_NetherbrainConfrontation_NetherbrainPsychicBlastWave | 679327451 |
+| 697 | IRN_IronThrone_Destruction_Explosion_D | 381425218 |
+| 698 | END_BrainBattle_CombatOver_AvaLaeKillOrph_Melee | 495895748 |
+| 699 | END_MorphicPool_NetherbrainConfrontation_CitizenTransformVox_C | 655986008 |
+| 700 | END_GameFinale_TheHerosRevelry_CrowdCheerDistant | 258990912 |
+| 701 | END_BrainBattle_FinalDecision_DevourerVOX_B | 534236355 |
+| 702 | END_MorphicPool_NetherbrainConfrontation_NetherbrainCityEmergeRoar | 131878796 |
+| 703 | LOW_CazadorsPalace_RitualRoom_PostCombat_OM_Astarion_AOM_COM_OOM_RitualFlamesFlare | 114178163 |
+| 704 | LOW_CazadorsPalace_RitualRoom_PostCombat_OM_Astarion_AOM_COM_OOM_PrisonerSquibA | 755427512 |
+| 705 | END_BrainBattle_Intro_GaleCastStart_B | 75387068 |
+| 706 | END_IllithidOptions_OrpheusFreed_PortalOpen | 775001116 |
+| 707 | LOW_CountingHouse_Heist_ThrowMimic | 1066368802 |
+| 708 | END_BrainBattle_FinalDecision_BrainMassive_E | 881770620 |
+| 709 | END_BrainBattle_FinalDecision_MindFlayerFloat_A_Stereo | 53348685 |
+| 710 | LOW_BhaalTemple_OM_OrinDarkUrge_AOM_RemoveDaggerEyeA | 709148665 |
+| 711 | END_GameFinale_TheHerosRevelry_MindFlayerVOXB | 23709569 |
+| 712 | END_IllithidOptions_Assimilation_HoverTurnC | 681276330 |
+| 713 | END_GameFinale_TheHerosRevelry_CheerWallaB | 969779555 |
+| 714 | END_BrainBattle_FinalDecision_SFX_PsionicBlastCameraPan | 41710042 |
+| 715 | END_MorphicPool_NetherbrainConfrontation_NetherbrainMultiCastImpact_B | 1014675451 |
+| 716 | END_HighHall_Arrival_ShipAppear3 | 667064728 |
+| 717 | END_BrainBattle_DestructionOfBrain_PC_Bodyfall | 527331156 |
+| 718 | END_BrainBattle_FinalDecision_EmperorMindSignal | 1025910595 |
+| 719 | Minsc_Recruitment_Boo_B | 452621577 |
+| 720 | END_BrainBattle_Intro_SquishClimbRight | 1007246628 |
+| 721 | END_BrainBattle_DestructionOfBrain_Nautiloid_Ship_Passby | 653482335 |
+| 722 | END_MorphicPool_NetherbrainConfrontation_NetherbrainHarpoonSnap_C | 445056507 |
+| 723 | END_IllithidOptions_OrpheusFreed_SwordGrab | 257242215 |
+| 724 | END_BrainBattle_DestructionOfBrain_Dragon3 | 9269490 |
+| 725 | END_BrainBattle_FinalDecision_DragonFallImpact_Stereo | 130785890 |
+| 726 | IRN_IronThrone_Destruction_DetatchesandSwimsAway_A | 693080845 |
+| 727 | END_MorphicPool_NetherbrainConfrontation_GortashNetherstoneGlow | 994814193 |
+| 728 | END_MorphicPool_NetherbrainConfrontation_CitizenVox_A | 970769130 |
+| 729 | END_BrainBattle_DestructionOfBrain_Illithid_Red_Energy | 680880192 |
+| 730 | END_GameFinale_TheHerosRevelry_FHuman1VOXE | 871766227 |
+| 731 | LOW_CazadorsPalace_RitualRoom_PostCombat_OM_Astarion_AOM_COM_OOM_SacrificeSquibB | 307924687 |
+| 732 | LOW_CazadorsPalace_RitualRoom_PostCombat_OM_Astarion_AOM_COM_OOM_CazadorStabbedL | 30435192 |
+| 733 | END_GameFinale_SequeToElfsong_ChickenWing | 504878407 |
+| 734 | END_BrainBattle_Intro_NetherbrainVox_C | 55058089 |
+| 735 | END_HighHall_Arrival_DragonVox3 | 98910118 |
+| 736 | END_BrainBattle_DestructionOfBrain_Netherbrain_Flesh_Layer4 | 743520223 |
+| 737 | END_GameFinale_SequeToElfsong_Salute | 660337197 |
+| 738 | LOW_CountingHouse_Heist_MinscBreakout_01 | 91529428 |
+| 739 | END_IllithidOptions_OrpheusFreed_HoverTurnC | 681276330 |
+| 740 | END_BrainBattle_FinalDecision_BetrayedIllithidVOX_A | 1054768089 |
+| 741 | END_MorphicPool_NetherbrainConfrontation_NetherbrainHarpoonSnap_B | 708551208 |
+| 742 | END_HighHall_Arrival_DragonWings7 | 268610785 |
+| 743 | LOW_BhaalTemple_OM_OrinDarkUrge_AOM_SpinDaggerA | 68683302 |
+| 744 | END_MorphicPool_NetherbrainConfrontation_NetherbrainDXGrowl_H | 435042413 |
+| 745 | END_HighHall_Arrival_Dust2 | 739664823 |
+| 746 | LOW_BhaalTemple_OM_OrinDarkUrge_AOM_LickKnife | 575553092 |
+| 747 | END_BrainBattle_Intro_SquishGrab_O | 553154947 |
+| 748 | LOW_SharGrotto_ParentsFate_OM_Shadowheart_COM_IncurableWoundB | 228570790 |
+| 749 | LOW_BhaalTemple_PostBattleDarkUrge_SceleritasStabbings | 449208500 |
+| 750 | END_GameFinale_TheHerosRevelry_MindFlayerApproaching | 125625674 |
+| 751 | END_MorphicPool_Arrival_Emerge_Player_Splash_Water | 883786420 |
+| 752 | END_BrainBattle_DestructionOfBrain_Sparks2 | 745333567 |
+| 753 | END_MorphicPool_NetherbrainConfrontation_NetherbrainDXGrowl_M | 414803102 |
+| 754 | END_BrainBattle_CombatOver_DragonVoxG | 165899691 |
+| 755 | END_BrainBattle_DestructionOfBrain_Break_Building | 582870490 |
+| 756 | END_MorphicPool_NetherbrainConfrontation_NetherbrainMultiCastImpact_C | 36474769 |
+| 757 | LOW_CazadorsPalace_RitualRoom_PostCombat_OM_Astarion_AOM_COM_OOM_SacrificeLandC | 341852770 |
+| 758 | END_BrainBattle_DestructionOfBrain_Illithid_Explode | 568988158 |
+| 759 | LOW_CazadorsPalace_RitualRoom_PostCombat_OM_Astarion_AOM_COM_OOM_GroundEffectsOverheadSweeten | 552800279 |
+| 760 | LOW_CazadorsPalace_RitualRoom_PostCombat_OM_Astarion_AOM_COM_OOM_AstDaggerFlick | 120575524 |
+| 761 | END_HighHall_Arrival_PortalStart | 755494717 |
+| 762 | LOW_CountingHouse_Heist_MinscBreakout_03 | 654344383 |
+| 763 | END_GameFinale_TheHerosRevelry_Ft_FThielfingA | 494680401 |
+| 764 | WYR_SharessCaress_NymphRoom_ThreeWay_NymphFlamingFist_JaraTransform_FlayerBirth_Impact | 281518101 |
+| 765 | END_MorphicPool_NetherbrainConfrontation_CitizenRunByVox_B | 927269185 |
+| 766 | END_BrainBattle_FinalDecision_MindFlayerFOL | 438683331 |
+| 767 | END_GameFinale_TheHerosRevelry_SFX_PierceMindFlayerRiser | 490285887 |
+| 768 | END_BrainBattle_FinalDecision_StabNeckClothFOL | 293833672 |
+| 769 | END_BrainBattle_Intro_SquishGrab_N | 1003957628 |
+| 770 | END_MorphicPool_Arrival_Water_Movement_Loop_Stop | 167148358 |
+| 771 | END_BrainBattle_FinalDecision_NetherBrainAppearVOX_St | 628468918 |
+| 772 | END_BrainBattle_DestructionOfBrain_Netherbrain_Water_Impact | 284068014 |
+| 773 | END_BrainBattle_Intro_GaleBigTeleport_A | 436417323 |
+| 774 | END_GameFinale_TheHerosRevelry_Ft_FThielfingC | 909693685 |
+| 775 | END_BrainBattle_DestructionOfBrain_Illithid_Screams | 548749925 |
+| 776 | END_BrainBattle_DestructionOfBrain_Netherbrain_Flesh_Layer6 | 461625578 |
+| 777 | LOW_CazadorsPalace_RitualRoom_PostCombat_OM_Astarion_AOM_COM_OOM_DaggerThrow | 252988405 |
+| 778 | LOW_CazadorsPalace_RitualRoom_PostCombat_OM_Astarion_ScreamC | 1004848024 |
+| 779 | END_BrainBattle_DestructionOfBrain_Netherbrain_Blood | 525045039 |
+| 780 | LOW_SharGrotto_ParentsFate_OM_Shadowheart_AOM_OOM_BodyfallA | 199621175 |
+| 781 | LOW_CazadorsPalace_RitualRoom_PostCombat_OM_Astarion_AOM_COM_OOM_RitualCast | 115913767 |
+| 782 | LOW_BhaalTemple_PostBattleDarkUrge_PlayerDeadLevitateLoop_End | 959228576 |
+| 783 | LOW_CazadorsPalace_RitualRoom_PreCombat_OM_Astarion_AOM_COM_OOM_AstSnared | 893302993 |
+| 784 | END_BrainBattle_CombatOver_PlyrKillOrphMF_Fall | 808561786 |
+| 785 | END_BrainBattle_CombatOver_DarkUrgeOrphVOXA | 627315739 |
+| 786 | END_MorphicPool_NetherbrainConfrontation_NetherbrainEarthImpact_B | 126360837 |
+| 787 | END_BrainBattle_CombatOver_AvaLaeKillOrph_Disarm | 295174858 |
+| 788 | END_MorphicPool_NetherbrainConfrontation_RegaliaVFXWhoosh | 388175478 |
+| 789 | LOW_CountingHouse_Heist_MinscBreakout_04 | 871437118 |
+| 790 | END_GameFinale_TheHerosRevelry_KnifePull | 465196453 |
+| 791 | END_BrainBattle_CombatOver_DragonVoxE | 9265027 |
+| 792 | END_GameFinale_TheHerosRevelry_SFX_MindBlastImpact | 853386338 |
+| 793 | IRN_IronThrone_Arrival_Blowup_B | 776501384 |
+| 794 | END_GameFinale_TheHerosRevelry_Ft_MHuman1D | 865570153 |
+| 795 | END_MorphicPool_NetherbrainConfrontation_TristoneTwirlMerge_C | 913161281 |
+| 796 | LOW_BhaalTemple_OM_OrinDarkUrge_AOM_HeadDrop | 224736825 |
+| 797 | END_BrainBattle_FinalDecision_SFX_PersuadedEmperorCast | 1056801064 |
+| 798 | END_BrainBattle_Intro_PodOpen_C | 991545365 |
+| 799 | END_GameFinale_TheHerosRevelry_St_MindBlastWhoosh | 807068435 |
+| 800 | END_BrainBattle_DestructionOfBrain_Netherbrain_Vox9 | 539062864 |
+| 801 | END_MorphicPool_NetherbrainConfrontation_TristoneSwirling | 933720021 |
+| 802 | LOW_BhaalTemple_OM_OrinDarkUrge_AOM_SpellMovingSmokeB | 1038918872 |
+| 803 | LOW_CazadorsPalace_RitualRoom_PostCombat_OM_Astarion_AOM_COM_OOM_StaffThrowLeft | 182040670 |
+| 804 | END_HighHall_Arrival_DragonFire4 | 960461775 |
+| 805 | IRN_IronThrone_Arrival_Sub_Move_B | 332637123 |
+| 806 | END_MorphicPool_NetherbrainConfrontation_CitizenVox_B | 402351417 |
+| 807 | END_MorphicPool_NetherbrainConfrontation_TristoneWhoosh_B | 1015225900 |
+| 808 | END_GameFinale_TheHerosRevelry_MindFlayer2VOXC | 720500542 |
+| 809 | END_MorphicPool_NetherbrainConfrontation_TristoneUnstable | 1029054593 |
+| 810 | END_BrainBattle_Intro_NetherbrainCrackle_D | 1017135452 |
+| 811 | LOW_SharGrotto_ParentsFate_OM_Shadowheart_AOM_OOM_ParentWispB_02 | 640632861 |
+| 812 | END_IllithidOptions_OrpheusFreed_VoicesInHead | 679952142 |
+| 813 | LOW_CazadorsPalace_RitualRoom_PostCombat_OM_Astarion_AOM_COM_OOM_CellGateOpen | 595096448 |
+| 814 | END_BrainBattle_FinalDecision_PsionicBlast_Stereo | 1027113326 |
+| 815 | END_BrainBattle_FinalDecision_SFX_ZoomOutBrain | 411462956 |
+| 816 | END_MorphicPool_NetherbrainConfrontation_TristoneWhoosh_I | 730757569 |
+| 817 | END_HighHall_Arrival_Dust4 | 954573226 |
+| 818 | END_BrainBattle_DestructionOfBrain_Dragon1 | 323971696 |
+| 819 | END_IllithidOptions_OrpheusFreed_TadpoleFloat | 859692142 |
+| 820 | END_BrainBattle_FinalDecision_NetherStoneMagicCast | 147922562 |
+| 821 | END_BrainBattle_FinalDecision_SFX_ZoomInBrain | 184079198 |
 | 822 | LOW_BhaalTemple_OM_OrinDarkUrge_AOM_MuteTeleport |  |
-| 823 | LOW_CountingHouse_Heist_SnapFire |  |
-| 824 | LOW_BhaalTemple_OM_OrinDarkUrge_AOM_DaggerMovementA |  |
-| 825 | END_HighHall_Arrival_NautiloidShip2 |  |
-| 826 | END_GameFinale_TheHerosRevelry_SFX_FightRiser |  |
-| 827 | LOW_CazadorsPalace_RitualRoom_PostCombat_OM_Astarion_AOM_COM_OOM_GroundVFXRecede |  |
-| 828 | LOW_CazadorsPalace_RitualRoom_PostCombat_OM_Astarion_AOM_COM_OOM_PrisonerSquibC |  |
-| 829 | END_MorphicPool_NetherbrainConfrontation_ShadowvoidVFX |  |
-| 830 | END_GameFinale_TheHerosRevelry_PostFightrCitizenKneel |  |
-| 831 | LOW_BhaalTemple_PostBattleDarkUrge_PlayerDeadLevitateLoop |  |
-| 832 | END_BrainBattle_FinalDecision_MindFlayerFloat |  |
-| 833 | END_MorphicPool_NetherbrainConfrontation_NetherbrainTentacleSlither_A |  |
-| 834 | END_BrainBattle_FinalDecision_RedEnergyInterrupted |  |
-| 835 | END_IllithidOptions_OrpheusFreed_OrpheusSpellBCast |  |
-| 836 | END_MorphicPool_NetherbrainConfrontation_NetherbrainHarpoonSnap_A |  |
-| 837 | END_MorphicPool_NetherbrainConfrontation_NetherbrainDXGrowl_D |  |
-| 838 | END_IllithidOptions_Assimilation_Netherstones |  |
-| 839 | END_MorphicPool_Arrival_Brain_Player_BodyFall |  |
-| 840 | END_BrainBattle_DestructionOfBrain_PC_Feet |  |
-| 841 | END_GameFinale_TheHerosRevelry_MHuman2VOXB |  |
-| 842 | LOW_SharGrotto_ParentsFate_OM_Shadowheart_COM_BodyfallB |  |
-| 843 | END_BrainBattle_FinalDecision_NetherStoneMagicB |  |
-| 844 | LOW_CazadorsPalace_RitualRoom_PreCombat_OM_Astarion_AOM_COM_OOM_AstRunUp |  |
-| 845 | LOW_CountingHouse_Heist_PipeInMouth |  |
-| 846 | END_IllithidOptions_OrpheusFreed_SwordRelease |  |
+| 823 | LOW_CountingHouse_Heist_SnapFire | 193965008, 624979972 |
+| 824 | LOW_BhaalTemple_OM_OrinDarkUrge_AOM_DaggerMovementA | 871325189 |
+| 825 | END_HighHall_Arrival_NautiloidShip2 | 330292311 |
+| 826 | END_GameFinale_TheHerosRevelry_SFX_FightRiser | 287401136 |
+| 827 | LOW_CazadorsPalace_RitualRoom_PostCombat_OM_Astarion_AOM_COM_OOM_GroundVFXRecede | 248833233 |
+| 828 | LOW_CazadorsPalace_RitualRoom_PostCombat_OM_Astarion_AOM_COM_OOM_PrisonerSquibC | 793293982 |
+| 829 | END_MorphicPool_NetherbrainConfrontation_ShadowvoidVFX | 1065500433 |
+| 830 | END_GameFinale_TheHerosRevelry_PostFightrCitizenKneel | 14756187 |
+| 831 | LOW_BhaalTemple_PostBattleDarkUrge_PlayerDeadLevitateLoop | 959228576 |
+| 832 | END_BrainBattle_FinalDecision_MindFlayerFloat | 284789852 |
+| 833 | END_MorphicPool_NetherbrainConfrontation_NetherbrainTentacleSlither_A | 87872073 |
+| 834 | END_BrainBattle_FinalDecision_RedEnergyInterrupted | 609292415, 2198386 |
+| 835 | END_IllithidOptions_OrpheusFreed_OrpheusSpellBCast | 356563294 |
+| 836 | END_MorphicPool_NetherbrainConfrontation_NetherbrainHarpoonSnap_A | 402593013 |
+| 837 | END_MorphicPool_NetherbrainConfrontation_NetherbrainDXGrowl_D | 28521076 |
+| 838 | END_IllithidOptions_Assimilation_Netherstones | 133461973 |
+| 839 | END_MorphicPool_Arrival_Brain_Player_BodyFall | 1050798415 |
+| 840 | END_BrainBattle_DestructionOfBrain_PC_Feet | 711036464 |
+| 841 | END_GameFinale_TheHerosRevelry_MHuman2VOXB | 616005327 |
+| 842 | LOW_SharGrotto_ParentsFate_OM_Shadowheart_COM_BodyfallB | 552008788 |
+| 843 | END_BrainBattle_FinalDecision_NetherStoneMagicB | 874635023 |
+| 844 | LOW_CazadorsPalace_RitualRoom_PreCombat_OM_Astarion_AOM_COM_OOM_AstRunUp | 646852501 |
+| 845 | LOW_CountingHouse_Heist_PipeInMouth | 658410927 |
+| 846 | END_IllithidOptions_OrpheusFreed_SwordRelease | 713838270 |
 | 847 | END_GameFinale_SequeToElfsong_BGWallaLoop_Start | 57293526 |
-| 848 | LOW_CazadorsPalace_RitualRoom_PreCombat_OM_Astarion_AOM_COM_OOM_CazadorTeleFail |  |
-| 849 | END_MorphicPool_NetherbrainConfrontation_CitizenTransformStep |  |
-| 850 | END_MorphicPool_NetherbrainConfrontation_MindflayerHeadchompFX |  |
-| 851 | END_GameFinale_TheHerosRevelry_MindFlayerVOXD |  |
-| 852 | END_GameFinale_TheHerosRevelry_MindFlayerFOLB |  |
-| 853 | END_BrainBattle_Intro_DragonRoar_A |  |
-| 854 | END_BrainBattle_Intro_SquishGrab_H |  |
-| 855 | END_BrainBattle_Intro_GaleWhiteFlash_A |  |
-| 856 | END_BrainBattle_DestructionOfBrain_Netherbrain_Vox1 |  |
-| 857 | END_MorphicPool_NetherbrainConfrontation_NetherbrainCityEmergeEarth |  |
-| 858 | END_BrainBattle_FinalDecision_NetherStoneWhoosh_A_St |  |
-| 859 | LOW_CazadorsPalace_RitualRoom_PostCombat_OM_Astarion_ScreamD |  |
-| 860 | LOW_CazadorsPalace_RitualRoom_PostCombat_OM_Astarion_DagR |  |
-| 861 | END_BrainBattle_CombatOver_SplatC |  |
-| 862 | LOW_BhaalTemple_PostBattleDarkUrge_SkullLoop_End |  |
-| 863 | LOW_BhaalTemple_OM_OrinDarkUrge_AOM_OrinTransformPlayerB |  |
-| 864 | END_BrainBattle_Intro_SquishGrab_B |  |
-| 865 | END_MorphicPool_NetherbrainConfrontation_NautiloidByVox_B |  |
-| 866 | LOW_CazadorsPalace_RitualRoom_PostCombat_OM_Astarion_AOM_COM_OOM_CazadorBodyBend |  |
-| 867 | END_MorphicPool_NetherbrainConfrontation_MindflayerLevitateWhoosh |  |
-| 868 | LOW_CazadorsPalace_RitualRoom_PostCombat_OM_Astarion_AOM_COM_OOM_SacrificeSquibC |  |
-| 869 | END_MorphicPool_NetherbrainConfrontation_TristoneTwirlMerge_A |  |
-| 870 | END_BrainBattle_CombatOver_DragonFlapsD |  |
-| 871 | END_MorphicPool_NetherbrainConfrontation_NetherbrainDXGrowl_G |  |
-| 872 | LOW_BhaalTemple_PostBattleDarkUrge_PlayerBhaalDakrUrgeSpell |  |
-| 873 | END_MorphicPool_NetherbrainConfrontation_NetherbrainMultiCastImpact_D |  |
-| 874 | LOW_CazadorsPalace_RitualRoom_PostCombat_OM_Astarion_ScreamA |  |
-| 875 | END_BrainBattle_DestructionOfBrain_Netherbrain_Blast3 |  |
-| 876 | END_BrainBattle_CombatOver_MidFlight_001 |  |
-| 877 | LOW_CazadorsPalace_RitualRoom_PostCombat_OM_Astarion_AOM_COM_OOM_CazadorTrapped |  |
-| 878 | END_BrainBattle_FinalDecision_FlamingFistArmor |  |
-| 879 | END_GameFinale_TheHerosRevelry_Ft_MHuman1B |  |
-| 880 | END_BrainBattle_CombatOver_DragonVoxA |  |
-| 881 | LOW_CountingHouse_Heist_ThrowMimic_02 |  |
-| 882 | LOW_CazadorsPalace_RitualRoom_PostCombat_OM_Astarion_AOM_COM_OOM_StaffWhooshAcross |  |
-| 883 | END_MorphicPool_NetherbrainConfrontation_CitizenStasisVox_E |  |
-| 884 | END_MorphicPool_Arrival_Stalegtite_Quake_BreakOff_Whoosh |  |
-| 885 | END_GameFinale_TheHerosRevelry_FElfVOX |  |
-| 886 | END_BrainBattle_DestructionOfBrain_Netherbrain_Vox7 |  |
-| 887 | END_BrainBattle_Intro_NetherbrainVox_B |  |
-| 888 | Minsc_Recruitment_Boo_A |  |
-| 889 | END_BrainBattle_CombatOver_FlyingStab |  |
-| 890 | END_BrainBattle_CombatOver_PlyrKillLae_Stab |  |
-| 891 | END_BrainBattle_Intro_SquishGrab_M |  |
-| 892 | END_BrainBattle_FinalDecision_DragonVOX_B |  |
+| 848 | LOW_CazadorsPalace_RitualRoom_PreCombat_OM_Astarion_AOM_COM_OOM_CazadorTeleFail | 1013602946 |
+| 849 | END_MorphicPool_NetherbrainConfrontation_CitizenTransformStep | 350649502 |
+| 850 | END_MorphicPool_NetherbrainConfrontation_MindflayerHeadchompFX | 949416931 |
+| 851 | END_GameFinale_TheHerosRevelry_MindFlayerVOXD | 700846757 |
+| 852 | END_GameFinale_TheHerosRevelry_MindFlayerFOLB | 80400044 |
+| 853 | END_BrainBattle_Intro_DragonRoar_A | 547282622 |
+| 854 | END_BrainBattle_Intro_SquishGrab_H | 42797629 |
+| 855 | END_BrainBattle_Intro_GaleWhiteFlash_A | 225564872 |
+| 856 | END_BrainBattle_DestructionOfBrain_Netherbrain_Vox1 | 671572551 |
+| 857 | END_MorphicPool_NetherbrainConfrontation_NetherbrainCityEmergeEarth | 919058795 |
+| 858 | END_BrainBattle_FinalDecision_NetherStoneWhoosh_A_St | 879236023 |
+| 859 | LOW_CazadorsPalace_RitualRoom_PostCombat_OM_Astarion_ScreamD | 315778708 |
+| 860 | LOW_CazadorsPalace_RitualRoom_PostCombat_OM_Astarion_DagR | 420172321 |
+| 861 | END_BrainBattle_CombatOver_SplatC | 1018323798 |
+| 862 | LOW_BhaalTemple_PostBattleDarkUrge_SkullLoop_End | 1016167405 |
+| 863 | LOW_BhaalTemple_OM_OrinDarkUrge_AOM_OrinTransformPlayerB | 485069844 |
+| 864 | END_BrainBattle_Intro_SquishGrab_B | 728627665 |
+| 865 | END_MorphicPool_NetherbrainConfrontation_NautiloidByVox_B | 758416907 |
+| 866 | LOW_CazadorsPalace_RitualRoom_PostCombat_OM_Astarion_AOM_COM_OOM_CazadorBodyBend | 1071804937 |
+| 867 | END_MorphicPool_NetherbrainConfrontation_MindflayerLevitateWhoosh | 898018034 |
+| 868 | LOW_CazadorsPalace_RitualRoom_PostCombat_OM_Astarion_AOM_COM_OOM_SacrificeSquibC | 130532827 |
+| 869 | END_MorphicPool_NetherbrainConfrontation_TristoneTwirlMerge_A | 410887519 |
+| 870 | END_BrainBattle_CombatOver_DragonFlapsD | 844131558 |
+| 871 | END_MorphicPool_NetherbrainConfrontation_NetherbrainDXGrowl_G | 1323427 |
+| 872 | LOW_BhaalTemple_PostBattleDarkUrge_PlayerBhaalDakrUrgeSpell | 923279851 |
+| 873 | END_MorphicPool_NetherbrainConfrontation_NetherbrainMultiCastImpact_D | 443386048 |
+| 874 | LOW_CazadorsPalace_RitualRoom_PostCombat_OM_Astarion_ScreamA | 499163009 |
+| 875 | END_BrainBattle_DestructionOfBrain_Netherbrain_Blast3 | 972523862 |
+| 876 | END_BrainBattle_CombatOver_MidFlight_001 | 183002592 |
+| 877 | LOW_CazadorsPalace_RitualRoom_PostCombat_OM_Astarion_AOM_COM_OOM_CazadorTrapped | 226096935 |
+| 878 | END_BrainBattle_FinalDecision_FlamingFistArmor | 341411763 |
+| 879 | END_GameFinale_TheHerosRevelry_Ft_MHuman1B | 435517027 |
+| 880 | END_BrainBattle_CombatOver_DragonVoxA | 1056546675 |
+| 881 | LOW_CountingHouse_Heist_ThrowMimic_02 | 68148831 |
+| 882 | LOW_CazadorsPalace_RitualRoom_PostCombat_OM_Astarion_AOM_COM_OOM_StaffWhooshAcross | 669307743 |
+| 883 | END_MorphicPool_NetherbrainConfrontation_CitizenStasisVox_E | 835689748 |
+| 884 | END_MorphicPool_Arrival_Stalegtite_Quake_BreakOff_Whoosh | 271020609 |
+| 885 | END_GameFinale_TheHerosRevelry_FElfVOX | 860083429 |
+| 886 | END_BrainBattle_DestructionOfBrain_Netherbrain_Vox7 | 131839665 |
+| 887 | END_BrainBattle_Intro_NetherbrainVox_B | 295250900 |
+| 888 | Minsc_Recruitment_Boo_A | 748594860 |
+| 889 | END_BrainBattle_CombatOver_FlyingStab | 387596896 |
+| 890 | END_BrainBattle_CombatOver_PlyrKillLae_Stab | 381885727 |
+| 891 | END_BrainBattle_Intro_SquishGrab_M | 806098781 |
+| 892 | END_BrainBattle_FinalDecision_DragonVOX_B | 405516269 |
 | 893 | LOW_SharGrotto_ParentsFate_OM_Shadowheart_AOM_OOM_Ambience_Down |  |
-| 894 | END_BrainBattle_FinalDecision_FlamingFistDrop |  |
-| 895 | END_MorphicPool_NetherbrainConfrontation_TristoneWhoosh_F |  |
-| 896 | END_BrainBattle_Intro_SquishGrab_E |  |
-| 897 | END_BrainBattle_CombatOver_PlyrKillLae_Swing |  |
-| 898 | LOW_CazadorsPalace_RitualRoom_PostCombat_OM_Astarion_AOM_COM_OOM_CazadorStabbedJ |  |
-| 899 | LOW_BhaalTemple_OM_OrinDarkUrge_AOM_SpinDaggerB |  |
-| 900 | END_MorphicPool_NetherbrainConfrontation_CitizenTransformFoley_A |  |
-| 901 | END_BrainBattle_DestructionOfBrain_Dragon2 |  |
-| 902 | END_BrainBattle_Intro_DragonBy_A |  |
-| 903 | END_BrainBattle_CombatOver_DarkUrgeOrphVOXB |  |
-| 904 | LOW_CazadorsPalace_RitualRoom_PostCombat_OM_Astarion_AOM_COM_OOM_CazadorGrabbed |  |
-| 905 | LOW_CazadorsPalace_RitualRoom_PostCombat_OM_Astarion_AOM_COM_OOM_CamWhoosh |  |
-| 906 | LOW_CountingHouse_Heist_Unmute |  |
-| 907 | LOW_BhaalTemple_PostBattleDarkUrge_DarkUrgeSpellLoop_End |  |
-| 908 | LOW_SharGrotto_ParentsFate_OM_Shadowheart_AOM_OOM_SHMigraine |  |
-| 909 | END_HighHall_Arrival_PortalEnd |  |
-| 910 | END_BrainBattle_FinalDecision_MindFlayerMunchBrain |  |
-| 911 | END_MorphicPool_Arrival_Swim_Player_Water |  |
-| 912 | END_BrainBattle_DestructionOfBrain_Netherbrain_Blast1 |  |
-| 913 | END_MorphicPool_Arrival_Brain_Madness2D_Pre_Loop_Stop |  |
-| 914 | END_BrainBattle_Intro_NetherbrainCrackle_A |  |
-| 915 | Minsc_Recruitment_Boo_F |  |
-| 916 | END_BrainBattle_CombatOver_OrphDaggerSheath |  |
-| 917 | LOW_SharGrotto_ParentsFate_OM_Shadowheart_COM_Mirror |  |
-| 918 | END_BrainBattle_FinalDecision_PsionicBlastHitDragonVOX |  |
-| 919 | END_BrainBattle_FinalDecision_NetherStonesCloseShot |  |
-| 920 | END_IllithidOptions_OrpheusFreed_InfernalChainsStop |  |
-| 921 | END_BrainBattle_FinalDecision_PullOutClothFOL |  |
-| 922 | IRN_IronThrone_Arrival_Explosion_A |  |
-| 923 | END_GameFinale_TheHerosRevelry_MindFlayerFOLA |  |
-| 924 | END_MorphicPool_NetherbrainConfrontation_PlayerVFXRegaliaCast_B |  |
-| 925 | LOW_CazadorsPalace_RitualRoom_PostCombat_OM_Astarion_AOM_COM_OOM_StaffPickup |  |
-| 926 | END_GameFinale_TheHerosRevelry_FThieflingMomVOX |  |
-| 927 | LOW_BhaalTemple_PostBattleDarkUrge_PlayerRefuseDying_B |  |
+| 894 | END_BrainBattle_FinalDecision_FlamingFistDrop | 98429290 |
+| 895 | END_MorphicPool_NetherbrainConfrontation_TristoneWhoosh_F | 342325018 |
+| 896 | END_BrainBattle_Intro_SquishGrab_E | 865562115 |
+| 897 | END_BrainBattle_CombatOver_PlyrKillLae_Swing | 441630520 |
+| 898 | LOW_CazadorsPalace_RitualRoom_PostCombat_OM_Astarion_AOM_COM_OOM_CazadorStabbedJ | 864103914 |
+| 899 | LOW_BhaalTemple_OM_OrinDarkUrge_AOM_SpinDaggerB | 885869168 |
+| 900 | END_MorphicPool_NetherbrainConfrontation_CitizenTransformFoley_A | 1022608930 |
+| 901 | END_BrainBattle_DestructionOfBrain_Dragon2 | 76628569 |
+| 902 | END_BrainBattle_Intro_DragonBy_A | 1000582342 |
+| 903 | END_BrainBattle_CombatOver_DarkUrgeOrphVOXB | 9009508 |
+| 904 | LOW_CazadorsPalace_RitualRoom_PostCombat_OM_Astarion_AOM_COM_OOM_CazadorGrabbed | 1042896557 |
+| 905 | LOW_CazadorsPalace_RitualRoom_PostCombat_OM_Astarion_AOM_COM_OOM_CamWhoosh | 951224820 |
+| 906 | LOW_CountingHouse_Heist_Unmute | 193965008 |
+| 907 | LOW_BhaalTemple_PostBattleDarkUrge_DarkUrgeSpellLoop_End | 976881082 |
+| 908 | LOW_SharGrotto_ParentsFate_OM_Shadowheart_AOM_OOM_SHMigraine | 957871647 |
+| 909 | END_HighHall_Arrival_PortalEnd | 514277381 |
+| 910 | END_BrainBattle_FinalDecision_MindFlayerMunchBrain | 50525902 |
+| 911 | END_MorphicPool_Arrival_Swim_Player_Water | 414486746 |
+| 912 | END_BrainBattle_DestructionOfBrain_Netherbrain_Blast1 | 286699665 |
+| 913 | END_MorphicPool_Arrival_Brain_Madness2D_Pre_Loop_Stop | 530051267 |
+| 914 | END_BrainBattle_Intro_NetherbrainCrackle_A | 600450989 |
+| 915 | Minsc_Recruitment_Boo_F | 334437837 |
+| 916 | END_BrainBattle_CombatOver_OrphDaggerSheath | 167163212 |
+| 917 | LOW_SharGrotto_ParentsFate_OM_Shadowheart_COM_Mirror | 1030267806 |
+| 918 | END_BrainBattle_FinalDecision_PsionicBlastHitDragonVOX | 925023465 |
+| 919 | END_BrainBattle_FinalDecision_NetherStonesCloseShot | 996319807 |
+| 920 | END_IllithidOptions_OrpheusFreed_InfernalChainsStop | 146185117, 34487248 |
+| 921 | END_BrainBattle_FinalDecision_PullOutClothFOL | 113005234 |
+| 922 | IRN_IronThrone_Arrival_Explosion_A | 113299740 |
+| 923 | END_GameFinale_TheHerosRevelry_MindFlayerFOLA | 17754815 |
+| 924 | END_MorphicPool_NetherbrainConfrontation_PlayerVFXRegaliaCast_B | 456957360 |
+| 925 | LOW_CazadorsPalace_RitualRoom_PostCombat_OM_Astarion_AOM_COM_OOM_StaffPickup | 540723195 |
+| 926 | END_GameFinale_TheHerosRevelry_FThieflingMomVOX | 113034106 |
+| 927 | LOW_BhaalTemple_PostBattleDarkUrge_PlayerRefuseDying_B | 12843438 |
 | 928 | IRN_IronThrone_Arrival_AtmosesUnMute |  |
-| 929 | END_HighHall_Arrival_DragonVox5 |  |
-| 930 | END_BrainBattle_FinalDecision_RedEnergyLoop_Stop |  |
-| 931 | END_IllithidOptions_OrpheusFreed_MindflayerVocalsA |  |
-| 932 | END_BrainBattle_Intro_NetherbrainCrackle_C |  |
-| 933 | END_GameFinale_TheHerosRevelry_CheerWallaA |  |
-| 934 | Minsc_Recruitment_Boo_AB |  |
-| 935 | LOW_BhaalTemple_OM_OrinDarkUrge_AOM_PlayerPulloutWeapon |  |
-| 936 | END_MorphicPool_NetherbrainConfrontation_PlayerPortalWhoosh |  |
-| 937 | END_IllithidOptions_OrpheusFreed_MindPulseLoopStop |  |
-| 938 | END_GameFinale_TheHerosRevelry_MindFlayerVOXG |  |
-| 939 | END_MorphicPool_NetherbrainConfrontation_PlayerTristoneCastWhoosh |  |
-| 940 | END_BrainBattle_DestructionOfBrain_Netherbrain_Gurgle |  |
-| 941 | END_HighHall_Arrival_Dust1 |  |
-| 942 | END_GameFinale_TheHerosRevelry_FHuman1VOXD |  |
-| 943 | END_GameFinale_TheHerosRevelry_FHuman1VOXC |  |
-| 944 | END_BrainBattle_FinalDecision_NetherBrainPower |  |
-| 945 | END_MorphicPool_NetherbrainConfrontation_CitizenRunByFoley_D |  |
-| 946 | END_GameFinale_TheHerosRevelry_FHuman1VOXA |  |
-| 947 | END_MorphicPool_NetherbrainConfrontation_CitizenRunByVox_A |  |
-| 948 | END_MorphicPool_NetherbrainConfrontation_NetherbrainAngryLiftRocks |  |
-| 949 | END_BrainBattle_FinalDecision_PsioNicBlastHitDragonFlap |  |
-| 950 | LOW_CountingHouse_Heist_MinscBreakout_A |  |
-| 951 | LOW_BhaalTemple_PostBattleDarkUrge_BhaalSpellCircleMaintain |  |
-| 952 | END_MorphicPool_Arrival_Boat_OarSplash |  |
-| 953 | END_BrainBattle_CombatOver_SecondDragonLand |  |
-| 954 | END_BrainBattle_FinalDecision_NetherStoneMagicA |  |
-| 955 | END_BrainBattle_Intro_SquishGrab_C |  |
-| 956 | END_BrainBattle_FinalDecision_DragonMidDive |  |
-| 957 | END_GameFinale_TheHerosRevelry_MThieflingVOX |  |
-| 958 | END_GameFinale_TheHerosRevelry_SFX_ThieflingChildVOXB |  |
-| 959 | END_GameFinale_TheHerosRevelry_Ft_FHumanC |  |
-| 960 | END_BrainBattle_DestructionOfBrain_PC_OnFloor |  |
-| 961 | END_BrainBattle_CombatOver_OrphDaggerSweetener |  |
-| 962 | LOW_SharGrotto_ParentsFate_OM_Shadowheart_AOM_OOM_SHTorture_B |  |
-| 963 | END_BrainBattle_FinalDecision_NautiloidTeleport_A |  |
-| 964 | WYR_SharessCaress_NymphRoom_ThreeWay_NymphFlamingFist_JaraTransform_Vox2_Panting |  |
-| 965 | END_MorphicPool_NetherbrainConfrontation_CitizenTransformFX_B |  |
-| 966 | END_BrainBattle_FinalDecision_NautiloidTeleport_B |  |
-| 967 | IRN_IronThrone_Arrival_Footstep_AfterImpact |  |
-| 968 | LOW_SharGrotto_ParentsFate_OM_Shadowheart_COM_MoonMoteLoopStop |  |
-| 969 | LOW_CazadorsPalace_RitualRoom_PostCombat_OM_Astarion_AOM_COM_OOM_CazadorStabbedK |  |
-| 970 | END_MorphicPool_NetherbrainConfrontation_NetherbrainVoxRoarCity |  |
-| 971 | END_MorphicPool_NetherbrainConfrontation_CitizenTransformFXVox_D |  |
-| 972 | LOW_CountingHouse_Heist_LightPipe |  |
-| 973 | END_MorphicPool_NetherbrainConfrontation_CitizenRunByFoley_C |  |
-| 974 | LOW_CazadorsPalace_RitualRoom_PostCombat_OM_Astarion_AOM_COM_OOM_RitualVFX_LoopRND_Stop |  |
-| 975 | END_IllithidOptions_OrpheusFreed_Netherstones |  |
-| 976 | Minsc_Recruitment_Foley_B |  |
-| 977 | END_IllithidOptions_Assimilation_ShieldShatter |  |
-| 978 | LOW_CazadorsPalace_RitualRoom_PostCombat_OM_Astarion_AOM_COM_OOM_SacrificeLandA |  |
-| 979 | END_GameFinale_TheHerosRevelry_SFX_ThieflingChildVOXA |  |
-| 980 | LOW_CazadorsPalace_RitualRoom_PostCombat_OM_Astarion_AOM_COM_OOM_JumpDown |  |
-| 981 | END_BrainBattle_CombatOver_DarkUrgeOrphVOXC |  |
-| 982 | END_MorphicPool_NetherbrainConfrontation_CitizenRunByFoley_B |  |
-| 983 | END_BrainBattle_Intro_PodOpen_A |  |
-| 984 | END_IllithidOptions_OrpheusFreed_InfernalChainsLeft_Loop |  |
-| 985 | END_HighHall_Arrival_PortalFlicker |  |
-| 986 | END_BrainBattle_FinalDecision_KnifePullFirst |  |
-| 987 | END_MorphicPool_NetherbrainConfrontation_PillarZoomOut |  |
-| 988 | LOW_BhaalTemple_OM_OrinDarkUrge_AOM_SkullLoopStop |  |
-| 989 | IRN_IronThrone_Destruction_WaterDripping_A |  |
-| 990 | END_IllithidOptions_OrpheusFreed_MindPulseLoop |  |
-| 991 | END_GameFinale_TheHerosRevelry_PitchForkWhoosh |  |
-| 992 | LOW_BhaalTemple_OM_OrinDarkUrge_AOM_RemoveDaggerEyeB |  |
-| 993 | END_BrainBattle_CombatOver_DragonVoxH |  |
-| 994 | LOW_BhaalTemple_PostBattleDarkUrge_LevitateLoop |  |
-| 995 | END_GameFinale_TheHerosRevelry_MHuman3VOX |  |
-| 996 | END_BrainBattle_CombatOver_OrphSuiMagic |  |
-| 997 | END_HighHall_Arrival_DragonVox1 |  |
-| 998 | END_GameFinale_TheHerosRevelry_MindFlayerPierceB |  |
+| 929 | END_HighHall_Arrival_DragonVox5 | 58516318 |
+| 930 | END_BrainBattle_FinalDecision_RedEnergyLoop_Stop | 2198386 |
+| 931 | END_IllithidOptions_OrpheusFreed_MindflayerVocalsA | 880480492 |
+| 932 | END_BrainBattle_Intro_NetherbrainCrackle_C | 698322495 |
+| 933 | END_GameFinale_TheHerosRevelry_CheerWallaA | 421805974 |
+| 934 | Minsc_Recruitment_Boo_AB | 18165042 |
+| 935 | LOW_BhaalTemple_OM_OrinDarkUrge_AOM_PlayerPulloutWeapon | 427173493 |
+| 936 | END_MorphicPool_NetherbrainConfrontation_PlayerPortalWhoosh | 118085356 |
+| 937 | END_IllithidOptions_OrpheusFreed_MindPulseLoopStop | 749594466 |
+| 938 | END_GameFinale_TheHerosRevelry_MindFlayerVOXG | 662079372 |
+| 939 | END_MorphicPool_NetherbrainConfrontation_PlayerTristoneCastWhoosh | 322882229 |
+| 940 | END_BrainBattle_DestructionOfBrain_Netherbrain_Gurgle | 106689436 |
+| 941 | END_HighHall_Arrival_Dust1 | 851286511 |
+| 942 | END_GameFinale_TheHerosRevelry_FHuman1VOXD | 626189256 |
+| 943 | END_GameFinale_TheHerosRevelry_FHuman1VOXC | 493882815 |
+| 944 | END_BrainBattle_FinalDecision_NetherBrainPower | 972663488 |
+| 945 | END_MorphicPool_NetherbrainConfrontation_CitizenRunByFoley_D | 715686072 |
+| 946 | END_GameFinale_TheHerosRevelry_FHuman1VOXA | 498295221 |
+| 947 | END_MorphicPool_NetherbrainConfrontation_CitizenRunByVox_A | 792613817 |
+| 948 | END_MorphicPool_NetherbrainConfrontation_NetherbrainAngryLiftRocks | 845654147 |
+| 949 | END_BrainBattle_FinalDecision_PsioNicBlastHitDragonFlap | 289229136 |
+| 950 | LOW_CountingHouse_Heist_MinscBreakout_A | 420196 |
+| 951 | LOW_BhaalTemple_PostBattleDarkUrge_BhaalSpellCircleMaintain | 544703979 |
+| 952 | END_MorphicPool_Arrival_Boat_OarSplash | 327978361 |
+| 953 | END_BrainBattle_CombatOver_SecondDragonLand | 530235108 |
+| 954 | END_BrainBattle_FinalDecision_NetherStoneMagicA | 9627710 |
+| 955 | END_BrainBattle_Intro_SquishGrab_C | 453983083 |
+| 956 | END_BrainBattle_FinalDecision_DragonMidDive | 539270559 |
+| 957 | END_GameFinale_TheHerosRevelry_MThieflingVOX | 777491876 |
+| 958 | END_GameFinale_TheHerosRevelry_SFX_ThieflingChildVOXB | 38760165 |
+| 959 | END_GameFinale_TheHerosRevelry_Ft_FHumanC | 575724267 |
+| 960 | END_BrainBattle_DestructionOfBrain_PC_OnFloor | 640526581 |
+| 961 | END_BrainBattle_CombatOver_OrphDaggerSweetener | 988614904 |
+| 962 | LOW_SharGrotto_ParentsFate_OM_Shadowheart_AOM_OOM_SHTorture_B | 373879678 |
+| 963 | END_BrainBattle_FinalDecision_NautiloidTeleport_A | 640214590 |
+| 964 | WYR_SharessCaress_NymphRoom_ThreeWay_NymphFlamingFist_JaraTransform_Vox2_Panting | 457737332 |
+| 965 | END_MorphicPool_NetherbrainConfrontation_CitizenTransformFX_B | 503766628 |
+| 966 | END_BrainBattle_FinalDecision_NautiloidTeleport_B | 122519772 |
+| 967 | IRN_IronThrone_Arrival_Footstep_AfterImpact | 912857820 |
+| 968 | LOW_SharGrotto_ParentsFate_OM_Shadowheart_COM_MoonMoteLoopStop | 996570176 |
+| 969 | LOW_CazadorsPalace_RitualRoom_PostCombat_OM_Astarion_AOM_COM_OOM_CazadorStabbedK | 251836836 |
+| 970 | END_MorphicPool_NetherbrainConfrontation_NetherbrainVoxRoarCity | 180147981 |
+| 971 | END_MorphicPool_NetherbrainConfrontation_CitizenTransformFXVox_D | 1024057445 |
+| 972 | LOW_CountingHouse_Heist_LightPipe | 521236484, 193965008 |
+| 973 | END_MorphicPool_NetherbrainConfrontation_CitizenRunByFoley_C | 197041138 |
+| 974 | LOW_CazadorsPalace_RitualRoom_PostCombat_OM_Astarion_AOM_COM_OOM_RitualVFX_LoopRND_Stop | 370949988 |
+| 975 | END_IllithidOptions_OrpheusFreed_Netherstones | 293155177 |
+| 976 | Minsc_Recruitment_Foley_B | 902072880 |
+| 977 | END_IllithidOptions_Assimilation_ShieldShatter | 1013367360 |
+| 978 | LOW_CazadorsPalace_RitualRoom_PostCombat_OM_Astarion_AOM_COM_OOM_SacrificeLandA | 580787297 |
+| 979 | END_GameFinale_TheHerosRevelry_SFX_ThieflingChildVOXA | 407837582 |
+| 980 | LOW_CazadorsPalace_RitualRoom_PostCombat_OM_Astarion_AOM_COM_OOM_JumpDown | 462704667 |
+| 981 | END_BrainBattle_CombatOver_DarkUrgeOrphVOXC | 219863982 |
+| 982 | END_MorphicPool_NetherbrainConfrontation_CitizenRunByFoley_B | 920174421 |
+| 983 | END_BrainBattle_Intro_PodOpen_A | 356969431 |
+| 984 | END_IllithidOptions_OrpheusFreed_InfernalChainsLeft_Loop | 146185117 |
+| 985 | END_HighHall_Arrival_PortalFlicker | 619681057 |
+| 986 | END_BrainBattle_FinalDecision_KnifePullFirst | 649103349 |
+| 987 | END_MorphicPool_NetherbrainConfrontation_PillarZoomOut | 1047152402 |
+| 988 | LOW_BhaalTemple_OM_OrinDarkUrge_AOM_SkullLoopStop | 427021435 |
+| 989 | IRN_IronThrone_Destruction_WaterDripping_A | 1054644588 |
+| 990 | END_IllithidOptions_OrpheusFreed_MindPulseLoop | 749594466 |
+| 991 | END_GameFinale_TheHerosRevelry_PitchForkWhoosh | 1047722075 |
+| 992 | LOW_BhaalTemple_OM_OrinDarkUrge_AOM_RemoveDaggerEyeB | 38485119 |
+| 993 | END_BrainBattle_CombatOver_DragonVoxH | 543709929 |
+| 994 | LOW_BhaalTemple_PostBattleDarkUrge_LevitateLoop | 960270836 |
+| 995 | END_GameFinale_TheHerosRevelry_MHuman3VOX | 1064058006 |
+| 996 | END_BrainBattle_CombatOver_OrphSuiMagic | 591434428 |
+| 997 | END_HighHall_Arrival_DragonVox1 | 140169305 |
+| 998 | END_GameFinale_TheHerosRevelry_MindFlayerPierceB | 581660524 |
 | 999 | LOW_SharGrotto_ParentsFate_OM_Shadowheart_AOM_OOM_Ambience_UP |  |
-| 1000 | IRN_IronThrone_Arrival_Sub_Rattle |  |
-| 1001 | END_GameFinale_TheHerosRevelry_MindFlayerVOXA |  |
-| 1002 | LOW_SharGrotto_ParentsFate_OM_Shadowheart_COM_ShackleLoop |  |
-| 1003 | END_MorphicPool_NetherbrainConfrontation_HarpoonTetherWhoosh_B |  |
-| 1004 | END_BrainBattle_Intro_NetherbrainClimbGrowl |  |
-| 1005 | LOW_CazadorsPalace_RitualRoom_PostCombat_OM_Astarion_AOM_COM_OOM_PrisonerSquibB |  |
-| 1006 | LOW_BhaalTemple_OM_OrinDarkUrge_AOM_TransformationRiser |  |
-| 1007 | IRN_IronThrone_Destruction_Explosion_C |  |
-| 1008 | WYR_SharessCaress_NymphRoom_ThreeWay_NymphFlamingFist_FlayerAmbHeavy_Loop |  |
-| 1009 | END_HighHall_Arrival_NautiloidShip1 |  |
-| 1010 | LOW_BhaalTemple_PostBattleDarkUrge_BhaalHand |  |
-| 1011 | END_BrainBattle_FinalDecision_MindFlayerFloat_C_Stereo |  |
-| 1012 | END_MorphicPool_NetherbrainConfrontation_CitizenTransformFX_C |  |
-| 1013 | IRN_IronThrone_Destruction_WaterSprayStop |  |
-| 1014 | Minsc_Recruitment_Boo_G |  |
-| 1015 | LOW_SharGrotto_ParentsFate_OM_Shadowheart_AOM_OOM_ParentWispA_02 |  |
-| 1016 | END_BrainBattle_DestructionOfBrain_Netherbrain_Flesh_Layer3 |  |
-| 1017 | LOW_CountingHouse_Heist_PipeOutOfMouth |  |
-| 1018 | Minsc_Recruitment_Foley_E |  |
-| 1019 | END_BrainBattle_FinalDecision_NautiloidTeleport_D |  |
-| 1020 | LOW_CazadorsPalace_RitualRoom_PostCombat_OM_Astarion_AOM_COM_OOM_CazadorStabbedA |  |
-| 1021 | END_MorphicPool_Arrival_Crash_Player_Splash_Water_B |  |
-| 1022 | END_MorphicPool_NetherbrainConfrontation_CitizenTransformContort |  |
-| 1023 | END_BrainBattle_FinalDecision_NetherStoneRattle |  |
-| 1024 | END_HighHall_Arrival_GunsFire2 |  |
-| 1025 | LOW_CazadorsPalace_RitualRoom_PostCombat_OM_Astarion_AOM_COM_OOM_CazadorStabbedH |  |
-| 1026 | END_BrainBattle_Intro_DragonDust |  |
-| 1027 | LOW_BhaalTemple_PostBattleDarkUrge_DarkUrgeSpellLoop |  |
-| 1028 | Minsc_Recruitment_Boo_AD |  |
-| 1029 | END_BrainBattle_CombatOver_LaeKillOrph2_Disarm |  |
-| 1030 | END_BrainBattle_FinalDecision_NetherStonesEnergyLoop_Stop |  |
-| 1031 | END_BrainBattle_FinalDecision_NautiloidPassByWhoosh |  |
-| 1032 | END_BrainBattle_Intro_DragonBy_B_01 |  |
-| 1033 | END_BrainBattle_Intro_NetherbrainVox_AA |  |
-| 1034 | LOW_CazadorsPalace_RitualRoom_PostCombat_OM_Astarion_AOM_COM_OOM_CazadorBackReveal |  |
-| 1035 | END_GameFinale_SequeToElfsong_ChildLaugh |  |
-| 1036 | LOW_CazadorsPalace_RitualRoom_PreCombat_OM_Astarion_AOM_COM_OOM_AstStunnedSweetC |  |
-| 1037 | END_IllithidOptions_Assimilation_HoverTurnA |  |
-| 1038 | END_HighHall_Arrival_Dust3 |  |
-| 1039 | LOW_CazadorsPalace_RitualRoom_PreCombat_OM_Astarion_AOM_COM_OOM_StaffPower |  |
-| 1040 | END_MorphicPool_NetherbrainConfrontation_BystanderReactVox |  |
-| 1041 | END_BrainBattle_DestructionOfBrain_Illithid_Red_Energy_New |  |
-| 1042 | LOW_CazadorsPalace_RitualRoom_PostCombat_OM_Astarion_AOM_COM_OOM_RaiseArm |  |
-| 1043 | END_IllithidOptions_Assimilation_HoverEndB |  |
-| 1044 | END_IllithidOptions_Assimilation_Transformation |  |
-| 1045 | END_GameFinale_TheHerosRevelry_WoundedMindFlayerVOXB |  |
-| 1046 | END_MorphicPool_NetherbrainConfrontation_CitizenRunByVox_E |  |
+| 1000 | IRN_IronThrone_Arrival_Sub_Rattle | 1067502866 |
+| 1001 | END_GameFinale_TheHerosRevelry_MindFlayerVOXA | 883063209 |
+| 1002 | LOW_SharGrotto_ParentsFate_OM_Shadowheart_COM_ShackleLoop | 25614963 |
+| 1003 | END_MorphicPool_NetherbrainConfrontation_HarpoonTetherWhoosh_B | 1021451325 |
+| 1004 | END_BrainBattle_Intro_NetherbrainClimbGrowl | 818757345 |
+| 1005 | LOW_CazadorsPalace_RitualRoom_PostCombat_OM_Astarion_AOM_COM_OOM_PrisonerSquibB | 324300705 |
+| 1006 | LOW_BhaalTemple_OM_OrinDarkUrge_AOM_TransformationRiser | 199274578 |
+| 1007 | IRN_IronThrone_Destruction_Explosion_C | 509646381 |
+| 1008 | WYR_SharessCaress_NymphRoom_ThreeWay_NymphFlamingFist_FlayerAmbHeavy_Loop | 565328613 |
+| 1009 | END_HighHall_Arrival_NautiloidShip1 | 988389078 |
+| 1010 | LOW_BhaalTemple_PostBattleDarkUrge_BhaalHand | 220693420 |
+| 1011 | END_BrainBattle_FinalDecision_MindFlayerFloat_C_Stereo | 416052212 |
+| 1012 | END_MorphicPool_NetherbrainConfrontation_CitizenTransformFX_C | 1018607447 |
+| 1013 | IRN_IronThrone_Destruction_WaterSprayStop | 1032638334 |
+| 1014 | Minsc_Recruitment_Boo_G | 483523902 |
+| 1015 | LOW_SharGrotto_ParentsFate_OM_Shadowheart_AOM_OOM_ParentWispA_02 | 620489561 |
+| 1016 | END_BrainBattle_DestructionOfBrain_Netherbrain_Flesh_Layer3 | 10920558 |
+| 1017 | LOW_CountingHouse_Heist_PipeOutOfMouth | 178466346 |
+| 1018 | Minsc_Recruitment_Foley_E | 744326488 |
+| 1019 | END_BrainBattle_FinalDecision_NautiloidTeleport_D | 455483883 |
+| 1020 | LOW_CazadorsPalace_RitualRoom_PostCombat_OM_Astarion_AOM_COM_OOM_CazadorStabbedA | 496618349 |
+| 1021 | END_MorphicPool_Arrival_Crash_Player_Splash_Water_B | 767344110 |
+| 1022 | END_MorphicPool_NetherbrainConfrontation_CitizenTransformContort | 403074389 |
+| 1023 | END_BrainBattle_FinalDecision_NetherStoneRattle | 14164197 |
+| 1024 | END_HighHall_Arrival_GunsFire2 | 490360114 |
+| 1025 | LOW_CazadorsPalace_RitualRoom_PostCombat_OM_Astarion_AOM_COM_OOM_CazadorStabbedH | 604090676 |
+| 1026 | END_BrainBattle_Intro_DragonDust | 716657461 |
+| 1027 | LOW_BhaalTemple_PostBattleDarkUrge_DarkUrgeSpellLoop | 976881082 |
+| 1028 | Minsc_Recruitment_Boo_AD | 243387341 |
+| 1029 | END_BrainBattle_CombatOver_LaeKillOrph2_Disarm | 461549637 |
+| 1030 | END_BrainBattle_FinalDecision_NetherStonesEnergyLoop_Stop | 508586070 |
+| 1031 | END_BrainBattle_FinalDecision_NautiloidPassByWhoosh | 626377282 |
+| 1032 | END_BrainBattle_Intro_DragonBy_B_01 | 244450019 |
+| 1033 | END_BrainBattle_Intro_NetherbrainVox_AA | 686746819 |
+| 1034 | LOW_CazadorsPalace_RitualRoom_PostCombat_OM_Astarion_AOM_COM_OOM_CazadorBackReveal | 589154753 |
+| 1035 | END_GameFinale_SequeToElfsong_ChildLaugh | 580317065 |
+| 1036 | LOW_CazadorsPalace_RitualRoom_PreCombat_OM_Astarion_AOM_COM_OOM_AstStunnedSweetC | 936929437 |
+| 1037 | END_IllithidOptions_Assimilation_HoverTurnA | 827298415 |
+| 1038 | END_HighHall_Arrival_Dust3 | 1055258333 |
+| 1039 | LOW_CazadorsPalace_RitualRoom_PreCombat_OM_Astarion_AOM_COM_OOM_StaffPower | 54637922 |
+| 1040 | END_MorphicPool_NetherbrainConfrontation_BystanderReactVox | 808122181 |
+| 1041 | END_BrainBattle_DestructionOfBrain_Illithid_Red_Energy_New | 680880192 |
+| 1042 | LOW_CazadorsPalace_RitualRoom_PostCombat_OM_Astarion_AOM_COM_OOM_RaiseArm | 801136170 |
+| 1043 | END_IllithidOptions_Assimilation_HoverEndB | 64952113 |
+| 1044 | END_IllithidOptions_Assimilation_Transformation | 155466924 |
+| 1045 | END_GameFinale_TheHerosRevelry_WoundedMindFlayerVOXB | 272795516 |
+| 1046 | END_MorphicPool_NetherbrainConfrontation_CitizenRunByVox_E | 868273186 |
