@@ -1,587 +1,588 @@
+# 2011/2011 indexed
 | Index | Name |  WEM ID |
 | :---: | --- | --- |
 | 1 | CrSpell_Prepare_Orthon_Invisibility_Field | 112941008, 962654083 |
 | 2 | CrSpell_Cast_Dilophosaurus_Bite | 614397412 |
 | 3 | CrSpell_Cast_ElementalEarth_SeismicStrike | 926522992 |
-| 4 | CrSpell_Cast_GortashIncineration | 31558579, 880796114, 961770463, 268157729 |
-| 5 | CrSpell_Cast_ExpertStitching | 261845038, 629000377, 1035529364, 54850351 |
+| 4 | CrSpell_Cast_GortashIncineration | 961770463, 268157729, 31558579, 880796114 |
+| 5 | CrSpell_Cast_ExpertStitching | 54850351, 629000377, 1035529364, 261845038 |
 | 6 | CrSpell_Loop_ElementalWater_Slam | 88362838 |
 | 7 | CrSpell_Position_DaddyLecture | 1051680590 |
-| 8 | CrSpell_Impact_Slayer | 163993500, 950354874, 253675306, 867629186 |
+| 8 | CrSpell_Impact_Slayer | 253675306, 163993500, 867629186, 950354874 |
 | 9 | CrSpell_Cast_SkeletalDragon_Slam | 1056775398 |
-| 10 | CrSpell_Cast_Myrmidon_Fire_HellishRebuke | 952134298, 317171179, 589010375, 47820334 |
+| 10 | CrSpell_Cast_Myrmidon_Fire_HellishRebuke | 952134298, 47820334, 317171179, 589010375 |
 | 11 | CrSpell_Cast_ElementalFire_Multiattack | 984105439 |
-| 12 | Crspell_Impact_Ooze_AlternateFormMinotaur | 942169463, 1047810583, 653878272, 605383808 |
+| 12 | Crspell_Impact_Ooze_AlternateFormMinotaur | 653878272, 942169463, 605383808, 1047810583 |
 | 13 | CrSpell_Impact_Myrmidon_Earth_MudSlap | 1067477935, 748968487, 825068978, 1055199018 |
-| 14 | CrSpell_Impact_Raphael_Transform | 687243140, 996804926, 372485850, 619745579, 935095319, 85220289, 193777877, 991289566 |
-| 15 | CrSpell_Impact_CommandtheTroops | 252242607, 823907723, 231152523, 123183056 |
-| 16 | CrSpell_Impact_Dryad_Entangle | 541483535, 712766084, 299436131, 744314154 |
-| 17 | CrSpell_Cast_StoneThrow_Whoosh | 686623969, 207452688, 735766128, 480968645 |
+| 14 | CrSpell_Impact_Raphael_Transform | 85220289, 687243140, 619745579, 372485850, 991289566, 996804926, 935095319, 193777877 |
+| 15 | CrSpell_Impact_CommandtheTroops | 123183056, 823907723, 231152523, 252242607 |
+| 16 | CrSpell_Impact_Dryad_Entangle | 541483535, 299436131, 744314154, 712766084 |
+| 17 | CrSpell_Cast_StoneThrow_Whoosh | 686623969, 207452688, 480968645, 735766128 |
 | 18 | CrSpell_Cast_CruelWhip | 567150356 |
-| 19 | CrSpell_Impact_GiantEagle_Talons | 144458039, 338091114, 442946458, 943185660 |
+| 19 | CrSpell_Impact_GiantEagle_Talons | 144458039, 943185660, 442946458, 338091114 |
 | 20 | CrSpell_Cast_SkeletalDragon_MultiAttack | 255567394 |
 | 21 | CrSpell_Cast_Alioramus_Bite | 467916094 |
 | 22 | CrSpell_Cast_ElementalFire_SmolderingTouch | 1028602859 |
 | 23 | CrSpell_Cast_UmbralFury | 127139540 |
 | 24 | CrSpell_Cast_SkeletalDragon_LightningBreath | 779071229 |
-| 25 | CrSpell_Impact_Surgeon_TerrorTrepan | 49218314, 412767591, 590485940, 953378426 |
+| 25 | CrSpell_Impact_Surgeon_TerrorTrepan | 590485940, 953378426, 412767591, 49218314 |
 | 26 | CrSpell_Loop_Myrmidon_Water | 983545207 |
-| 27 | CrSpell_Impact_Myrmidon_Fire_ElementalWarp | 676683019, 781977760, 426519332, 1012516032 |
+| 27 | CrSpell_Impact_Myrmidon_Fire_ElementalWarp | 1012516032, 676683019, 781977760, 426519332 |
 | 28 | CrSpell_Prepare_Orthon_Gen | 628752489, 130628368 |
-| 29 | CrSpell_Position_DeathBloom | 174897176, 68301274, 990789110, 21791302 |
-| 30 | CrSpell_Impact_Dilophosaurus_Bite | 833739894, 453519857, 198588039, 922232200 |
+| 29 | CrSpell_Position_DeathBloom | 990789110, 68301274, 21791302, 174897176 |
+| 30 | CrSpell_Impact_Dilophosaurus_Bite | 453519857, 198588039, 922232200, 833739894 |
 | 31 | CrSpell_Cast_Cazador_RitualCapture | 228771683 |
-| 32 | CrSpell_Impact_EndSummon | 1001399336, 1045618980, 800816739, 214996082 |
+| 32 | CrSpell_Impact_EndSummon | 800816739, 1045618980, 214996082, 1001399336 |
 | 33 | CrSpell_Loop_Deva_Revivify | 555994288 |
-| 34 | CrSpell_Impact_Bite_Wolf_Dire_Wildshape | 397747476, 632608235, 945538569, 538810924 |
-| 35 | CrSpell_Cast_Needles |  |
+| 34 | CrSpell_Impact_Bite_Wolf_Dire_Wildshape | 538810924, 632608235, 397747476, 945538569 |
+| 35 | CrSpell_Cast_Needles | 253772776 |
 | 36 | CrSpell_Loop_RipAndShred | 873143056 |
-| 37 | CrSpell_Prepare_Myrmidon_Earth_Metal | 434897340, 613822899 |
+| 37 | CrSpell_Prepare_Myrmidon_Earth_Metal | 613822899, 434897340 |
 | 38 | CrSpell_Cast_Slayer | 219241977 |
-| 39 | CrSpell_Projectile_ElementalAir_AirBlast | 779861126, 831782026, 1036131774, 797002508 |
+| 39 | CrSpell_Projectile_ElementalAir_AirBlast | 1036131774, 797002508, 831782026, 779861126 |
 | 40 | CrSpell_Cast_Cazadors_Ascension | 457675500 |
-| 41 | CrSpell_Prepare_Control_DominatePerson_L1to3 |  |
-| 42 | CrSpell_Impact_Meenlock_ShadowTeleport | 605933512, 857365494, 589580417, 556471178 |
-| 43 | CrSpell_Impact_MindstealLink | 421997700, 588919040, 1055641021, 40832503 |
-| 44 | CrSpell_Impact_SkeletalDragon_SuperNova |  |
+| 41 | CrSpell_Prepare_Control_DominatePerson_L1to3 | 801212504, 19069504 |
+| 42 | CrSpell_Impact_Meenlock_ShadowTeleport | 556471178, 857365494, 589580417, 605933512 |
+| 43 | CrSpell_Impact_MindstealLink | 421997700, 1055641021, 40832503, 588919040 |
+| 44 | CrSpell_Impact_SkeletalDragon_SuperNova | 910742617 |
 | 45 | CrSpell_Loop_SteelWatcher_Quad_Dash_Loop | 671065082 |
 | 46 | CrSpell_Cast_Debridement | 384698558 |
-| 47 | CrSpell_Loop_Control_DominatePerson_L1to3 |  |
+| 47 | CrSpell_Loop_Control_DominatePerson_L1to3 | 19069504 |
 | 48 | CrSpell_Cast_Bola | 777362816 |
 | 49 | Crspell_Cast_Ooze_AlternateFormMinotaur | 407933819 |
-| 50 | CrSpell_Impact_SkeletalDragon_Multiattack |  |
-| 51 | CrSpell_Impact_SpiderGiant_BurstingBrood | 876145826, 509033568, 969062957, 989175 |
-| 52 | CrSpell_Impact_ElementalFire_Multiattack |  |
-| 53 | Crspell_Impact_Ooze_AlternateFormPhaseSpider | 380522127, 693749691, 846563131, 205439868 |
+| 50 | CrSpell_Impact_SkeletalDragon_Multiattack | 641817171, 292174202, 491790157, 39901859, 559886486, 888120754, 400567406, 86718576, 14785323 |
+| 51 | CrSpell_Impact_SpiderGiant_BurstingBrood | 509033568, 989175, 969062957, 876145826 |
+| 52 | CrSpell_Impact_ElementalFire_Multiattack | 685408858, 245175781, 530846381, 311432444, 245142598, 64157590, 523938851, 928671979 |
+| 53 | Crspell_Impact_Ooze_AlternateFormPhaseSpider | 846563131, 205439868, 693749691, 380522127 |
 | 54 | CrSpell_Cast_Dryad_Shillelagh | 723775918 |
-| 55 | CrSpell_Loop_Raven_Fly_MON_Stop |  |
+| 55 | CrSpell_Loop_Raven_Fly_MON_Stop | 567801369 |
 | 56 | CrSpell_Cast_ElementalWater_Multiattack | 240536743 |
-| 57 | CrSpell_Prepare_Raven_Fly | 857778819, 567801369 |
-| 58 | CrSpell_Cast_SteelWatcher_MainHandAttack |  |
+| 57 | CrSpell_Prepare_Raven_Fly | 567801369, 857778819 |
+| 58 | CrSpell_Cast_SteelWatcher_MainHandAttack | 753963615 |
 | 59 | CrSpell_Loop_Dilophosaurus_Bite | 96464405 |
 | 60 | CrSpell_Cast_Rupture | 600798091 |
-| 61 | CrSpell_Loop_SkeletalDragon_SuperNova_Stop |  |
-| 62 | CrSpell_Cast_SteelWatcherBiped_RangedAttack | 623959372 |
-| 63 | CrSpell_Impact_Orthon_MineExplosion | 102322819, 629121917, 53248757, 42735892 |
-| 64 | CrSpell_Cast_GortashManifestation | 93223522, 667332414, 471738917, 246600643 |
+| 61 | CrSpell_Loop_SkeletalDragon_SuperNova_Stop | 175233326 |
+| 62 | CrSpell_Cast_SteelWatcherBiped_RangedAttack | 1025153398, 154934033, 623959372 |
+| 63 | CrSpell_Impact_Orthon_MineExplosion | 155200583, 948876628, 89690858, 615294280, 102322819, 629121917, 90566030, 53248757, 42735892, 27417029, 340761347 |
+| 64 | CrSpell_Cast_GortashManifestation | 246600643, 471738917, 667332414, 93223522 |
 | 65 | CrSpell_Cast_GiantEagle_CallForHelp | 43370279 |
 | 66 | CrSpell_Cast_Cloaker_Bite | 927496008 |
 | 67 | CrSpell_Cast_DisplacerBeast_Displacement | 422898599 |
 | 68 | CrSpell_Prepare_DisplacerBeast_Tentacle | 396552238 |
 | 69 | CrSpell_Cast_Alioramus_MatingPheromones | 657458212 |
 | 70 | CrSpell_Cast_ActivateBulwark_Biped | 492296196, 838911208, 281970725, 782461740 |
-| 71 | CrSpell_Prepare_ElementalAir_Whirlwind | 639211166, 1056453920 |
+| 71 | CrSpell_Prepare_ElementalAir_Whirlwind | 1056453920, 639211166 |
 | 72 | CrSpell_Cast_DisplacerBeast_Tentacle | 204676020 |
-| 73 | CrSpell_Impact_Hollyphant_Headbutt | 739173153, 749649596, 537663487, 563458346 |
-| 74 | CrSpell_Projectile_SpiderGiant_BurstingBrood | 623177276, 690362863, 339863207, 76923683 |
+| 73 | CrSpell_Impact_Hollyphant_Headbutt | 749649596, 739173153, 563458346, 537663487 |
+| 74 | CrSpell_Projectile_SpiderGiant_BurstingBrood | 623177276, 339863207, 690362863, 76923683 |
 | 75 | CrSpell_Cast_RedDragon_Multiattack | 245313036 |
 | 76 | CrSpell_Cast_Slayer_BloodBath | 454075870 |
 | 77 | CrSpell_Cast_Raphael_SoulHarvest | 137325754 |
 | 78 | CrSpell_Prepare_Dryad_FallenLover | 750700090, 752565710 |
-| 79 | CrSpell_Cast_CoinWhip |  |
+| 79 | CrSpell_Cast_CoinWhip | 852288653 |
 | 80 | CrSpell_Prepare_Ghoul_Devour | 777900588, 827622679 |
 | 81 | CrSpell_Cast_ElementalAir_ElementalWarp | 835195257 |
 | 82 | CrSpell_Cast_ElementalWater_ElementalWarp | 649534939 |
-| 83 | CrSpell_Impact_Dilophosaurus_Pounce | 593150252, 241599560, 54282259, 445155306 |
-| 84 | CrSpell_Impact_SteelWatcher_SelfDestruct | 442531235, 183524233, 439099471, 186621824, 752361221, 315472019, 567962176, 287286427, 573937880, 780992673, 252485955, 689474218, 454284496, 217965109, 161190783, 308430949, 10657328, 377668568, 527452740 |
+| 83 | CrSpell_Impact_Dilophosaurus_Pounce | 241599560, 445155306, 593150252, 54282259 |
+| 84 | CrSpell_Impact_SteelWatcher_SelfDestruct | 689474218, 161190783, 183524233, 752361221, 454284496, 780992673, 567962176, 10657328, 252485955, 573937880, 186621824, 287286427, 527452740, 315472019, 442531235, 377668568, 217965109, 439099471, 308430949 |
 | 85 | CrSpell_Loop_Cambion_FireRay | 1044902796 |
 | 86 | CrSpell_Loop_ElementalAir_Whirlwind | 1056453920 |
 | 87 | CrSpell_Cast_ElementalAir_AirBlast | 622549515 |
-| 88 | CrSpell_Impact_ElementalWater_Slam | 138785487, 1049911522, 834306201, 249213270 |
-| 89 | CrSpell_Impact_Drider_FaerieFire | 1041936280, 221529586, 302422094, 334215640 |
-| 90 | CrSpell_Impact_Raphael_SummonEternalDebtors | 894730989, 69013584, 961152909, 178913242 |
-| 91 | CrSpell_Impact_DisplacerBeast_Tentacle | 652860688, 961850004, 972350564, 873462315 |
-| 92 | CrSpell_Impact_Myrmidon_Earth_Burrow | 647831920, 777293233, 8751370, 110097055 |
-| 93 | CrSpell_Cast_Ghoul_Devour | 158592035, 541638370, 1028004694, 742022120 |
+| 88 | CrSpell_Impact_ElementalWater_Slam | 138785487, 249213270, 834306201, 1049911522 |
+| 89 | CrSpell_Impact_Drider_FaerieFire | 221529586, 1041936280, 302422094, 334215640 |
+| 90 | CrSpell_Impact_Raphael_SummonEternalDebtors | 178913242, 69013584, 961152909, 894730989 |
+| 91 | CrSpell_Impact_DisplacerBeast_Tentacle | 961850004, 873462315, 972350564, 652860688 |
+| 92 | CrSpell_Impact_Myrmidon_Earth_Burrow | 777293233, 110097055, 647831920, 8751370 |
+| 93 | CrSpell_Cast_Ghoul_Devour | 541638370, 1028004694, 158592035, 742022120 |
 | 94 | CrSpell_Projectile_Bola | 542755082 |
-| 95 | CrSpell_Impact_Orin_Unsettling_Visage | 363915845, 337667727, 770574207, 686103584 |
-| 96 | CrSpell_Impact_RedDragon_Fly | 960841428, 861672343, 207856201, 11328655 |
-| 97 | CrSpell_Cast_GortashUnarmed | 626544930, 31863978, 818566543, 184413769 |
+| 95 | CrSpell_Impact_Orin_Unsettling_Visage | 770574207, 337667727, 686103584, 363915845 |
+| 96 | CrSpell_Impact_RedDragon_Fly | 207856201, 11328655, 861672343, 960841428 |
+| 97 | CrSpell_Cast_GortashUnarmed | 31863978, 818566543, 626544930, 184413769 |
 | 98 | CrSpell_Projectile_SteelWatcherBiped_RangedAttack | 601944030 |
-| 99 | CrSpell_Impact_Myrmidon_Water_FreezingStrike | 690577795, 786410469, 1014935630, 72188588 |
-| 100 | CrSpell_Impact_UmbralFury | 916120158, 965463313, 1057177379, 246703310 |
-| 101 | CrSpell_Cast_HellFire_TargetLock |  |
-| 102 | CrSpell_Cast_ShadowTelportationArrive | 864375166, 455211662, 480567866, 706637741 |
-| 103 | CrSpell_Impact_ObliterationOrb | 933230145, 523600660, 71338422, 78357282 |
-| 104 | CrSpell_Loop_KarsusCompulsion |  |
-| 105 | CrSpell_Cast_ScryingForWeakness |  |
-| 106 | CrSpell_Impact_Repel | 190198391, 1061499301, 726962676, 537207645 |
+| 99 | CrSpell_Impact_Myrmidon_Water_FreezingStrike | 786410469, 72188588, 690577795, 1014935630 |
+| 100 | CrSpell_Impact_UmbralFury | 1057177379, 965463313, 916120158, 246703310 |
+| 101 | CrSpell_Cast_HellFire_TargetLock | 161448431, 600591356 |
+| 102 | CrSpell_Cast_ShadowTelportationArrive | 455211662, 864375166, 480567866, 706637741 |
+| 103 | CrSpell_Impact_ObliterationOrb | 78357282, 933230145, 71338422, 523600660 |
+| 104 | CrSpell_Loop_KarsusCompulsion | 128686129 |
+| 105 | CrSpell_Cast_ScryingForWeakness | 1063623772 |
+| 106 | CrSpell_Impact_Repel | 190198391, 537207645, 1061499301, 726962676 |
 | 107 | CrSpell_Cast_BarbedVines | 388416907 |
-| 108 | CrSpell_Cast_CommandtheTroops | 669082255, 721462750, 911751619, 748905224 |
-| 109 | CrSpell_Impact_Myrmidon_Air_RagingVortex | 816909320, 627425141 |
-| 110 | CrSpell_Impact_NightmareNurse_Enable | 96220698, 391709311, 664290358, 293412027 |
+| 108 | CrSpell_Cast_CommandtheTroops | 669082255, 748905224, 911751619, 721462750 |
+| 109 | CrSpell_Impact_Myrmidon_Air_RagingVortex | 627425141, 816909320 |
+| 110 | CrSpell_Impact_NightmareNurse_Enable | 664290358, 391709311, 96220698, 293412027 |
 | 111 | CrSpell_Cast_BeckoningDarkness | 647029835 |
 | 112 | CrSpell_Cast_Cazador_Bite_Vampire | 1051152510 |
-| 113 | CrSpell_Loop_Myrmidon_Fire_Stop |  |
-| 114 | CrSpell_Cast_SummonBrewerPoison |  |
-| 115 | CrSpell_Impact_Alioramus_Bite | 370430211, 28375246, 328294046, 123464280 |
-| 116 | CrSpell_Impact_StunningGaze | 506732688, 90732442, 428519582, 1028526460 |
-| 117 | CrSpell_Impact_Azer_SearingSmite | 964150603, 276100920, 489106708, 45540727 |
+| 113 | CrSpell_Loop_Myrmidon_Fire_Stop | 920926946 |
+| 114 | CrSpell_Cast_SummonBrewerPoison | 556939204 |
+| 115 | CrSpell_Impact_Alioramus_Bite | 28375246, 328294046, 370430211, 123464280 |
+| 116 | CrSpell_Impact_StunningGaze | 90732442, 506732688, 1028526460, 428519582 |
+| 117 | CrSpell_Impact_Azer_SearingSmite | 276100920, 964150603, 489106708, 45540727 |
 | 118 | CrSpell_Cast_Spectator_ConfusionRay | 14418348 |
-| 119 | Cr_Spell_Impact_MercilessCrush | 345459642, 560119254, 631131157, 761601195 |
-| 120 | CrSpell_Impact_MindScreech | 551516212, 664175080, 891845832, 902690751 |
-| 121 | CrSpell_Impact_Cazador_RitualCapture | 48105625, 571819043, 786983704, 774806449 |
+| 119 | Cr_Spell_Impact_MercilessCrush | 631131157, 761601195, 345459642, 560119254 |
+| 120 | CrSpell_Impact_MindScreech | 664175080, 891845832, 902690751, 551516212 |
+| 121 | CrSpell_Impact_Cazador_RitualCapture | 774806449, 48105625, 786983704, 571819043 |
 | 122 | CrSpell_Cast_Myrmidon_Earth_Burrow | 545965751 |
 | 123 | CrSpell_Loop_ElementalEarth_Multiattack | 1041812574 |
 | 124 | CrSpell_Cast_Deva_Revivify | 1046546189 |
 | 125 | CrSpell_Cast_RedDragon_FireBreath | 607781141 |
 | 126 | CrSpell_Cast_SteelWatcherBiped_MainHandAttack | 853321104 |
-| 127 | CrSpell_Cast_BombardmentHorde | 88081275, 103901710, 103695050, 404435652 |
+| 127 | CrSpell_Cast_BombardmentHorde | 103695050, 404435652, 103901710, 88081275 |
 | 128 | CrSpell_Impact_ElementalAir_ElementalWarp | 1036349332, 831037304, 84111008, 1011414832 |
-| 129 | CrSpell_Cast_VoiceOfCommand |  |
+| 129 | CrSpell_Cast_VoiceOfCommand | 806720836 |
 | 130 | CrSpell_Cast_ShadowPull | 606654742 |
-| 131 | CrSpell_Cast_PrimordialHell |  |
+| 131 | CrSpell_Cast_PrimordialHell | 180313595 |
 | 132 | CrSpell_Cast_Myrmidon_Water_ExplosiveIcicle | 369881943 |
-| 133 | CrSpell_Impact_MindstealTempest | 1045946009, 722634880, 234401817, 352570268 |
-| 134 | CrSpell_Cast_ActivateBulwark |  |
+| 133 | CrSpell_Impact_MindstealTempest | 722634880, 1045946009, 234401817, 352570268 |
+| 134 | CrSpell_Cast_ActivateBulwark | 518618918 |
 | 135 | CrSpell_Cast_IceMephit_DeathBurst | 1066788255 |
 | 136 | Cr_Spell_Cast_MercilessCrush | 865255734 |
-| 137 | CrSpell_Impact_GortashReflectGuard | 110082184, 127125340, 578936044, 732948734 |
-| 138 | CrSpell_Impact_RavenFly | 1060613995, 1053875124, 564716731, 853090603 |
+| 137 | CrSpell_Impact_GortashReflectGuard | 127125340, 732948734, 110082184, 578936044 |
+| 138 | CrSpell_Impact_RavenFly | 1060613995, 564716731, 853090603, 1053875124 |
 | 139 | CrSpell_Cast_Dryad_Entangle | 469524921 |
-| 140 | CrSpell_Cast_WitheringGift | 395742251, 151147637, 581728344, 2810431 |
-| 141 | CrSpell_Impact_Control_DominatePerson_L1to3 | 453888188, 470286904, 879055985, 313752084 |
-| 142 | CrSpell_Impact_CleavingAttack |  |
-| 143 | CrSpell_Impact_IceMephit_DeathBurst | 878503671, 266327684, 447391841, 749688464 |
+| 140 | CrSpell_Cast_WitheringGift | 2810431, 395742251, 151147637, 581728344 |
+| 141 | CrSpell_Impact_Control_DominatePerson_L1to3 | 470286904, 313752084, 453888188, 879055985 |
+| 142 | CrSpell_Impact_CleavingAttack | 556791554 |
+| 143 | CrSpell_Impact_IceMephit_DeathBurst | 266327684, 749688464, 447391841, 878503671 |
 | 144 | CrSpell_Cast_DisplacerBeast_CreateIllusion | 139126216 |
 | 145 | CrSpell_Loop_Rupture | 753625308 |
-| 146 | CrSpell_Cast_GortashGrenadeLauncher | 520042312, 963176911, 311673631, 503664245 |
-| 147 | CrSpell_Impact_ExpertStitching | 97904490, 219082604, 71963977, 814939857 |
-| 148 | CrSpell_Loop_Mephit_Mud_Stop |  |
+| 146 | CrSpell_Cast_GortashGrenadeLauncher | 311673631, 520042312, 503664245, 963176911 |
+| 147 | CrSpell_Impact_ExpertStitching | 219241977, 137325754, 887741645, 520042312, 384698558, 1025153398, 125853936, 657886717, 861519612, 182574876, 467916094, 449212566, 268157729, 158350505, 127139540, 563782796, 952134298, 637719315, 556939204, 405518897, 647029835, 255567394, 1007618697, 84487131, 812783320, 445636879, 748905224, 60569026, 647221873, 470636145, 626544930, 926522992, 578391851, 411061879, 198074007, 1035795123, 1056521097, 847149401, 35135365, 508217391, 401788897, 963176911, 376112426, 951606663, 869449235, 860941722, 607781141, 984105439, 934526177, 955765939, 93223522, 4995243, 1028004694, 874330870, 287752421, 1028588001, 864840331, 657458212, 492296196, 600591356, 949903518, 436683951, 1064313759, 598870429, 589010375, 232179122, 382306526, 293212064, 874228321, 726758243, 688181911, 31558579, 668094562, 806720836, 444357338, 825583246, 359865069, 730147701, 457675500, 629000377, 569969604, 29178702, 723775918, 1046546189, 773632814, 107502048, 515025900, 789185677, 765600191, 924228330, 723200967, 800736352, 956730493, 381582993, 513028131, 721462750, 554106736, 489579437, 43370279, 101894447, 31863978, 459436061, 154934033, 29225078, 643868252, 961770463, 742022120, 648443494, 780041248, 317171179, 610607237, 806658833, 786277812, 622549515, 994886639, 691699376, 128788981, 853321104, 848649677, 701249526, 966542255, 533480238, 509684652, 610589668, 75477924, 103901710, 404529901, 404631439, 430937994, 200503792, 600237975, 578555412, 658910109, 76101488, 44611395, 644995686, 606654742, 107321378, 880796114, 888296874, 4654351, 388416907, 525660003, 987943846, 792887979, 151147637, 7307713, 159827934, 865255734, 728914593, 1057036689, 665883297, 843844877, 541638370, 779071229, 153967910, 809223745, 1025400345, 640871333, 777362816, 540810646, 345452649, 228771683, 571164520, 785477733, 110476164, 247902770, 840552704, 469524921, 581728344, 252406216, 653628367, 623959372, 753963615, 345559588, 677053802, 311673631, 49524223, 730601929, 362342305, 204676020, 970913735, 835195257, 281970725, 115307171, 812649678, 864375166, 916513532, 884691871, 468125904, 712187044, 278136306, 1056775398, 47820334, 1063623772, 392161766, 1039008958, 640304108, 646909378, 569246384, 669082255, 1000752582, 852288653, 483897665, 1035363439, 37022598, 967488261, 911751619, 150563146, 999184976, 786027784, 974476781, 480038638, 1025157452, 173974932, 14418348, 93262040, 335721749, 2810431, 227199119, 840731475, 201988870, 920860813, 384523708, 368562978, 853091646, 614397412, 651810619, 731710379, 968607317, 359645591, 175386204, 761171479, 567150356, 167924925, 407933819, 115939039, 455211662, 234719916, 246600643, 369881943, 833495719, 279190697, 89026899, 742312340, 180313595, 667332414, 370129685, 24860110, 161448431, 927496008, 404435652, 786890427, 136582720, 725227663, 649534939, 693940958, 240536743, 123301265, 435980576, 261845038, 139126216, 1028602859, 272946809, 219798896, 259597130, 1051152510, 814939857, 228233651, 60121223, 471738917, 837155247, 404275123, 395742251, 280863730, 616747978, 253772776, 156881736, 65471524, 698838031, 674058615, 908618103, 244090960, 600259164, 350499796, 772056482, 840785068, 518618918, 607194143, 560333487, 863854448, 158592035, 841766114, 942169563, 990787964, 155099089, 103695050, 954821052, 239185714, 659578489, 269447128, 812581967, 463900922, 890336915, 184413769, 644571443, 330717988, 414352895, 245524968, 487018440, 8354988, 997223483, 127131424, 38730412, 480567866, 545965751, 245313036, 248090483, 54850351, 52307686, 687276978, 1067161620, 1066788255, 388118618, 338362472, 537566950, 293995, 83916417, 782461740, 422898599, 539152697, 13358163, 787231847, 10325673, 97904490, 454075870, 931411962, 317819955, 780281839, 520499034, 655938448, 549961708, 492647165, 777679818, 503664245, 895875994, 518002130, 844665038, 1030677596, 71963977, 530587721, 818566543, 538744466, 838911208, 1062934063, 600798091, 856232696, 999527688, 706637741, 280794665, 219082604, 88081275, 1035529364, 305910515, 667146681, 98989097, 786728864, 673198188 |
+| 148 | CrSpell_Loop_Mephit_Mud_Stop | 857033431 |
 | 149 | CrSpell_Cast_Slayer_Slam | 280863730 |
-| 150 | CrSpell_Impact_FormOfDread | 445603319, 883343902, 264678241, 107005437 |
+| 150 | CrSpell_Impact_FormOfDread | 107005437, 883343902, 264678241, 445603319 |
 | 151 | CrSpell_Loop_MindstealTempest_Link_MON | 1023914309 |
-| 152 | CrSpell_Cast_InvisibilityField | 158350505, 1039008958, 44611395, 560333487 |
-| 153 | CrSpell_Cast_SummonBrewerIce |  |
+| 152 | CrSpell_Cast_InvisibilityField | 1039008958, 158350505, 44611395, 560333487 |
+| 153 | CrSpell_Cast_SummonBrewerIce | 1064313759 |
 | 154 | CrSpell_Cast_Orin_DeathbringerAssault | 698838031 |
-| 155 | CrSpell_Impact_RedDragon_FrightfulPresence | 999519587, 895364614, 516222230, 407035782 |
+| 155 | CrSpell_Impact_RedDragon_FrightfulPresence | 407035782, 999519587, 516222230, 895364614 |
 | 156 | CrSpell_Loop_Bite_Wolf_Dire_Wildshape | 902834394 |
-| 157 | CrSpell_Cast_ElementalEarth_Multiattack | 723200967 |
-| 158 | Crspell_Impact_Slayer_DeathGrowl | 922406993, 551403385, 482023898, 31673005 |
-| 159 | CrSpell_Impact_WitheringGift | 691434442, 134469548, 832951052, 725761405 |
-| 160 | CrSpell_Loop_MindFlayer_OrphicHammerAttack_Stop |  |
-| 161 | CrSpell_Loop_ExpertStitching |  |
-| 162 | CrSpell_Impact_Myrmidon_Fire_FieryStrike | 631825116, 415427839, 673631078, 577232881 |
-| 163 | CrSpell_Cast_BrewerAcidBelch |  |
-| 164 | CrSpell_Impact_ElementalAir_Whirlwind | 457639609, 124895021, 509790649, 359022285 |
-| 165 | CrSpell_Cast_Drider_Multiattack | 994886639 |
+| 157 | CrSpell_Cast_ElementalEarth_Multiattack | 1043059404, 579342632, 726990384, 895913867, 723200967, 729603305, 864603866, 361224898, 314853485 |
+| 158 | Crspell_Impact_Slayer_DeathGrowl | 922406993, 31673005, 551403385, 482023898 |
+| 159 | CrSpell_Impact_WitheringGift | 725761405, 691434442, 134469548, 832951052 |
+| 160 | CrSpell_Loop_MindFlayer_OrphicHammerAttack_Stop | 341974980 |
+| 161 | CrSpell_Loop_ExpertStitching | 233548047 |
+| 162 | CrSpell_Impact_Myrmidon_Fire_FieryStrike | 415427839, 673631078, 631825116, 577232881 |
+| 163 | CrSpell_Cast_BrewerAcidBelch | 895875994 |
+| 164 | CrSpell_Impact_ElementalAir_Whirlwind | 457639609, 509790649, 359022285, 124895021 |
+| 165 | CrSpell_Cast_Drider_Multiattack | 505005313, 10481945, 31459240, 140861855, 994886639, 477562034, 368640152, 1058738755, 504076470, 528391547, 494345934, 453143623, 94653440 |
 | 166 | CrSpell_Prepare_Azer_SearingSmite | 1020768142, 1009473424 |
-| 167 | CrSpell_Cast_GiantEagle_Talons |  |
-| 168 | CrSpell_Cast_CrossbowShotgun | 219798896, 492647165, 786277812, 563782796 |
-| 169 | CrSpell_Impact_ElementalWater_WintersBreath | 589309010, 613967538, 352641860, 944675335 |
+| 167 | CrSpell_Cast_GiantEagle_Talons | 840731475 |
+| 168 | CrSpell_Cast_CrossbowShotgun | 563782796, 786277812, 492647165, 219798896 |
+| 169 | CrSpell_Impact_ElementalWater_WintersBreath | 352641860, 613967538, 944675335, 589309010 |
 | 170 | CrSpell_Prepare_Rupture | 40316547 |
 | 171 | CrSpell_Impact_HellfireMissiles | 24392748 |
 | 172 | CrSpell_Prepare_ElementalWater_Slam | 908042511, 88362838 |
 | 173 | CrSpell_Impact_Hollyphant_TrumpetOfBlasting | 808461253, 508378346, 305838529, 584617143 |
-| 174 | CrSpell_Cast_ShadowTelportationDissapear | 227199119, 293212064, 786027784, 392161766 |
-| 175 | CrSpell_Impact_ElementalFire_SmolderingTouch | 168744841, 111047710, 398546350, 452583650 |
-| 176 | CrSpell_Cast_SteelwatcherBiped_UnarmedAttack |  |
+| 174 | CrSpell_Cast_ShadowTelportationDissapear | 786027784, 227199119, 293212064, 392161766 |
+| 175 | CrSpell_Impact_ElementalFire_SmolderingTouch | 168744841, 111047710, 452583650, 398546350 |
+| 176 | CrSpell_Cast_SteelwatcherBiped_UnarmedAttack | 154934033, 110476164 |
 | 177 | CrSpell_Cast_Djinni_Whirlwind | 840552704 |
 | 178 | CrSpell_Loop_ElementalWater_WintersBreath | 559957293 |
-| 179 | CrSpell_Cast_CleavingAttack |  |
-| 180 | CrSpell_Prepare_Cambion_FireRay | 828537587, 1044902796 |
+| 179 | CrSpell_Cast_CleavingAttack | 65471524 |
+| 180 | CrSpell_Prepare_Cambion_FireRay | 1044902796, 828537587 |
 | 181 | CrSpell_Cast_Surgeon_SurpriseSyringe | 540810646 |
 | 182 | CrSpell_Impact_SummonGoldLance | 801195080 |
 | 183 | CrSpell_Cast_RedDragon_FrightfulPresence | 435980576 |
 | 184 | CrSpell_Cast_SpiderGiant_BurstingBrood | 93262040 |
-| 185 | CrSpell_Impact_OverwhelmingGrief | 305100997, 399036585, 642520522, 1025480099 |
-| 186 | CrSpell_Impact_FleshGolem_Multiattack |  |
-| 187 | CrSpell_Impact_Cazador_Bite_Vampire | 476906487, 271820028, 732174757, 44720713 |
-| 188 | CrSpell_Impact_SteelWatcher_MutliAttack | 719563566, 651710992, 550754124, 1021311389 |
+| 185 | CrSpell_Impact_OverwhelmingGrief | 642520522, 305100997, 399036585, 1025480099 |
+| 186 | CrSpell_Impact_FleshGolem_Multiattack | 247648404, 555600621, 293071016, 291758551, 98917397, 692100067, 734760335, 1048592487 |
+| 187 | CrSpell_Impact_Cazador_Bite_Vampire | 271820028, 476906487, 44720713, 732174757 |
+| 188 | CrSpell_Impact_SteelWatcher_MutliAttack | 651710992, 550754124, 1021311389, 719563566 |
 | 189 | CrSpell_Cast_ControlledCombustion | 856232696 |
-| 190 | CrSpell_Impact_Djinni_Whirlwind | 925226093, 616832152, 238466607, 86078840 |
-| 191 | CrSpell_Prepare_Deva_Revivify | 281037443, 555994288 |
+| 190 | CrSpell_Impact_Djinni_Whirlwind | 238466607, 925226093, 616832152, 86078840 |
+| 191 | CrSpell_Prepare_Deva_Revivify | 555994288, 281037443 |
 | 192 | CrSpell_Cast_Hollyphant_TrumpetOfBlasting | 728914593 |
-| 193 | CrSpell_Impact_ElementalAir_Multiattack |  |
+| 193 | CrSpell_Impact_ElementalAir_Multiattack | 986774741, 520786867, 211764154, 280844564, 1052932644, 194522526, 309500887, 818859032 |
 | 194 | CrSpell_Cast_Myrmidon_Air_LightingStrike | 153967910 |
 | 195 | CrSpell_Cast_Myrmidon_Fire_FieryStrike | 279190697 |
 | 196 | CrSpell_Loop_IceMephit_DeathBurst | 504135162 |
 | 197 | CrSpell_Cast_Raphael_SummonEternalDebtors | 651810619 |
 | 198 | CrSpell_Cast_JealousAvarice | 847149401 |
 | 199 | CrSpell_Impact_ElementalEarth_ElementalWarp | 665191978, 497323574, 277802380, 1008163236 |
-| 200 | CrSpell_Prepare_Myrmidon_Air_Lightning | 798847422, 842917916 |
+| 200 | CrSpell_Prepare_Myrmidon_Air_Lightning | 842917916, 798847422 |
 | 201 | CrSpell_Projectile_SkeletalDragon_LightningBreath | 105535055 |
-| 202 | CrSpell_Impact_GortashCrushingFist | 827146976, 997163600, 956826785, 555961629 |
-| 203 | CrSpell_Impact_Rupture | 575860772, 24492819, 943387491, 878342158 |
-| 204 | CrSpell_Cast_GiantEagle_HelpArrives |  |
-| 205 | CrSpell_Loop_Myrmidon_Air |  |
-| 206 | CrSpell_Impact_NeedleStorm | 661668837, 45523760, 442161442, 70100232 |
-| 207 | CrSpell_Prepare_ExpertStitching | 401668887 |
-| 208 | CrSpell_Prepare_ElementalEarth_SeismicStrike | 141361753, 703268223 |
-| 209 | CrSpell_Impact_ElementalAir_AirBlast | 841981231, 782014817, 738844261, 370062826 |
-| 210 | CrSpell_Prepare_SkeletalDragon_SuperNova |  |
+| 202 | CrSpell_Impact_GortashCrushingFist | 987943846, 997163600, 956826785, 555961629, 827146976 |
+| 203 | CrSpell_Impact_Rupture | 943387491, 575860772, 24492819, 878342158 |
+| 204 | CrSpell_Cast_GiantEagle_HelpArrives | 640871333 |
+| 205 | CrSpell_Loop_Myrmidon_Air | 613822899 |
+| 206 | CrSpell_Impact_NeedleStorm | 45523760, 70100232, 442161442, 661668837 |
+| 207 | CrSpell_Prepare_ExpertStitching | 401668887, 233548047 |
+| 208 | CrSpell_Prepare_ElementalEarth_SeismicStrike | 703268223, 141361753 |
+| 209 | CrSpell_Impact_ElementalAir_AirBlast | 370062826, 797002508, 841981231, 1036131774, 622549515, 738844261, 831782026, 779861126, 782014817 |
+| 210 | CrSpell_Prepare_SkeletalDragon_SuperNova | 278782142 |
 | 211 | CrSpell_Prepare_Myrmidon_Fire | 52957482, 920926946 |
-| 212 | CrSpell_Loop_Orthon_Invisibility_Field_Stop |  |
+| 212 | CrSpell_Loop_Orthon_Invisibility_Field_Stop | 962654083 |
 | 213 | CrSpell_Cast_ElementalAir_Multiattack | 598870429 |
 | 214 | CrSpell_Cast_OrthonExplosiveRetribution | 468125904 |
-| 215 | CrSpell_Impact_Myrmidon_Water_ExplosiveIcicle | 1070143715, 435925588, 512233095, 302028514 |
+| 215 | CrSpell_Impact_Myrmidon_Water_ExplosiveIcicle | 512233095, 435925588, 302028514, 1070143715 |
 | 216 | CrSpell_Loop_Mephit_Mud | 857033431 |
-| 217 | CrSpell_Cast_Drider_FaerieFire |  |
+| 217 | CrSpell_Cast_Drider_FaerieFire | 7307713, 60569026 |
 | 218 | CrSpell_Cast_HellfireMissiles | 368562978 |
-| 219 | CrSpell_Cast_GortashChainsofTyranny | 951606663, 554106736, 404529901, 731710379 |
-| 220 | CrSpell_Cast_MagicAllergy_ForceExplosion | 549961708, 916513532, 384523708, 330717988 |
+| 219 | CrSpell_Cast_GortashChainsofTyranny | 404529901, 731710379, 951606663, 554106736 |
+| 220 | CrSpell_Cast_MagicAllergy_ForceExplosion | 384523708, 916513532, 330717988, 549961708 |
 | 221 | CrSpell_Cast_DarkVineTentacle_Burrow | 967488261 |
 | 222 | CrSpell_Cast_Surgeon_BloodyBonesaw | 401788897 |
 | 223 | CrSpell_Loop_Dryad_Shillelagh | 88084917 |
 | 224 | CrSpell_Cast_ElementalWater_WintersBreath | 949903518 |
-| 225 | CrSpell_Impact_ElementalWater_Multiattack |  |
-| 226 | CrSpell_Cast_RavenFlock | 825583246, 966542255, 436683951, 107321378 |
-| 227 | CrSpell_Prepare_Slayer_TerrifyingLunge | 530769800, 576500998 |
-| 228 | CrSpell_Impact_Shapechanger_Dismiss | 879264459, 295018429, 622845296, 387887354 |
-| 229 | CrSpell_Cast_GortashShieldBuff | 1056521097, 578391851, 837155247, 538744466 |
-| 230 | CrSpell_Cast_SkeletalDragon_LightningStrike | 640304108, 29178702, 864840331, 725227663, 288397634, 495696216 |
-| 231 | CrSpell_Cast_Shadow_Claw | 404631439, 515025900, 350499796, 806658833 |
-| 232 | CrSpell_Prepare_Myrmidon_Earth_Thunder | 843041220, 613822899 |
-| 233 | CrSpell_Impact_BeckoningDarkness | 973932433, 840078064, 450293884, 368240585 |
+| 225 | CrSpell_Impact_ElementalWater_Multiattack | 831437989, 973960312, 17727916, 498391474, 112285214, 358839102, 421752509, 482786559 |
+| 226 | CrSpell_Cast_RavenFlock | 966542255, 825583246, 107321378, 436683951 |
+| 227 | CrSpell_Prepare_Slayer_TerrifyingLunge | 576500998, 530769800 |
+| 228 | CrSpell_Impact_Shapechanger_Dismiss | 622845296, 879264459, 295018429, 387887354 |
+| 229 | CrSpell_Cast_GortashShieldBuff | 578391851, 837155247, 1056521097, 538744466 |
+| 230 | CrSpell_Cast_SkeletalDragon_LightningStrike | 725227663, 29178702, 495696216, 640304108, 288397634, 864840331 |
+| 231 | CrSpell_Cast_Shadow_Claw | 404631439, 806658833, 350499796, 515025900 |
+| 232 | CrSpell_Prepare_Myrmidon_Earth_Thunder | 613822899, 843041220 |
+| 233 | CrSpell_Impact_BeckoningDarkness | 450293884, 973932433, 368240585, 840078064 |
 | 234 | CrSpell_Cast_Surgeon_TerrorTrepan | 800736352 |
-| 235 | CrSpell_Prepare_Bite_Wolf_Dire_Wildshape | 193079698, 496306881, 472762824, 150609697, 902834394 |
-| 236 | CrSpell_Impact_SkeletalDragon_LightningBreath | 202759334, 234233914, 119076845, 83546314 |
-| 237 | CrSpell_Impact_ShapechangerMistVampire | 747158957, 456815034, 12858281, 753192595 |
-| 238 | CrSpell_Impact_Orin_Buff | 730741200, 552105617, 948581458, 1924732 |
+| 235 | CrSpell_Prepare_Bite_Wolf_Dire_Wildshape | 902834394, 472762824, 496306881, 193079698, 150609697 |
+| 236 | CrSpell_Impact_SkeletalDragon_LightningBreath | 119076845, 202759334, 83546314, 234233914 |
+| 237 | CrSpell_Impact_ShapechangerMistVampire | 753192595, 456815034, 12858281, 747158957 |
+| 238 | CrSpell_Impact_Orin_Buff | 948581458, 730741200, 552105617, 1924732 |
 | 239 | CrSpell_Cast_Myrmidon_Air_ElementalWarp | 578555412 |
 | 240 | Crspell_Cast_Slayer_DeathGrowl | 653628367 |
 | 241 | CrSpell_Loop_Dilophosaurus_Pounce | 349632535 |
 | 242 | CrSpell_Prepare_Orthon_Infernal_Dagger | 735512364, 58950025 |
-| 243 | CrSpell_Cast_Repel |  |
+| 243 | CrSpell_Cast_Repel | 98989097 |
 | 244 | CrSpell_Cast_ShapechangerMistVampire | 761171479 |
 | 245 | Crspell_Cast_Ooze_AlternateFormDireWolf | 610607237 |
-| 246 | CrSpell_Cast_Pacify |  |
-| 247 | CrSpell_Cast_Pounce |  |
-| 248 | CrSpell_Cast_Rat_WoundingBite | 701249526, 726758243, 956730493, 513028131 |
+| 246 | CrSpell_Cast_Pacify | 508217391, 154934033 |
+| 247 | CrSpell_Cast_Pounce | 305910515 |
+| 248 | CrSpell_Cast_Rat_WoundingBite | 726758243, 701249526, 513028131, 956730493 |
 | 249 | CrSpell_Cast_Boar_KickUp | 853091646 |
 | 250 | CrSpell_Cast_ElementalWater_Slam | 869449235 |
 | 251 | CrSpell_Loop_Dryad_Entangle | 752565710 |
-| 252 | CrSpell_Loop_Cazador_TwilightFlightVampire_Stop |  |
+| 252 | CrSpell_Loop_Cazador_TwilightFlightVampire_Stop | 307702382 |
 | 253 | CrSpell_Loop_Myrmidon_Earth | 857033431 |
-| 254 | CrSpell_Impact_Githyanki_SavarshMentalInstruction | 1061483974, 987048899, 128731143, 1021729339 |
+| 254 | CrSpell_Impact_Githyanki_SavarshMentalInstruction | 128731143, 987048899, 1021729339, 1061483974 |
 | 255 | CrSpell_Cast_DaddyLecture | 449212566, 888296874 |
-| 256 | CrSpell_Impact_NightmareNurse_Enable_Bonesaw | 428791979, 736671824, 101689214, 678282823 |
+| 256 | CrSpell_Impact_NightmareNurse_Enable_Bonesaw | 678282823, 428791979, 736671824, 101689214 |
 | 257 | CrSpell_Cast_StunningGaze | 537566950 |
 | 258 | CrSpell_Cast_Githyanki_SavarshMentalInstruction | 388118618 |
-| 259 | CrSpell_Cast_GiantEagle_StrongWind |  |
+| 259 | CrSpell_Cast_GiantEagle_StrongWind | 812783320 |
 | 260 | CrSpell_Cast_MudMephit_DeathBurst | 616747978 |
 | 261 | CrSpell_Cast_ElementalEarth_ElementalWarp | 509684652 |
-| 262 | CrSpell_Impact_JealousAvarice | 299369639, 959283315 |
-| 263 | CrSpell_Cast_BrewerShockBelch |  |
-| 264 | CrSpell_Cast_Surgeon_Multiattack | 787231847 |
+| 262 | CrSpell_Impact_JealousAvarice | 959283315, 299369639 |
+| 263 | CrSpell_Cast_BrewerShockBelch | 487018440 |
+| 264 | CrSpell_Cast_Surgeon_Multiattack | 787231847, 574768689, 712243899, 525868761, 481402314, 848437313, 585793450, 267621950, 776966185 |
 | 265 | CrSpell_Cast_MindFlayer_Orphic_Hammer_Attack | 89026899 |
-| 266 | CrSpell_Cast_Meenlock_ShadowTeleport |  |
-| 267 | CrSpell_Impact_RedDragon_FireBreath | 71998962, 14139, 324890054, 761362854 |
-| 268 | CrSpell_Impact_Myrmidon_Earth_MetalCoating | 1029262118, 520274133, 398466208, 588125063 |
+| 266 | CrSpell_Cast_Meenlock_ShadowTeleport | 1057036689 |
+| 267 | CrSpell_Impact_RedDragon_FireBreath | 607781141, 324890054, 761362854, 71998962, 14139 |
+| 268 | CrSpell_Impact_Myrmidon_Earth_MetalCoating | 398466208, 520274133, 1029262118, 588125063 |
 | 269 | CrSpell_Loop_DisplacerBeast_CreateIllusion | 739203759 |
-| 270 | CrSpell_Cogs_OrthonMineCluster_Stop |  |
+| 270 | CrSpell_Cogs_OrthonMineCluster_Stop | 155200583, 948876628, 89690858, 615294280, 90566030, 27417029, 340761347 |
 | 271 | CrSpell_Cast_Myrmidon_Water_HealingMist_Heal | 37022598 |
 | 272 | CrSpell_Cast_Myrmidon_Air_RagingVortex | 125853936 |
-| 273 | Crspell_Impact_Ooze_AlternateFormShadowMastiff | 403592711, 230973438, 1042174031, 955367062 |
-| 274 | CrSpell_Impact_ControlledCombustion | 554872589, 977146892, 70188799, 940161336 |
+| 273 | Crspell_Impact_Ooze_AlternateFormShadowMastiff | 403592711, 1042174031, 230973438, 955367062 |
+| 274 | CrSpell_Impact_ControlledCombustion | 70188799, 977146892, 940161336, 554872589 |
 | 275 | CrSpell_Cast_OverwhelmingGrief | 742312340 |
-| 276 | CrSpell_Impact_Raphael_Claw | 492387511, 905085104, 626033014, 415391402 |
+| 276 | CrSpell_Impact_Raphael_Claw | 905085104, 626033014, 492387511, 415391402 |
 | 277 | CrSpell_Prepare_Dryad | 750700090 |
-| 278 | CrSpell_Projectile_Raphael_SoulHarvest | 745308446, 742733089, 510731503, 566236918 |
+| 278 | CrSpell_Projectile_Raphael_SoulHarvest | 510731503, 566236918, 742733089, 745308446 |
 | 279 | CrSpell_Cast_GuardianOfFaith_MainHandAttack | 335721749 |
-| 280 | CrSpell_Prepare_Dilophosaurus_Pounce | 473595680, 349632535 |
-| 281 | CrSpell_Impact_DisplacerBeast_Displacement | 282775709, 655520115, 693928230, 665225413 |
-| 282 | CrSpell_Impact_ShadowWhip | 863379689, 184583748, 294881693, 478924990 |
+| 280 | CrSpell_Prepare_Dilophosaurus_Pounce | 349632535, 473595680 |
+| 281 | CrSpell_Impact_DisplacerBeast_Displacement | 665225413, 282775709, 655520115, 693928230 |
+| 282 | CrSpell_Impact_ShadowWhip | 294881693, 478924990, 863379689, 184583748 |
 | 283 | CrSpell_Cast_MentalSlam | 644571443 |
 | 284 | CrSpell_Cast_Cloaker_Moan | 659578489 |
-| 285 | CrSpell_Cast_LavaChain |  |
-| 286 | CrSpell_Impact_MentalSlam | 461642366, 1023564923, 362442587, 436838349 |
-| 287 | CrSpell_Impact_Pounce | 267330917, 8663288, 514526569, 1012363721 |
+| 285 | CrSpell_Cast_LavaChain | 997223483 |
+| 286 | CrSpell_Impact_MentalSlam | 436838349, 1023564923, 362442587, 461642366 |
+| 287 | CrSpell_Impact_Pounce | 8663288, 1012363721, 514526569, 267330917 |
 | 288 | CrSpell_Impact_Surgeon_SurgeryInstruRequest | 154587698, 106761926, 285182493, 350336668 |
 | 289 | CrSpell_Cast_Shapechanger_Dismiss | 569969604 |
-| 290 | CrSpell_Prepare_Dryad_Shillelagh | 561485289, 88084917 |
-| 291 | CrSpell_Impact_Slayer_Multiattack |  |
-| 292 | CrSpell_Impact_Slayer_Slam | 777115940, 434775912, 229255520, 482951583 |
-| 293 | CrSpell_Impact_Alioramus_MatingPheromones | 1015676837, 275159349, 1034118687, 484908918 |
-| 294 | CrSpell_Impact_GortashShieldDebuff | 225594590, 795593096, 408763268, 825353113 |
-| 295 | CrSpell_Impact_NightmareNurse_Enable_Leech | 145542659, 974328892, 494720093, 449661823 |
-| 296 | CrSpell_Cast_Rat_Bite | 345559588, 908618103, 405518897, 863854448 |
+| 290 | CrSpell_Prepare_Dryad_Shillelagh | 88084917, 561485289 |
+| 291 | CrSpell_Impact_Slayer_Multiattack | 743395224, 368558175, 991061650, 989904442, 58164937, 811910961, 833273983, 649069315 |
+| 292 | CrSpell_Impact_Slayer_Slam | 434775912, 229255520, 482951583, 777115940 |
+| 293 | CrSpell_Impact_Alioramus_MatingPheromones | 275159349, 484908918, 1034118687, 1015676837 |
+| 294 | CrSpell_Impact_GortashShieldDebuff | 225594590, 408763268, 825353113, 795593096 |
+| 295 | CrSpell_Impact_NightmareNurse_Enable_Leech | 974328892, 449661823, 145542659, 494720093 |
+| 296 | CrSpell_Cast_Rat_Bite | 863854448, 908618103, 405518897, 345559588 |
 | 297 | CrSpell_Cast_Azer_Overheat | 480038638 |
-| 298 | CrSpell_Impact_ElementalFire_EruptingCinder | 664718916, 697101696, 88963309, 662257119 |
+| 298 | CrSpell_Impact_ElementalFire_EruptingCinder | 664718916, 662257119, 88963309, 697101696 |
 | 299 | CrSpell_Cast_InfernalDagger | 127131424 |
 | 300 | CrSpell_Prepare_ElementalAir_AirBlast | 569098783, 717201201 |
-| 301 | CrSpell_Impact_Cloaker_Phantasms | 524549369, 614830249, 324718962, 15002256 |
-| 302 | CrSpell_Impact_SteelWatcherBiped_RangedAttack | 982207018, 338567075, 819234305, 140300193 |
-| 303 | CrSpell_Impact_SteelWatcher_MainHandAttack | 936239213, 155787819, 1029170791, 704009645 |
-| 304 | CrSpell_Impact_Slayer_TerrifyingLunge | 994387438, 187202492, 823088660, 343576822 |
-| 305 | CrSpell_Impact_RedDragon_Multiattack |  |
-| 306 | CrSpell_Prepare_Dilophosaurus_Bite | 900018096, 96464405 |
-| 307 | CrSpell_Loop_Myrmidon_Air_Lightning_Stop |  |
+| 301 | CrSpell_Impact_Cloaker_Phantasms | 324718962, 614830249, 524549369, 15002256 |
+| 302 | CrSpell_Impact_SteelWatcherBiped_RangedAttack | 140300193, 982207018, 338567075, 819234305 |
+| 303 | CrSpell_Impact_SteelWatcher_MainHandAttack | 704009645, 155787819, 1029170791, 936239213 |
+| 304 | CrSpell_Impact_Slayer_TerrifyingLunge | 823088660, 343576822, 994387438, 187202492 |
+| 305 | CrSpell_Impact_RedDragon_Multiattack | 528375475, 8662612, 491790157, 39901859, 559886486, 400567406, 283091769, 72318046, 327461776, 177327212, 49562135, 1056779827 |
+| 306 | CrSpell_Prepare_Dilophosaurus_Bite | 96464405, 900018096 |
+| 307 | CrSpell_Loop_Myrmidon_Air_Lightning_Stop | 842917916 |
 | 308 | CrSpell_Cast_FleshGolem_GiftOfFlesh | 52307686 |
-| 309 | CrSpell_Cogs_OrthonMineCluster |  |
+| 309 | CrSpell_Cogs_OrthonMineCluster | 155200583, 948876628, 89690858, 615294280, 90566030, 27417029, 340761347 |
 | 310 | CrSpell_Cast_Djinni_Inhale | 115307171 |
 | 311 | CrSpell_Cast_RipAndShred | 860941722 |
-| 312 | CrSpell_Prepare_Myrmidon_Air | 843041220 |
+| 312 | CrSpell_Prepare_Myrmidon_Air | 613822899, 843041220 |
 | 313 | CrSpell_Cast_Raphael_Transform | 874330870 |
-| 314 | CrSpell_Impact_MudMephit_DeathBurst | 219314845, 1044859660, 793952740, 789011909 |
+| 314 | CrSpell_Impact_MudMephit_DeathBurst | 1044859660, 219314845, 793952740, 789011909 |
 | 315 | CrSpell_Loop_MudMephit_DeathBurst | 899690080, 327145515 |
-| 316 | CrSpell_Cast_Prowl |  |
+| 316 | CrSpell_Cast_Prowl | 128788981 |
 | 317 | CrSpell_Loop_Myrmidon_Earth_Thunder | 613822899 |
-| 318 | CrSpell_Impact_GiantEagle_StrongWind | 367757126, 696027239, 720279374, 693297997 |
-| 319 | CrSpell_Prepare_IceMephit_DeathBurst | 58121271, 504135162 |
-| 320 | CrSpell_Impact_DisplacerBeast_CreateIllusion | 364941500, 456912150, 928779016, 944548661 |
+| 318 | CrSpell_Impact_GiantEagle_StrongWind | 696027239, 720279374, 693297997, 367757126 |
+| 319 | CrSpell_Prepare_IceMephit_DeathBurst | 504135162, 58121271 |
+| 320 | CrSpell_Impact_DisplacerBeast_CreateIllusion | 928779016, 364941500, 944548661, 456912150 |
 | 321 | CrSpell_Prepare_Dryad_Entangle | 56308094, 752565710 |
-| 322 | CrSpell_Cast_BrewerVenomousBelch |  |
-| 323 | CrSpell_Cast_MummyLullaby | 942169563, 990787964 |
-| 324 | CrSpell_Cast_Jump |  |
-| 325 | CrSpell_Impact_SteelWatcherBiped_MainHandAttack | 925771401, 273948832, 670390849, 963090180 |
+| 322 | CrSpell_Cast_BrewerVenomousBelch | 1000752582 |
+| 323 | CrSpell_Cast_MummyLullaby | 990787964, 942169563 |
+| 324 | CrSpell_Cast_Jump | 913454127, 53025059, 338661845, 30559948, 36436601, 815032721, 5749552, 851105019, 811305334, 613626090, 3169032, 657921322, 433463482, 243360919, 943084595, 44230653, 450498774, 410913707, 139673382, 122289188, 61475387, 24740738, 869689188, 300361475, 258102399, 65202540, 1062624284, 554570548, 471991786, 36480246, 288723474, 163425997, 441119738, 212257495, 307829241, 1070726136, 743411542, 907292466, 626532222, 162835677, 2884178, 133599369, 270335636, 451576961, 119256564, 313957131, 807210620, 149855937, 975350010, 998948431, 137288575, 64814499, 1014896468, 1056871229, 191837824, 107477540, 807673309, 779855135, 127745825, 164134315, 24430135, 20507273, 607675769, 13917868, 39908026, 50161517, 36457904, 594151365, 461239727, 648158488, 284220284, 505896538, 616263293, 74245333, 168725549, 451639628, 1062911021, 175948376, 186016080, 53625036, 401342861, 80293380, 317784008, 168961209, 964611057, 327203902, 1438694, 159358692, 966103626, 481397438, 826906947, 52383442, 593734832, 564830350, 605668440, 970026022, 84129915, 332029242, 45323051, 947435709, 875632892, 702649337, 530445621, 797936193, 1062366494, 606354919, 194311093, 793803729, 5342176, 921538801, 886930464, 605969802, 44054699, 930841110, 988084870, 403973658, 248427512, 595327746, 705617727, 326998356, 311663144, 914204630, 76129117, 747029716, 425329940, 946899521, 475079511, 373669492, 207096935, 906750127, 622799359, 625986716, 261362321, 610937319, 213061161, 1002006077, 146998138, 551981141, 916763082, 72321838, 604396480, 231311836, 201846128, 136783936, 707315303, 4729700, 958737713, 136012039, 343730974, 21669923, 1021839193, 356924924, 1072935258, 19848263, 51892179, 980823366, 391518845, 754387384, 120740585, 772858278, 303498838, 315172884, 843494408, 111697803, 1052842133, 14931879, 91808558, 191744941, 813173345, 131420807, 908214904, 721150734, 465112861, 198516023, 67550948, 456176397, 739728184, 261737703, 416423508, 485606118, 197806069, 444822316, 550857349, 17066141, 524743633, 204656538, 1067603740, 939208650, 469420311, 248613154, 549439756, 842836762, 303174273, 994303766, 994918331, 39305202, 854084375, 805876204, 26013201, 860197226, 1036020802, 910256143, 784438936, 182286075, 28398646, 837487794, 584003948, 108212770, 135178901, 463868815, 863025306, 1027232691, 45168061, 815775999, 8160289, 302847484, 429104781, 788420996, 10125486, 973580802, 804956025, 953032367, 822926854, 557522195, 119466333, 39163700, 444163529, 746578646, 815946292, 83562804, 16715412, 45144420, 703836400, 182664586, 674562183, 606170374, 534689269, 121196892, 479249693, 739227164, 144172765, 341265701, 257338914, 1056817917, 766074413, 82823357, 37625416, 99367906, 795706556, 152968240, 54325557, 15869978, 32582821, 14387662, 1029121117, 708387634, 101126371, 784258301, 5606600, 401578064, 45753460, 828707734, 71260287, 402769764, 366820311, 873129683, 117003695, 14069807, 487604324, 933980098, 559030683, 846629218, 940891698, 942941384, 116630009, 606008490, 731672425, 510264711, 432589184, 21187563, 80218964, 853791624, 1035563669, 97695776, 743490165, 258442097, 86630844, 732426022, 53411345, 1044327284, 505682395, 1037439840, 63478194, 163922132, 848638024, 230597460, 893251567, 746999628, 991957384, 115085278, 1063424547, 920359702, 263679896, 314897844, 59214119, 135673064, 1015234080, 37112827, 1028552126, 521159098, 746622812, 322926438, 778379045, 237342042, 135342980, 752527598, 85177287, 104600944, 133045245, 369833824, 911519842, 21386094, 205336862, 105006853, 622302881, 428791544, 141812323, 883555672, 974838912, 195096996, 770519296, 384871839, 697603427, 287205555, 1071796828, 389805768, 7508120, 935910487, 606776272, 350132720, 664578773, 204800346, 932137554, 317717899, 268036328, 87572768, 994862825, 108507360, 325402509, 74733782, 571319550, 50436980, 111310241, 275510597, 895652004, 495567851, 725057133, 129095894, 957662397, 1049987627, 554643106, 290353562, 144274931, 321514186, 166828587, 96545309, 27860199, 352261367, 685771442, 445313091, 672997779, 832954552, 871191996, 859482104, 110373180, 900031209, 200350255, 456442401, 1052402802, 95221201, 133927051, 494809673, 862520681, 144404471, 640929887, 718802263, 373068567, 199578246, 951506948, 30586945, 862148074, 352940836, 42012359, 740820216, 336284266, 745078292, 179341706, 21947856, 926921513, 57547506, 956405194, 123204054, 1071380292, 709334159, 399326331, 2486085, 968278949, 61100294, 620066542, 19647640, 52073466, 836264168, 1051882531, 20871461, 523950313, 112763419, 279505762, 797187867, 105462463, 1010134564, 138310514, 1048696700, 982438903, 42012433, 34681272, 74437187, 772847039, 124052288, 1057687921, 367043479, 1052251246, 48362192, 49939121, 318434167, 987569422, 28625892, 773358730, 991626454, 828743808, 81474771, 40677995, 579179851, 72102561, 87000788, 230194712, 369234505, 100778928, 150390593, 126083062, 734264660, 629851945, 140737962, 962290651, 27436745, 46615417, 598551359, 761562958, 752864870, 684059637, 49481450, 85489280, 323449708, 155273980, 22625485, 29464418, 118752590, 130108480, 220123895, 110653256, 17052409, 883710062, 590736864, 74334472, 730386609, 68141083, 137284049, 377241370, 4982259, 154375955, 450679972, 631692386, 26067379, 48212475, 191764677, 1027105353, 12584554, 349554577, 669121564, 254086474, 329348229, 236542469, 721165510, 993057045, 24981280, 999731427, 933644677, 50732990, 677095253, 283207100, 358909578, 238006398, 76010723, 416613836, 9089640, 269429745, 15911721, 66709244, 93078229, 594967553, 433416465, 345846440, 956321891, 167189129, 91124822, 485913274, 1035850603, 891674439, 599340733, 1032969966, 282597526, 1213793, 173183100, 28547962, 324585500, 99788576, 143545144, 514828615, 92235949, 49383899, 432098501, 393254867, 485224191, 4772599, 601163171, 241835201, 305340675, 343597101, 11255106, 635620803, 961371312, 67116082, 539491297, 419687520, 90969192, 733341045, 1023123277, 942462709, 81751051, 481071530, 61576835, 249191587, 115693485, 870293781, 71345780, 87802711, 989882144, 827654046, 304082177, 155624416, 595202568, 74976659, 561759409, 51393474, 812193808, 91742010, 202403393, 116815332, 171785098, 327840659, 1052090475, 448669177, 125937266, 279949308, 873917332, 52967041, 944118305, 921428655, 442439553, 246271258, 209675107, 1049730820, 260255316, 940881269 |
+| 325 | CrSpell_Impact_SteelWatcherBiped_MainHandAttack | 963090180, 670390849, 273948832, 925771401 |
 | 326 | CrSpell_Impact_Myrmidon_Silence | 359216659 |
 | 327 | CrSpell_Loop_ElementalFire_SmolderingTouch | 630873665 |
 | 328 | CrSpell_Cast_NeedleStorm | 60121223 |
 | 329 | CrSpell_Loop_Azer_SearingSmite | 1009473424 |
-| 330 | CrSpell_Cast_GortashCrushingFistHover | 773632814, 248090483, 789185677, 29225078 |
-| 331 | CrSpell_Impact_GuardianOfFaith_MainHandAttack | 886868488, 175146547, 49026713, 223179387 |
+| 330 | CrSpell_Cast_GortashCrushingFistHover | 178046102, 886094475, 212185033, 248090483, 789185677, 343402891, 888476540, 29225078, 776463887, 848727172, 514225902, 820228654, 402301336, 773632814, 777330440 |
+| 331 | CrSpell_Impact_GuardianOfFaith_MainHandAttack | 49026713, 175146547, 886868488, 223179387 |
 | 332 | CrSpell_Loop_ElementalEarth_Slam | 703268223 |
-| 333 | CrSpell_Loop_Myrmidon_Earth_Stop |  |
-| 334 | CrSpell_Impact_Nightsong_LunarBlessing | 269210563, 309166562, 510675429, 812145555 |
+| 333 | CrSpell_Loop_Myrmidon_Earth_Stop | 857033431 |
+| 334 | CrSpell_Impact_Nightsong_LunarBlessing | 309166562, 812145555, 269210563, 510675429 |
 | 335 | CrSpell_Cast_Dryad | 362342305 |
-| 336 | CrSpell_Prepare_InfectiousBite_Wolf | 990992536, 180232211, 101725267, 754662460, 872394881, 38230639, 155755089, 319820701, 1071265886 |
-| 337 | CrSpell_Impact_InfectiousBite_Wolf | 171527178, 266655834, 153593732, 443931082, 645825534, 360955912, 185680427, 735012256 |
-| 338 | CrSpell_Loop_Myrmidon_Water_Stop |  |
+| 336 | CrSpell_Prepare_InfectiousBite_Wolf | 872394881, 180232211, 38230639, 990992536, 1071265886, 754662460, 101725267, 319820701, 155755089 |
+| 337 | CrSpell_Impact_InfectiousBite_Wolf | 171527178, 266655834, 185680427, 735012256, 645825534, 360955912, 443931082, 153593732 |
+| 338 | CrSpell_Loop_Myrmidon_Water_Stop | 983545207 |
 | 339 | CrSpell_Cast_SteelWatcher_SelfDestruct | 833495719 |
-| 340 | CrSpell_Impact_Surgeon_UnarmedAttack | 951729895, 125741163, 860325942, 131949020 |
+| 340 | CrSpell_Impact_Surgeon_UnarmedAttack | 125741163, 951729895, 860325942, 131949020 |
 | 341 | CrSpell_Loop_Slayer_TerrifyingLunge | 576500998 |
-| 342 | CrSpell_Impact_CoinWhip | 1066897381, 861201471, 508705307, 648556546 |
-| 343 | CrSpell_Impact_ConcussiveBlast | 899151390, 57822992, 45779392, 921937756 |
-| 344 | CrSpell_Impact_FlyingGhoul_CallForHelp | 839680780, 655026644, 1017907942, 501125840 |
-| 345 | CrSpell_Impact_Orthon_SpawnEndGame | 961607091, 510470197, 369195030, 284136116, 79721478, 275181912, 143811921, 507593097, 416285436 |
-| 346 | CrSpell_Cast_BrewerNecroticBelch |  |
-| 347 | CrSpell_Impact_Cazadors_Ascension | 881490505, 34569526, 112409851, 597249196 |
+| 342 | CrSpell_Impact_CoinWhip | 861201471, 508705307, 1066897381, 648556546 |
+| 343 | CrSpell_Impact_ConcussiveBlast | 899151390, 45779392, 921937756, 57822992 |
+| 344 | CrSpell_Impact_FlyingGhoul_CallForHelp | 1017907942, 655026644, 501125840, 839680780 |
+| 345 | CrSpell_Impact_Orthon_SpawnEndGame | 275181912, 143811921, 284136116, 79721478, 510470197, 961607091, 416285436, 369195030, 507593097 |
+| 346 | CrSpell_Cast_BrewerNecroticBelch | 1025400345 |
+| 347 | CrSpell_Impact_Cazadors_Ascension | 597249196, 34569526, 881490505, 112409851 |
 | 348 | CrSpell_Cast_Shapechanger | 730147701 |
 | 349 | CrSpell_Prepare_ElementalWater_WintersBreath | 58121271, 559957293 |
-| 350 | CrSpell_Impact_Djinni_Inhale | 508767325, 381162184, 536455488, 472789101 |
-| 351 | CrSpell_Loop_Orthon_Concussive_Blast_Stop |  |
+| 350 | CrSpell_Impact_Djinni_Inhale | 536455488, 508767325, 381162184, 472789101 |
+| 351 | CrSpell_Loop_Orthon_Concussive_Blast_Stop | 157179306 |
 | 352 | CrSpell_Cast_Myrmidon_Fire_FierySwipe | 182574876 |
-| 353 | CrSpell_Position_GortashCrushingFistHover |  |
-| 354 | CrSpell_Prepare_MindFlayer_Orphic_Hammer_Attack | 401392283, 341974980 |
-| 355 | CrSpell_Impact_GortashManifestation | 1002352799, 954475091, 179177959, 1021216888 |
+| 353 | CrSpell_Position_GortashCrushingFistHover | 178046102, 886094475, 212185033, 343402891, 888476540, 776463887, 848727172, 514225902, 820228654, 402301336, 777330440 |
+| 354 | CrSpell_Prepare_MindFlayer_Orphic_Hammer_Attack | 341974980, 401392283 |
+| 355 | CrSpell_Impact_GortashManifestation | 954475091, 1002352799, 1021216888, 179177959 |
 | 356 | CrSpell_Cast_Ceremorphosis | 655938448 |
 | 357 | CrSpell_Cast_Cazador_MultiAttackVampire | 136582720 |
-| 358 | CrSpell_Cast_GiantEagle_Multiattack |  |
-| 359 | CrSpell_Cast_Levitate | 167924925, 688181911, 287752421, 75477924 |
-| 360 | CrSpell_Impact_Rat_Bite | 143729142, 1001326398, 731222154, 873482643 |
+| 358 | CrSpell_Cast_GiantEagle_Multiattack | 247648404, 555600621, 293071016, 291758551, 98917397, 359865069, 692100067, 734760335, 1048592487 |
+| 359 | CrSpell_Cast_Levitate | 688181911, 287752421, 167924925, 75477924 |
+| 360 | CrSpell_Impact_Rat_Bite | 1001326398, 873482643, 731222154, 143729142 |
 | 361 | CrSpell_Impact_Myrmidon_Air_LightingStrike | 859034839, 516606259, 265982338, 579249910 |
-| 362 | CrSpell_Cast_SummonBrewerAcid |  |
+| 362 | CrSpell_Cast_SummonBrewerAcid | 470636145 |
 | 363 | CrSpell_Cast_OrthonMineCluster | 468125904 |
-| 364 | CrSpell_Impact_Ceremorphosis | 140413699, 257571556, 1071817664, 303899425, 796399364, 715966370 |
-| 365 | CrSpell_Projectile_Needles |  |
-| 366 | CrSpell_Impact_Myrmidon_Fire_BurningRage | 719222564, 719405310, 897749707, 542939540 |
-| 367 | CrSpell_Impact_SteelWatcherBiped_UnarmedAttack | 448543303, 390463474, 151832576, 88632129 |
-| 368 | CrSpell_Impact_Pacify | 908931452, 80382715, 381421835, 185575971 |
-| 369 | CrSpell_Impact_Shadow_Claw | 251598202, 640870608, 483461970, 939305164 |
+| 364 | CrSpell_Impact_Ceremorphosis | 303899425, 1071817664, 257571556, 715966370, 140413699, 796399364 |
+| 365 | CrSpell_Projectile_Needles | 794383666 |
+| 366 | CrSpell_Impact_Myrmidon_Fire_BurningRage | 719405310, 897749707, 542939540, 719222564 |
+| 367 | CrSpell_Impact_SteelWatcherBiped_UnarmedAttack | 151832576, 390463474, 448543303, 88632129 |
+| 368 | CrSpell_Impact_Pacify | 908931452, 381421835, 80382715, 185575971 |
+| 369 | CrSpell_Impact_Shadow_Claw | 251598202, 939305164, 483461970, 640870608 |
 | 370 | CrSpell_Cast_Cazador_TwilightFlightVampire | 843844877 |
-| 371 | CrSpell_Impact_SkeletalDragon_Slam | 360065092, 870655146, 953204706, 314248434 |
-| 372 | CrSpell_Impact_GiantEagle_CallForHelp | 84796093, 302477784, 316390048, 767620744 |
-| 373 | CrSpell_Impact_Levitate | 911806039, 636324026, 581806315, 593492394 |
-| 374 | CrSpell_Impact_Dilophosaurus_CorrosiveSpit | 770183301, 943495823, 91115927, 356363059 |
-| 375 | CrSpell_Loop_Orthon_Mine_Explosion_Stop |  |
-| 376 | CrSpell_Impact_Shapechanger | 388723565, 11390158, 451278163, 568513294 |
-| 377 | CrSpell_Impact_ElementalEarth_SeismicStrike | 81987805, 17688311, 391517661, 1015869703 |
-| 378 | CrSpell_Loop_SteelWatcher_Quad_Dash_Loop_Stop |  |
+| 371 | CrSpell_Impact_SkeletalDragon_Slam | 360065092, 314248434, 953204706, 870655146 |
+| 372 | CrSpell_Impact_GiantEagle_CallForHelp | 767620744, 84796093, 316390048, 302477784 |
+| 373 | CrSpell_Impact_Levitate | 581806315, 911806039, 593492394, 636324026 |
+| 374 | CrSpell_Impact_Dilophosaurus_CorrosiveSpit | 91115927, 356363059, 943495823, 770183301 |
+| 375 | CrSpell_Loop_Orthon_Mine_Explosion_Stop | 130628368 |
+| 376 | CrSpell_Impact_Shapechanger | 11390158, 451278163, 568513294, 388723565 |
+| 377 | CrSpell_Impact_ElementalEarth_SeismicStrike | 391517661, 81987805, 17688311, 1015869703 |
+| 378 | CrSpell_Loop_SteelWatcher_Quad_Dash_Loop_Stop | 671065082 |
 | 379 | CrSpell_Cast_Slayer_TerrifyingLunge | 1007618697 |
-| 380 | CrSpell_Cast_SummonBrewerFire |  |
-| 381 | CrSpell_Impact_Myrmidon_Water_ElementalWarp | 1008694482, 531980553, 188352664, 428121894 |
+| 380 | CrSpell_Cast_SummonBrewerFire | 10325673 |
+| 381 | CrSpell_Impact_Myrmidon_Water_ElementalWarp | 1008694482, 188352664, 428121894, 531980553 |
 | 382 | CrSpell_Cast_Dilophosaurus_Pounce | 780281839 |
-| 383 | CrSpell_Impact_Bola | 1038981427, 191350458, 229755115, 504760126 |
+| 383 | CrSpell_Impact_Bola | 504760126, 542755082, 191350458, 229755115, 1038981427 |
 | 384 | CrSpell_Cast_Orin_Buff | 252406216 |
-| 385 | CrSpell_Prepare_ElementalEarth_Slam | 141361753, 703268223 |
-| 386 | CrSpell_Impact_Myrmidon_Earth_ThunderousPunch | 315128539, 325952252, 606985573, 1039866054 |
-| 387 | CrSpell_Cast_MagicAllergy_SelfHeal | 610589668, 777679818, 607194143, 201988870 |
-| 388 | CrSpell_Impact_Myrmidon_Air_RagingVortex_Stop |  |
-| 389 | CrSpell_Cast_BrewerMintBelch |  |
-| 390 | CrSpell_Impact_IntellectDevourer_ExplosiveExplode | 461509785, 695035676, 1036809669, 196839138 |
-| 391 | CrSpell_Impact_Azer_Overheat | 665553657, 421366244, 258776544, 526144648 |
-| 392 | CrSpell_Impact_RavenFlock | 278417845, 938106325, 85997415, 513976966 |
-| 393 | CrSpell_Impact_Surgeon_Multiattack |  |
-| 394 | CrSpell_Impact_VoiceOfCommand | 536074975, 881463578, 161704582, 40624776 |
+| 385 | CrSpell_Prepare_ElementalEarth_Slam | 703268223, 141361753 |
+| 386 | CrSpell_Impact_Myrmidon_Earth_ThunderousPunch | 325952252, 606985573, 315128539, 1039866054 |
+| 387 | CrSpell_Cast_MagicAllergy_SelfHeal | 201988870, 610589668, 607194143, 777679818 |
+| 388 | CrSpell_Impact_Myrmidon_Air_RagingVortex_Stop | 627425141, 816909320 |
+| 389 | CrSpell_Cast_BrewerMintBelch | 280794665 |
+| 390 | CrSpell_Impact_IntellectDevourer_ExplosiveExplode | 461509785, 196839138, 695035676, 1036809669 |
+| 391 | CrSpell_Impact_Azer_Overheat | 258776544, 421366244, 526144648, 665553657 |
+| 392 | CrSpell_Impact_RavenFlock | 938106325, 278417845, 85997415, 513976966 |
+| 393 | CrSpell_Impact_Surgeon_Multiattack | 574768689, 712243899, 525868761, 481402314, 848437313, 585793450, 267621950, 776966185 |
+| 394 | CrSpell_Impact_VoiceOfCommand | 536074975, 881463578, 40624776, 161704582 |
 | 395 | CrSpell_Prepare_MudMephit_DeathBurst | 899690080, 327145515 |
-| 396 | CrSpell_Cast_ShadowMastiff_TerrifyingHowl | 430937994, 667146681, 382306526, 381582993 |
+| 396 | CrSpell_Cast_ShadowMastiff_TerrifyingHowl | 430937994, 381582993, 382306526, 667146681 |
 | 397 | CrSpell_Prepare_SpiderGiant_BurstingBrood | 565087725, 606451824 |
 | 398 | CrSpell_Cast_Myrmidon_Earth_MudSlap | 414352895 |
-| 399 | CrSpell_Cast_IsobelHeal |  |
+| 399 | CrSpell_Cast_IsobelHeal | 159827934 |
 | 400 | CrSpell_Cast_Cambion_DrainingKiss | 518002130 |
-| 401 | CrSpell_Impact_Spectator_ConfusionRay | 151111968, 15929212, 795301317, 609668701 |
-| 402 | CrSpell_Loop_Orthon_Gen_Stop |  |
-| 403 | CrSpell_Cast_MagicAllergy_Polymorph | 999184976, 1030677596, 239185714, 1025157452 |
-| 404 | CrSpell_Impact_OrthonMineCluster | 535935622, 478346387, 931499061, 384190699, 689771795, 367314440 |
+| 401 | CrSpell_Impact_Spectator_ConfusionRay | 151111968, 795301317, 609668701, 15929212 |
+| 402 | CrSpell_Loop_Orthon_Gen_Stop | 130628368 |
+| 403 | CrSpell_Cast_MagicAllergy_Polymorph | 239185714, 1025157452, 1030677596, 999184976 |
+| 404 | CrSpell_Impact_OrthonMineCluster | 384190699, 931499061, 535935622, 367314440, 478346387, 689771795 |
 | 405 | CrSpell_Cast_Meazel_Garrote | 657886717 |
-| 406 | CrSpell_Impact_Wolf_FerociousSlash | 726381276, 215060280, 745388560, 942201742 |
+| 406 | CrSpell_Impact_Wolf_FerociousSlash | 215060280, 726381276, 745388560, 942201742 |
 | 407 | CrSpell_Prepare_Orthon_Concussive_Blast | 920446767, 157179306 |
-| 408 | CrSpell_Impact_Needles | 1033456031, 377007834, 418312397, 192167961 |
-| 409 | CrSpell_Impact_GiantEagle_HelpArrives | 718444942, 460266532, 718532366, 666109534 |
-| 410 | CrSpell_Impact_CruelWhip | 883115422, 954055880, 539755746, 237463890 |
+| 408 | CrSpell_Impact_Needles | 1033456031, 418312397, 192167961, 377007834 |
+| 409 | CrSpell_Impact_GiantEagle_HelpArrives | 666109534, 718444942, 460266532, 718532366 |
+| 410 | CrSpell_Impact_CruelWhip | 954055880, 883115422, 237463890, 539755746 |
 | 411 | CrSpell_Impact_Cloaker_Bite | 758420547, 174881578, 796195744, 597857596 |
-| 412 | CrSpell_Impact_InfernalDagger | 1039182825, 692254683, 599108276, 992247105 |
-| 413 | CrSpell_Loop_SkeletalDragon_LightningStrike | 288397634, 495696216 |
+| 412 | CrSpell_Impact_InfernalDagger | 692254683, 599108276, 992247105, 1039182825 |
+| 413 | CrSpell_Loop_SkeletalDragon_LightningStrike | 495696216, 288397634 |
 | 414 | CrSpell_Loop_Wolf_FerociousSlash | 728535931 |
-| 415 | CrSpell_Cast_ClawsOfTheGrave | 600237975, 445636879, 150563146, 411061879 |
-| 416 | CrSpell_Prepare_ElementalWater_Multiattack | 58121271, 954861456 |
+| 415 | CrSpell_Cast_ClawsOfTheGrave | 600237975, 411061879, 150563146, 445636879 |
+| 416 | CrSpell_Prepare_ElementalWater_Multiattack | 954861456, 58121271 |
 | 417 | CrSpell_Cast_ElementalFire_ElementalWarp | 643868252 |
-| 418 | CrSpell_Impact_Myrmidon_Earth_ElementalWarp | 294973202, 995689273, 882475755, 983920582 |
+| 418 | CrSpell_Impact_Myrmidon_Earth_ElementalWarp | 995689273, 294973202, 983920582, 882475755 |
 | 419 | CrSpell_Loop_ElementalAir_AirBlast | 717201201 |
-| 420 | CrSpell_Prepare_Mephit_Mud | 434897340, 857033431 |
-| 421 | CrSpell_Cast_MagicAllergy_Enlarge | 459436061, 780041248, 812649678, 637719315 |
+| 420 | CrSpell_Prepare_Mephit_Mud | 857033431, 434897340 |
+| 421 | CrSpell_Cast_MagicAllergy_Enlarge | 459436061, 812649678, 637719315, 780041248 |
 | 422 | CrSpell_Loop_ElementalEarth_SeismicStrike | 703268223 |
 | 423 | CrSpell_Loop_Cazador_TwilightFlightVampire | 307702382 |
 | 424 | CrSpell_Cast_MindScreech | 483897665 |
-| 425 | CrSpell_Impact_Cloaker_Moan | 464138703, 635465900, 653850468, 813297036 |
+| 425 | CrSpell_Impact_Cloaker_Moan | 813297036, 464138703, 635465900, 653850468 |
 | 426 | CrSpell_Loop_Slayer_BloodBath | 155482424 |
-| 427 | CrSpell_Position_GortashManifestation | 114530329, 202271284, 790576320, 490391253 |
+| 427 | CrSpell_Position_GortashManifestation | 490391253, 790576320, 114530329, 202271284 |
 | 428 | CrSpell_Cast_Myrmidon_Fire_BurningRage | 861519612 |
-| 429 | CrSpell_Cast_NightmareNurse_Enable | 890336915, 730601929, 4995243, 173974932 |
+| 429 | CrSpell_Cast_NightmareNurse_Enable | 890336915, 730601929, 173974932, 4995243 |
 | 430 | CrSpell_Prepare_Wolf_FerociousSlash | 734373665, 728535931 |
 | 431 | CrSpell_Cast_MindstealTempest | 156881736 |
-| 432 | CrSpell_Position_GortashCrushingFistHover_End |  |
+| 432 | CrSpell_Position_GortashCrushingFistHover_End | 178046102, 886094475, 212185033, 343402891, 888476540, 776463887, 848727172, 514225902, 820228654, 402301336, 777330440 |
 | 433 | CrSpell_Projectile_HellfireMissiles | 189677262 |
-| 434 | CrSpell_Impact_BombardmentHorde | 455476683, 352552423, 798200436, 903136985 |
+| 434 | CrSpell_Impact_BombardmentHorde | 352552423, 903136985, 455476683, 798200436 |
 | 435 | CrSpell_Cast_SkeletalDragon_FrightfulPresence | 278136306 |
-| 436 | CrSpell_Impact_Slayer_SacrificiallyScream | 165240858, 536174629, 696916573, 753173134 |
+| 436 | CrSpell_Impact_Slayer_SacrificiallyScream | 165240858, 753173134, 696916573, 536174629 |
 | 437 | CrSpell_Cast_Surgeon_AnimateDead | 848649677 |
 | 438 | CrSpell_Cast_ShadowWhip | 49524223 |
-| 439 | CrSpell_Impact_ChargeLance | 979034781, 266133632, 513367973, 429621767 |
+| 439 | CrSpell_Impact_ChargeLance | 513367973, 8354988, 979034781, 266133632, 429621767 |
 | 440 | CrSpell_Cast_Surgeon_LethalLeech | 38730412 |
-| 441 | CrSpell_Impact_Surgeon_AnimateDead | 805511751, 249791999, 47120372, 459157768 |
-| 442 | CrSpell_Impact_NightmareNurse_Enable_Syringe | 703193716, 120547656, 17588912, 911760472 |
-| 443 | CrSpell_Impact_Boar_KickUp | 553719668, 995748095, 902122413, 607823955 |
-| 444 | CrSpell_Cast_AuraOfTerror | 489579437, 970913735, 687276978, 840785068 |
-| 445 | CrSpell_Cast_EnhancedJump |  |
+| 441 | CrSpell_Impact_Surgeon_AnimateDead | 47120372, 249791999, 459157768, 805511751 |
+| 442 | CrSpell_Impact_NightmareNurse_Enable_Syringe | 120547656, 17588912, 703193716, 911760472 |
+| 443 | CrSpell_Impact_Boar_KickUp | 902122413, 553719668, 995748095, 607823955 |
+| 444 | CrSpell_Cast_AuraOfTerror | 489579437, 840785068, 970913735, 687276978 |
+| 445 | CrSpell_Cast_EnhancedJump | 4654351 |
 | 446 | CrSpell_Cast_ElementalEarth_Slam | 646909378 |
 | 447 | CrSpell_Cast_Cambion_FiendishCharm | 841766114 |
-| 448 | CrSpell_Impact_ElementalEarth_Slam | 255672726, 246939689, 511899930, 455752373 |
+| 448 | CrSpell_Impact_ElementalEarth_Slam | 511899930, 246939689, 455752373, 255672726 |
 | 449 | CrSpell_Cast_Nightsong_LunarBlessing | 76101488 |
-| 450 | CrSpell_Impact_Meazel_Garrote | 880302793, 399542771, 904175963, 282081060 |
+| 450 | CrSpell_Impact_Meazel_Garrote | 880302793, 904175963, 282081060, 399542771 |
 | 451 | CrSpell_Impact_DaddyLecture | 534606465 |
 | 452 | CrSpell_Cast_Myrmidon_Water_FreezingStrike | 1067161620 |
 | 453 | CrSpell_Impact_MummyLullaby | 753749598 |
-| 454 | CrSpell_Cast_GortashBane | 569246384, 809223745, 974476781, 444357338 |
-| 455 | CrSpell_Impact_Cambion_DrainingKiss | 803689865, 809171451, 634887964, 1038459359 |
-| 456 | CrSpell_Impact_RolanArtillery |  |
-| 457 | CrSpell_Impact_NightmareNurse_Enable_Trepan | 11509172, 691367706, 1057232097, 211362282 |
-| 458 | CrSpell_Impact_Orthon_ExplosiveRetribution | 384190699, 478346387, 367314440, 689771795, 535935622, 931499061 |
+| 454 | CrSpell_Cast_GortashBane | 444357338, 974476781, 569246384, 809223745 |
+| 455 | CrSpell_Impact_Cambion_DrainingKiss | 803689865, 634887964, 1038459359, 809171451 |
+| 456 | CrSpell_Impact_RolanArtillery | 883777179 |
+| 457 | CrSpell_Impact_NightmareNurse_Enable_Trepan | 211362282, 691367706, 11509172, 1057232097 |
+| 458 | CrSpell_Impact_Orthon_ExplosiveRetribution | 384190699, 931499061, 367314440, 535935622, 478346387, 689771795 |
 | 459 | CrSpell_Loop_Raven_Fly_MON | 567801369 |
 | 460 | CrSpell_Prepare_Claw | 983960449 |
-| 461 | CrSpell_Impact_UntenableSecret | 728966316, 285691736, 287664702, 114981597 |
-| 462 | CrSpell_Impact_ScryingForWeakness | 773785780, 174720577, 378807902, 83772552 |
+| 461 | CrSpell_Impact_UntenableSecret | 285691736, 728966316, 287664702, 114981597 |
+| 462 | CrSpell_Impact_ScryingForWeakness | 83772552, 174720577, 378807902, 773785780 |
 | 463 | CrSpell_Cast_Surgeon_UnarmedAttack | 247902770 |
 | 464 | CrSpell_Cast_SteelWatcher_MultiAttack | 376112426 |
 | 465 | CrSpell_Loop_Slayer_Slam | 43534881 |
-| 466 | CrSpell_Impact_DarkShambllingMound_MultiAttack | 933808210, 354060763, 383629114, 512194030 |
-| 467 | CrSpell_Projectile_Dilophosaurus_CorrosiveSpit | 512252235, 560229060, 802763174, 198060351 |
-| 468 | CrSpell_Impact_ActivateBulwark | 288560048, 841161707, 228981960, 416744727 |
-| 469 | CrSpell_Impact_RetrievingShot | 3491853, 110733070, 203924520, 412439494 |
-| 470 | CrSpell_Cast_Sahuagin_Net | 571164520, 691699376, 665883297, 200503792 |
-| 471 | CrSpell_Impact_SkeletalDragon_FrightfulPresence | 749020755, 410835959, 193178513, 119794042 |
-| 472 | CrSpell_Loop_MindstealTempest_Link_MON_Stop |  |
+| 466 | CrSpell_Impact_DarkShambllingMound_MultiAttack | 512194030, 354060763, 383629114, 933808210 |
+| 467 | CrSpell_Projectile_Dilophosaurus_CorrosiveSpit | 560229060, 198060351, 512252235, 802763174 |
+| 468 | CrSpell_Impact_ActivateBulwark | 416744727, 288560048, 228981960, 841161707 |
+| 469 | CrSpell_Impact_RetrievingShot | 412439494, 203924520, 110733070, 3491853 |
+| 470 | CrSpell_Cast_Sahuagin_Net | 691699376, 571164520, 665883297, 200503792 |
+| 471 | CrSpell_Impact_SkeletalDragon_FrightfulPresence | 410835959, 119794042, 749020755, 193178513 |
+| 472 | CrSpell_Loop_MindstealTempest_Link_MON_Stop | 1023914309 |
 | 473 | CrSpell_Prepare_ElementalEarth_Multiattack | 133896862, 1041812574 |
-| 474 | CrSpell_Impact_DeathBloom | 116495872, 362807014, 852383820, 1065431260 |
-| 475 | CrSpell_Impact_FleshGolem_Berserk | 449752903, 320558702, 15106440, 295237024 |
-| 476 | CrSpell_Cast_BrewerSpicyBelch |  |
-| 477 | CrSpell_Impact_EnhancedJump | 676322646, 35784624, 1050211934, 421462193 |
+| 474 | CrSpell_Impact_DeathBloom | 116495872, 1065431260, 852383820, 362807014 |
+| 475 | CrSpell_Impact_FleshGolem_Berserk | 295237024, 449752903, 15106440, 320558702 |
+| 476 | CrSpell_Cast_BrewerSpicyBelch | 123301265 |
+| 477 | CrSpell_Impact_EnhancedJump | 1050211934, 676322646, 421462193, 35784624 |
 | 478 | CrSpell_Cast_Dilophosaurus_CorrosiveSpit | 954821052 |
-| 479 | CrSpell_Cast_SummonBrewerLightning |  |
+| 479 | CrSpell_Cast_SummonBrewerLightning | 272946809 |
 | 480 | CrSpell_Cast_RetrievingShot | 712187044 |
-| 481 | CrSpell_Impact_Raphael_SoulHarvest | 1031596247, 134229913, 675972826, 544028312 |
+| 481 | CrSpell_Impact_Raphael_SoulHarvest | 675972826, 1031596247, 544028312, 134229913 |
 | 482 | CrSpell_Cast_Hollyphant_Headbutt | 84487131 |
 | 483 | CrSpell_Impact_Prowl | 952145022, 1013534972, 748764009, 958442585 |
 | 484 | CrSpell_Prepare_ElementalFire_SmolderingTouch | 754134530, 630873665 |
 | 485 | CrSpell_Prepare_RipAndShred | 395419603, 873143056 |
-| 486 | CrSpell_Loop_Orthon_Infernal_Dagger_Stop |  |
-| 487 | Crspell_Impact_Ooze_AlternateFormDireWolf | 989062779, 454061769, 621594380, 109543378 |
-| 488 | CrSpell_Impact_ElementalEarth_Multiattack |  |
-| 489 | CrSpell_Impact_SkeletalDragon_LightningStrike | 62376411, 746773715, 706268462, 52494748 |
+| 486 | CrSpell_Loop_Orthon_Infernal_Dagger_Stop | 58950025 |
+| 487 | Crspell_Impact_Ooze_AlternateFormDireWolf | 989062779, 109543378, 454061769, 621594380 |
+| 488 | CrSpell_Impact_ElementalEarth_Multiattack | 1043059404, 579342632, 726990384, 895913867, 729603305, 864603866, 361224898, 314853485 |
+| 489 | CrSpell_Impact_SkeletalDragon_LightningStrike | 62376411, 706268462, 52494748, 746773715 |
 | 490 | CrSpell_Cast_FleshGolem_Multiattack | 668094562 |
 | 491 | CrSpell_Prepare_ElementalFire_EruptingCinder | 753213411 |
-| 492 | CrSpell_Impact_Rat_WoundingBite | 563805880, 572988926, 399766897, 761879924 |
+| 492 | CrSpell_Impact_Rat_WoundingBite | 563805880, 399766897, 572988926, 761879924 |
 | 493 | CrSpell_Impact_Surgeon_SurpriseSyringe | 674804819, 629268034, 232625741, 1060480092 |
 | 494 | CrSpell_Cast_Slayer_SacrificiallyScream | 101894447 |
 | 495 | CrSpell_Cast_RedDragon_Fly | 338362472 |
 | 496 | CrSpell_Cast_IntellectDevourer_ExplosiveExplode | 115939039 |
-| 497 | CrSpell_Impact_Nightsong_LunarSmite | 311449302, 232129189, 721232583, 419344936 |
+| 497 | CrSpell_Impact_Nightsong_LunarSmite | 232129189, 311449302, 419344936, 721232583 |
 | 498 | CrSpell_Prepare_Myrmidon_Water | 794390413, 983545207 |
-| 499 | CrSpell_Impact_FleshGolem_GiftOfFlesh | 366250626, 433960893, 18628434, 789433452 |
+| 499 | CrSpell_Impact_FleshGolem_GiftOfFlesh | 433960893, 789433452, 366250626, 18628434 |
 | 500 | CrSpell_Cast_FleshGolem_Berserk | 345452649 |
-| 501 | CrSpell_Impact_Myrmidon_Water_HealingMist_Poison | 304925157, 695522666, 348912442, 728237723 |
+| 501 | CrSpell_Impact_Myrmidon_Water_HealingMist_Poison | 304925157, 348912442, 695522666, 728237723 |
 | 502 | CrSpell_Prepare_Slayer_Slam | 385069168, 43534881 |
-| 503 | CrSpell_Impact_Myrmidon_Fire_FierySwipe | 834735169, 92114837, 607501163, 209797019 |
-| 504 | CrSpell_Position_GortashCrushingFist | 809442697, 374318339, 729627601, 722414460 |
-| 505 | CrSpell_Impact_Raphael_TransformEnd | 464625138, 237412902, 290458415, 738741306 |
-| 506 | CrSpell_Cast_Doppelganger_Multiattack | 693940958, 269447128 |
-| 507 | CrSpell_Loop_SkeletalDragon_SuperNova |  |
-| 508 | CrSpell_Impact_JugularBite | 624284921, 748321074, 897578801, 377950384 |
-| 509 | CrSpell_Impact_AllowPassage | 18984405, 1023748737, 81259929, 775393023 |
+| 503 | CrSpell_Impact_Myrmidon_Fire_FierySwipe | 607501163, 209797019, 92114837, 834735169 |
+| 504 | CrSpell_Position_GortashCrushingFist | 248090483, 789185677, 374318339, 729627601, 29225078, 809442697, 722414460, 773632814 |
+| 505 | CrSpell_Impact_Raphael_TransformEnd | 738741306, 237412902, 464625138, 290458415 |
+| 506 | CrSpell_Cast_Doppelganger_Multiattack | 269447128, 693940958 |
+| 507 | CrSpell_Loop_SkeletalDragon_SuperNova | 175233326 |
+| 508 | CrSpell_Impact_JugularBite | 624284921, 377950384, 748321074, 897578801 |
+| 509 | CrSpell_Impact_AllowPassage | 18984405, 775393023, 81259929, 1023748737 |
 | 510 | CrSpell_Prepare_Dilophosaurus_CorrosiveSpit | 605236114, 964237154 |
 | 511 | CrSpell_Loop_Myrmidon_Fire | 920926946 |
 | 512 | CrSpell_Cast_Cloaker_Phantasms | 155099089 |
 | 513 | CrSpell_Prepare_DisplacerBeast_CreateIllusion | 396552238, 739203759 |
-| 514 | CrSpell_Cast_SkeletalDragon_SuperNova |  |
+| 514 | CrSpell_Cast_SkeletalDragon_SuperNova | 244090960 |
 | 515 | Crspell_Cast_Ooze_AlternateFormShadowMastiff | 175386204 |
-| 516 | CrSpell_Cast_DeathBloom | 370129685, 293995, 13358163, 1028588001 |
-| 517 | CrSpell_Cast_GiantEagle_Fly | 648443494, 968607317, 934526177, 24860110 |
+| 516 | CrSpell_Cast_DeathBloom | 293995, 1028588001, 370129685, 13358163 |
+| 517 | CrSpell_Cast_GiantEagle_Fly | 24860110, 934526177, 648443494, 968607317 |
 | 518 | CrSpell_Cast_Orin_Unsettling_Visage | 83916417 |
 | 519 | CrSpell_Loop_Dilophosaurus_CorrosiveSpit | 964237154 |
-| 520 | CrSpell_Impact_RipAndShred | 675647328, 140804367, 601478044, 211606409 |
-| 521 | CrSpell_Cast_JugularBite |  |
-| 522 | CrSpell_Loop_ElementalFire_SmolderingTouch_Stop |  |
+| 520 | CrSpell_Impact_RipAndShred | 601478044, 211606409, 140804367, 675647328 |
+| 521 | CrSpell_Cast_JugularBite | 786890427 |
+| 522 | CrSpell_Loop_ElementalFire_SmolderingTouch_Stop | 630873665 |
 | 523 | CrSpell_Cast_Dryad_FallenLover | 362342305 |
 | 524 | Crspell_Cast_Ooze_AlternateFormPhaseSpider | 35135365 |
 | 525 | CrSpell_Cast_ConcussiveBlast | 245524968 |
 | 526 | CrSpell_Cast_SteelWatcher_Quad_UnarmedStrike_01 | 924228330 |
 | 527 | CrSpell_Cast_FlyingGhoul_CallForHelp | 844665038 |
-| 528 | CrSpell_Impact_GortashChainsofTyranny | 562600719, 200691962, 581627845, 309589557 |
+| 528 | CrSpell_Impact_GortashChainsofTyranny | 309589557, 731710379, 554106736, 200691962, 404529901, 581627845, 951606663, 562600719 |
 | 529 | CrSpell_Cast_CrawlingClaw_Claw | 228233651 |
-| 530 | CrSpell_Impact_Myrmidon_Air_ElementalWarp | 564628134, 690410204, 674634293, 635710703 |
+| 530 | CrSpell_Impact_Myrmidon_Air_ElementalWarp | 564628134, 635710703, 690410204, 674634293 |
 | 531 | CrSpell_Cast_Slayer_Multiattack | 772056482 |
-| 532 | CrSpell_Cast_Control_DominatePerson_L1to3 | 887741645, 931411962, 792887979, 520499034 |
-| 533 | CrSpell_Cast_GortashShieldDebuff | 812581967, 359645591, 644995686, 530587721 |
+| 532 | CrSpell_Cast_Control_DominatePerson_L1to3 | 520499034, 887741645, 931411962, 792887979 |
+| 533 | CrSpell_Cast_GortashShieldDebuff | 359645591, 812581967, 644995686, 530587721 |
 | 534 | CrSpell_Cast_Azer_SearingSmite | 1062934063 |
-| 535 | CrSpell_Cast_Shadow_DarkCurrents | 259597130, 765600191, 674058615, 677053802 |
-| 536 | CrSpell_Impact_Nightsong_LunarBolt | 783560121, 31374388, 793524261, 817597885 |
+| 535 | CrSpell_Cast_Shadow_DarkCurrents | 765600191, 674058615, 259597130, 677053802 |
+| 536 | CrSpell_Impact_Nightsong_LunarBolt | 783560121, 793524261, 817597885, 31374388 |
 | 537 | CrSpell_Cast_Myrmidon_Earth_ThunderousPunch | 525660003 |
-| 538 | CrSpell_Impact_Sahuagin_Net | 1046106048, 955449086, 39472244, 161359505, 215354016, 562361824, 178194779, 739836385 |
-| 539 | CrSpell_Impact_Surgeon_BloodyBonesaw | 902564961, 885964087, 505657256, 218915741 |
-| 540 | CrSpell_Prepare_Myrmidon_Earth | 434897340, 857033431 |
+| 538 | CrSpell_Impact_Sahuagin_Net | 955449086, 1046106048, 161359505, 562361824, 178194779, 215354016, 39472244, 739836385 |
+| 539 | CrSpell_Impact_Surgeon_BloodyBonesaw | 885964087, 218915741, 505657256, 902564961 |
+| 540 | CrSpell_Prepare_Myrmidon_Earth | 857033431, 434897340 |
 | 541 | CrSpell_Cast_Myrmidon_Water_HealingMist_Poison | 463900922 |
-| 542 | CrSpell_Position_ObliterationOrb | 520656898, 523559458, 1036503277, 523653389 |
+| 542 | CrSpell_Position_ObliterationOrb | 927754400, 523653389, 520656898, 1036503277, 523559458 |
 | 543 | CrSpell_Cast_Nightsong_LunarSmite | 234719916 |
-| 544 | CrSpell_Impact_ClawsOfTheGrave | 1053764906, 231035351, 731633383, 596776766 |
-| 545 | CrSpell_Loop_ObliterationOrb |  |
-| 546 | CrSpell_Impact_Cambion_FiendishCharm | 839499303, 67624333, 1061723528, 998187295 |
-| 547 | CrSpell_Impact_ElementalFire_ElementalWarp | 63193807, 825081727, 674556694, 803086386 |
+| 544 | CrSpell_Impact_ClawsOfTheGrave | 596776766, 231035351, 1053764906, 731633383 |
+| 545 | CrSpell_Loop_ObliterationOrb | 927754400 |
+| 546 | CrSpell_Impact_Cambion_FiendishCharm | 998187295, 1061723528, 67624333, 839499303 |
+| 547 | CrSpell_Impact_ElementalFire_ElementalWarp | 63193807, 803086386, 674556694, 825081727 |
 | 548 | CrSpell_Loop_ElementalWater_Multiattack | 954861456 |
 | 549 | CrSpell_Cast_SummonGoldLance | 874228321, 317819955 |
-| 550 | CrSpell_Impact_GortashUnarmed | 1032332403, 287051253, 456906275, 571115964 |
-| 551 | CrSpell_Cast_Shadow_StrengthDrain | 1035795123, 999527688, 647221873, 884691871 |
-| 552 | CrSpell_Impact_Drider_Multiattack |  |
+| 550 | CrSpell_Impact_GortashUnarmed | 31863978, 456906275, 626544930, 184413769, 287051253, 818566543, 1032332403, 571115964 |
+| 551 | CrSpell_Cast_Shadow_StrengthDrain | 884691871, 999527688, 1035795123, 647221873 |
+| 552 | CrSpell_Impact_Drider_Multiattack | 505005313, 10481945, 31459240, 140861855, 477562034, 368640152, 1058738755, 504076470, 528391547, 494345934, 453143623, 94653440 |
 | 553 | CrSpell_Cast_GortashCrushingFist | 987943846 |
 | 554 | CrSpell_Impact_Cazador_TwilightFlightVampire | 613347265 |
 | 555 | CrSpell_Cast_Myrmidon_Earth_MetalCoating | 920860813 |
 | 556 | CrSpell_Loop_SpiderGiant_BurstingBrood | 606451824 |
 | 557 | CrSpell_Cast_ElementalFire_EruptingCinder | 198074007 |
-| 558 | CrSpell_Cast_MagicAllergy_GremishkaSpawn | 955765939, 600259164, 232179122, 404275123 |
+| 558 | CrSpell_Cast_MagicAllergy_GremishkaSpawn | 600259164, 404275123, 232179122, 955765939 |
 | 559 | CrSpell_Cast_Surgeon_SurgeryInstruRequest | 658910109 |
 | 560 | CrSpell_Cast_Wolf_FerociousSlash | 785477733 |
 | 561 | CrSpell_Cast_ChargeLance | 8354988 |
-| 562 | CrSpell_Loop_Myrmidon_Air_Stop |  |
+| 562 | CrSpell_Loop_Myrmidon_Air_Stop | 613822899 |
 | 563 | CrSpell_Loop_InfectiousBite_Wolf | 872394881 |
 | 564 | CrSpell_Prepare_Orthon_Mine_Explosion | 526584378, 130628368 |
-| 565 | CrSpell_Impact_GortashGrenadeLauncher | 456596433, 589104565, 79158821, 795099279 |
-| 566 | CrSpell_Impact_SteelWatcher_Quad_UnarmedStrike | 207930409, 139296363, 391210712, 28065432 |
-| 567 | CrSpell_Impact_CrawlingClaw_Claw | 715739522, 510346401, 626811164, 768382465 |
-| 568 | CrSpell_Impact_ElementalWater_ElementalWarp | 784059243, 179274397, 913426837, 282885353 |
-| 569 | CrSpell_Impact_Surgeon_LethalLeech | 976930326, 1063785876, 548787322, 201936337 |
+| 565 | CrSpell_Impact_GortashGrenadeLauncher | 79158821, 795099279, 589104565, 456596433 |
+| 566 | CrSpell_Impact_SteelWatcher_Quad_UnarmedStrike | 207930409, 391210712, 139296363, 28065432 |
+| 567 | CrSpell_Impact_CrawlingClaw_Claw | 715739522, 768382465, 510346401, 626811164 |
+| 568 | CrSpell_Impact_ElementalWater_ElementalWarp | 282885353, 179274397, 913426837, 784059243 |
+| 569 | CrSpell_Impact_Surgeon_LethalLeech | 976930326, 201936337, 1063785876, 548787322 |
 | 570 | CrSpell_Cast_SteelWatcher_Quad_Dash | 533480238 |
 | 571 | CrSpell_Cast_MindstealLink | 107502048 |
 | 572 | CrSpell_Cast_FormOfDread | 1035363439 |
-| 573 | CrSpell_Impact_NeedleBurst | 124144454, 532797509, 30800739, 971647462 |
+| 573 | CrSpell_Impact_NeedleBurst | 532797509, 30800739, 971647462, 124144454 |
 | 574 | CrSpell_Cast_UntenableSecret | 786728864 |
 | 575 | CrSpell_Cast_ElementalAir_Whirlwind | 673198188 |
-| 576 | CrSpell_Impact_GiantEagle_Multiattack |  |
-| 577 | CrSpell_Cast_BrewerThunderBurp |  |
+| 576 | CrSpell_Impact_GiantEagle_Multiattack | 47437119, 807273263, 654849407, 224585082, 690164956 |
+| 577 | CrSpell_Cast_BrewerThunderBurp | 539152697 |
 | 578 | CrSpell_Impact_Myrmidon_Water_HealingMist_Heal | 378849255, 877751275, 516116429, 11941916 |
-| 579 | CrSpell_Impact_Slayer_BloodBath | 1052759985, 667501031, 937092380, 993654332 |
-| 580 | CrSpell_Impact_Debridement | 120424069, 143619865, 46793921, 777463895 |
-| 581 | CrSpell_Impact_Myrmidon_Fire_HellishRebuke | 712784399, 409616718, 568980752, 219813012 |
-| 582 | CrSpell_Position_GortashManifestationDeath | 540774371, 713292824, 18669046, 904300236 |
-| 583 | CrSpell_Impact_Shadow_StrengthDrain | 569200848, 957997075, 589779469, 188104176 |
-| 584 | CrSpell_Impact_MindFlayer_Orphic_Hammer_Attack | 403850677, 19875349, 515360669, 331696893 |
+| 579 | CrSpell_Impact_Slayer_BloodBath | 1052759985, 993654332, 667501031, 937092380 |
+| 580 | CrSpell_Impact_Debridement | 143619865, 777463895, 46793921, 120424069 |
+| 581 | CrSpell_Impact_Myrmidon_Fire_HellishRebuke | 409616718, 568980752, 712784399, 219813012 |
+| 582 | CrSpell_Position_GortashManifestationDeath | 114530329, 904300236, 790576320, 540774371, 202271284, 490391253, 713292824, 18669046 |
+| 583 | CrSpell_Impact_Shadow_StrengthDrain | 589779469, 188104176, 569200848, 957997075 |
+| 584 | CrSpell_Impact_MindFlayer_Orphic_Hammer_Attack | 19875349, 331696893, 515360669, 403850677 |
 | 585 | CrSpell_Prepare_Slayer_BloodBath | 348172051, 155482424 |
