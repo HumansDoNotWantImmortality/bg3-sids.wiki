@@ -25,7 +25,7 @@
   * **obj na="CAkActionPlay"** with the same **ulID** as the **ulActionID** from **CAkEvent**. Search for the **idExt** within.
   * **obj na="CAkRanSeqCntr"** with the same **ulID** as the **idExt** from **CAkActionPlay**. Inside, find the **obj na="Children"** and its **ulChildID**.
   * **obj na="CAkSound"** with the same **ulID** as the **ulChildID** from **CAkRanSeqCntr** and its **Children**. Within, look for **sourceID**, and the number following **"va="** is the ID of the WEM file.
-  * Open WEM file with foobar2000.  
+  * Open WEM file from SharedSounds\Public with foobar2000.  
 \
 _**!the path truly depends on the .bnk file!**_
 
