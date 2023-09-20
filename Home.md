@@ -15,7 +15,7 @@
   * OPTIONAL: [Notepad++](https://notepad-plus-plus.org/downloads/)
   * OPTIONAL: [foobar2000](https://www.foobar2000.org/download) with [vgmstream](https://vgmstream.org/) and [Free Encoder Pack](https://www.foobar2000.org/encoderpack)
 2. Extract BG3 files using lslib.
-3. Locate the .lsf file that corresponds to the target .bnk file. You can start by searching for keywords like "Sound" or "Audio" in the folder and checking the files present. If you find a folder with a name similar to the .bnk file, you're likely in the right place.
+3. Locate the .lsf file that corresponds to the target .bnk file. You can start by searching for keywords like "Sound" or "Audio" in the unpacked folders and checking the files present. If you find a folder with a name similar to the .bnk file, you're likely in the right place.
 4. Convert the .lsf file into a readable format like .lsx using lslib.
 5. Convert the .bnk file into an XML file with wwiser.
 6. In the .lsx file, search for the **SoundID**. The number following **"value="** represents the **Event** in the .bnk file.
