@@ -2,7 +2,6 @@
 
 # 125/132 bnk from SharedSoundBanks indexed
 # Bg3 WEM files index arrangements
-* So far only one ID path has been traced. That's why many WEM IDs are still missing.
 * After going through the .bnk files, the generated file with IDs has over 22,000 lines of code. Due to slower units of some users, the result has been grouped into .lsf file path & .bnk file name. 
   * For Shared .lsf file path: Shared\Public\Shared\Content\Assets\Sounds\ 
   * For SharedDev .lsf file path:Shared\Public\SharedDev\Content\Assets\Sounds\ 
